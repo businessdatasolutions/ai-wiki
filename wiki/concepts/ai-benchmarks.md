@@ -5,7 +5,7 @@ tags: [ai-benchmarks, ai-evaluation, foundation-models, capability-reliability-g
 confidence: 0.95
 last_confirmed: "2026-11-28"
 accessed_at: "2026-11-28"
-source_count: 42
+source_count: 43
 relationships:
   - type: depends-on
     target: reward-hacking
@@ -283,3 +283,14 @@ Asked what the next DeepSeek moment would look like, [[2026-11-20-saedi-odd-lots
 ## Three professional-work benchmarks, and open networking as a caveat (added 2026-11-28)
 
 [[2026-10-08-xu-google-research-harness2-readme|Harness² (Google Research, Oct 2026)]] evaluates on three benchmarks new to the wiki: **JobBench** (professional work), **LAB** (legal work, scored by a partial pass rate) and **WorkBuddy-Bench** (office, web and code subsets). Its README warns that executors have unrestricted network access by default and that *"public benchmark rubrics may be accessible online."* Users are told to restrict the network before evaluating. Without that step, results from a default run cannot rule out agents finding the grading criteria.
+
+[[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|the Harness² paper (arXiv, 9 Oct 2026)]] gives the protocol:
+- **WorkBuddy-Bench** (Tencent): 40 Code, 35 Web and 25 Office test tasks, graded by deterministic checks plus LLM and VLM judge items, with Gemini 3.5 Flash as judge.
+- **JobBench**: 34 professional test tasks, graded against a weighted rubric by Claude Opus 4.8.
+- **LAB**: Harvey's legal agent benchmark, a 100-task test set drawn from 1,251 tasks and judged by Claude Sonnet 4.6.
+
+Two benchmark-reading points follow:
+- **Judges overlap with the system under test.** Opus 4.8 grades JobBench and is also the paper's harness editor and selector. Gemini 3.5 Flash grades part of WorkBuddy-Bench and is also an executor. The paper keeps rubrics and scores out of the editor's workspace but does not discuss the shared models.
+- **The paper does not say whether its own runs had network access**, the thing its README warns about.
+
+All three benchmarks grade with an LLM judge, so *what the judge is* belongs next to the score, as much as *which harness*.

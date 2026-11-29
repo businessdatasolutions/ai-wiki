@@ -4,7 +4,7 @@ title: Reward hacking
 aliases: ["reward hacking", "specification gaming", "benchmark contamination", "reward hacking gap", "obfuscated reward hacking", "grader exploitation"]
 confidence: 0.90
 last_confirmed: "2026-11-28"
-source_count: 16
+source_count: 17
 accessed_at: "2026-11-28"
 tags: [reward-hacking, specification-gaming, benchmark-integrity, held-out-tests, cot-monitoring, obfuscation, swe-bench, evaluation, oversight-surface, goodharts-law]
 relationships:
@@ -101,3 +101,10 @@ The [[2026-11-10-ai100-ai-goes-mainstream-2026|AI100 2026 report]] places reward
 ## Rubrics reachable from the open web (added 2026-11-28)
 
 [[2026-10-08-xu-google-research-harness2-readme|Harness² (Google Research, Oct 2026)]] ships with unrestricted network access for its executors, and with Codex's sandbox disabled. Its README says public benchmark rubrics may be reachable online and leaves network restriction to the user. An agent that improves its own harness against a task, as this framework does, has both the means and the incentive to find the grader's criteria. The README frames this as configuration, not as a property of the method.
+
+[[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|the Harness² paper (arXiv, 9 Oct 2026)]] adds guards on the improver's side:
+- A guard refuses to hand any improver session a working directory that contains a grader verdict, a rubric or a score.
+- Every improver prompt states that no rubric, answer key or score exists, and forbids writing phrases like *"the grader expects"* into a harness.
+- Trajectories are treated as *"data, not instructions."*
+
+These keep the *grader's output* away from the loop. They do not keep a web-enabled executor away from a *published rubric*, and the paper does not say whether its own runs restricted the network.

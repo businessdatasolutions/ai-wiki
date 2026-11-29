@@ -5,9 +5,9 @@ aliases: ["Anthropic", "Anthropic PBC", "Claude"]
 tags: [anthropic, ai-lab, foundation-models, claude, public-benefit-corporation, long-term-benefit-trust]
 since: 2021
 confidence: 0.95
-last_confirmed: "2026-11-26"
-accessed_at: "2026-11-26"
-source_count: 100
+last_confirmed: "2026-11-28"
+accessed_at: "2026-11-28"
+source_count: 101
 ---
 
 # Anthropic
@@ -159,3 +159,12 @@ In [[2026-11-20-saedi-odd-lots-chinese-open-weight-models|Saedi's Odd Lots inter
 ## A nonprofit programme, as heard on McKinsey Talks Talent (added 2026-11-26)
 
 In [[2026-11-24-price-mckinsey-talks-talent-employees-more-ready-for-ai|Price on McKinsey Talks Talent (Nov 2026)]], McKinsey's Holly Price says Anthropic *"just launched"* a programme for nonprofits in which relatively junior people spend *"almost like a one-year"* secondment training organisations up. She gives it as an example of demand for people who translate frontier tools into day-to-day work. The captions render the name as *"Claude Core"*. Neither the name nor the programme is confirmed by any other source in the wiki.
+
+## Claude as harness editor and benchmark judge (added 2026-11-28)
+
+[[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|the Harness² paper (arXiv, 9 Oct 2026)]] uses Claude models in three roles:
+- **Editor and selector.** Claude Opus 4.8, at high reasoning effort, edits the harness and picks among deliverables. It also revises for every baseline.
+- **Judge.** Opus 4.8 grades JobBench, and Claude Sonnet 4.6 grades LAB.
+- **Executor.** In the same-model experiment, Opus 4.8 and Claude Opus 5 also execute. Every model tested there improves when it edits its own harness.
+
+The paper keeps rubrics away from the editor but does not discuss that the editor and the JobBench judge are the same model.

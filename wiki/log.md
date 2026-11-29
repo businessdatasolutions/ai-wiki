@@ -10,6 +10,59 @@ Ordering flipped on 2026-05-12 (GH [#3](https://github.com/businessdatasolutions
 
 ---
 
+## [2026-11-28] ingest | Harness² paper (arXiv 2610.14224): recursive agent harnessing, with baselines, spread and cost (1 source)
+
+The user agreed to ingest the paper after the README ingest, to check the README's numbers.
+
+**Acquire.**
+- **Fetch.** The arXiv export API gave the metadata, the abs page gave the licence (CC BY 4.0) and submission history (v1, 9 Oct 2026), and the PDF has 37 pages.
+- **Conversion.** arXiv's LaTeXML HTML was converted to markdown with a new script, [`scripts/latexml2md.py`](../scripts/latexml2md.py) (bs4 + lxml). It was chosen over `pdftotext` because the results tables keep their rows and columns. Cells that span rows are filled, math stays TeX, and leftover macros are dropped. The conversion has 17,721 words against 20,026 for `pdftotext`, which also counts headers. Sections 1–6 and appendices A–H are all present.
+- **Files.** `raw/papers/2026-10-09-xu-harness2-recursive-agent-harnessing-open-world.md`, with the PDF beside it (gitignored).
+- **Schema.** CLAUDE.md §Acquire gains an arXiv bullet: prefer the HTML rendering and this converter; copy the full text only under an open licence; read the figures that carry numbers from the rendered PDF.
+
+**Pre-flight.**
+- **Identity.** Title, authors and abstract match the README's citation. The affiliations come from the PDF title page: Ruiyao Xu at Northwestern, the other eight at Google Cloud AI Research.
+- **Scope.** Read in full. Figures 6–8 were read from rendered PDF pages 10–11; the compute values come off log axes and are approximate.
+
+**Source.** [[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|Xu et al., Harness² (arXiv, 9 Oct 2026)]].
+- **Method and safeguards.** Propose–Probe–Compose, parallel and sequential recursion, a blind selector, and a library with `EXPERIENCE.md` lessons. A guard keeps rubrics and scores out of every improver workspace.
+- **Setup.** Four configurations (GLM-5 and Gemini 3.5 Flash under OpenCode and Codex). Three baselines (ReasoningBank, Meta-Harness, Harness Scaling). Three runs per cell.
+- **Results.** One step beats base in all 12 cells. A results table on the page sets each cell's strongest baseline beside Harness². In the wiki's own reading, the margin exceeds the spread in 3 cells, falls inside it in 8 and is behind in 1.
+- **Cost.** Roughly 5–8× the base run's tokens per step and 30–40× at *k*=5.
+- **Other experiments:** ablations, component value, library transfer, same-model editing, production harnesses (Claude Code best fixed on Code and Office), tool errors, failure cases.
+- **Debates:**
+  - Claude Opus 4.8 is the editor, the selector and the JobBench judge;
+  - Gemini 3.5 Flash is both a WorkBuddy judge and an executor;
+  - the paper does not state whether its runs had network access;
+  - the compute chart counts tokens, not money.
+
+**Edges.** Run in the orchestrator with qmd topic queries (`--no-bump`) plus title greps over the paper's 49 references. Only Meta-Harness, Continual Harness and GEPA/DSPy were already in the wiki.
+- **Typed edges, all `supports`:**
+  - [[2026-03-30-lee-meta-harness-end-to-end-optimization|Meta-Harness]], the paper's offline baseline;
+  - [[2026-05-11-karten-zhang-continual-harness-online-adaptation|Continual Harness]], the same profile in the paper's comparison table;
+  - [[2026-09-07-yc-paper-club-why-the-harness-matters-more-than-the-model|YC Paper Club]], same weights under different harnesses.
+- **Kept on the README page only:** AutoHarness, Trivedy, Holmes (Warp).
+- **Skipped as incidental:** Harness Handbook, Anthropic's evals-for-taste talk, Stanford CS329A (body link only).
+
+No W&W tags (method paper).
+
+**README page.**
+- `author:` changes from the nine citation authors to `["Google Research"]`, the repository owner. The README has no byline; the nine names come from its citation of the paper and now sit on the paper page. Otherwise the names would count as two-source authors through one work and its own README, and all nine would need entity pages.
+- CLAUDE.md's repository bullet now states the rule: `author:` is the owner, citation authors go on the paper's page, and the README `depends-on` the paper.
+- The README page gains that `depends-on` edge. Its two open questions in Debates now point to the paper's answers.
+
+**Updated.**
+- Concepts: [[agent-harness]], [[ai-benchmarks]], [[reward-hacking]]. Today's dated sections were extended rather than duplicated.
+- Entities: [[Google Research]], plus new dated sections on [[Claude Code]] and [[Anthropic]].
+- `source_count` recounted: 6 pages +1. Index: new block at the top of Sources, and the README bullet linked to it.
+
+**Checks.**
+- All counts match.
+- Index complete (452 sources).
+- 0 dangling authors; the confidence lint is clean.
+- Quality scores unchanged (agent-harness 0.99, ai-benchmarks 0.94, reward-hacking 1.00).
+- The only page-lint warning is ai-benchmarks' self-referencing `contradicts` edge, which predates this ingest.
+
 ## [2026-11-28] ingest | Harness² README (Google Research): recursive agent harnessing for an open world (1 source, first `kind: repository`)
 
 The user asked to ingest the README at `github.com/google-research/harness2`. Nothing in the wiki referred to the repo or its paper.

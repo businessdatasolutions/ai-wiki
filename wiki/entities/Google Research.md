@@ -6,7 +6,7 @@ tags: [google-research, google, ai-research, foundation-models, gemini, durable-
 confidence: 0.80
 last_confirmed: "2026-11-28"
 accessed_at: "2026-11-28"
-source_count: 7
+source_count: 8
 ---
 
 # Google Research
@@ -66,3 +66,5 @@ SORT file.name ASC
 ## Harness² (added 2026-11-28)
 
 [[2026-10-08-xu-google-research-harness2-readme|Harness² (Google Research, Oct 2026)]] is an Apache-2.0 framework released under the google-research GitHub organisation, *"not an officially supported Google product."* It refines an agent's harness per task by Propose–Probe–Compose and keeps lessons across tasks, with model weights fixed. It had about 25,500 stars within two months of release.
+
+[[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|the Harness² paper (arXiv, 9 Oct 2026)]] is the research behind it. Eight of its nine authors are at Google Cloud AI Research and the first author is at Northwestern University. It reports one-step gains over the base harness on all three benchmarks it tests, and margins over the strongest baseline that are mostly inside the run-to-run spread.

@@ -2,7 +2,7 @@
 type: source
 kind: repository
 title: "Harness²: Recursive Agent Harnessing for an Open World (README)"
-author: ["Ruiyao Xu", "Yanfei Chen", "Zhongying CuiZhu", "Bhavana Dalvi Mishra", "Yifei Ming", "Han Yu", "Rujun Han", "Chen-Yu Lee", "Tomas Pfister"]
+author: ["Google Research"]
 publisher: "Google Research (GitHub organisation google-research); Apache-2.0; not an officially supported Google product"
 url: "https://github.com/google-research/harness2/blob/main/README.md"
 date_published: 2026-10-08
@@ -11,6 +11,9 @@ length: "~9.4 KB README, 209 lines, read in full (blob a5e9120, last changed 14 
 raw: "../../raw/repos/2026-10-08-google-research-harness2-readme.md"
 tags: [harness2, google-research, agent-harness, harness-optimization, recursive-harnessing, self-improving-agents, propose-probe-compose, improvement-harness, open-world, jobbench, lab-benchmark, workbuddy-bench, opencode, codex, glm-5, gemini-3-5-flash, test-time-adaptation, benchmark-contamination, open-source]
 relationships:
+  - type: depends-on
+    target: 2026-10-09-xu-harness2-recursive-agent-harnessing-paper
+    via: "The README summarises the paper's method and restates its headline results, from the same nine authors; it is a companion to the paper, not independent support for it."
   - type: supports
     target: 2026-03-30-lee-meta-harness-end-to-end-optimization
     via: "Shared topic: optimizing the harness around a fixed model automatically. Meta-Harness searches harnesses for a benchmark using a coding agent with the full history on a filesystem; Harness² refines the harness per unseen task, without ground-truth feedback, and keeps lessons across tasks."
@@ -32,7 +35,7 @@ relationships:
 
 ## TL;DR
 
-The README of **Harness²**, an open-source framework from the **[[Google Research]]** GitHub organisation. It was first committed on 8 October 2026 and last changed on 14 October; the repository had about 25,500 stars when fetched. The framework is licensed Apache-2.0, and the README disclaims it as *"not an officially supported Google product."* Authors are taken from its citation block: Ruiyao Xu, Yanfei Chen, Zhongying CuiZhu, Bhavana Dalvi Mishra, Yifei Ming, Han Yu, Rujun Han, Chen-Yu Lee and Tomas Pfister. The method and results are in the paper (arXiv 2610.14224), which is not ingested; this page covers what the README claims.
+The README of **Harness²**, an open-source framework from the **[[Google Research]]** GitHub organisation. It was first committed on 8 October 2026 and last changed on 14 October; the repository had about 25,500 stars when fetched. The framework is licensed Apache-2.0, and the README disclaims it as *"not an officially supported Google product."* The README names no authors, so `author:` is the repository's owner. Its citation block cites the paper by nine authors, which is ingested as [[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|Xu et al., Harness² (arXiv, 9 Oct 2026)]]. The paper holds the method and results, with baselines, spread and cost; this page covers what the README itself says and ships.
 
 1. **Definitions.** A *harness* is *"the system around a model that enables it to act as an agent"*: prompts, tools, memory, skills, orchestration. *Harnessing* is the process of optimizing that system. This is the [[agent-harness]] definition the wiki already uses, with a verb added.
 2. **Built for an open world.** The target setting is agents that meet tasks nobody anticipated when the harness was designed. Model weights stay fixed throughout.
@@ -77,6 +80,7 @@ A research framework for optimizing agent harnesses is agent engineering. It has
 
 ## Related in this wiki
 
+- [[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|Xu et al., the Harness² paper]]: method, baselines, three-run results, compute and ablations behind this README.
 - [[2026-03-30-lee-meta-harness-end-to-end-optimization|Lee et al., Meta-Harness]]: end-to-end harness search by a coding agent that reads the full history of earlier candidates.
 - [[2026-03-05-lou-deepmind-autoharness-code-harness-synthesis|Lou et al. (DeepMind), AutoHarness]]: a model synthesizing the code harness that keeps its own actions legal.
 - [[2026-05-11-karten-zhang-continual-harness-online-adaptation|Karten, Zhang et al., Continual Harness]]: online harness adaptation inside long game runs, automating what was human-in-the-loop refinement.
@@ -90,15 +94,20 @@ A research framework for optimizing agent harnesses is agent engineering. It has
 
 - **Entities:** [[Google Research]].
 - **Concepts:** [[agent-harness]], [[ai-benchmarks]], [[reward-hacking]].
-- **Dangling** (single-source mention, deferred): all nine authors; the benchmarks JobBench, LAB and WorkBuddy-Bench; GLM-5; OpenCode.
+- **Dangling** (single-source mention, deferred): the benchmarks JobBench, LAB and WorkBuddy-Bench; GLM-5; OpenCode. The nine authors are listed on the [[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|paper page]], not here: the README names its owner, not authors.
 
 ## Debates and supersession
 
-- **README claims, not paper results.** The gains (up to 11.5, 4.5 and 11.8 points) are stated without baselines, variance, number of runs or cost. Two of the four configurations are not named. *"A single Harness² step"* hides how many probe runs a step spends; the parallel mode runs 2*k* candidates. Treat the numbers as the authors' summary until the paper is ingested.
-- **"Without ground-truth feedback."** Propose–Probe–Compose compares executions on the same task, so a refinement is judged by behavioral contrasts. The README does not say what makes one run better than another without a grader. That is the question the paper must answer, and the reason the method could also learn the wrong lesson.
+- **README claims, now checked against the paper (added 2026-11-28).** The README states its gains without baselines, spread, run counts or cost, and does not name two of its four configurations. The [[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|paper]] supplies all of these. The four configurations are GLM-5 and Gemini 3.5 Flash, each under OpenCode and Codex. Results are means of three runs against three baselines, and compute is given as a chart: one step costs roughly 5–8 times the base run's tokens. The headline gains are over the base harness; against the strongest baseline, 8 of 12 margins are inside the run-to-run spread.
+- **"Without ground-truth feedback."** The README does not say what makes one run better than another without a grader. The paper does:
+  - a composer decides each edit from named moments in the trajectories;
+  - when there are several deliverables, a selector compares them blind against the request and the sources;
+  - a guard keeps rubrics and scores out of every improver's workspace.
+
+  The editor and selector are Claude Opus 4.8, which is also JobBench's judge. See that page's Debates section.
 - **Contamination is left to the user.** Networking is open by default, and the README says public rubrics may be reachable. Any result reported from a default run could include agents finding grading criteria. This is the [[reward-hacking|reward-hacking]] concern in benchmark form.
 - **Popularity is not evidence.** About 25,500 stars in under two months say the release drew attention, not that it works.
 
 ## What was actually ingested
 
-The README in full, verbatim at blob `a5e9120`, fetched with the GitHub API on 28 November 2026, plus the repository's metadata and the README's commit history. Not ingested: the arXiv paper (2610.14224), the project website, the docs folder (benchmark, setup and experiment guides), the code, the setup GIF and the video overview. The three diagrams are recorded from their alt text, not viewed.
+The README in full, verbatim at blob `a5e9120`, fetched with the GitHub API on 28 November 2026, plus the repository's metadata and the README's commit history. The arXiv paper (2610.14224) was ingested the same day as its own page. Not ingested here: the project website, the docs folder (benchmark, setup and experiment guides), the code, the setup GIF and the video overview. The three diagrams are recorded from their alt text, not viewed.

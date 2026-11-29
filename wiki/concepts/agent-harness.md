@@ -3,7 +3,7 @@ type: concept
 aliases: ["agent harness", "harness", "AI agent harness", "agent runtime", "agent runtime layer"]
 tags: [agent-harness, ai-agents, ai-engineering, harness-frameworks, context-management, constraints, contracts, telemetry, llm-non-determinism, hooks, repository-as-system-of-record]
 confidence: 0.95
-source_count: 161
+source_count: 162
 relationships:
   - type: part-of
     target: ai-agents
@@ -1132,4 +1132,18 @@ The video offers the blueprint as practice and reports no measurement of it.
 - system prompt, guardrails, memory, tool guidance;
 - subagents, skills, scripts, plugins.
 
-Candidate harnesses are run on the same task, and a composer builds the final harness from the contrasts between those runs, *"without ground-truth feedback"*. Across tasks, a persistent improvement harness keeps the adopted harnesses and lessons. The README reports gains of up to 11.5 points on WorkBuddy-Bench, 4.5 on JobBench and 11.8 percentage points on LAB, for GLM-5 and Gemini 3.5 Flash. These are its own summary; the paper is not ingested. Of the harness-optimization sources in the wiki, it is the one aimed at unseen tasks rather than a fixed benchmark ([[2026-03-30-lee-meta-harness-end-to-end-optimization|Meta-Harness]]) or a single environment ([[2026-03-05-lou-deepmind-autoharness-code-harness-synthesis|AutoHarness]], [[2026-05-11-karten-zhang-continual-harness-online-adaptation|Continual Harness]]).
+Candidate harnesses are run on the same task, and a composer builds the final harness from the contrasts between those runs, *"without ground-truth feedback"*. Across tasks, a persistent improvement harness keeps the adopted harnesses and lessons. The README reports gains of up to 11.5 points on WorkBuddy-Bench, 4.5 on JobBench and 11.8 percentage points on LAB, for GLM-5 and Gemini 3.5 Flash. Of the harness-optimization sources in the wiki, it is the one aimed at unseen tasks rather than a fixed benchmark ([[2026-03-30-lee-meta-harness-end-to-end-optimization|Meta-Harness]]) or a single environment ([[2026-03-05-lou-deepmind-autoharness-code-harness-synthesis|AutoHarness]], [[2026-05-11-karten-zhang-continual-harness-online-adaptation|Continual Harness]]).
+
+[[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|the Harness² paper (arXiv, 9 Oct 2026)]] measures what the README only states. Its findings, from three runs per cell with standard deviations:
+
+- **Against the base harness:** one step helps in all 12 benchmark–configuration cells.
+- **Against the strongest baseline:** usually Meta-Harness searched offline on a training split. Here the margin exceeds the run-to-run spread in 3 cells and not in 8, and Meta-Harness leads in 1.
+- **Cost:** roughly 5–8 times the base run's tokens for one step, and 30–40 times at *k*=5, read from a log-scale chart.
+
+Four findings bear on this concept's central claim that the harness, not only the model, sets performance:
+- **A weaker model can overtake a stronger one.** GLM-5 with a refined harness scores above Gemini 3.5 Flash with its stock harness on WorkBuddy-Bench.
+- **Stock harnesses differ by domain.** With the model fixed, Claude Code is best on Code and Office and Codex on Web; none leads everywhere.
+- **Skills and scripts carry most of the gain.** Removing them from an improved harness costs 5.3 and 3.7 points, while the prompt group costs 1.5.
+- **The editor need not be stronger than the executor.** With the same model in both roles, all five models tested improve on all three benchmarks.
+
+The paper also reports a negative result. Rewriting the harness directly, without reference runs or probes, *lowered* scores (Code 73.4 → 63.2). The gain depends on running candidate harnesses on the task, not on an editor's judgment alone.
