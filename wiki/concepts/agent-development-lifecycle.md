@@ -3,9 +3,9 @@ type: concept
 aliases: ["agent development lifecycle", "ADLC", "agent SDLC", "agent lifecycle"]
 tags: [agent-development-lifecycle, adlc, ai-agents, agent-engineering, lifecycle-frameworks, sdlc-parallel, build-test-deploy-monitor, agent-governance, evals, llm-as-judge]
 confidence: 0.95
-last_confirmed: "2026-11-23"
-accessed_at: "2026-11-23"
-source_count: 33
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 34
 relationships:
   - type: part-of
     target: ai-agents
@@ -351,3 +351,7 @@ Asked how to gain confidence that changes improve the agent, Chase names offline
 4. **Workflows and multi-agent systems**: handoffs between code nodes and agent nodes; delegation to the right specialist with the right information; then end to end.
 
 No measurement accompanies the patterns. [[2026-09-30-zamora-feroz-why-your-ai-agent-fails-in-production|The channel's AI Agent Clinic]] starts from the same tool-use and trajectory metrics.
+
+## Building versus engineering, as taught in a course (added 2026-12-04)
+
+[[2026-11-13-ryan-stanford-cs329z-dspy-vs-langgraph|Ryan's CS329Z lecture on DSPy and LangGraph (Oct 2026)]] separates building an agent from engineering one. You can build an agent *"without any data or any evals,"* but engineering needs three pillars: the system, data, and an evaluation with a metric. His closing cycle is *"building, running, evaluating, improving."* Two infrastructure points sit in the run stage. **Durable execution**: Temporal splits a program into activities that can fail and workflows that link them, keeps execution history on a server, and retries failed activities. His demo retried a deliberately flaky step three times. **Observability**: MLflow, LangSmith and [[Langfuse]] show inputs, outputs, tokens, latency and scores. He ties both to long tasks: as models take on longer work (a [[METR]] time-horizon chart), the infrastructure under them must not fail. The evaluate stage comes with a demo. DSPy's GEPA optimizer, given 30 labelled training emails and an exact-match metric that returns text feedback, rewrote one instruction and lifted a small model from 55% to 100% on 20 test emails.

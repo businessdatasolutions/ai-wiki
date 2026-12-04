@@ -4,9 +4,9 @@ kind: organization
 aliases: ["METR", "Model Evaluation and Threat Research"]
 tags: [metr, ai-evaluation, ai-benchmarks, ai-safety, reward-hacking, rct, developer-productivity, task-horizons, re-bench, hcast]
 confidence: 0.8
-last_confirmed: "2026-11-22"
-accessed_at: "2026-11-22"
-source_count: 8
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 9
 relationships:
   - type: employs
     target: Elizabeth-Barnes
@@ -70,3 +70,7 @@ SORT file.name ASC
 ## In the AI100 2026 report (added 2026-11-22)
 
 The [[2026-11-10-ai100-ai-goes-mainstream-2026|AI100 2026 report]] reproduces METR's task-horizon chart among its images of the period: GPT-3.5 in 2022 at about 30 seconds of human work at 80% success, and Claude Mythos at about four hours. Its Five Years On section cites the time-horizon report's doubling every seven months against the 2021 panel's view that *"complete autonomy is not the eventual goal."*
+
+## The time-horizon chart in a lecture (added 2026-12-04)
+
+A Stanford lecture ([[2026-11-13-ryan-stanford-cs329z-dspy-vs-langgraph|CS329Z, Oct 2026]]) uses METR's time-horizon chart (Time Horizon 1.1, 50% success) to argue that long-running agents need durable infrastructure; the slide plots Claude Opus 4.6 just under 16 hours and "Claude Mythos Preview (early)" above it, in the band METR marks as unreliable.

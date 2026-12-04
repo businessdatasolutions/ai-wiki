@@ -5,9 +5,9 @@ aliases: ["Claude Code", "Claude Cowork", "Claude Co-work"]
 tags: [claude-code, anthropic, coding-agent, agent-harness, agentic-engineering, cli, routines, goal-loop, hooks, subagents, agents-md, auto-mode, permission-classifier, dynamic-workflows, claude-cowork, vertex-ai]
 affiliation: "Anthropic"
 confidence: 0.9
-last_confirmed: "2026-11-28"
-accessed_at: "2026-11-28"
-source_count: 26
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 30
 relationships:
   - type: part-of
     target: Anthropic
@@ -93,3 +93,12 @@ In [[2026-11-23-google-cloud-tech-why-agent-demos-break-in-production|Google Clo
 ## A fixed-harness comparison point in the Harness² paper (added 2026-11-28)
 
 In [[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|the Harness² paper (arXiv, 9 Oct 2026)]], Gemini 3.5 Flash runs unchanged under four production harnesses on WorkBuddy-Bench: CodeBuddy, OpenCode, Codex and Claude Code. Claude Code scores highest of the four on Code and Office, and Codex on Web; no fixed harness leads everywhere. Claude Code here runs a non-Anthropic model, so the comparison is of the harness alone. Harness², starting from OpenCode at a budget of *k*=5, beats the strongest fixed harness by 4.6 to 5.8 points.
+
+## The platform under it (added 2026-12-04)
+
+[[2026-11-25-lesse-pragmatic-engineer-how-anthropic-builds-software|Lesse (Nov 2026)]]: Claude Code on the web and on mobile runs on the same Managed Agents architecture as the API product. Its first version booted Claude Code inside a sandbox per session and was replaced before GA. Inside Anthropic, engineers use Claude Code and Cowork for human-in-the-loop work, and a customised system *"like Claude Tag"* for cloud agents in Slack.
+
+## In a Stanford lecture and a McKinsey podcast (added 2026-12-04)
+
+- In [[2026-11-13-ryan-stanford-cs329z-dspy-vs-langgraph|Ryan's CS329Z lecture]] (Nov 2026), Claude Code is one of three harnesses on a Terminal-Bench 2 chart. It is the best harness on Claude Fable 5 (75.6%) but not on Opus 4.8, Sonnet 4.6 or Haiku 4.5. It also serves as the example of passing a failed tool call back to the model.
+- Levin (McKinsey) names *"chat and Claude Code"* rolled out to thousands of employees as the horizontal deployment where token costs worry companies, because most have *"no recipe to harvest the productivity"* ([[2026-11-27-mckinsey-strategy-room-ai-value-gap|Inside the Strategy Room, Nov 2026]]).

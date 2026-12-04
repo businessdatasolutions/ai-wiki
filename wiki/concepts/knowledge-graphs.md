@@ -3,9 +3,9 @@ type: concept
 aliases: ["knowledge graph", "KG", "knowledge graphs", "knowledge-graph", "kg"]
 tags: [knowledge-graphs, kg, graph-rag, ai-grounding, ontology, relational-data, agent-harness, agentic-memory, etl, entity-extraction, relationship-extraction]
 confidence: 0.95
-last_confirmed: "2026-11-23"
-accessed_at: "2026-11-23"
-source_count: 21
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 22
 relationships:
   - type: part-of
     target: agent-harness
@@ -238,3 +238,7 @@ SORT file.name ASC
 ## A plant graph projected into a 3D scene (added 2026-11-23)
 
 In [[2026-11-19-falkor-nvidia-omniverse-ai-agents-industrial-operations|Falkor's NVIDIA Omniverse livestream (Nov 2026)]], the graph in Falkor Platform is the *"source of truth"* for identity, relationships and semantics, *"mastered here"*. The OpenUSD scene is a *"derived projection"* in which *"asset identity resolves back to the graph"* (architecture slide). Asset IDs are written into the USD as labels, and NVIDIA's ovrtx renders a separate ID image, so an agent can pick a pixel and recover the asset. On an open-data plant that is 229k prims and 84,527 asset IDs. Jeppe Sverdrup explains it by the agent's limits: its working memory is small compared to a plant, so it needs *"a starting point and relationships it can follow."* The graph is queried through the Falkor SDK and MCP servers. Vendor demo on open data.
+
+## Context as the lifeblood of AI, and a latency requirement (added 2026-12-04)
+
+[[2026-11-27-mckinsey-strategy-room-ai-value-gap|Levin (McKinsey, Nov 2026)]] counts knowledge graphs among the capabilities of AI leaders: *"it's probably more apt to say context is the lifeblood of AI and so we need to build… knowledge graphs."* He gives two reasons. They let agents traverse the data and extract context, and they are fast enough. For a live AI voice in a call centre, an answer in 3 seconds *"is totally insufficient"*; it needs about 0.2 seconds.

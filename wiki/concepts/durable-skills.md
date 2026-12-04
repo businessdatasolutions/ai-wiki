@@ -3,8 +3,8 @@ type: concept
 aliases: ["durable skills", "future-ready skills", "21st century skills", "21st-century skills", "transferable skills", "human skills"]
 tags: [durable-skills, 21st-century-skills, future-ready-skills, ai-deskilling, scalable-assessment, psychometrics, ai-evaluation, hiring-criteria, leadership-skills]
 confidence: 0.95
-last_confirmed: "2026-11-23"
-source_count: 86
+last_confirmed: "2026-12-04"
+source_count: 89
 relationships:
   - type: contradicts
     target: ai-deskilling
@@ -15,7 +15,7 @@ relationships:
   - type: depends-on
     target: ai-benchmarks
     via: "measurement methodology — Vantage and similar protocols define new benchmark types for human skills (not model capability)"
-accessed_at: "2026-11-23"
+accessed_at: "2026-12-04"
 quality_score: 0.99
 quality_notes: ['1 near-empty section(s)']
 ---
@@ -424,3 +424,11 @@ The report frames safety by occupation (*"AI proof jobs"*); [[2026-10-07-richard
 ## Taste, and the artist PM (added 2026-11-23)
 
 [[2026-11-22-mansour-lennys-podcast-everyone-becoming-a-builder|Sherif Mansour (Atlassian) on Lenny's Podcast (Nov 2026)]] says Atlassian's PM hiring is moving towards *"artist"* PMs, who lead discovery through vision and experience, *"because taste has become more important than ever before when everyone has access to the same intelligence."* When software is cheaper to build and competitors converge on features, *"experience matters more because that becomes one of your possible differentiators."* For junior candidates Atlassian looks for *"the critical thinking,"* high curiosity and a *"willingness to try different things,"* and in interviews asks how candidates work with AI beyond *"I use it to summarize stuff."* He holds that the artist streak is mostly natural: *"it's easier to accelerate the thing you're naturally good at."*
+
+## Judgment and verification as graded coursework (added 2026-12-04)
+
+[[2026-01-28-liu-wang-wijma-business-school-genai-entry-level-graduate-jobs|Liu, Wang & Wijma (January 2026)]] name the capabilities a business school should protect: *"problem framing, critical interrogation of data, reliability assessment, and empathic communication"*. They make them gradable. Students submit prompt chains and verification logs, set an explicit **error budget**, and are graded on the documented process as well as the recommendation. A required first-year module, *"Managing with AI"*, is meant as *"a management laboratory rather than a coding course"*. Their answer to the objection that AI will soon automate judgment too is organisational friction: early employment effects come from *"the automation of routine components rather than the wholesale displacement of human oversight"*.
+
+## Curiosity, agility, and communicating with a model (added 2026-12-04)
+
+The qualities Goldman's HR head lists for early-career hires on [[2026-12-02-argenti-arthur-goldman-sachs-exchanges-ai-workplace|Goldman Sachs Exchanges (Dec 2026)]] are *"smart, motivated, hungry, resilient, curious,"* plus *"AI fluency"* and communication: *"how do you communicate what you're trying to get out of something to teach an LLM? How do you build trust and relationships and confidence?"* Learning should be continuous, hands-on and specific to the role. CIO [[Marco Argenti]] repeats the frame of [[2026-06-12-argenti-hbr-thrive-alongside-ai-mindset-not-skillset|his HBR essay]]: *"not about skill sets, but… about mindset,"* and *"what will stay the same?"*

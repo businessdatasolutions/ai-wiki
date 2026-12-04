@@ -3,9 +3,9 @@ type: concept
 title: Agentic pull requests
 aliases: ["agentic pull requests", "agentic PRs", "agent-authored PRs", "Agentic-PR", "auto-merge", "AI code review"]
 confidence: 0.95
-last_confirmed: "2026-11-23"
-source_count: 20
-accessed_at: "2026-11-23"
+last_confirmed: "2026-12-04"
+source_count: 22
+accessed_at: "2026-12-04"
 tags: [agentic-pr, aidev, auto-merge, code-review, rejection-rate, risk-scoring, msr-2026, merge-queue, review-bottleneck, technical-debt]
 relationships:
   - type: part-of
@@ -141,3 +141,11 @@ In [[2026-11-23-google-cloud-tech-why-agent-demos-break-in-production|Google Clo
 - multimodal review: an architecture visualizer and video from his `repo-walkthrough` skill, automated visual QA by Gemini critics that watch screen recordings at several sizes, and an audio summary.
 
 The example on screen is his own merged PR, 24 files and 11,150 lines. Upstream, Hennessy's review layer has an independent reviewer agent in a fresh context window check the diff *"instead of the coding agent grading its own homework."*
+
+## Reviewer agents, a finisher, and two human approvals (added 2026-12-04)
+
+[[2026-11-23-de-halleux-github-universe-factory-mindset-agentic-workflows|GitHub Universe's factory session (Nov 2026)]] shows three variants of the same loop. In GitHub Next's Agentic Workflows repository (~23k+ PRs, half started by agents, 6-hour time to merge, ~100-line PRs on the slide), parallel reviewer agents check a ready PR for code, tests, security, maintainability and specs, and a *"sous chef"* finisher applies their comments. Marks and Spencer runs reviewers, sous chef and finisher *"until the reviewers agree,"* then adds a *ready for human review* label; its workflows do not build or test, but rely on each repository's CI to fail and a **CI doctor** to diagnose it. Provation's loop ends at a branch rule: all 13 checks pass, and merging stays blocked until two humans with write access approve (*"Nothing merges itself"*). De Halleux's test for a process: *"If every pull request… requires a forensic human intervention… it really means you don't trust your process."* M&S reports 2,050+ workflow-opened PRs across 223+ repositories and 1,087+ agent review findings, 708 of them high or critical. Vendor stage; no defect or revert rates.
+
+## A classifier on every change, at the API's owner (added 2026-12-04)
+
+[[2026-11-25-lesse-pragmatic-engineer-how-anthropic-builds-software|Lesse on The Pragmatic Engineer (Nov 2026)]] describes Anthropic's Claude Platform team, which has no mandatory human review. *"It's a Claude but it's a classifier… it runs on every change and it decides does this need a human look? If so, how many humans and what teams does it need? Or is this something that can merge directly."* Mechanical changes such as SDK version bumps are opened by one Claude, checked by another, then merged and deployed with no human. Riskier changes, and changes in systems *"where we're not yet comfortable with zero humans"*, go to a person. The no-human share is *"a small number"* and *"ratcheting up"*; no figure is given. During the Python-to-Rust rewrite, the team would put about 80% of agent-opened PRs in the "not deeply read" category, with shadow traffic doing the checking. The same gate design as [[2026-08-05-vo-lennys-merge-mommy-ai-code-review-bot|Vo's risk-scored bot]], described by the team that owns the API.

@@ -148,6 +148,10 @@ Three more are quoted often and are weak on method: [[2025-07-01-mit-nanda-genai
 - **Westerman's AI growth slope.** [[2026-08-26-westerman-mit-enterprise-ai-forum-making-ai-real|Westerman at the MIT Enterprise AI Forum]] gives three levels: individual productivity, specialized roles and tasks, products and processes (Webster and Westerman, MIT SMR, January 2025). It has **no distribution**. The talk's six-lever self-score (−5 to +5 per lever) is a teaching device, not an instrument.
 - **For the cross-walk.** Both are three-step ladders from individual tool use to process redesign, and they line up step for step (enablement ↔ individual productivity; automation ↔ specialized roles and tasks; reinvention ↔ products and processes). CISR's four stages split the first step in two (experiment, pilots). Only McKinsey's model comes with a share per step. Its method is now in the wiki, and the shares describe a non-representative sample. McKinsey also reports value by step: 13% / 24% / 48% of leaders report enterprise value.
 
+### A widening gap without a distribution (added 2026-12-04)
+
+[[2026-11-27-mckinsey-strategy-room-ai-value-gap|Levin on Inside the Strategy Room (Nov 2026)]] reports two findings from about 700 McKinsey AI maturity assessments. Within an industry, the gap between leaders and laggards *"has grown by 60% in just two years"* instead of converging on a mean. Of 65 practices scored, end-to-end workflow redesign correlates most with "AI value leaders" (company EBIT up at least 10%). No distribution, scale, definition of the gap or sample is given. The 10% threshold differs from the 2025 State of AI survey's high performers (5% of EBIT). Guimarães's three vectors of value (day-to-day use, point solutions in functions, AI-first domain redesign) are a third three-step ladder beside the horizons and Westerman's growth slope, again without shares.
+
 ## What's missing / candidate sources to find
 
 - ~~**Updated CISR Future Ready Survey wave**~~ Filled 2026-11-07 by [[2025-08-21-mit-cisr-grow-enterprise-ai-maturity]] (18% Stage 4, but a different and much smaller survey, N=152). The March 2026 follow-up is members-only.

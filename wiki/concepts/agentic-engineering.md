@@ -3,9 +3,9 @@ type: concept
 aliases: ["agentic engineering", "Agentic Engineering", "agentic-engineering", "agent engineering"]
 tags: [agentic-engineering, vibe-coding, software-3.0, ai-agents, agent-harness, software-engineering, hiring, karpathy, codex-case-study]
 confidence: 0.95
-last_confirmed: "2026-11-23"
-accessed_at: "2026-11-23"
-source_count: 88
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 93
 relationships:
   - type: depends-on
     target: agent-harness
@@ -372,3 +372,23 @@ Two points bear on this page directly.
 In [[2026-11-23-google-cloud-tech-why-agent-demos-break-in-production|Google Cloud Tech's four-layer video (Nov 2026)]], Remigiusz Samborski (Google Cloud) presents the Agent Skills specification, which he says was open-sourced in December 2025 and is supported across Claude Code, Codex, Antigravity *"and almost every major coding harness."* A skill is *"just a portable folder"* with a `SKILL.md` (metadata on when to use it, instructions on how) and optional scripts and references, loaded in three stages: discovery (name and description only), activation (the full `SKILL.md` when a prompt matches) and execution (extra files when a step needs them). One skill travels alone; a plugin, bundled through a `plugin.json` manifest, earns its keep *"when a complex domain needs multiple skills, live MCP servers, and routing rules working all together."* Google's Cloud Developer plugin offers *"over 150 Google Cloud skills."*
 
 Aron Eidelman (Google Cloud) sets an order between skills and gates: recurring failures from gate logs go into the repository's skill files, but *"if a new issue keeps popping up unchecked, write the deterministic gate first, then update your skill file second,"* because *"skills help the agent produce better code, but gates are what keep bad code from getting merged."*
+
+## Engineering the processes, not the code (added 2026-12-04)
+
+[[2026-11-23-de-halleux-github-universe-factory-mindset-agentic-workflows|Peli de Halleux (GitHub Next) at GitHub Universe (Nov 2026)]]: *"Turning intent into code. We had agents for that. Our role was… to engineer the processes that would give us safety and trust that the agents would build the features we wanted."* His framework, GitHub Agentic Workflows, declares intent and guardrails in markdown and compiles them into GitHub Actions that run agents in a sandbox with zero secrets, egress filtering and gated writes. Technical debt (*"we call it slop today"*) gets its own process: daily agents find one kind, fix it and open a small PR for a human to merge. Provation's CTO frames the limit: *"if AI is only making coding faster. We're just moving the constraint again."*
+
+## Coordination as the work, at a frontier lab's platform team (added 2026-12-04)
+
+[[2026-11-25-lesse-pragmatic-engineer-how-anthropic-builds-software|Lesse (Nov 2026)]] says the engineers on Anthropic's API rewrite spent their time *"on that type of coordination work"* with other teams, not on implementation or even on orchestrating agents. Teams stay two-pizza size but *"skew more senior"*: *"anyone on the team is likely thinking deeply about design or… coordination with other teams and then they're… orchestrating Claudes to go and build it."* Human hours spent on tooling for one's own work have gone up as work became agentic, *"which is maybe counterintuitive."* Lesse says the specific programming language is *"really starting to not matter"* once an engineer knows the concepts: a team with little Rust experience chose Rust for its performance.
+
+## Pods of three, teams of two: two McKinsey observations (added 2026-12-04)
+
+Two McKinsey sources a week apart give team sizes for agentic builds.
+- [[2026-11-27-mckinsey-strategy-room-ai-value-gap|Levin (Nov 2026)]]: *"all the pods we're building with are going from 8–12 people down to three"*, and very large companies run their AI programmes on *"a crack team of not more than two dozen great AI engineers."* Agentic software development *"fell out of the sky for us in Q1"*. At some clients *"everything you're building is being built by agentic software loops working off a single context brain"* while people QA the output.
+- [[2026-12-03-mckinsey-global-banking-annual-review-ai-disruption-dividend|Sohoni (Dec 2026)]], on banks: *"many practices of agile are now obsolete because you don't need two pizza teams, you need two people to build these things in many cases."*
+
+Both are consultants' observations; neither gives a count.
+
+## Why, what, how: a CIO's division of labour (added 2026-12-04)
+
+[[Marco Argenti]], Goldman's CIO, on [[2026-12-02-argenti-arthur-goldman-sachs-exchanges-ai-workplace|Goldman Sachs Exchanges (Dec 2026)]]: AI *"really collapsed the roles of product management and developer. There is no developer today that just reads a spec and executes that."* Developers are *"shifting left"*. The *why* is *"very human,"* the *what* is *"discussed with the agent,"* and the *how* is *"almost entirely in the hands of the agents."* Engineers keep the *how* only as *"the guidelines by which our agents… are actually creating code."* He also prefers prototypes to documents: *"do time… not talk time,"* building in *"days or hours"* instead of a spec, a Figma and a PowerPoint.

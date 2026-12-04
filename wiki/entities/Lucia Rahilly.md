@@ -4,11 +4,11 @@ kind: person
 aliases: ["Lucia Rahilly"]
 tags: [mckinsey, mckinsey-podcast, mckinsey-talks-talent, journalism, editorial]
 affiliation: "[[McKinsey & Company]]"
-role: "Global editorial director, McKinsey & Company; host of McKinsey Talks Talent; named in The McKinsey Podcast sign-off"
+role: "Global editorial director, McKinsey & Company; host of McKinsey Talks Talent; named in The McKinsey Podcast sign-off; host of McKinsey Live webcasts"
 confidence: 0.7
-last_confirmed: "2026-11-26"
-accessed_at: "2026-11-26"
-source_count: 5
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 6
 relationships:
   - type: part-of
     target: McKinsey & Company
@@ -40,3 +40,7 @@ FROM "wiki/sources"
 WHERE contains(file.outlinks, this.file.link)
 SORT file.name ASC
 ```
+
+## Host of McKinsey Live (added 2026-12-04)
+
+She hosts McKinsey Live on [[2026-12-03-mckinsey-global-banking-annual-review-ai-disruption-dividend]] (3 Dec 2026), the webcast on the Global Banking Annual Review 2026, introduced in its lower third as Global Editorial Director.

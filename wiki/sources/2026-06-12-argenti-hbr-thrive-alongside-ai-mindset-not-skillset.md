@@ -43,6 +43,8 @@ A short, high-altitude **Harvard Business Review** essay (12 June 2026) by **Mar
   3. **Mastery of your own data** — "**AI transformation follows data transformation, not the other way around.**" Agents without context revert to chatbots; data is the ground truth. AI has the ultimate **garbage-in/garbage-out** problem because *it makes garbage output look plausible*. Leaders should be willing to **delay AI-at-scale until data is in order** (months/years); data readiness is itself a useful signal for which use cases to prioritize.
 - **The habit change.** Resist taking AI output at face value — check sources, supervise, verify. "An agentic future requires everyone to turn into a manager of sorts." The hardest change is personal: the courage to let trusted habits die and adopt a new professional identity.
 
+- **Follow-up.** Argenti returns to this essay's framing on [[2026-12-02-argenti-arthur-goldman-sachs-exchanges-ai-workplace|Goldman Sachs Exchanges (Dec 2026)]], with HR head Jacqueline Arthur, on hiring, apprenticeship and tenets as model instructions. That page `depends-on` this one.
+
 ## Why this matters to the wiki
 
 Argenti is the **mindset-side counterweight** to the wiki's skills-inventory sources. Where [[durable-skills]] (Globerson et al.) and [[2026-02-09-sternfels-mckinsey-survive-ai-and-reinvent-consulting|Sternfels/McKinsey]] *enumerate* the human skills that survive, Argenti argues the *framing of preservation itself* is the error — the goal is metamorphosis, not retention. His "3× not 20%" maxim is the sharpest single line in the wiki against the [[micro-productivity-trap]] (optimization-as-relief that "massively misses the mark"). The data-before-AI claim and the obsess-over-evals discipline tie him to [[enterprise-ai-adoption]] and the [[agent-harness]] eval/contract layer. The operator→supervisor shift is the same role transition [[2026-05-28-giles-wp-intelligence-new-human-machine-workforce-agentic-ai-jobs|Giles/WP]] reports across the labor market.
@@ -57,7 +59,7 @@ Argenti is the **mindset-side counterweight** to the wiki's skills-inventory sou
 ## Linked entities and concepts
 
 - **Promoted to entity this ingest**: [[Goldman Sachs]] (second substantive source — also the "legal + life-sciences most exposed" analyst voice in [[2026-05-28-giles-wp-intelligence-new-human-machine-workforce-agentic-ai-jobs|Giles/WP]]).
-- **Dangling** (single-source author, deferred): **Marco Argenti** (Goldman Sachs CIO; ex-AWS VP — strong promotion candidate on second-source coverage).
+- **Author entity:** [[Marco Argenti]]. Listed as Dangling here until 2026-12-04, when the [[2026-12-02-argenti-arthur-goldman-sachs-exchanges-ai-workplace|Goldman Sachs Exchanges episode]] gave him a second source.
 - Concepts: [[durable-skills]], [[ai-deskilling]], [[automation-vs-augmentation]], [[enterprise-ai-adoption]], [[micro-productivity-trap]], [[jagged-frontier]].
 
 ## Relationships

@@ -1,12 +1,12 @@
 ---
 type: entity
 kind: venue
-aliases: ["Bloomberg Podcasts", "Bloomberg", "Trumponomics", "Bloomberg Leaders", "Bloomberg Audio Studios", "Bloomberg Tech", "Odd Lots"]
+aliases: ["Bloomberg Podcasts", "Bloomberg", "Trumponomics", "Bloomberg Leaders", "Bloomberg Audio Studios", "Bloomberg Tech", "Odd Lots", "Bloomberg Television"]
 tags: [bloomberg, bloomberg-podcasts, trumponomics, bloomberg-leaders, business-journalism, economics-podcast, financial-media]
 confidence: 0.75
-last_confirmed: "2026-11-27"
-accessed_at: "2026-11-27"
-source_count: 8
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 10
 relationships:
   - type: published-by
     target: 2026-08-05-frey-bloomberg-trumponomics-why-ai-isnt-boosting-productivity
@@ -20,6 +20,9 @@ relationships:
   - type: published-by
     target: 2026-10-16-fowler-ludlow-bloomberg-tech-dorm-room-fund-ai-gold-rush
     via: "Ed Ludlow interviews Molly Fowler (Dorm Room Fund) on student founders in the AI boom (16 October 2026, *Bloomberg Tech*)"
+  - type: published-by
+    target: 2026-11-27-bloomberg-sap-plan-cut-10000-positions
+    via: "Bloomberg Television segment from Daybreak Europe: Stephen Carroll and Ruhell Amin on a Bloomberg scoop that SAP plans to cut at least 10,000 positions (27 November 2026)"
 ---
 
 # Bloomberg Podcasts
@@ -52,3 +55,8 @@ Bloomberg's interview formats are host-led and generally give the guest room to 
 - [[2026-10-16-fowler-ludlow-bloomberg-tech-dorm-room-fund-ai-gold-rush|Fowler / Bloomberg Tech, October 2026]] — Dorm Room Fund on student founders in the AI boom, and Cursor's CEO as a former student investor.
 - [[2026-11-20-saedi-odd-lots-chinese-open-weight-models|Saedi / Odd Lots, November 2026]] — Minerva's co-founder on mixing frontier and Chinese open-weight models: cost per completed task, a fine-tuned Qwen, fine-tunes that do not carry over, abliterated models, and a GPU per knowledge worker.
 - [[2026-11-23-afra-wang-odd-lots-town-of-vibecoders-chinese-economy|Afra Wang / Odd Lots, November 2026]] — a journalist's reporting on AI inside China: a vibe-coding town outside Hangzhou, a pyramid-shaped AI education industry, AI short dramas backed by local governments, and a low-trust mood since Covid.
+
+## Bloomberg Television and a third Odd Lots episode (added 2026-12-04)
+
+- ***Bloomberg Television*** is the TV network's YouTube channel; [[2026-11-27-bloomberg-sap-plan-cut-10000-positions|a Daybreak Europe segment on SAP's planned job cuts]] (Nov 2026) is in the corpus.
+- [[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Ezra Klein / Odd Lots, December 2026]]: the columnist on why very capable AI may leave productivity unchanged: physical bottlenecks, weak links, an unpopular future, and a pause on frontier work in favour of diffusion. It is the third *Odd Lots* episode in the wiki, after [[2026-11-20-saedi-odd-lots-chinese-open-weight-models|Daniel Saedi]] and [[2026-11-23-afra-wang-odd-lots-town-of-vibecoders-chinese-economy|Afra Wang]].

@@ -6,9 +6,9 @@ tags: [mckinsey, inside-the-strategy-room, podcasting, strategy, corporate-finan
 affiliation: "[[McKinsey & Company]]"
 role: "Host, Inside the Strategy Room (McKinsey Strategy & Corporate Finance Practice)"
 confidence: 0.80
-last_confirmed: "2026-11-16"
-accessed_at: "2026-11-16"
-source_count: 5
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 6
 relationships:
   - type: part-of
     target: McKinsey & Company
@@ -45,3 +45,7 @@ Hosts [[2026-10-30-houssard-kordestani-liu-lundberg-mckinsey-ma-ai-value-creatio
 
 - Hosts [[2026-11-16-pralong-mckinsey-strategy-room-gen-ai-outside-in-diligence|Using Generative AI To Conduct Outside-In Diligence (Nov 2026)]], with David Pralong, William Bundy, [[Chase Covington]] and Laura Borton.
 - Hosts [[2026-11-08-covington-slaney-mckinsey-strategy-room-agentic-transformation|Driving Agentic Transformation (Nov 2026)]], with [[Chase Covington]] and Tomer Slaney. The ASR renders Slaney as "Tor", "Tor Laney", "Tilmer" and "Tolar"; Brown's handovers by name are what make the attribution possible.
+
+## Host on the AI value gap (added 2026-12-04)
+
+- **[[2026-11-27-mckinsey-strategy-room-ai-value-gap]]** (27 Nov 2026): host, with Rob Levin, José Pimenta da Gama and Ana Paula Guimarães, on why AI adoption has not reached earnings and on domains as the unit of transformation.

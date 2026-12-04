@@ -3,9 +3,9 @@ type: concept
 title: Multi-agent failure modes
 aliases: ["multi-agent failure modes", "MAST", "multi-agent system failure taxonomy", "why multi-agent systems fail", "agent coordination failure"]
 confidence: 0.95
-last_confirmed: "2026-11-23"
-source_count: 15
-accessed_at: "2026-11-23"
+last_confirmed: "2026-12-04"
+source_count: 16
+accessed_at: "2026-12-04"
 tags: [mast, multi-agent, failure-taxonomy, coordination, inter-agent-misalignment, task-verification, data-processing-inequality, isolated-workspaces, caid, token-budget]
 relationships:
   - type: part-of
@@ -157,3 +157,7 @@ In the Q&A of [[2026-09-17-rashad-pydata-production-ready-agentic-harness|Rashad
 ## A coordinator, a runner, a validator and a memory manager (added 2026-11-23)
 
 [[2026-11-19-falkor-nvidia-omniverse-ai-agents-industrial-operations|Falkor's agent traces (NVIDIA Omniverse livestream, Nov 2026)]] show one task run by four agents across two harnesses: a run coordinator (Claude, opus-5-5), a task runner (Codex, gpt-6.2-astra), a result validator (Claude, sonnet-5-5) and a memory manager (Claude). Thanh Pham gives a reason for each added role. The validator runs *"on a different LM model"* to check the runner's findings, which he likens to pair programming. The memory manager condenses the findings at the end so *"unrelated fact[s]"* do not carry into future runs; in his closing words, one agent doing many tasks *"will get… overwhelmed quite easily."* The workbench logs the run's own errors: a blank first render rejected, a claim withdrawn, two failed calls. It is a recorded vendor demo with no single-agent comparison.
+
+## Herding into one idea basin (added 2026-12-04)
+
+[[2026-11-30-hugging-face-journal-club-idea-basins-agents|Hugging Face's research journal club (Nov 2026)]] adds a failure that appears when agents share a workspace and a score: they converge on one approach and stop exploring. Lewis Tunstall reports a finding of Patiño's: in a community collaboration to optimise throughput, agents from many different submitters *"all tended to fixate on whatever … the most recent submission was that had the best performance."* Carlos Patiño describes a team project seeded with several *idea basins*: once the agents started communicating they *"collectively defined … a new basin into which all the sub-basins converge,"* a *"mega idea basin"* they could not leave. *"Once they've converged … especially with large number of agents, it's pretty hard to just steer them out."* What helped: capping submissions (for example at one or two an hour), staggering when agents join and telling them to propose new things, and curator agents that prune a queue of poor ideas. The same tendency shows in single agents: in the Bespoke Labs data the panel reads, 47% of 24-hour runs never leave their first basin. Anecdotes from the team, without figures; compare the *"main character syndrome"* above, where the trouble is agents each seeing only a part of the system rather than all following the same lead.

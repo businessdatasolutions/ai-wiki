@@ -3,9 +3,9 @@ type: concept
 aliases: ["AI washing", "AI-washing", "AI wash", "AI washing layoffs"]
 tags: [ai-washing, ai-employment-effects, labor-market, narrative, greenwashing, attribution, layoffs]
 confidence: 0.8
-last_confirmed: "2026-11-22"
-accessed_at: "2026-11-22"
-source_count: 5
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 6
 relationships:
   - type: part-of
     target: ai-employment-effects
@@ -101,3 +101,7 @@ SORT file.name ASC
 ## Named by AI100 (added 2026-11-22)
 
 The [[2026-11-10-ai100-ai-goes-mainstream-2026|AI100 2026 report]] uses the term in SQ6, in a passage arguing that employment anxieties *"are not always justified"*: *"there appear to be some cases of AI washing, in which companies justify workforce reductions by reference to automation rather than poor management."* SQ10 notes that Amazon, Meta and Pinterest have blamed AI for layoffs. Among the wiki's sources that use the term, it is the only consensus report; the others are talks, news coverage and consulting articles.
+
+## Two kinds of AI job cut, and a bloated workforce (added 2026-12-04)
+
+[[2026-11-27-bloomberg-sap-plan-cut-10000-positions|Bloomberg Television on SAP (Nov 2026)]] reports a plan to cut at least 10,000 positions *"for the AI era"*. The analyst on air, Ruhell Amin, makes a distinction this page has not had: *"job cuts caused by AI efficiencies"* against *"job cuts to kind of fund AI expansion."* In the same answer he gives a reason unrelated to AI: SAP has *"a fairly bloated workforce"* of 113,000 that grew back after cuts *"a couple of years ago."* SAP's statement, shown on screen, says its environment *"is changing rapidly through AI"* and that *"no decisions have been made regarding any further measures."* Nobody in the segment says AI now does the work of the people whose jobs would go. The report does not settle which kind of cut this is.

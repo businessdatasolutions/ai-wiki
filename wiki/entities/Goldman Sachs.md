@@ -5,9 +5,9 @@ aliases: ["Goldman Sachs", "The Goldman Sachs Group", "Goldman Sachs Group, Inc.
 tags: [goldman-sachs, financial-services, investment-banking, enterprise-ai-adoption, agentic-ai, marco-argenti, data-readiness]
 since: 1869
 confidence: 0.8
-last_confirmed: "2026-09-16"
-accessed_at: "2026-09-16"
-source_count: 4
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 5
 ---
 
 # Goldman Sachs
@@ -21,7 +21,7 @@ Global investment bank and financial-services firm. In this wiki Goldman appears
 
 ## Notable people (in this wiki)
 
-- **Marco Argenti** *(dangling — single-source author; Goldman CIO, ex-AWS VP; strong promotion candidate on second-source coverage)* — author of the HBR *mindset-not-skillset* essay.
+- **[[Marco Argenti]]**, Chief Information Officer (ex-AWS VP): author of the HBR mindset-not-skillset essay and guest on the Exchanges episode of December 2026. Entity page since 2026-12-04.
 
 ## Mentioned in
 
@@ -47,3 +47,7 @@ Note also that Goldman runs substantial businesses on every side of the trade be
 
 - **No underlying Goldman research has been ingested** — only two interviews relaying it. The GIR notes behind the 0.1pp GDP contribution, the 15% productivity uplift, the 25%/6–7% task decomposition and the *"all the economic value"* survey work are all uncited and unexamined.
 - Whether the ISG/GIR separation is meaningful in practice, or a disclaimer formality, is not something the wiki can judge from the sources it holds.
+
+## Goldman Sachs Exchanges on AI and the workforce (added 2026-12-04)
+
+[[2026-12-02-argenti-arthur-goldman-sachs-exchanges-ai-workplace|How AI Is Reshaping the Workplace at Goldman Sachs]] is a 30-minute episode of the firm's *Exchanges* podcast with CIO [[Marco Argenti]] and Jacqueline Arthur, Global Head of Human Capital Management, hosted by Allison Nathan and George Lee. It adds a third role for Goldman in this wiki: an **employer describing its own workforce changes**. Topics: GS AI Assistant available to everyone, developers shifting to the *why*, early-career hiring through the internship, an apprenticeship model kept deliberately, and tenets passed to models as instructions. Like the Private Wealth Management videos above, it carries a disclaimer that the views *"may not necessarily reflect the institutional views of Goldman Sachs."* It gives no figures.

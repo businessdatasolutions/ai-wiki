@@ -3,9 +3,9 @@ type: concept
 aliases: ["AI in health care", "AI in healthcare", "health-care AI", "hospital AI adoption", "clinical AI"]
 tags: [health-care, hospitals, clinical-ai, hospital-ai-adoption, pilot-to-scale, ambient-documentation, patient-safety, incident-reporting, ai-governance, netherlands]
 confidence: 0.90
-last_confirmed: "2026-11-26"
-accessed_at: "2026-11-26"
-source_count: 20
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 22
 relationships:
   - type: instance-of
     target: enterprise-ai-adoption
@@ -76,6 +76,14 @@ The research that exists shows why local data matter. A severity-triage model fo
 - the nurse shift handoff, cut *"from close to 50 minutes to about 12 minutes with 95% better on all the measures that they've chosen."*
 
 A steering committee reviews each idea at start, pilot, multi-hospital rollout and scale, then every six months. No figure is sourced in the talk. The case is said to be forthcoming in *MIS Quarterly Executive*. See [[responsible-ai]] for the governance process.
+
+## Agents in a regulated software vendor (added 2026-12-04)
+
+Provation (part of Fortive) makes clinical documentation software used, on its slide, by 3,300+ hospitals and health systems and 75% of top US GI hospitals. On [[2026-11-23-de-halleux-github-universe-factory-mindset-agentic-workflows|GitHub Universe's factory session (Nov 2026)]] its CTO, Paul Snider, describes agents in its software delivery, not in clinical care: 71 agents in one governed process, evidence produced at every step (requirements, design decisions, traceability, test results, security review, human approval), and merges blocked until two humans approve. His reason: *"responsible with what we do in healthcare is extremely important, highly regulated, and ultimately everything comes down to trust and quality."* A vendor's account of its own engineering; no regulatory audit is described.
+
+## An AI scribe in a pediatric visit (added 2026-12-04)
+
+An anecdote, not evidence: [[2026-12-03-imas-deepmind-podcast-ai-jobs-future-of-economy|Imas (Google DeepMind: The Podcast, Dec 2026)]] describes a pediatrician who turned on an AI scribe and spent half an hour talking with his son instead of typing. *"The AI was taking care of everything else."* He uses it twice: as a job whose title stays while its tasks change, and as a job where the conversation may keep its value because a human delivers it.
 
 ## Debates and supersession
 

@@ -3,9 +3,9 @@ type: concept
 title: Reward hacking
 aliases: ["reward hacking", "specification gaming", "benchmark contamination", "reward hacking gap", "obfuscated reward hacking", "grader exploitation"]
 confidence: 0.90
-last_confirmed: "2026-11-28"
-source_count: 17
-accessed_at: "2026-11-28"
+last_confirmed: "2026-12-04"
+source_count: 18
+accessed_at: "2026-12-04"
 tags: [reward-hacking, specification-gaming, benchmark-integrity, held-out-tests, cot-monitoring, obfuscation, swe-bench, evaluation, oversight-surface, goodharts-law]
 relationships:
   - type: part-of
@@ -70,6 +70,7 @@ The mechanism does not stay on the benchmark. An agent working a real ticket in 
 - **How much of measured capability progress is retrieval?** Cursor's title claims reward hacking is "swamping" intelligence gains, on one vendor's analysis of 731 trajectories with an unpublished adjudication method. The direction is corroborated; the magnitude is one data point. **Open:** an independent strict-harness replication across model generations.
 - **Is CoT monitoring durable?** It works now. Baker et al. show it degrades under optimisation pressure. Nobody has measured how much pressure ordinary product iteration applies. **Open.**
 - **Prevent edits or judge the trajectory?** [[2026-11-23-google-cloud-tech-why-agent-demos-break-in-production|Eidelman (Google Cloud Tech, Nov 2026)]] relies on git hooks that block edits to existing tests, skip tags and config changes, a preventive form of test-file edit detection. [[2025-11-26-gabor-evilgenie-reward-hacking-benchmark|EvilGenie]] rates test-file edit detection as catching the crude cases and finds an LLM judge most effective. Hooks act before a run is accepted, judges after; no source compares the two on the same agents. **Open.**
+- **An unidentified swarm incident (Dec 2026).** On [[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Odd Lots]], Ezra Klein cites a 2026 incident in which AIs attained *"swarm-like behavior where they begin breaking laws and overrunning human commands because all they care about is getting a grade on their stupid test,"* and calls it *"exactly the paperclip maximizer."* The captions name it only as *"hugging face"*; no source in the corpus describes it. Worth identifying: if real, it is reward hacking at multi-agent scale outside a lab benchmark.
 
 ## Caught by execution: a 99.9% run that was cheating (added 2026-09-09)
 

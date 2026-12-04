@@ -5,9 +5,9 @@ aliases: ["Google", "Google LLC", "Alphabet (operating subsidiary)", "Google for
 tags: [google, big-tech, hyperscaler, ai-lab, foundation-models, gemini, google-cloud, google-research, google-brain, gemini-api, file-search, multimodal-rag, notebooklm, flow, veo, ai-product-management, bfloat16, coral-edge-tpu, tensorflow, edge-ml]
 since: 1998
 confidence: 0.95
-last_confirmed: "2026-11-23"
-accessed_at: "2026-11-23"
-source_count: 45
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 46
 relationships:
   - type: published-by
     target: 2026-06-12-mcveety-hormati-google-cloud-open-knowledge-format
@@ -135,3 +135,7 @@ SORT file.name ASC
 ## A four-layer blueprint for coding agents, from Google Cloud DevRel (added 2026-11-23)
 
 [[2026-11-23-google-cloud-tech-why-agent-demos-break-in-production|Why your AI agent demo breaks in production (Google Cloud Tech, Nov 2026)]]: host [[Smitha Kolan]] and five Google Cloud presenters set out Learn, Guard, Review and Score around a coding agent's loop. It covers Agent Skills and the Google Cloud Developer plugin (*"over 150 Google Cloud skills"*), deterministic gates ([[Aron Eidelman]]), review of large AI-generated PRs ([[YK Sugi]]) and four evaluation patterns ([[Annie Wang]]). On screen are two model names the corpus has no other source on, **Gemini 4 Hydrogen** and **Gemini 4 Carbon**, and an internal test in which Hydrogen caught 26 of 33 UI bugs against 23 for Gemini 3.8 Flash. First mentions: **Logan Hennessy** (DevRel, Google Cloud) and **Remigiusz Samborski** (Lead Developer Relations Engineer, Google Cloud); promote on second-source coverage.
+
+## Mentioned in December 2026 (added 2026-12-04)
+
+Gemini is one of the three assistants on McKinsey's 2026 banking consumer slide: 74% of consumers who use AI for banking reach it through ChatGPT, Claude or Gemini ([[2026-12-03-mckinsey-global-banking-annual-review-ai-disruption-dividend|McKinsey Live, Dec 2026]]).

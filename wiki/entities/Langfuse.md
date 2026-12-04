@@ -3,10 +3,10 @@ type: entity
 kind: product
 aliases: ["Langfuse"]
 tags: [langfuse, agent-harness, observability, tracing, llm-tooling, open-source, evals]
-confidence: 0.7
-last_confirmed: "2026-06-26"
-accessed_at: "2026-06-26"
-source_count: 1
+confidence: 0.75
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 2
 relationships:
   - type: part-of
     target: agent-harness
@@ -35,3 +35,7 @@ The operating pattern is the pairing: **[[LiteLLM]] routes and captures the mode
 
 - **Evals and prompt-management surfaces.** Langfuse ships observability *plus* evaluation and prompt-management features; the wiki's single source covers only the tracing/observability use. The eval surface would connect Langfuse to the [[agentic-engineering]] eval-discipline thread if a future source covers it.
 - **Self-host vs. cloud.** The InfoQ account emphasises the open-source/self-host path; a source on the managed offering would round out the picture.
+
+## Second source (added 2026-12-04)
+
+- [[2026-11-13-ryan-stanford-cs329z-dspy-vs-langgraph]]: named with MLflow and LangSmith as an observability framework in a Stanford lecture; shown as a dashboard of cost, traces and scores, and placed on the lecture's framework map as the observability layer.

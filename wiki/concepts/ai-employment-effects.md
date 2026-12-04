@@ -3,8 +3,8 @@ type: concept
 aliases: ["AI employment effects", "AI labor effects", "AI job displacement", "AI labor market", "AI employment impact"]
 tags: [employment, labor-market, ai-displacement, automation, labor-economics, age-effects]
 confidence: 0.95
-last_confirmed: "2026-11-27"
-source_count: 123
+last_confirmed: "2026-12-04"
+source_count: 130
 relationships:
   - type: supports
     target: automation-vs-augmentation
@@ -12,7 +12,7 @@ relationships:
   - type: caused
     target: ai-deskilling
     via: "task-composition shift is one mechanism within broader employment effects"
-accessed_at: "2026-11-27"
+accessed_at: "2026-12-04"
 quality_score: 0.99
 quality_notes: ['1 near-empty section(s)']
 ---
@@ -817,3 +817,45 @@ Two sources, from different settings:
 
 - **Anxiety by job level.** [[2026-07-08-de-smet-mckinsey-three-horizons-of-ai-transformation|De Smet et al. (McKinsey Quarterly, Jul 2026)]] finds anxiety about AI-related change at every job level, highest among middle managers: one in four, against one in five individual contributors. Respondents with low trust in their organization's support are 1.5 times as likely to be anxious.
 - **AI as a way up.** [[2026-11-23-afra-wang-odd-lots-town-of-vibecoders-chinese-economy|Afra Wang on Odd Lots (Nov 2026)]] describes China, where official youth unemployment is 18.9% and the guest doubts that figure. There, many young people see AI as a way up rather than a ladder pulled away. A market in AI classes has grown on that hope: one firm has 80,000 paying members and a recruit-your-friends structure the hosts call multi-level marketing.
+
+## The first rung rebuilt inside the degree: a business-school blueprint (added 2026-12-04)
+
+[[2026-01-28-liu-wang-wijma-business-school-genai-entry-level-graduate-jobs|Liu, Wang & Wijma (Journal of Education and Training Studies, January 2026)]] take the entry-level evidence on this page, mainly the [[2026-04-28-brynjolfsson-canaries-coal-mine|Canaries study]], and ask what a business school does about it. Their reading of the loss is a learning one: entry-level tasks such as market scans, spreadsheet cleaning and first-draft memos were *"structured learning opportunities"*, and AI removes the openings and the **"tacit curriculum"** together. Their answer moves part of the first one to two years of on-the-job learning into the degree: short project sprints for real organisations, **paid** three- to six-month micro-residencies co-supervised by faculty and employer, and micro-credentials backed by artefacts and outcome metrics. They also ask that public reskilling funds cover recent graduates, *"not only mid-career workers"*. A perspective article: the proposals are not tested in the paper.
+
+## Coding interviews phased out, hiring skewed senior (added 2026-12-04)
+
+[[2026-11-25-lesse-pragmatic-engineer-how-anthropic-builds-software|Lesse on The Pragmatic Engineer (Nov 2026)]] says Anthropic has *"phased out"* the coding interview across its product and platform teams. Candidates *"might not pass that coding interview but they would like crush all the rest… because they're not writing code by hand all the time anymore."* Formats driven by coding agents are being tested in its place: reviewing agent-written code or an agent's system design, or building something with an agent. Hiring has *"skewed much more senior"*. Seniority is now judged by impact rather than by how long a project took: a migration that would once have been *"a two-year effort"* took five to six months. The host expects other companies to follow, and hiring to become *"a lot more subjective."* Compare [[2026-07-19-why-netflix-is-betting-on-systems-thinkers-not-specialists-in-the-ai-era|Netflix]], which allows AI tools in coding interviews.
+
+## SAP's reported 10,000 cuts (added 2026-12-04)
+
+[[2026-11-27-bloomberg-sap-plan-cut-10000-positions|Bloomberg Television (27 Nov 2026)]]: sources tell Bloomberg that SAP is preparing to eliminate at least 10,000 positions, at least 9% of its global workforce, across product, sales and engineering, as part of an *"AI first strategy."* German employment protections probably keep Germany out of it. The analyst lists Microsoft, Amazon and Oracle as having announced cuts in 2026 and expects others in enterprise software to follow. Unconfirmed at publication. SAP's on-screen statement neither confirms nor denies the figure. See [[ai-washing]] for the attribution question.
+
+## AI natives' org charts: fewer managers, an inverted pyramid (added 2026-12-04)
+
+[[2026-11-27-mckinsey-strategy-room-ai-value-gap|Levin (McKinsey, Nov 2026)]] reports a McKinsey comparison of the organisation structures of established companies and of mid-size, more AI-native ones. The natives have:
+- far fewer managers and flatter structures;
+- *"an inverted talent pyramid"*: more senior individual contributors, very few frontline ones;
+- engineering density behind *"this AI engine that is actually over time replacing the frontline workforce"*;
+- more sales engineers and fewer salespeople.
+
+*"We expect these patterns to show up in enterprise pretty soon."* No sample or method is given.
+
+## A bank's early-career hiring, and the résumé as a weaker signal (added 2026-12-04)
+
+Goldman's Global Head of Human Capital Management, Jacqueline Arthur, on [[2026-12-02-argenti-arthur-goldman-sachs-exchanges-ai-workplace|Goldman Sachs Exchanges (Dec 2026)]]: *"the bar is as high as ever,"* but *"the strongest traditional capabilities and the resume is probably less predictive of success in this context. It's more about your ability to innovate, your agility, your ability to adapt."* The firm hires *"most of our early careers talent"* through its summer internship, where candidates can be watched working with its tools and culture for weeks. Neither she nor CIO Marco Argenti gives headcount figures. Argenti's claim about the work itself is that the time before an employee delegates and supervises has shrunk from about a decade to *"almost like day one,"* because everyone now manages agents.
+
+## Handoverism, and a utopia without work (added 2026-12-04)
+
+[[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Ezra Klein on Odd Lots (Dec 2026)]] separates what investors say from what he expects. People *"correctly have heard"* that the AI investment *"pays off by annihilating a large portion of the workforce,"* but he does not expect the job loss himself (*"I actually don't think we're going to get the job loss"*). His concern is that the world on offer is *"not attractive to people, even in its more utopic formulations"*: a former Anthropic researcher's utopia in which *"there's just no work in it for anybody."* He calls the Silicon Valley view that the good outcome is to *"hand over control to the good AI"* **handoverism**, and quotes Elon Musk saying work will become like gardening, a hobby. *"It might even be good for productivity growth. It's not what people want."*
+
+## Three scenarios instead of a forecast (added 2026-12-04)
+
+[[2026-12-03-imas-deepmind-podcast-ai-jobs-future-of-economy|Imas on Google DeepMind: The Podcast (Dec 2026)]] reads the entry-level evidence as real only once cut by exposure: studies of exposed fields find *"a decrease in hiring"* from about 2022, while a paper on all entry-level work in summer 2026 finds it *"completely flat."* He names neither study (the [[2026-04-28-brynjolfsson-canaries-coal-mine|Canaries paper]] above is the exposure cut on payroll data). Software-engineering hiring is rising, *"but a lot of that's coming from senior roles,"* and there are *"hints of evidence"* that graduates start their own companies. Jobs change from the inside: few "prompt engineer" titles, but a software engineer's *"30 things"* change.
+
+He then declines to forecast and sets out three scenarios from his DeepMind Institute essay *Economic policy for AGI* (with Julian Jacobs):
+
+- **Mild:** familiar titles survive with different tasks. Policy: expanded unemployment insurance and earned income tax credit.
+- **Moderate:** titles disappear and new jobs need much more training. His historical case is phone operators, phased out within a generation: many found *"worse jobs,"* a minority stayed unemployed, and the aggregate never showed it. *"Now imagine that happening… for 60% of jobs."* Policy: a negative income tax or universal basic services.
+- **Transformative:** labour is *"divorced from the productive part of the economy."* Policy: capital endowments for everyone.
+
+*"I don't think it's about likelihood. I think it's about timing."* Popular policies such as retraining and unemployment insurance are, in the essay's ranking, the least robust to the transformative case. An interview with the essay's author; the evidence it summarises is not cited.

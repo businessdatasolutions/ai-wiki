@@ -3,8 +3,8 @@ type: concept
 aliases: ["micro-productivity trap", "micro-productivity-trap", "offering lock-in", "process lock-in"]
 tags: [micro-productivity-trap, AI-transformation, EBITDA, process-redesign, workflow-redesign, enterprise-ai, organizational-change-vs-tech-implementation]
 confidence: 0.95
-last_confirmed: "2026-11-27"
-source_count: 104
+last_confirmed: "2026-12-04"
+source_count: 108
 relationships:
   - type: instance-of
     target: enterprise-ai-adoption
@@ -12,7 +12,7 @@ relationships:
   - type: contradicts
     target: automation-vs-augmentation
     via: "process lock-in = automation without redesign; reinvent-the-business resists this trap"
-accessed_at: "2026-11-27"
+accessed_at: "2026-12-04"
 quality_score: 0.99
 quality_notes: ['1 near-empty section(s)']
 ---
@@ -500,3 +500,15 @@ Two staged models put individual productivity at the bottom of the path.
 ## Freed-up time spent on personal projects (added 2026-11-27)
 
 [[2026-07-08-de-smet-mckinsey-three-horizons-of-ai-transformation|De Smet et al. (McKinsey Quarterly, Jul 2026)]] names the mechanism in its first horizon. Employees gain personal efficiency, but freed-up capacity often goes to *"personally interesting pursuits"* not tied to enterprise priorities. Leaders whose organizations redesign workflows report enterprise value 5.3 times as often (32% against 6%, a cross-sectional comparison within one horizon). The fix they name: formal workflow changes, explicit expectations about working differently, and freed capacity steered to business priorities. Their Organizational Health Index comparison adds that individual productivity with technology does not predict organizational health.
+
+## *Dropping use cases into pain points*: McKinsey's strongest correlate (added 2026-12-04)
+
+[[2026-11-27-mckinsey-strategy-room-ai-value-gap|Levin on Inside the Strategy Room (Nov 2026)]]: *"Of the 65 AI maturity practices we think about there is one that is by far and away the highest correlated and it is reimagining the workflow end to end versus dropping use cases into pain points in the existing process."* His call-centre case shows the trap in one function. A RAG tool for reps *"reduced average handle time by a little bit"* and removed no headcount. Redesigned end to end, the same centre became 13 use cases in a 12-month build. A tool that gives every rep three minutes back per call can be measured, but it is *"almost impossible to harvest."* The 65 practices and the threshold for "value leaders" (EBIT up at least 10%) are spoken without a source.
+
+## Bottlenecks outside the firm (added 2026-12-04)
+
+[[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Ezra Klein on Odd Lots (Dec 2026)]] gives a reason for missing productivity gains that lies outside the firm. AI may become *"very, very intelligent"*, yet *"there's no evident effect on productivity"*, because *"there's relatively little in life that is just about the application of more marginal intelligence."* For lives to get better *"things have to change in the physical world,"* and that world *"is bottlenecked left and right, sometimes for good reasons, sometimes for bad"*: permitting, procedural litigation, clinical-trial rules. He cites Chad Jones's weak-links model ([[2026-05-21-jones-stanford-gsb-ai-and-our-economic-future|Jones, Stanford GSB]]) and expects AI to follow it in the physical economy, though not in the digital one. Where the [[2026-08-05-frey-bloomberg-trumponomics-why-ai-isnt-boosting-productivity|verification tax]] above is a cost inside each task, Klein's bottlenecks sit in the institutions around the firm. A political columnist's argument, without data.
+
+## One department faster, the others still adjusting (added 2026-12-04)
+
+[[2026-12-03-imas-deepmind-podcast-ai-jobs-future-of-economy|Imas (Google DeepMind: The Podcast, Dec 2026)]] gives the macro version of this page's diagnosis. Agentic AI has been productive for *"less than a year"*. When one part of a company, such as software engineering, gets much faster, *"every other parts of the company need to adjust"*, and that diffusion takes time. He expects it to go faster than for earlier technologies because agents talk in natural language: two departments that adopt AI *"are just plug and play."* The same frame appears at firm level in [[2026-11-23-de-halleux-github-universe-factory-mindset-agentic-workflows|the GitHub Universe factory session]] (*"if AI is only making coding faster… we're just moving the constraint again"*).

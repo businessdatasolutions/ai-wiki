@@ -3,9 +3,9 @@ type: concept
 aliases: ["AI adoption", "enterprise AI use", "business AI adoption", "organizational AI adoption", "AI maturity"]
 tags: [ai-adoption, enterprise-ai, ai-strategy, ai-maturity, ai-foundation, omniscalers, future-arenas]
 confidence: 0.95
-last_confirmed: "2026-11-27"
-accessed_at: "2026-11-27"
-source_count: 218
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 221
 relationships:
   - type: uses
     target: automation-vs-augmentation
@@ -1156,3 +1156,25 @@ The article also gives the readiness factors linked to leaders' self-reported va
 - reinvention: behavior shifts, 61% against 30%, on 63 leaders.
 
 Organizational readiness accounts for 48% of the difference in reported value and personal readiness for 25%; the method is not stated. Trust in the organization is the only factor that matters in all three horizons.
+
+## Domains as the unit of AI value, and a benchmark from banking (added 2026-12-04)
+
+[[2026-11-27-mckinsey-strategy-room-ai-value-gap|Levin, Pimenta da Gama & Guimarães on Inside the Strategy Room (Nov 2026)]] give McKinsey's account of why adoption has not reached earnings: *"80% are using AI… 80% are not yet seeing material contribution to earnings."* They name five failure modes:
+- use cases scattered instead of domains;
+- starting from the technology instead of the value;
+- unclear technology and data readiness;
+- neglected change management and upskilling;
+- no cross-functional teams to redesign processes.
+
+Value comes in three vectors: AI in day-to-day work, point solutions inside existing functions, and AI-first redesign of a whole domain, which holds most of it. The prescription is two to four domains at a time out of 10 to 20. They are chosen on value, feasibility, time to accretion and the business owner's readiness, and measured in each domain's own KPIs and in EBITDA. About 50% of companies say they cannot measure AI's value. All figures are spoken without a source.
+
+[[2026-12-03-mckinsey-global-banking-annual-review-ai-disruption-dividend|McKinsey Live on the Global Banking Annual Review 2026 (Dec 2026)]] gives a benchmark from one industry: 52 agentic builds in financial services.
+- An average of 7 months to build and 6 to ramp up.
+- Payback estimated at about 10 months of run-rate impact, and a three-year ROI of about 2.9x.
+- Operations and servicing hold 33 of the 52 builds.
+
+Sohoni says adoption takes *"an almost equal amount of time"* as the build and calls it *"the real differentiator."* On the customer side, a quarter of 46,000 consumers in 13 countries use gen AI for financial tasks, where mobile banking took *"almost a decade"* to reach comparable use. The figures are McKinsey estimates from builds it helped with.
+
+## Developers first, then the whole firm (added 2026-12-04)
+
+Goldman's CIO [[Marco Argenti]] describes the firm's rollout on [[2026-12-02-argenti-arthur-goldman-sachs-exchanges-ai-workplace|Goldman Sachs Exchanges (Dec 2026)]]. Developers came first, *"almost four years ago,"* with code completion, and *"we saw immediately a polarization"* between full adopters and sceptics. Developers are *"very used to work with imperfect tools,"* so they served as a cohort to *"safely debug the system"* before **GS AI Assistant**, *"the tool for everybody,"* rolled out *"over two years ago."* By last year *"every single one in the firm can use it, and actually most of them use it, every week or every day"* (no figures given). HR head Jacqueline Arthur's organising claim: AI has made *"technology and talent one shared agenda,"* to be run *"as one platform. Not as a separate set of tools."* Host George Lee: *"the rate of change can in its own way be an obstacle to adoption."*

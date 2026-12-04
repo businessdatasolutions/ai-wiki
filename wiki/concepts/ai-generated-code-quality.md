@@ -3,9 +3,9 @@ type: concept
 title: AI-generated code quality and security
 aliases: ["AI-generated code quality", "AI code security", "slopsquatting", "package hallucination", "AI technical debt", "AI-introduced defects"]
 confidence: 0.95
-last_confirmed: "2026-11-23"
-source_count: 9
-accessed_at: "2026-11-23"
+last_confirmed: "2026-12-04"
+source_count: 10
+accessed_at: "2026-12-04"
 tags: [code-quality, security, owasp, slopsquatting, package-hallucination, technical-debt, code-smells, supply-chain, static-analysis, flat-scaling]
 relationships:
   - type: part-of

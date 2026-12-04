@@ -4,9 +4,9 @@ kind: library
 aliases: ["LiteLLM", "litellm"]
 tags: [litellm, agent-harness, model-routing, observability, llm-tooling, open-source]
 confidence: 0.75
-last_confirmed: "2026-06-26"
-accessed_at: "2026-06-26"
-source_count: 2
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 3
 relationships:
   - type: part-of
     target: agent-harness
@@ -35,3 +35,7 @@ The pairing is the load-bearing pattern: **[[LiteLLM]] routes and captures the m
 
 - **Routing vs. observability — which role dominates in practice?** The two wiki sightings split cleanly (Wolfe = routing seam; InfoQ = capture point). A third source would help establish whether teams adopt LiteLLM primarily for provider-portability or for telemetry.
 - **LiteLLM-proxy vs. LiteLLM-SDK.** The wiki sources reference the library/SDK surface; the gateway/proxy deployment mode is not yet covered by an ingested source.
+
+## In a Stanford lecture (added 2026-12-04)
+
+- [[2026-11-13-ryan-stanford-cs329z-dspy-vs-langgraph]]: listed with the OpenAI and Anthropic APIs as a way to call a model, the leftmost point of the lecture's framework map.

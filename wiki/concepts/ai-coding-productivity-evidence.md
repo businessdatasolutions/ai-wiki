@@ -3,9 +3,9 @@ type: concept
 title: AI coding productivity — the evidence
 aliases: ["AI coding productivity", "AI developer productivity", "developer productivity evidence", "productivity paradox in coding", "throughput vs stability"]
 confidence: 0.90
-last_confirmed: "2026-11-16"
-source_count: 17
-accessed_at: "2026-11-16"
+last_confirmed: "2026-12-04"
+source_count: 18
+accessed_at: "2026-12-04"
 tags: [rct, productivity, metr, copilot, dora, throughput, delivery-stability, perception-gap, heterogeneity, seniority, measurement]
 relationships:
   - type: part-of
@@ -145,3 +145,7 @@ Both describe low effective use despite access, which limits how far the product
 - [[2026-10-30-houssard-kordestani-liu-lundberg-mckinsey-ma-ai-value-creation|McKinsey on M&A (Inside the Strategy Room, Oct 2026)]]: in software development, *"upwards of 45% productivity gains and 70% reduction"* in the end-to-end life cycle, stated without a source.
 - [[2026-11-04-stanford-hai-confronting-our-ai-future-business-of-ai|Bosworth (Meta CTO) at Stanford HAI, Oct 2026]]: an in-house coding tool launched three weeks earlier is *"now the way the majority of code is written"* at Meta, and a team of 200 surpassed in eight months what 1,200 people had built over four or five years. Self-reported, with no measure of output or quality. In the same company he also describes *"very conventional business processes where you're just trying to get 5% faster."*
 - All three belong with the self-reports on this page, not with the measured studies.
+
+## A rewrite in five to six months, against two years (added 2026-12-04)
+
+[[2026-11-25-lesse-pragmatic-engineer-how-anthropic-builds-software|Lesse (Nov 2026)]] puts Anthropic's Python-to-Rust rewrite of its API layer at five to six months with a small core team. She says it is the kind of project *"we would have in the past said… is like a two-year effort"*. Managed Agents, including a full rebuild after its beta, also took five to six months. Both counterfactuals are estimates. The episode does not give team size beyond *"a few people"* plus the owning teams, and it does not count defects. A costed self-report, like the rebuilds already on this page.

@@ -7,9 +7,9 @@ affiliation: "[[Stanford Digital Economy Lab]] / [[Stanford HAI]] / NBER"
 role: "Director, Stanford Digital Economy Lab; AI Index Steering Committee member"
 contact: "erikb@stanford.edu"
 confidence: 0.95
-last_confirmed: "2026-11-22"
-accessed_at: "2026-11-22"
-source_count: 15
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 17
 relationships:
   - type: part-of
     target: Stanford-Digital-Economy-Lab
@@ -107,3 +107,8 @@ SORT file.name ASC
 ## In the AI100 2026 report (added 2026-11-22)
 
 Brynjolfsson served on the [[AI100]] Standing Committee from 2021 to 2024 and is thanked in the [[2026-11-10-ai100-ai-goes-mainstream-2026|AI100 2026 report]]. His work carries much of its labour section: the Canaries paper (cited in its August 2026 revision, with a 19% employment gap for young workers in exposed occupations), *Generative AI at Work* (a 15% average and 36% bottom-quintile productivity gain), and *What can machine learning do?* with Mitchell (2017) on exposure.
+
+## Cited in December 2026 (added 2026-12-04)
+
+- Imas cites Brynjolfsson's lab and its alternative GDP measures for nearly free digital goods as the model for measuring AI's welfare gains ([[2026-12-03-imas-deepmind-podcast-ai-jobs-future-of-economy|Google DeepMind: The Podcast, Dec 2026]]).
+- His Canaries study is the evidence base of [[2026-01-28-liu-wang-wijma-business-school-genai-entry-level-graduate-jobs|Liu, Wang & Wijma's business-school blueprint]] (January 2026), which `depends-on` it.

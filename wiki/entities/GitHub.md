@@ -6,9 +6,9 @@ tags: [github, microsoft-subsidiary, github-copilot, copilot-coding-agent, agent
 parent: "[[Microsoft]]"
 website: "https://github.com"
 confidence: 0.85
-last_confirmed: "2026-09-19"
-accessed_at: "2026-09-19"
-source_count: 13
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 14
 relationships:
   - type: part-of
     target: Microsoft
@@ -16,6 +16,9 @@ relationships:
   - type: published-by
     target: 2025-12-22-randell-gousset-microsoft-agentic-devops-in-real-life
     via: "Mickey Gousset (Staff DevOps Architect, GitHub) co-presents the Agentic DevOps keynote demoing Copilot coding agent + Agent HQ + Advanced Security (22 Dec 2025)"
+  - type: published-by
+    target: 2026-11-23-de-halleux-github-universe-factory-mindset-agentic-workflows
+    via: "GitHub Universe 2026 session on GitHub Agentic Workflows (gh-aw), with Marks and Spencer and Provation (23 Nov 2026)"
 ---
 
 # GitHub
@@ -67,3 +70,7 @@ GitHub's annual developer-activity report. The keynote cites the **2025** editio
 - [[2025-12-22-randell-gousset-microsoft-agentic-devops-in-real-life]] — the promotion trigger: Copilot coding agent, Agent HQ, Advanced Security, State of the Octoverse.
 - [[2026-06-05-nadella-hoffman-possible-ai-future-of-the-firm]] — Nadella frames the new GitHub app as an **agentic development environment** (inbox of agents across all repos; Canvas for micro-steering of macro-delegation), and **cognitive coverage** as a Copilot skill — the agent-orchestration surface for *fire-and-forget* coding agents.
 - [[Microsoft]] — parent company.
+
+## GitHub Agentic Workflows at Universe 2026 (added 2026-12-04)
+
+GitHub Next's **GitHub Agentic Workflows** (`gh-aw`) compiles markdown intent and guardrails into GitHub Actions that run agents in a sandbox; at GitHub Universe 2026 two customers described running it at estate scale ([[2026-11-23-de-halleux-github-universe-factory-mindset-agentic-workflows|the factory session]]).

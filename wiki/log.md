@@ -10,6 +10,51 @@ Ordering flipped on 2026-05-12 (GH [#3](https://github.com/businessdatasolutions
 
 ---
 
+## [2026-12-04] ingest | A paper on business schools and lost entry-level jobs, plus ten YouTube videos: AI and jobs (Google DeepMind, Ezra Klein on Odd Lots, SAP cuts on Bloomberg), AI value and banking (two McKinsey), Goldman Sachs on its workforce, how Anthropic builds software, GitHub's agentic factory, DSPy vs LangGraph (Stanford CS329Z), idea basins (Hugging Face) (11 sources, 59 stills)
+
+The user sent one paper and 16 YouTube links, and asked for the YouTube skill with stills, then commit and push.
+
+**Scope.**
+- **Skipped, already in the wiki with stills:** six links (Westerman, Price, Afra Wang, Wang Xing, Mansour, Chase).
+- **Paper.** `raw/papers/What_Can_a_Business_School_Do...pdf` (added 4 Dec), renamed to the wiki slug. A second unprocessed PDF in `raw/papers/` (`1-s2.0-S2666675825001511-main.pdf`, 30 Nov) was left alone; the user asked for "the new paper".
+
+**Acquire.**
+- **Transcripts.** Ten via the transcript panel, each complete to within seconds of the video's end. The one live stream is 33 minutes, so it is one source, not a hub with spokes. Names are wrong in several raw files (ASR, and also on tracks listed as human-written); they are corrected in quotes on the pages, not in `raw/`.
+- **Stills by hand.** `extract_stills.py` returned HTTP 402 again (Gemini prepaid credits depleted), so every video got the §Video stills "Without Gemini" procedure: 10- or 15-second contact sheets, scene detection or a 2-second pass for short inserts, a cut from the stream at ≤1080p, and a reading of each cut at full size. **59 stills published:** CS329Z 16, GitHub 18, Hugging Face 15, McKinsey banking 6, SAP 2, Lesse 1, Imas 1. **None** for the AI value gap (audio over one static cover card), Goldman Sachs Exchanges (225 shots, no graphics) and Klein on Odd Lots (studio podcast). Each video has a manifest at `raw/videos/<slug>.stills.md` that says what the sampling found.
+- **Paper.** Liu, Wang & Wijma, *Journal of Education and Training Studies* 14(2), 162-170. CC BY 4.0, so the full text (pdftotext, paragraphs restored) is in `raw/papers/2026-01-28-liu-wang-wijma-business-school-genai-entry-level-graduate-jobs.md`. The graphical abstract was read from the rendered page.
+
+**Method.** Five drafting agents, two videos each, under one brief: stills, manifest, source page, and a proposals file for shared pages. The orchestrator ran every qmd neighbour lookup before fan-out (CLAUDE.md §Memory) and merged shared pages serially: concept sections by script, entities by hand-checked script, the index and this entry by hand.
+
+**Sources.**
+- [[2026-01-28-liu-wang-wijma-business-school-genai-entry-level-graduate-jobs|Liu, Wang & Wijma (Jan 2026)]]: a perspective article from Hanze University of Applied Sciences. Entry-level jobs taught judgment (the *"tacit curriculum"*); a seven-part blueprint for business schools (complementarity curricula, process-graded assessment with an error budget, project sprints, paid micro-residencies, micro-credentials, co-designed roles) and a 0-36 month roadmap. `depends-on` Canaries.
+- [[2026-11-13-ryan-stanford-cs329z-dspy-vs-langgraph|Ryan, Stanford CS329Z lecture 5]]: DSPy and LangGraph live-coded, four open harnesses compared, Temporal for durable execution. Two slides give different Terminal-Bench 2 scores for Claude Code with Haiku 4.5 (Debates on [[agent-harness]]).
+- [[2026-11-23-de-halleux-github-universe-factory-mindset-agentic-workflows|de Halleux, Mason & Snider, GitHub Universe]]: GitHub Agentic Workflows, an M&S control plane, a regulated healthcare SDLC with two human approvals. The description's "460 PRs a week" is not in the session.
+- [[2026-11-25-lesse-pragmatic-engineer-how-anthropic-builds-software|Lesse, The Pragmatic Engineer]]: the Claude API rewritten in Rust and verified with shadow traffic, Managed Agents rebuilt before GA, a classifier in place of mandatory review, Claude on first-line on-call, coding interviews phased out.
+- [[2026-11-27-bloomberg-sap-plan-cut-10000-positions|Bloomberg Television on SAP]]: a scoop that SAP plans to cut at least 10,000 positions; the analyst separates AI-efficiency cuts from cuts that fund AI. Unconfirmed.
+- [[2026-11-27-mckinsey-strategy-room-ai-value-gap|McKinsey, Inside the Strategy Room]]: the AI value gap; domains as the unit of change; workflow redesign as the strongest of 65 maturity practices. Figures spoken without sources.
+- [[2026-11-30-hugging-face-journal-club-idea-basins-agents|Hugging Face journal club]]: idea basins in model exploration (Bespoke Labs) and Fork-and-Flush (Microsoft Research); swarms herding into one basin.
+- [[2026-12-02-argenti-arthur-goldman-sachs-exchanges-ai-workplace|Argenti & Arthur, Goldman Sachs Exchanges]]: technology and talent as one agenda; an apprenticeship model kept on purpose. `depends-on` Argenti's HBR essay; `contradicts` Mollick on the apprenticeship model.
+- [[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Ezra Klein on Odd Lots]]: very capable AI and little productivity change, because the physical world is the bottleneck; Anthropic as a Greek tragedy.
+- [[2026-12-03-imas-deepmind-podcast-ai-jobs-future-of-economy|Imas, Google DeepMind: The Podcast]]: diffusion, entry-level effects, three AGI scenarios with a policy package each.
+- [[2026-12-03-mckinsey-global-banking-annual-review-ai-disruption-dividend|McKinsey Live on the Global Banking Annual Review 2026]]: $1.3 trillion profits, 74% of AI-banking users going through ChatGPT, Claude or Gemini, 52 agentic builds paying back in about ten months of impact. Spoken and slide figures differ in two places.
+
+**Shared pages.**
+- **Concepts:** 49 dated sections on 28 concept pages and one subsection on the thread [[ai-maturity-measurement-comparison]]. Four Debates bullets (agent-harness, ai-deskilling, agentic-web, reward-hacking).
+- **Entities created:** [[Katelyn Lesse]] (second source), [[Marco Argenti]] (second source; the HBR page's Dangling line and TL;DR now point to the follow-up), [[SAP]] (subject of a source). 21 entities updated; aliases added: "Bloomberg Television" on [[Bloomberg Podcasts]], "Robert Levin" on [[Rob Levin]].
+- **Counts:** `source_count` recounted on 52 pages; all 289 concept and entity pages now match. Dangling authors 0; index complete.
+- **Edge type changed at merge:** Lesse's page to her July 2026 panel, `supports` → `depends-on`, because the same speaker's own account is not independent support.
+
+**Open.**
+- An AI "swarm" incident Klein cites is captioned only as "hugging face"; the corpus holds no source on it (bullet on [[reward-hacking]]).
+- The "Nvidia scandal" and OpenAI's claimed solution of two unsolved problems in mathematics are mentioned without sources.
+- Weisenthal and Alloway (three Odd Lots episodes), Alex Imas (two pages), and Bespoke Labs / Maheswaran Sathiamoorthy (two pages) have no entity pages; none is in `author:`.
+
+## [2026-12-02] acquire | Three videos on the labour market and generations: FT Working It "The infinite career" and "Can you plan for a job that doesn't exist?", NYT DealBook "The Future of Work and Purpose" (3 transcripts, 28 hand-picked stills)
+
+- **Transcripts** at `raw/videos/the-infinite-career-why-we-cant-retire.md` (jNvyxJEtKx8, FT, 16:49, human captions), `raw/videos/can-you-plan-for-a-job-that-doesnt-exist.md` (y3vlTh50hEM, FT, 20:20, human captions) and `raw/videos/the-future-of-work-and-purpose.md` (q8TvpHE6B58, New York Times Events, 1:20:36, ASR only). All via the transcript panel. Not ASR-cleaned: the NYT names are wrong in the raw file (Jodi Kantor, Chloe Malle, Emma Grede, Ramit Sethi, Mike Rowe, Ryan Gellert, Andrew Ng), so fix them at Process.
+- **Stills by hand.** `extract_stills.py` stopped with Gemini HTTP 402 (prepaid credits depleted). Following §Video stills "Without Gemini": 2-second contact sheets for the two edited FT films, then 2 frames/s over each graphic, and a 20-second probe for the NYT panel. 27 stills from the FT films (12 + 15) and 1 reference frame from NYT, all cut from the 1080p stream by seeking. Each was read at full resolution; manifests are at `raw/videos/<slug>.stills.md`. The NYT panel has no information-bearing visuals.
+- **Not processed.** The user asked for no ingest yet. The material went into a standalone artifact on opportunities and threats in the labour market and on strengths per generation (written in STE100 style): https://claude.ai/artifact/FsQjjP7UK1tBDLonmxQVic. Process later: three source pages, stills to `wiki/assets/`, neighbour scan against the AI-and-jobs cluster (the DW News and Harvard IOP sources of 2026-11-23, the Canaries dashboard).
+
 ## [2026-11-28] ingest | Harness² paper (arXiv 2610.14224): recursive agent harnessing, with baselines, spread and cost (1 source)
 
 The user agreed to ingest the paper after the README ingest, to check the README's numbers.

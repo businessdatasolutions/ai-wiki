@@ -3,9 +3,9 @@ type: concept
 title: Agent fleet management
 aliases: ["agent fleet management", "managing agent fleets", "agent manager", "human as agent manager", "parallel agents", "agent orchestration at scale"]
 confidence: 0.75
-last_confirmed: "2026-11-27"
-source_count: 30
-accessed_at: "2026-11-27"
+last_confirmed: "2026-12-04"
+source_count: 32
+accessed_at: "2026-12-04"
 tags: [agent-fleet, parallelism, cloud-agents, isolated-workspaces, decision-fatigue, priority-queue, span-of-control, delegation, playbooks, token-economics]
 relationships:
   - type: part-of
@@ -174,3 +174,21 @@ Compare the agent-gateway and registry products [[2026-11-09-vahdat-lohmeyer-goo
 ## Peripheral awareness instead of live views (added 2026-11-27)
 
 [[2026-11-23-zhang-stanford-cs547-cscw-work-with-agents|Zhang (Stanford CS547, Oct 2026)]] describes engineers' days as switching between agent threads as each one returns: *"just like a ton of work to just manage these threads."* An attendee called it *"30 slot machines"* played at once. Her lab's **Ream** (in submission) turns every open, read and edit into a signal. It shows the signals as small user-versus-agent attention bars per file and per citation, and gives agents the same history through a `read_signals` tool. In its studies (n=12 lab, n=6 field), agents read each other's signals and adjusted, and users asked for per-agent attribution. Her position: live, fine-grained views of agent activity are rarely needed. Her sketch for the alternative is a status list (*"done, waiting for your review"*, *"waiting for you to pick key papers"*).
+
+## A control plane for an estate, and a factory turned off to be measured (added 2026-12-04)
+
+Two operators on [[2026-11-23-de-halleux-github-universe-factory-mindset-agentic-workflows|GitHub Universe's factory session (Nov 2026)]] treat agent workflows as a fleet:
+
+- **Marks and Spencer** faced 5,000 repositories after one proof of concept. Tim Mason's control plane is a curated catalogue of approved workflows deployed in one click as a pull request, with versioned updates, per-repository configuration, a token broker (*"no PATs to expire"*) and OpenTelemetry routed centrally (*"no Dynatrace key in repos"*). Failing workflows show up there, and *"we can launch other agents to go and investigate."* Its catalogue sorts 33 workflows by role (finder, refiner, fixer, reviewer, finisher, orchestrator).
+- **Provation** grew to *"71 agents, 32 trigger workflows, and six entry points."* When billing moved from seats to usage in June, it could not say what the factory cost or returned, so *"we turned it off."* OpenTelemetry gave cost *"workflow by workflow, agent by agent, task by task,"* with model, context size and frequency as levers. Reported result: AI pipeline cost down ~90%, and *"the bigger win was really just understanding the factory… similar to how you operate cloud."*
+
+GitHub Next is building **central agentic ops** to run campaigns across thousands of repositories. Compare the cost-per-merged-PR dashboards in the previous sections.
+
+## Ambient QA agents, and a Slack channel per multi-agent team (added 2026-12-04)
+
+[[2026-11-25-lesse-pragmatic-engineer-how-anthropic-builds-software|Lesse (Nov 2026)]] describes agents at Anthropic's platform team that no one prompts:
+- standalone QA agents, given *"a human written here's how the system is meant to work"*, that keep testing it and open PRs when it breaks;
+- agents that fix red CI;
+- one engineer's Slack channel per multi-agent team, which moved from one-shot ambitious goals to standing problems such as scanning a codebase for vulnerabilities.
+
+People work with *"one Claude"* across contexts, not a crowd of agent identities. The cloud agents run on a customised system *"like Claude Tag"*.

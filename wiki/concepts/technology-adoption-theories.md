@@ -4,9 +4,9 @@ title: Technology adoption theories
 aliases: ["technology adoption theories", "adoption theories", "classical adoption theories", "TAM", "Technology Acceptance Model", "UTAUT", "UTAUT2", "Unified Theory of Acceptance and Use of Technology", "diffusion of innovations", "Diffusion of Innovation", "DOI theory", "Rogers' diffusion of innovations", "TOE framework", "technology-organization-environment", "technology–organization–environment framework"]
 tags: [adoption-theory, tam, utaut, diffusion-of-innovations, rogers, toe-framework, tornatzky-fleischer, information-systems-research, firm-level, individual-level, ai-adoption]
 confidence: 0.90
-last_confirmed: "2026-11-27"
-accessed_at: "2026-11-27"
-source_count: 17
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 18
 relationships:
   - type: supports
     target: enterprise-ai-adoption
@@ -124,3 +124,7 @@ Two sources on reorganizing around a general-purpose technology:
 
 - [[2026-07-08-de-smet-mckinsey-three-horizons-of-ai-transformation|De Smet et al. (McKinsey Quarterly, Jul 2026)]] closes on the electrification analogy. Factories that swapped steam engines for electric motors but kept their layouts and management gained little. Gains came once factories were redesigned around electricity.
 - [[2026-11-23-afra-wang-odd-lots-town-of-vibecoders-chinese-economy|Afra Wang on Odd Lots (Nov 2026)]] describes China's **AI Plus** plan, modelled on the earlier Internet Plus plan: AI applied to factories, education and agriculture, pushed by the state as *"new quality productive forces."* The guest calls China's AI effort a full-stack race, and the diffusion part of it a deliberate policy.
+
+## Absorption blocked by the same bottlenecks (added 2026-12-04)
+
+[[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Ezra Klein on Odd Lots (Dec 2026)]] argues that general-purpose technologies spread slowly because *"the expansion can only go as fast as the weakest link"*: it *"takes a long time to implement electricity in the factories."* His test case is AlphaFold. He counts no AlphaFold-derived drug in any testing phase, and cites a paper finding that AlphaFold changed which proteins labs studied, not how much experimental work they did. Every later stage of drug development still applies. His remedy is a deliberate shift from frontier capability to diffusion: frontier development should *"basically stop for a while"* while effort goes to deployment in hospitals and government and to clearing bottlenecks such as clinical-trial rules. One commentator's proposal; the AlphaFold count is unsourced in the episode.

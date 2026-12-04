@@ -3,9 +3,9 @@ type: concept
 aliases: ["AI agent", "AI agents", "agentic AI", "autonomous agents", "agent", "agents"]
 tags: [ai-agents, agentic-ai, generative-ai, automation, ai-deployment]
 confidence: 0.95
-last_confirmed: "2026-11-23"
-accessed_at: "2026-11-23"
-source_count: 94
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 96
 relationships:
   - type: instance-of
     target: generative-ai
@@ -367,3 +367,11 @@ SQ2 of the [[2026-11-10-ai100-ai-goes-mainstream-2026|AI100 2026 report]] traces
 - **Multiplayer and multi-surface.** Several people at once, in Slack, a desktop app and the web.
 
 He expects the qualifier to disappear: *"In a few years we won't call them persistent agents. We'll just call them agents."* And: *"I think every use case will become a persistent agent,"* with go-to-market as the category he expects to grow fastest. A vendor's forecast, with LangChain's own agents (a GTM agent, the marketing agent Content Studio, the internal agent Robin) as the examples.
+
+## Who holds the control flow: a spectrum taught in a course (added 2026-12-04)
+
+[[2026-11-13-ryan-stanford-cs329z-dspy-vs-langgraph|Ryan's CS329Z lecture (Oct 2026)]] puts model, workflow and agent on one line and names what changes along it: *"where the control flow lies."* In a workflow or compound AI system the program decides (*"we need to call the model three times… route to this model, for this case"*); in an agent *"the control flow is in the AI model itself."* Each point has its own tools: model APIs and [[LiteLLM]]; DSPy and LangGraph; agent harnesses such as SWE-agent and OpenHands. The categories blend, since both frameworks also build agents in a line or two. His first best practice follows: *"you might not always need to build an agent,"* because a workflow is easier to make reliable and to debug. The distinction is the one [[2024-12-19-anthropic-building-effective-agents|Anthropic drew in December 2024]] between predefined code paths and model-directed processes.
+
+## How long-running research agents explore (added 2026-12-04)
+
+Bespoke Labs' analysis of twelve models on its AutoResearchExam, read in [[2026-11-30-hugging-face-journal-club-idea-basins-agents|Hugging Face's journal club (Nov 2026)]], measures what agents do over 24-hour runs. Submissions cluster into a few *idea basins*. The average run visits 1.5 to 2 basins, and only 4 to 13% of a model's submissions try a different idea. A switch to a new idea is followed by about nine times the gain of a refinement step, almost all of it in the first six hours, and 58% of runs never visit the basin where their task's best solution came from. *"No model is a clear explorer."* Vendor research on the vendor's own benchmark.

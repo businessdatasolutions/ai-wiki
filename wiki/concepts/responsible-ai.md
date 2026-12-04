@@ -3,9 +3,9 @@ type: concept
 aliases: ["RAI", "responsible AI", "AI ethics", "AI governance", "AI safety"]
 tags: [responsible-ai, ai-ethics, ai-governance, ai-safety, ai-policy]
 confidence: 0.95
-last_confirmed: "2026-11-27"
-accessed_at: "2026-11-27"
-source_count: 70
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 72
 relationships:
   - type: part-of
     target: enterprise-ai-adoption
@@ -447,3 +447,11 @@ At [[2026-11-19-raimondo-holcomb-harvard-iop-managing-unemployment-ai-economy|Ha
 ## Alignment as a loop, with patterns borrowed from institutions (added 2026-11-27)
 
 [[2026-11-23-zhang-stanford-cs547-cscw-work-with-agents|Zhang (Stanford CS547, Oct 2026)]] starts from Mark Ackerman's *sociotechnical gap*: the divide between what people need socially and what systems can encode, which can be narrowed and never closed. Alignment then becomes a loop. Start from a first-order approximation, notice or report gaps, adjust, and repeat as preferences drift. For models used by millions, she reads constitutions as underspecified and proposes case law as the pattern: decide new cases by precedent, as a *"living constitution."* Juries, citizen assemblies and federalism are further models. From them she draws evaluation principles: procedural justice, legitimacy, subsidiarity, plurality and democracy.
+
+## Tenets as instructions, and accountability that stays human (added 2026-12-04)
+
+On [[2026-12-02-argenti-arthur-goldman-sachs-exchanges-ai-workplace|Goldman Sachs Exchanges (Dec 2026)]], Goldman's CIO [[Marco Argenti]] describes alignment in layers. The labs give the first, *"the constitutional alignment that comes from the model."* The firm adds the rest: *"your MD file that tells the model how to behave, your tenets, and even the skills."* The engineering tenets he and George Lee set as co-CIOs seven years ago, and the firm's business principles, travel as a payload with every prompt. As a result, *"the input tokens to the model are actually higher than the output tokens"* (no figures). He declines to call this AI culture: *"culture remains centrally human."* HR head Jacqueline Arthur: *"There's no substitute for human accountability."* The firm's AI training covers *"when to slow down, when to ask questions,"* and owning mistakes openly.
+
+## A Greek tragedy, and a pause for auditing (added 2026-12-04)
+
+[[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Ezra Klein on Odd Lots (Dec 2026)]] says the lab founders' fears are sincere but doubts they can act on them, given *"valuations and pay packages and the fear of competing with the others."* He calls [[Anthropic]] an AI-safety company *"in the state of Greek tragedy"*, racing toward recursive self-improvement while warning it is dangerous. He reports that Jensen Huang's own remedy would have labs spend *"80% of their capacity on safety and verification and 20% of capabilities research,"* which is also what hard-line safety advocates want, though they think regulation is needed to get there. His proposal: frontier development *"basically stops for a while,"* with verification and auditing required *"before you can train a new frontier model, much less before you can deploy."* Commentary; the 80/20 figure is his account of an interview the wiki does not hold.

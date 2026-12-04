@@ -5,9 +5,9 @@ aliases: ["Hugging Face", "HuggingFace", "🤗"]
 tags: [hugging-face, open-source-ai, open-weight-models, model-hub, datasets, ai-builders, clem-delangue, nemotron, reachy, agentic-evals, github-for-ai]
 since: 2016
 confidence: 0.75
-last_confirmed: "2026-09-03"
-accessed_at: "2026-09-15"
-source_count: 7
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 8
 relationships:
   - type: supports
     target: 2026-07-08-jensen-huang-why-companies-need-open-agent-systems
@@ -62,3 +62,7 @@ SORT file.name ASC
 - **Financials and independence** — Delangue reports no funding round in 3 years (~$400M raised), a declined Nvidia investment, and near-profitability. An independent source on Hugging Face's revenue/business model would let the wiki corroborate the capital-efficiency claims.
 - **The Evox Productions copyright suit** (Hugging Face with Stability and Runway) — ongoing; a resolution or filing would be a useful [[responsible-ai]]/legal-risk ingest.
 - **The Spring 2026 report** itself — cited secondhand via the interview; ingesting the primary report would substantiate the ~41%-China-downloads figure and the broader open-vs-closed trend data.
+
+## A research journal club on idea basins and agent swarms (added 2026-12-04)
+
+[[2026-11-30-hugging-face-journal-club-idea-basins-agents|The research team's journal club (Nov 2026)]] shows the company's own agent work: community collaborations in which heterogeneous agents optimised a Gemma throughput task, and a multi-agent project (captioned "Pybot", spelling unconfirmed) whose seeded idea basins merged into one the swarm could not leave. Team members Ben Burtenshaw, Lewis Tunstall, Amine Dirhoussi and Carlos Patiño describe capping submissions, staggering agent joins and curator agents as the remedies.

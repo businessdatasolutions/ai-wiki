@@ -5,9 +5,9 @@ aliases: ["Microsoft", "Microsoft Corporation", "Microsoft Visual Studio", "Micr
 tags: [microsoft, azure, azure-devops, visual-studio-code, vs-code, github-parent, copilot, responsible-ai, azure-sre-agent, openai-partner, developer-tools, agentic-devops]
 website: "https://microsoft.com"
 confidence: 0.90
-last_confirmed: "2026-11-23"
-accessed_at: "2026-11-23"
-source_count: 25
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 28
 relationships:
   - type: employs
     target: GitHub
@@ -122,3 +122,8 @@ WorkLab's third wiki source, [[2025-11-24-sadun-wood-worklab-hard-to-become-ai-f
 ## Foundry and Azure under an industrial partner's agents (added 2026-11-23)
 
 In [[2026-11-19-falkor-nvidia-omniverse-ai-agents-industrial-operations|Falkor's NVIDIA Omniverse livestream (Nov 2026)]], Falkor sources GPT-6 Astra *"through Microsoft Foundry"* (slide) and runs its larger simulations on an RTX PRO 6000 VM in Azure. NVIDIA's Ganesh Sivaraman joins from Microsoft Ignite, where Falkor also exhibited.
+
+## GitHub Next and Microsoft Research in the December 2026 batch (added 2026-12-04)
+
+- Peli de Halleux presents GitHub Next's Agentic Workflows at GitHub Universe 2026 as an Agentic Engineer at GitHub Next, Microsoft ([[2026-11-23-de-halleux-github-universe-factory-mindset-agentic-workflows|the factory session]]).
+- Microsoft Research is the home of the Fork-and-Flush preprint (arXiv 2610.07447; work done during an internship), which forks a long-running research agent into fresh-context branches; read in [[2026-11-30-hugging-face-journal-club-idea-basins-agents|Hugging Face's journal club (Nov 2026)]].

@@ -68,7 +68,8 @@ Full ASR transcript (auto-generated captions), ~16:33 runtime, 9 chapters (per t
 ## Linked entities and concepts
 
 - Channel/publisher: **[[Anthropic|Claude]]** (Anthropic's own YouTube channel — first-party source).
-- **Dangling** (single-source mention, deferred, per the person-entity second-source rule): **Katelyn Lesse** (Head of Engineering, Claude Platform), **Angela Jiang** (Head of Product, Claude Platform), **Jess Yann** (Product Manager, Claude Managed Agents, likely moderator).
+- [[Katelyn Lesse]] (Head of Engineering, Claude Platform): entity page since 2026-12-04, on her second source, [[2026-11-25-lesse-pragmatic-engineer-how-anthropic-builds-software|The Pragmatic Engineer interview (Nov 2026)]].
+- **Dangling** (single-source mention, deferred, per the person-entity second-source rule): **Angela Jiang** (Head of Product, Claude Platform), **Jess Yann** (Product Manager, Claude Managed Agents, likely moderator).
 - Concepts: [[agent-harness]], [[enterprise-ai-adoption]], [[ai-employment-effects]], [[dynamic-capabilities]], [[industrial-ai-agents]].
 - Products/terms new to the wiki, held in body prose rather than promoted to entities: **Claude Managed Agents** (extends [[2026-05-07-anthropic-managed-agents-decoupling-brain-hands|the April 2026 engineering blog post]]), the **outcomes** primitive (rubric + iteration budget), **"dreaming"** (Claude Managed Agents' own term for what appears to be the same offline-distillation mechanism as [[2026-05-08-bratanic-unified-agentic-memory-hooks|Bratanic's dream-phase pattern]]), Shopify's **"River"** (named, not independently verified spelling), the hackathon system **"Urrea"** (named, not independently verified spelling).
 

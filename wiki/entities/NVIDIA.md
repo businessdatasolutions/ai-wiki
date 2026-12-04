@@ -5,9 +5,9 @@ aliases: ["NVIDIA", "Nvidia", "NVIDIA Omniverse"]
 tags: [nvidia, gpu, semiconductors, nemotron, openshell, dgx, open-weight-models, jensen-huang, nvidia-research, small-language-models, slm]
 since: 1993
 confidence: 0.90
-last_confirmed: "2026-11-23"
-accessed_at: "2026-11-23"
-source_count: 19
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 20
 relationships:
   - type: supports
     target: small-language-models
@@ -91,3 +91,7 @@ On its Omniverse channel, NVIDIA hosted [[2026-11-19-falkor-nvidia-omniverse-ai-
 ## Blackwells per knowledge worker, and Reflection AI (added 2026-11-23)
 
 In [[2026-11-20-saedi-odd-lots-chinese-open-weight-models|Saedi's Odd Lots interview (Nov 2026)]], the US stock of *"somewhere between 5 to 10 million"* Blackwell GPUs, against about 100 million knowledge workers, is the basis for his view that *"we're massively short"* of compute. He also says Reflection AI, *"probably the preeminent US open weight model company,"* trained its flagship on 12–14,000 Blackwells and is *"allegedly … being bought by Nvidia."* Both unsourced in the episode.
+
+## Mentioned in December 2026 (added 2026-12-04)
+
+On [[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Odd Lots (Dec 2026)]] Ezra Klein says Jensen Huang *"really thinks it's stupid"* that AI poses takeover risk, yet proposed labs spend 80% of capacity on safety and verification; a host says Trump *"rescued Jensen by reinstating him at Nvidia"*. The episode description mentions *"the Nvidia scandal"*; the corpus holds no source on it.

@@ -3,9 +3,9 @@ type: concept
 aliases: ["AI benchmark", "AI benchmarks", "AI evaluation", "AI evals"]
 tags: [ai-benchmarks, ai-evaluation, foundation-models, capability-reliability-gap, scar-fragmentation]
 confidence: 0.95
-last_confirmed: "2026-11-28"
-accessed_at: "2026-11-28"
-source_count: 43
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 45
 relationships:
   - type: depends-on
     target: reward-hacking
@@ -294,3 +294,11 @@ Two benchmark-reading points follow:
 - **The paper does not say whether its own runs had network access**, the thing its README warns about.
 
 All three benchmarks grade with an LLM judge, so *what the judge is* belongs next to the score, as much as *which harness*.
+
+## Your own domain before the leaderboard, taught to students (added 2026-12-04)
+
+[[2026-11-13-ryan-stanford-cs329z-dspy-vs-langgraph|Ryan's CS329Z lecture (Oct 2026)]] tells students to ground design decisions in evals and to build their project's eval first. *"Don't try to show that your agent is really good at SWE bench because that's not what matters."* His slide crosses out Terminal-Bench, SWE-bench and DeepSWE, with one exception: *"Unless you are building a general coding agent harness or testing a general agent system improvement, the standard coding benchmarks are NOT what you should climb on."* He also warns that a hackable evaluation lets an optimizer find a prompt that scores well without doing what you want. The same advice appears in *Your own tasks as the benchmark* above.
+
+## Heavy submitters and the hidden test set (added 2026-12-04)
+
+In Bespoke Labs' AutoResearchExam, discussed in [[2026-11-30-hugging-face-journal-club-idea-basins-agents|Hugging Face's journal club (Nov 2026)]], agents submit repeatedly against a visible score and are judged on a hidden test set. The post finds that *"heavy submitters mostly refine, and they overfit the most"*: the highest-volume models switch least per submission and *"lose the most score on the hidden test set."* The Hugging Face team caps agents' submissions in its own runs (for example at one or two an hour) for the same reason. The post reports scores as test AUARC, a metric it does not expand in what was shown.

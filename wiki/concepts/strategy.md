@@ -3,9 +3,9 @@ type: concept
 aliases: ["strategy", "business strategy", "corporate strategy", "competitive strategy"]
 tags: [strategy, strategic-planning, value-creation, value-capture, theory-of-winning, playing-to-win, value-stick, roger-martin, felix-oberholzer-gee, harvard-business-review]
 confidence: 0.95
-last_confirmed: "2026-11-16"
-accessed_at: "2026-11-18"
-source_count: 25
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 27
 relationships:
   - type: supports
     target: strategic-foresight
@@ -324,3 +324,9 @@ His example is an unnamed technology conglomerate whose most valuable AI asset t
 ## Hurdle rates set above the market (added 2026-11-16)
 
 [[2026-11-03-damodaran-anthropic-valuation-feedback-loop|Damodaran (Nov 2026)]] says it is routine for companies to set hurdle rates *"2 to 3% higher than justified by market numbers"*; CFOs replying to his Anthropic valuation said they use 14%. The cost shows as a company ages and its investment choices become scarcer: it under-invests, and managers inflate growth and margins to clear the bar, until *"you're taking made-up cash flows and discounting them at a made-up discount rate."* His yearly check: fewer than 30% of listed companies globally earn more than his cost-of-capital estimates, and at a 12.5% cost of capital about 5% would.
+
+## Strategy first, then as a recurring pulse; AI bets judged by return on capital (added 2026-12-04)
+
+[[2026-11-27-mckinsey-strategy-room-ai-value-gap|Pimenta da Gama on Inside the Strategy Room (Nov 2026)]] puts the work in order: strategy, then sizing the value pools, then the transformation. But strategy *"cannot be an exercise for the next three years and that's it"*. It sets the north star, and governance keeps *"a recurrent pulse on the market"* to adapt it. Levin adds the focus of the companies profiled in *Rewired*. Toyota's north star is selling more cars, Freeport-McMoRan's is more copper from every rock, and each put its AI effort into two capabilities at that leverage point.
+
+[[2026-12-03-mckinsey-global-banking-annual-review-ai-disruption-dividend|McKinsey Live on banking (Dec 2026)]] judges the same choice by capital. Asked whether banks should put capital efficiency first or bet on AI, Martinez Arroyo says both: *"bet on AI but take a lens into how capital efficient is the business where you are investing."* McKinsey puts the gain from directing AI to the businesses where it raises returns most at up to 4% higher net revenue over risk-weighted assets. Sohoni expects early movers to gain. Dallerup gives banks *"a couple of years"*, not the decade that online and mobile banking took.

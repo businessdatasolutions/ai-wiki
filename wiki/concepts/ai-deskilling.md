@@ -3,9 +3,9 @@ type: concept
 aliases: ["AI deskilling", "ai-deskilling", "task composition shift", "deskilling"]
 tags: [deskilling, task-composition, ai-employment-effects, occupations]
 confidence: 0.95
-last_confirmed: "2026-11-23"
-accessed_at: "2026-11-23"
-source_count: 46
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 48
 relationships:
   - type: instance-of
     target: ai-employment-effects
@@ -248,6 +248,7 @@ Added 2026-09-15 — the page had accumulated five sections of tension without e
 - **No supersession events on this page.** No source here has been retired; the additions are accumulating mechanisms, not replacing claims.
 - **A retention result, reported but not ingested (added 2026-10-08).** [[2026-09-30-lenk-karunakaran-stanford-hai-industry-conversation-instacart|Karunakaran]] summarises a new Autor et al. study in which junior attorneys lost much more performance than seniors when AI was taken away after about 90 days. If the paper says what he reports, it is the test the *"Nobody has measured retention"* bullet above asks for. That bullet stands until the paper itself is in the wiki.
 - **Built or eroded? (added 2026-11-07)** [[2025-12-02-bevilacqua-ai-strategic-leadership-skills-top-managers|Bevilacqua et al. (2025)]] find executives describing problem framing and output filtering as skills they are developing. [[2026-11-03-goel-bcg-so-what-ai-quietly-taking-from-workforce|Goel (BCG, 2026)]] finds C-suite leaders seeing the same skills erode. Both rest on what executives say, and neither measures the skill. The difference may be one of level: executives building their own judgment while their organisations lose it lower down. **Open.**
+- **Apprenticeship: broken or kept?** (added 2026-12-04) [[2026-06-16-mollick-simon-sinek-ai-skills-experience-edge|Mollick]] says the apprenticeship model *"just broke"*, because juniors and managers delegate to AI instead of to each other. Goldman's CIO and HR head say theirs is *"still very much in play"*, with juniors learning by supervising agents ([[2026-12-02-argenti-arthur-goldman-sachs-exchanges-ai-workplace|Goldman Sachs Exchanges, Dec 2026]]). One is a general claim, the other a firm describing itself without data.
 
 ## A retention test reported second-hand, and "judgment comes from execution" (added 2026-10-08)
 
@@ -299,3 +300,11 @@ An academic at [[2026-11-19-raimondo-holcomb-harvard-iop-managing-unemployment-a
 ## Juniors and seniors as one workforce (added 2026-11-23)
 
 [[2026-11-22-mansour-lennys-podcast-everyone-becoming-a-builder|Sherif Mansour (Atlassian) on Lenny's Podcast (Nov 2026)]]: *"Juniors are not great at identifying AI slop because they don't have the domain expertise,"* while seniors *"can pick AI slop a mile away because they know the domain really well."* Atlassian hires more juniors than seniors and aims for *"a complementary workforce between the juniors and the seniors."* In its AI builder weeks, juniors show demos and tools while seniors *"focus on identifying slop, evals, quality problems."* The division of labour matches [[2026-09-16-microsoft-becoming-a-frontier-firm-second-edition|Microsoft's PRAISE programme]] in *Redesign early-career roles* above (*"the senior teaches craft; the junior teaches AI fluency"*). Neither source says how juniors acquire the domain judgment that lets seniors spot slop.
+
+## The tacit curriculum: skills that are never formed (added 2026-12-04)
+
+[[2026-01-28-liu-wang-wijma-business-school-genai-entry-level-graduate-jobs|Liu, Wang & Wijma (January 2026)]] describe the pre-career side of de-skilling. When AI does the routine entry-level tasks, graduates lose *"the countless micro-decisions (e.g., when to trust a number, how to handle ambiguity, and how to push back on a client request)"* that they used to learn under supervision. On this page the skill is lost before it is ever formed, not eroded in someone who had it. They add a behavioural risk: students who fear AI *"may either avoid experimentation or uncritically rely on tools, both of which undermine learning"*.
+
+## Learning by supervising agents, and the talent-hole question (added 2026-12-04)
+
+On [[2026-12-02-argenti-arthur-goldman-sachs-exchanges-ai-workplace|Goldman Sachs Exchanges (Dec 2026)]], host Allison Nathan asks: *"If AI is doing more of the doing, where will the learning take place?"* and *"are we setting ourselves up for a talent hole of senior roles?"* CIO [[Marco Argenti]] answers by redefining *doing*. Working with agents is *"by far not fire and forget"*; the chef with sous chefs is fully engaged *"even if they don't physically cut the carrots."* AI is *"the ultimate compression algorithm of time,"* so juniors iterate faster and must apply judgment more often: with *"a swarm of 10, 15 agents… multiple times per minute."* HR head Jacqueline Arthur sets a condition: *"when we're accelerating productivity, we're also accelerating capability."* Managers must explain *"why is the work changing? What was the judgment and context they applied?"* Host George Lee raises a second risk: compression gives the most ardent adopters *"more experiences per unit of time,"* which *"has the potential of creating divergences in performance."* The firm offers no data on how its juniors are developing.

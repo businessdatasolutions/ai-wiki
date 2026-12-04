@@ -5,9 +5,9 @@ aliases: ["OpenAI"]
 tags: [openai, ai-lab, foundation-models, chatgpt, gpt-4, gpt-5, codex, agentic-engineering, sora, custom-gpts, public-benefit-corporation, nonprofit-foundation]
 since: 2015
 confidence: 0.95
-last_confirmed: "2026-11-23"
-accessed_at: "2026-11-23"
-source_count: 66
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 69
 relationships:
   - type: published-by
     target: 2025-10-05-patwardhan-et-al-openai-gdpval
@@ -135,3 +135,8 @@ In [[2026-11-20-saedi-odd-lots-chinese-open-weight-models|Saedi's Odd Lots inter
 ## ChatGPT Record in a report on entry-level work (added 2026-11-23)
 
 [[2026-11-21-dw-news-which-jobs-are-still-safe-from-ai|DW News (Nov 2026)]] illustrates *"it can now do more than just create call logs"* with ChatGPT Record: a test recording transcribed with speaker labels and turned into a summary, key points, action items and open questions. The help page shown limits it to Enterprise, Edu, Team and Pro workspaces on the macOS desktop app. The report uses it as an example of the routine office work that entry-level staff used to do.
+
+## Mentioned in December 2026 (added 2026-12-04)
+
+- On [[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Odd Lots (Dec 2026)]] Ezra Klein says OpenAI *"casually solved the two fundamental unsolved problems"* in his father's field of mathematics on the day it released a new model; neither the problems nor the model are named.
+- ChatGPT is one of the three assistants on McKinsey's 2026 banking consumer slide ([[2026-12-03-mckinsey-global-banking-annual-review-ai-disruption-dividend|McKinsey Live, Dec 2026]]).

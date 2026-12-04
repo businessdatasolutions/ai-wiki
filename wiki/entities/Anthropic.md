@@ -5,9 +5,9 @@ aliases: ["Anthropic", "Anthropic PBC", "Claude"]
 tags: [anthropic, ai-lab, foundation-models, claude, public-benefit-corporation, long-term-benefit-trust]
 since: 2021
 confidence: 0.95
-last_confirmed: "2026-11-28"
-accessed_at: "2026-11-28"
-source_count: 101
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 104
 ---
 
 # Anthropic
@@ -168,3 +168,13 @@ In [[2026-11-24-price-mckinsey-talks-talent-employees-more-ready-for-ai|Price on
 - **Executor.** In the same-model experiment, Opus 4.8 and Claude Opus 5 also execute. Every model tested there improves when it edits its own harness.
 
 The paper keeps rubrics away from the editor but does not discuss that the editor and the JobBench judge are the same model.
+
+## Platform engineering, from its head (added 2026-12-04)
+
+[[Katelyn Lesse]] on [[2026-11-25-lesse-pragmatic-engineer-how-anthropic-builds-software|The Pragmatic Engineer (Nov 2026)]]: the API layer was rewritten from a single-region Python monolith to Rust in five to six months, because CPU had become scarce. Claude Managed Agents was rebuilt before GA. A Claude classifier decides which changes need human review. Claude takes the first page on API on-call. Coding interviews were phased out. The channel's on-screen caption names **Scion** as Anthropic's in-house version control system, *"built to replace Git for its monorepo."*
+
+## A Greek tragedy, in a columnist's words (added 2026-12-04)
+
+On [[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Odd Lots (Dec 2026)]] Ezra Klein calls Anthropic an AI-safety company *"in the state of Greek tragedy"*: oriented to preventing a danger, and *"relentlessly bringing into existence the thing they most fear"* by racing toward recursive self-improvement. He reports that AI-safety people have soured on it since the summer. Opinion, not reporting.
+
+Claude is one of the three assistants on McKinsey's 2026 banking consumer slide: 74% of consumers who use AI for banking reach it through ChatGPT, Claude or Gemini ([[2026-12-03-mckinsey-global-banking-annual-review-ai-disruption-dividend|McKinsey Live, Dec 2026]]).

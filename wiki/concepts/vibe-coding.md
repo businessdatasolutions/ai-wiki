@@ -3,9 +3,9 @@ type: concept
 aliases: ["vibe coding", "Vibe coding", "vibe-coding", "vibe-code", "v-coding"]
 tags: [vibe-coding, agentic-engineering, software-3.0, ai-agents, accessibility, hobbyist-coding, karpathy, pm-tooling, prototype-as-influence-tool, december-2025-phase-change, replit, ai-native-builders, post-prompting]
 confidence: 0.95
-last_confirmed: "2026-11-27"
-accessed_at: "2026-11-27"
-source_count: 37
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 38
 relationships:
   - type: instance-of
     target: software-3.0
@@ -195,3 +195,7 @@ It lists agent-specific risks (insecure dependencies, exposed credentials, under
 ## A town of one-person companies (added 2026-11-27)
 
 [[2026-11-23-afra-wang-odd-lots-town-of-vibecoders-chinese-economy|Afra Wang on Odd Lots (Nov 2026)]] reports from a town outside Hangzhou (read here as Liangzhu). Laid-off big-tech workers and new graduates live there cheaply as one-person companies and independent vibe coders. Most apps are whimsical and have single-digit users; five to ten are fortune-telling apps, and one of them is profitable. Many vibe coders make their money by selling AI classes rather than apps.
+
+## Unread code in a production system, made safe by an oracle (added 2026-12-04)
+
+This page treats not reading the code as fine for throwaway work and wrong for a serious production codebase. [[2026-11-25-lesse-pragmatic-engineer-how-anthropic-builds-software|Lesse (Nov 2026)]] gives a case between the two: the API layer that serves every Claude token. In its rewrite from Python to Rust, *"80% of the pull requests that got opened by agents, they didn't like deeply read through"*, according to the team. What replaced reading was an oracle: shadow traffic compared the Rust system's output with the Python system's on live requests until the difference was *"near perfect"*. *"As long as you can really boil something down to… make it verifiable… you don't have to look at every single line."* The figure is the team's estimate, and the oracle existed because a working system was being replaced.

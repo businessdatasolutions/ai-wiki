@@ -3,9 +3,9 @@ type: concept
 aliases: ["ReAct", "Reason+Act", "reason-act-observe loop", "reasoning and acting", "ReAct framework", "ReAct paradigm"]
 tags: [react, reasoning-and-acting, agentic-loop, chain-of-thought, tool-use, llm-agents, interpretability, human-in-the-loop, foundational]
 confidence: 0.9
-last_confirmed: "2026-09-18"
-accessed_at: "2026-09-18"
-source_count: 9
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 10
 relationships:
   - type: authored-by
     target: Shunyu-Yao
@@ -99,3 +99,7 @@ The obvious failure mode is unaddressed and worth tracking: a coarse-to-fine loo
 [[2009-01-01-wooldridge-introduction-to-multiagent-systems-ch1-2|Wooldridge, 2009]] names the central open problem of agent design as the balance between **goal-directed** and **reactive** behaviour. Goal-directed execution alone assumes the environment does not change while a plan runs and that the goal stays valid, which in a dynamic environment makes blind execution *"a poor strategy"*; constant reaction alone means *"never focusing on a goal long enough to actually achieve it."* His Tileworld example is an agent that should drop its current objective when the hole it is pushing a tile toward disappears.
 
 ReAct's thought steps (planning, decomposition, exception handling) are the goal-directed side, and its observations are the reactive side, interleaved in one trajectory. Wooldridge's formal **run**, an interleaved sequence of environment states and actions, is the same structure without the language-model thoughts. Wooldridge treats the balance as unsolved in 2009; ReAct does not claim to have solved it either. The 2026 failure modes recorded on [[agent-harness]] (agents that give up too early inside a capable environment) and [[multi-agent-failure-modes]] (failures accepted as successes) are both mis-timings of when to stop pursuing a goal, which is one face of the same balance.
+
+## ReAct as a library one-liner (added 2026-12-04)
+
+In [[2026-11-13-ryan-stanford-cs329z-dspy-vs-langgraph|Ryan's CS329Z lecture (Oct 2026)]] ReAct is a built-in module: `dspy.ReAct("request -> summary", tools=tinycal.TOOLS)` is *"all that it takes to build an agent in DSPy,"* and it scheduled a meeting and edited calendar entries in one call. LangChain's `create_agent(llm, tools=…)` is the LangGraph equivalent; Ryan says *"I believe, under the hood, it's doing something like ReAct."* The lecture shows the original Thought–Act–Observation trace from Yao et al. as the reference.

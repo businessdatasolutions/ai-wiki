@@ -3,9 +3,9 @@ type: concept
 aliases: ["automation vs augmentation", "automation-vs-augmentation", "automate vs augment", "AI substitution vs complementarity", "AI labor substitution", "AI labor complementarity"]
 tags: [automation, augmentation, generative-ai, ai-deployment, ai-task-design, capability-reliability-gap]
 confidence: 0.95
-last_confirmed: "2026-11-26"
-accessed_at: "2026-11-26"
-source_count: 108
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 109
 relationships:
   - type: supports
     target: ai-employment-effects
@@ -592,3 +592,7 @@ SQ3 of the [[2026-11-10-ai100-ai-goes-mainstream-2026|AI100 2026 report]] carrie
 
 - [[2026-08-26-westerman-mit-enterprise-ai-forum-making-ai-real|Westerman at the MIT Enterprise AI Forum (Apr 2026)]] describes Cresta's call-centre software. It *"whispers"* advice on the agent's screen, so *"every single worker has a coach on every single call."* He cites an unnamed randomised trial at *"a company that looks like Cresta"*: new workers quickly approached the best, satisfaction rose and turnover fell. *"You're not replacing these people, you're augmenting them."* The details match [[2026-04-28-brynjolfsson-li-raymond-generative-ai-at-work|Brynjolfsson, Li and Raymond]], whose design was a staggered rollout; the match is the wiki's inference.
 - [[2026-11-24-price-mckinsey-talks-talent-employees-more-ready-for-ai|Price et al. on McKinsey Talks Talent (Nov 2026)]] uses the same split as a sequence. Its first horizon, enablement, is *"individual augmentation"*; the second is automation of existing workflows; the third is reinvention.
+
+## A stand-in for labour, and a premium for the human part (added 2026-12-04)
+
+[[2026-12-03-imas-deepmind-podcast-ai-jobs-future-of-economy|Imas (Google DeepMind: The Podcast, Dec 2026)]]: *"Technology has always been a complement to human labor… AI is kind of fundamentally different… it is a stand in for human labor, in many cases, a complete replacement."* Two qualifications follow. *"It still needs to be directed."* And part of many jobs may keep its value because a human does it. His own art study (no citation given) found a large willingness-to-pay gap for a one-copy human-made piece over an AI-made one, which narrowed when the human piece was reproduced 1,000 times. He calls the extension to service work a *"conjecture"*: a doctor's talk with the patient may stay human *"even if you automate everything else."*

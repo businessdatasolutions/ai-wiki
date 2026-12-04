@@ -6,9 +6,9 @@ tags: [stanford, education-channel, mooc, academic-lecture, online-education]
 parent: "Stanford University"
 website: "https://online.stanford.edu"
 confidence: 0.85
-last_confirmed: "2026-11-27"
-accessed_at: "2026-11-27"
-source_count: 7
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 8
 ---
 
 # Stanford Online
@@ -82,3 +82,7 @@ SORT file.name ASC
 ## CS547 HCI seminar on CSCW and agents (added 2026-11-27)
 
 - [[2026-11-23-zhang-stanford-cs547-cscw-work-with-agents|Zhang, What can CSCW teach us about how to work with agents? (CS547, talk 23 Oct 2026)]]. Amy X. Zhang of the University of Washington pairs three changes in agents (long-running, embedded, social) with three CSCW theories (boundary objects, mutual awareness, the sociotechnical gap) and four lab systems (Cocoa, Ream, Compass, PaperPing). She ends with case law and other institutions as patterns for aligning AI at scale. Second CS547 seminar in the wiki, after the talk on ontological multiplicity.
+
+## CS329Z Engineering AI Agents (added 2026-12-04)
+
+- [[2026-11-13-ryan-stanford-cs329z-dspy-vs-langgraph|Ryan, DSPy vs. LangGraph (CS329Z lecture 5, recorded 7 Oct 2026, published 13 Nov)]]. A practical lecture in Stanford's graduate course on engineering AI agents, taught by Diyi Yang, Michael Ryan and John Yang: live coding in DSPy and LangGraph, four open-source harnesses compared, Temporal for durable execution, and best practices for evals. The first CS329Z lecture in the wiki; CS329A, Self-Improving AI Agents, is a different course.

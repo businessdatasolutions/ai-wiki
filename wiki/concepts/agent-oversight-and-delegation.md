@@ -3,9 +3,9 @@ type: concept
 title: Agent oversight and delegation
 aliases: ["agent oversight", "delegation regret", "human-in-the-loop", "approval checkpoints", "per-task autonomy", "trust calibration", "agent governance"]
 confidence: 0.95
-last_confirmed: "2026-11-27"
-source_count: 51
-accessed_at: "2026-11-27"
+last_confirmed: "2026-12-04"
+source_count: 54
+accessed_at: "2026-12-04"
 tags: [oversight, delegation-regret, trust-calibration, reversibility, blast-radius, approval-checkpoints, least-privilege, imda, preview, cot-monitoring, risk-scoring]
 relationships:
   - type: part-of
@@ -280,3 +280,20 @@ On the workbench, every claim carries its evidence and a label: from a source, t
 ## A shared plan as the place to delegate (added 2026-11-27)
 
 [[2026-11-23-zhang-stanford-cs547-cscw-work-with-agents|Zhang (Stanford CS547, Oct 2026)]] treats the plan as a CSCW *boundary object*: a structured artifact that human and agent both work around, in place of a chat thread. Her lab's **Cocoa** (CHI 2026 Best Paper) puts the agent's plan inside a document. Each step can be assigned to the user or the agent, run to a checkpoint, edited, rerun or taken over, and the agent asks for guidance inside the plan. Planning and execution interleave. A lab study (n=16, against a chat panel) and a one-week field study (n=7) found it more steerable at equal ease of use. Her limit on the idea: it holds while a human works with the artifact, and says little about agent-to-agent coordination.
+
+## Agents run the process, humans own the decision (added 2026-12-04)
+
+Provation, a healthcare software firm, on [[2026-11-23-de-halleux-github-universe-factory-mindset-agentic-workflows|GitHub Universe's factory session (Nov 2026)]]: six agent phases (triage, requirements, architecture, plan, tests) document a ticket *"before we developed a single line of code"*; a human approves the plan and hands it to Copilot; an automated loop reviews, fixes and re-verifies; and a branch rule blocks the merge until two humans approve. The slide's line: *"Agents run the process. Humans own the decision."* Its CTO, Paul Snider, ties the gate to the setting: in healthcare *"everything comes down to trust and quality… it determines what we can ship,"* and the process should produce the evidence each step requires. The Marks and Spencer loop in the same session hands a pull request to agents *"and we can walk away"* until a *ready for human review* label appears.
+
+## Claude takes the first page, and accountability stays with the owning team (added 2026-12-04)
+
+On [[2026-11-25-lesse-pragmatic-engineer-how-anthropic-builds-software|The Pragmatic Engineer (Nov 2026)]], Katelyn Lesse describes three places where Anthropic's platform team has moved the human gate:
+- **Review.** A classifier sends each change to zero, one or several humans.
+- **On-call.** A Claude that shadowed the API rotation for months now gets the page first. It decides *"is it noise or is it real?"*, and for real issues often has *"a recommended fix"* ready before the woken engineer reaches a laptop. Handling real issues with no human is the goal, *"but we're not quite there yet."*
+- **Agents with no human orchestrator.** Agents fix red CI and bump SDK versions. *"The accountability question gets really funny"*, she says, but the rule does not change: the team that owns the system is paged and answers for it, whether the change came from a PM or *"an ambient agent."* Two-pizza teams of humans stay for that reason.
+
+A self-account; the episode reports *"a lot"* of saved time and no counts.
+
+## Delegation from day one (added 2026-12-04)
+
+Goldman's CIO [[Marco Argenti]] on [[2026-12-02-argenti-arthur-goldman-sachs-exchanges-ai-workplace|Goldman Sachs Exchanges (Dec 2026)]]: *"The time to delegation, the time to supervision, the time to management, and that kind of accountability has now become much shorter than before. It used to take a decade before you become a manager of something or someone. Now it's almost like day one because you have to manage your set of agents, you need to instruct them, you need to make sure that they don't misbehave."* He calls this apprenticeship of a new kind: *"mentoring another sort of a species… it's probably less judgment than the average human."* HR head Jacqueline Arthur keeps the accountability with the person: *"these tools do not, in any way, abdicate their responsibility for owning this output."*

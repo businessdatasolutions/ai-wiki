@@ -3,9 +3,9 @@ type: concept
 aliases: ["jagged frontier", "jagged-frontier", "jagged technological frontier", "AI capability frontier", "jagged intelligence", "jagged skills", "jagged-intelligence", "animals vs ghosts", "ghosts not animals"]
 tags: [jagged-frontier, jagged-intelligence, AI-capabilities, knowledge-work, productivity, automation, augmentation, verifiability, animals-vs-ghosts]
 confidence: 0.95
-last_confirmed: "2026-11-22"
-accessed_at: "2026-11-22"
-source_count: 26
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 27
 relationships:
   - type: supports
     target: automation-vs-augmentation
@@ -220,3 +220,7 @@ The [[2026-11-10-ai100-ai-goes-mainstream-2026|AI100 2026 report]] makes jaggedn
 - **Physical AI** gets the same word for the world itself: *"the sheer complexity and 'jaggedness' of the physical world."*
 - **Dell'Acqua's BCG experiment** is cited for the cost of misjudging the boundary: consultants *"over-relied on the AI's outputs without recognizing the boundary."*
 - **A new use of the term:** *"The Jagged Global Economy"* (Murugan et al. 2026) for frontier AI's uneven exposure of national economies.
+
+## Digital ahead, physical behind (added 2026-12-04)
+
+On [[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Odd Lots (Dec 2026)]] the jag is drawn between domains rather than tasks. Ezra Klein expects AI capable of *"solving all the abstract math"* in a world that *"doesn't look very different,"* and calls it a technology *"imbalanced in this way,"* revolutionising *"everything that does not have form"* while the physical world waits. A host puts the public version: *"the bots get to do art and write language and do ad targets, and we're still folding laundry and washing our own dishes."* The cause he gives is not model capability but how hard the physical world is to change.

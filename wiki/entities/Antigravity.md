@@ -5,9 +5,9 @@ aliases: ["Antigravity", "Anti-gravity", "Google Antigravity"]
 tags: [antigravity, agent-harness, google-deepmind, gemini, windsurf, ide, cli, agent-sdk, vibe-coding, through-line]
 since: 2026
 confidence: 0.75
-last_confirmed: "2026-11-23"
-accessed_at: "2026-11-23"
-source_count: 6
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 7
 relationships:
   - type: part-of
     target: Google

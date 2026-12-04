@@ -4,9 +4,9 @@ kind: organization
 aliases: ["McKinsey", "McKinsey & Company", "McKinsey and Company", "QuantumBlack"]
 tags: [mckinsey, mgi, mckinsey-talks-operations, mckinsey-talks-talent, global-business-services, built-environment, management-consulting, quantumblack, ai-research, tech-ai-transformation, agent-augmented-workforce, outcome-underwriting, post-controversy-governance, future-arenas, omniscalers, skill-change-index, workforce-skills, corporate-venture-building]
 confidence: 0.95
-last_confirmed: "2026-11-27"
-accessed_at: "2026-11-27"
-source_count: 34
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 36
 relationships:
   - type: employs
     target: Roberta-Fusaro
@@ -135,3 +135,8 @@ SORT file.name ASC
 ## The readiness survey behind the three horizons (added 2026-11-27)
 
 [[2026-07-08-de-smet-mckinsey-three-horizons-of-ai-transformation|From adoption to impact (McKinsey Quarterly, 8 Jul 2026)]] by Aaron De Smet, Drew Goldstein, [[Holly Price]], [[Tanguy Catlin]] and three colleagues. It is the article the 24 November Talks Talent episode retells, and it supplies the method the episode left out: 750 respondents, February to April 2026, with recruitment tilted toward advanced horizons. It adds per-horizon readiness factors, a 48% / 25% split between organizational and personal readiness, and four Organizational Health Index behaviors that set reinvention apart.
+
+## The AI value gap on Inside the Strategy Room, and McKinsey Live on banking (added 2026-12-04)
+
+- [[2026-11-27-mckinsey-strategy-room-ai-value-gap]]: Rob Levin (QuantumBlack), José Pimenta da Gama and Ana Paula Guimarães on why AI adoption has not reached earnings and on domains as the unit of transformation.
+- [[2026-12-03-mckinsey-global-banking-annual-review-ai-disruption-dividend]]: the first McKinsey Live webcast in the wiki; Vik Sohoni, Klaus Dallerup and Javier Martinez Arroyo present the Global Banking Annual Review 2026 (record profits of $1.3 trillion, a benchmark of 52 agentic builds, ROE scenarios to 2028).
