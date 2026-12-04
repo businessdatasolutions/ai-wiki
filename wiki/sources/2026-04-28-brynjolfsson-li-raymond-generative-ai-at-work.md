@@ -75,6 +75,7 @@ Using software-outage periods (when AI was unavailable), the authors show:
 - AI-exposed workers **maintain higher efficiency** than pre-AI baselines even when AI recommendations are unavailable.
 - Effect most pronounced among workers with greater AI exposure who followed AI suggestions more closely.
 - Suggests AI is teaching workers durable patterns/skills, not just providing real-time scaffolding.
+- A school experiment asks the same question and reports the opposite outcome: [[2025-06-25-bastani-generative-ai-without-guardrails-can-harm-learning|Bastani et al. (PNAS, 2025)]], in which students who practised with an unrestricted GPT-4 scored 17% lower on a closed-book exam taken without it (added 2026-12-04).
 
 ### Heterogeneity by problem rarity
 

@@ -5,7 +5,7 @@ tags: [jagged-frontier, jagged-intelligence, AI-capabilities, knowledge-work, pr
 confidence: 0.95
 last_confirmed: "2026-12-04"
 accessed_at: "2026-12-04"
-source_count: 28
+source_count: 29
 relationships:
   - type: supports
     target: automation-vs-augmentation
@@ -224,3 +224,7 @@ The [[2026-11-10-ai100-ai-goes-mainstream-2026|AI100 2026 report]] makes jaggedn
 ## Digital ahead, physical behind (added 2026-12-04)
 
 On [[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Odd Lots (Dec 2026)]] the jag is drawn between domains rather than tasks. Ezra Klein expects AI capable of *"solving all the abstract math"* in a world that *"doesn't look very different,"* and calls it a technology *"imbalanced in this way,"* revolutionising *"everything that does not have form"* while the physical world waits. A host puts the public version: *"the bots get to do art and write language and do ad targets, and we're still folding laundry and washing our own dishes."* The cause he gives is not model capability but how hard the physical world is to change.
+
+## Errors the students did not check (added 2026-12-04)
+
+[[2025-06-25-bastani-generative-ai-without-guardrails-can-harm-learning|Bastani et al. (PNAS, 2025)]] measured the jag on school maths and what users did with it. In fall 2023 GPT-4, asked *"What is the answer?"* ten times on each of 57 high-school practice problems, was right **51%** of the time. It made logical errors in 42% of answers and arithmetic errors in 8%, varying widely by problem: 16 problems drew no logical error, 7 drew one every time. Students using it as an unrestricted tutor scored lower on practice problems where it was more often wrong. Arithmetic errors, which students should catch most easily, hurt about as much as logical ones. The authors' reading: *"students are either unable to detect these failures or unwilling to spend the effort needed to check correctness."* A second tutor whose prompt contained the correct solution avoided the problem by design. This is the frontier's *invisible* side in a classroom: some problems lay outside it, and the practice scores show the errors went through.

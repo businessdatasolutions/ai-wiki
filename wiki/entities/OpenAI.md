@@ -7,7 +7,7 @@ since: 2015
 confidence: 0.95
 last_confirmed: "2026-12-04"
 accessed_at: "2026-12-04"
-source_count: 70
+source_count: 71
 relationships:
   - type: published-by
     target: 2025-10-05-patwardhan-et-al-openai-gdpval

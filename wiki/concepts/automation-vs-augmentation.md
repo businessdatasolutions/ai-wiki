@@ -5,7 +5,7 @@ tags: [automation, augmentation, generative-ai, ai-deployment, ai-task-design, c
 confidence: 0.95
 last_confirmed: "2026-12-04"
 accessed_at: "2026-12-04"
-source_count: 110
+source_count: 111
 relationships:
   - type: supports
     target: ai-employment-effects
@@ -596,3 +596,11 @@ SQ3 of the [[2026-11-10-ai100-ai-goes-mainstream-2026|AI100 2026 report]] carrie
 ## A stand-in for labour, and a premium for the human part (added 2026-12-04)
 
 [[2026-12-03-imas-deepmind-podcast-ai-jobs-future-of-economy|Imas (Google DeepMind: The Podcast, Dec 2026)]]: *"Technology has always been a complement to human labor… AI is kind of fundamentally different… it is a stand in for human labor, in many cases, a complete replacement."* Two qualifications follow. *"It still needs to be directed."* And part of many jobs may keep its value because a human does it. His own art study (no citation given) found a large willingness-to-pay gap for a one-copy human-made piece over an AI-made one, which narrowed when the human piece was reproduced 1,000 times. He calls the extension to service work a *"conjecture"*: a doctor's talk with the patient may stay human *"even if you automate everything else."*
+
+## One model, two prompts: the answer or a hint (added 2026-12-04)
+
+In [[2025-06-25-bastani-generative-ai-without-guardrails-can-harm-learning|Bastani et al. (PNAS, 2025)]], the same model, GPT-4, was given to high-school maths students in two forms during practice. *GPT Base* was told to tutor the student and to *"follow the student's instructions carefully"*, and mostly handed over answers. *GPT Tutor*'s prompt carried the teacher's solution and hints, and an instruction that it *"should in no circumstances provide the student with the full solution."*
+- **Practice, with the tool:** scores rose 48% with GPT Base and 127% with GPT Tutor.
+- **Closed-book exam afterwards:** GPT Base students scored 17% lower than students who had practised without AI; GPT Tutor students scored the same.
+
+For this page, the difference between automating the task (supplying the answer) and supporting the person doing it (a hint) was set in the prompt, not in the model. The authors' conclusion is addressed to deployers: *"decision-makers must be cautious about design choices underlying generative AI deployments to preserve skill learning and long-term productivity."* The guardrailed version took two part-time teachers to write problem by problem, a cost the paper calls *"labor-intensive"*.

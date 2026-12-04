@@ -10,6 +10,50 @@ Ordering flipped on 2026-05-12 (GH [#3](https://github.com/businessdatasolutions
 
 ---
 
+## [2026-12-04] ingest | Bastani et al., "Generative AI without guardrails can harm learning" (PNAS, 2025): the "Penn study" behind Andrew Ng's 17% learning loss (1 source)
+
+The user asked to ingest the Bastani paper, the study [[Andrew Ng]] cites without naming it on [[2026-11-24-nyt-dealbook-future-of-work-and-purpose|the DealBook panel]].
+
+**Acquire.**
+- Found via OpenAlex: *PNAS* 122(26) e2422633122, 25 June 2025, CC BY-NC-ND 4.0, PMC12232635.
+- PNAS returns 403 to scripted requests, and PMC serves its PDF and the SI Appendix behind a proof-of-work bot check, which was not worked around.
+- The full text came from Europe PMC's JATS XML, converted with the new [`scripts/jats2md.py`](../scripts/jats2md.py) (stdlib only; tables kept as tables). The three figures came from the PMC file server and are kept locally (gitignored).
+- Raw file: `raw/papers/2025-06-25-bastani-generative-ai-without-guardrails-can-harm-learning.md`. It records the correction of 20 Aug 2025 (Osbert Bastani's affiliation only), the GitHub data and code, the preregistration, and an SSRN critique of the 2024 working paper that was not read.
+- CLAUDE.md §Acquire gains a bullet for this route (open-access papers in PubMed Central).
+
+**Process.** [[2025-06-25-bastani-generative-ai-without-guardrails-can-harm-learning|Bastani et al. (2025)]]:
+- **Design.** A preregistered field experiment at a Turkish high school, fall 2023, nearly 1,000 students in about fifty classes. Three arms: control, *GPT Base* (ChatGPT-like) and *GPT Tutor* (a teacher-written prompt with the solution and hints, forbidden to give the answer).
+- **Results.** Practice +48% and +127%. On the closed-book exam, GPT Base −17% (p < 0.05) and GPT Tutor −0.004 (not significant). The mechanism is the "crutch": GPT-4 correct 51% of the time, errors carried into practice but not into exam scores, superficial use, and no perceived loss.
+- **Checking Ng's wording against the paper.** The figures match. He says "homeworks" and a "final exam"; in the paper these are in-class practice and an exam in the same session. The loss applies only to the unrestricted arm.
+- **Checked against the figures.** Two slips are noted on the page: the Fig. 1 tutor prompt names the wrong topic, and the Fig. 3A caption says per problem where the text says per session.
+- No `dynamic_capabilities` tags: a school experiment sits outside the W&W lens.
+
+**Neighbour scan** (grep, plus qmd from the orchestrator, `--no-bump`). Candidates:
+- Brynjolfsson, Li & Raymond; Dell'Acqua (jagged frontier); METR; Forsgren & Macvean; Mollick on A Bit of Optimism; Karunakaran (Stanford HAI); AI100 2026; the Cybernetic Teammate; Lakhani; Guilbeault; MIT OCW; the Reuters China education report; the Huang et al. review.
+- Edges filed: `contradicts` → [[2026-04-28-brynjolfsson-li-raymond-generative-ai-at-work|Brynjolfsson, Li & Raymond]] (outage learning against a same-day exam loss; reverse link added on that page), plus `supports` → Dell'Acqua (jagged frontier), METR, Forsgren & Macvean, Mollick/Sinek and Karunakaran. AI100 and the Cybernetic Teammate are linked in the body without an edge. The rest were skipped: they share only the topic.
+
+**Concepts.**
+- [[ai-deskilling]]: new section *Measured: an exam taken without the tool*. Debates bullets updated:
+  - *Nobody has measured retention* is now partly answered, for school students over a same day.
+  - *Introspection*: students did not perceive the loss.
+  - *Equalising vs deskilling*: the grade spread narrowed in practice but not on the exam.
+  - The second-hand 17% bullet is now resolved.
+  - New: *Outages versus a closed-book exam* (**open**).
+  - The earlier "cited without a name" section now points to the paper.
+- [[automation-vs-augmentation]]: *One model, two prompts: the answer or a hint*.
+- [[jagged-frontier]]: *Errors the students did not check*.
+
+**Entities.**
+- [[Andrew Ng]]: the DealBook paragraph names the study.
+- [[OpenAI]]: linked (GPT-4).
+- All six authors are Dangling (first source).
+
+**Other pages.** [[2026-11-24-nyt-dealbook-future-of-work-and-purpose|The DealBook page]]: the identification has been checked, the three differences are noted, and the source-quality line is updated. Its index bullet links the paper.
+
+**Checks.**
+- `lint-page` clean on all touched pages; `lint-source-count` 291/291 (recounted: ai-deskilling 50, automation-vs-augmentation 111, jagged-frontier 29, Andrew Ng 12, OpenAI 71).
+- `lint-index-completeness` 468 sources; `lint-dangling-authors` 0; quality scores unchanged at 0.99.
+
 ## [2026-12-04] ingest | Three videos on work and careers, acquired 2026-12-02 (FT Working It "The infinite career" and "Can you plan for a job that doesn't exist?", NYT DealBook "The Future of Work and Purpose"), and a 71-author review on foundation models and intelligent decision-making (Huang et al., The Innovation, 2025) (4 sources, 12 stills)
 
 The user asked to process the three videos from the 2026-12-02 acquire and the unprocessed PDF in `raw/papers/`, then commit and push.

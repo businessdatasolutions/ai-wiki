@@ -8,7 +8,7 @@ role: "Founder and CEO of LearnVector (per the Nov 2026 DealBook panel); founder
 confidence: 0.95
 last_confirmed: "2026-12-04"
 accessed_at: "2026-12-04"
-source_count: 11
+source_count: 12
 ---
 
 # Andrew Ng
@@ -119,4 +119,4 @@ Ng's prior wiki-relevant rhetorical contribution: *"we need to unbig in AI"* —
 
 ## On a DealBook panel for young people (added 2026-12-04)
 
-On [[2026-11-24-nyt-dealbook-future-of-work-and-purpose|the New York Times DealBook panel on the future of work and purpose (Nov 2026)]], introduced as founder and CEO of LearnVector, Ng restates his job-apocalypse counter-claim and the rise in software-engineering job postings. He separates *verifiable* tasks, where AI improves fast, from judgment tasks, where it improves *"much slower"*; cites an unnamed Penn study of a *"17% learning loss"* among students using chatbots; says he hired *"only AI native summer interns"*; and calls for *"frontier human development labs"* as a counterweight to the frontier AI labs.
+On [[2026-11-24-nyt-dealbook-future-of-work-and-purpose|the New York Times DealBook panel on the future of work and purpose (Nov 2026)]], introduced as founder and CEO of LearnVector, Ng restates his job-apocalypse counter-claim and the rise in software-engineering job postings. He separates *verifiable* tasks, where AI improves fast, from judgment tasks, where it improves *"much slower"*; cites an unnamed Penn study of a *"17% learning loss"* among students using chatbots (it is [[2025-06-25-bastani-generative-ai-without-guardrails-can-harm-learning|Bastani et al. (2025)]], where the loss applies to an unrestricted GPT-4 tutor and a tutor that withheld answers showed none); says he hired *"only AI native summer interns"*; and calls for *"frontier human development labs"* as a counterweight to the frontier AI labs.
