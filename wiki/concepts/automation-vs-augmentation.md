@@ -5,7 +5,7 @@ tags: [automation, augmentation, generative-ai, ai-deployment, ai-task-design, c
 confidence: 0.95
 last_confirmed: "2026-12-04"
 accessed_at: "2026-12-04"
-source_count: 109
+source_count: 110
 relationships:
   - type: supports
     target: ai-employment-effects

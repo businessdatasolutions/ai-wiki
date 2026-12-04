@@ -3,9 +3,9 @@ type: concept
 aliases: ["foundation model", "foundation models", "FM", "frontier model", "frontier models"]
 tags: [foundation-models, generative-ai, ai-research]
 confidence: 0.95
-last_confirmed: "2026-11-23"
-accessed_at: "2026-11-23"
-source_count: 54
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 55
 quality_score: 0.99
 quality_notes: ['1 near-empty section(s)']
 ---
@@ -270,3 +270,7 @@ Its verdict on scaling: the laws *"remain empirically useful within constrained 
 - **Price ladder.** An abliterated DeepSeek model at *"about $0.30 per million [tokens] blended,"* *"about ten [times] cheaper than Sonnet, which is about ten [times] cheaper than Fable."* Fine-tuning at Fireworks AI *"around 7 to $9 per million input and million output tokens"*; Harvey's legal model at *"about $6 million in compute."*
 - **The revenue model sets the incentive.** Harvey's fixed per-seat price against a rival's usage pricing: *"when you have a fixed revenue coming in and a variable cost, you want to reduce that variable cost as much as you can."* His break-even: per-token cost times number of tasks against the up-front training cost plus monthly running cost.
 - **A compute heuristic.** *"A fully kind of like AI native employee should have about a GPU's worth of token consumption per year"*; with *"somewhere between 5 to 10 million"* Blackwells in the US against *"around 100 million"* knowledge workers, *"we're massively short."* He expects *"one [B300] worth of computational capacity for every knowledge working employee"* in four years. A host notes the Silicon Data H100 rental index *"still going up"* in early November 2026, while Saedi finds fine-tuning compute *"always there."*
+
+## Foundation models inside decision systems (added 2026-12-04)
+
+The sources on this page mostly treat foundation models as products: their scale, cost, openness and who leads. [[2025-05-12-huang-foundation-models-intelligent-decision-making|Huang, Xu, Wang et al. (The Innovation, May 2025)]], a 71-author review, treats them as parts of a decision system. Drawing on Yang et al. (2023), it lists the roles a model can take: perceiver (turning text, images, audio and video into a state), planner, decision-maker, actor (executing through tools such as APIs and Python), environment and its designer (the model simulates the world or writes the reward and transition functions), encoder, and human-machine interactor. Its framework table gives each of three roles a typical technique and typical flaws. As agent, chain of thought and RL, with *"low inference efficiency, safety verification, and alignment"* as flaws. As environment, generative simulation, with a *"significant Sim2Real gap"*. As interactor, retrieval-augmented generation, with *"high hallucination risk"*. The review argues that FMs move decision models from scenario-specific to *"scenario-versatile"*, compressing *"large-scale decision-making episodes into large-scale model parameters"*, and that scaling them needs decision data that is risky to collect with real robots: *"a classic chicken-and-egg dilemma"*. Its three routes around that dilemma are vision-language-action models trained on demonstrations (OpenVLA, RT-2), learning from internet video, and generated simulation (RoboGen, Genesis). The robotics-data section above (Gao, Mecka) treats the same data problem. The review collects no data of its own.

@@ -4,9 +4,9 @@ kind: person
 aliases: ["Shunyu Yao", "Yao", "S. Yao"]
 tags: [react, llm-agents, reasoning-and-acting, princeton-nlp, google-research, agent-research, foundational-author]
 confidence: 0.75
-last_confirmed: "2026-06-12"
-accessed_at: "2026-06-12"
-source_count: 3
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 4
 ---
 
 # Shunyu Yao

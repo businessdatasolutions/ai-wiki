@@ -5,7 +5,7 @@ tags: [responsible-ai, ai-ethics, ai-governance, ai-safety, ai-policy]
 confidence: 0.95
 last_confirmed: "2026-12-04"
 accessed_at: "2026-12-04"
-source_count: 72
+source_count: 73
 relationships:
   - type: part-of
     target: enterprise-ai-adoption
@@ -455,3 +455,14 @@ On [[2026-12-02-argenti-arthur-goldman-sachs-exchanges-ai-workplace|Goldman Sach
 ## A Greek tragedy, and a pause for auditing (added 2026-12-04)
 
 [[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Ezra Klein on Odd Lots (Dec 2026)]] says the lab founders' fears are sincere but doubts they can act on them, given *"valuations and pay packages and the fear of competing with the others."* He calls [[Anthropic]] an AI-safety company *"in the state of Greek tragedy"*, racing toward recursive self-improvement while warning it is dangerous. He reports that Jensen Huang's own remedy would have labs spend *"80% of their capacity on safety and verification and 20% of capabilities research,"* which is also what hard-line safety advocates want, though they think regulation is needed to get there. His proposal: frontier development *"basically stops for a while,"* with verification and auditing required *"before you can train a new frontier model, much less before you can deploy."* Commentary; the 80/20 figure is his account of an interview the wiki does not hold.
+
+## A risk catalogue for LLM decision systems (added 2026-12-04)
+
+The risk section of [[2025-05-12-huang-foundation-models-intelligent-decision-making|Huang, Xu, Wang et al. (The Innovation, May 2025)]] sorts the risks of using LLMs to make decisions into four groups:
+
+- **Attacks.** External attacks on the agent: prompt injection, agent memory poisoning, and backdoors in plan-of-thought demonstrations. Internal attacks on the model: jailbreaks, *"model interrogation"* (forcing out low-ranked tokens when top-k predictions are exposed) and backdoors implanted by instruction fine-tuning.
+- **Hallucination.** Three kinds: input-conflicting, context-conflicting and fact-conflicting. Three causes: noisy training data, *"error invisibility"* and overconfidence, since a model can have *"equal confidence in generating correct answers and incorrect answers"*.
+- **Training-data privacy.** Membership inference and extraction attacks, which the authors say are still little studied for LLMs.
+- **Social management and alignment.** Mass-produced false content and the *"information cocoon"*.
+
+For value alignment it describes Microsoft Research Asia's BaseAlign, which places a model's behaviour in Schwartz's space of basic human values and aligns it by minimising the distance to a target vector. It names the *"alignment tax"* and scalable oversight as open problems, and calls for sector-specific compliance frameworks, mandatory bias audits for LLMs and cross-cultural alignment benchmarks. A review; it tests none of the defences it lists.

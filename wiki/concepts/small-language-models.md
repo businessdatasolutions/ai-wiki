@@ -3,9 +3,9 @@ type: concept
 aliases: ["small language model", "small language models", "SLM", "SLMs", "SLM-first", "heterogeneous agentic systems"]
 tags: [small-language-models, slm, agentic-ai, ai-agents, inference-economics, edge-deployment, quantization, model-specialization, fine-tuning, open-weight-models, tool-calling, function-calling, heterogeneous-agents]
 confidence: 0.8
-last_confirmed: "2026-11-22"
-accessed_at: "2026-11-22"
-source_count: 24
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 25
 relationships:
   - type: instance-of
     target: foundation-models

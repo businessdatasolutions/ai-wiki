@@ -3,12 +3,12 @@ type: entity
 kind: person
 aliases: ["Andrew Ng", "Andrew Y. Ng", "@andrewyng"]
 tags: [andrew-ng, ai-researcher, ai-educator, stanford, deeplearning-ai, coursera, google-brain, baidu, ai-fund, landing-ai, ai-dev, building-blocks-framing, pm-bottleneck, ai-native-team-doctrine, parallel-skill-development, context-hub, code-dream]
-affiliation: "[[DeepLearningAI]] (founder); Stanford University (adjunct professor); AI Fund (managing general partner); Landing AI (founder/CEO); Coursera (co-founder); ex-Google Brain (founder); ex-Baidu (chief scientist)"
-role: "Founder of DeepLearning.AI; adjunct professor at Stanford; managing general partner at AI Fund; founder/CEO of Landing AI; co-founder of Coursera; founding lead of the Google Brain team; ex-chief scientist at Baidu"
+affiliation: "LearnVector (founder/CEO, per the Nov 2026 DealBook panel); [[DeepLearningAI]] (founder); Stanford University (adjunct professor); AI Fund (managing general partner); Landing AI (founder/CEO); Coursera (co-founder); ex-Google Brain (founder); ex-Baidu (chief scientist)"
+role: "Founder and CEO of LearnVector (per the Nov 2026 DealBook panel); founder of DeepLearning.AI; adjunct professor at Stanford; managing general partner at AI Fund; founder/CEO of Landing AI; co-founder of Coursera; founding lead of the Google Brain team; ex-chief scientist at Baidu"
 confidence: 0.95
-last_confirmed: "2026-10-25"
-accessed_at: "2026-10-25"
-source_count: 10
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 11
 ---
 
 # Andrew Ng
@@ -92,6 +92,7 @@ Ng's prior wiki-relevant rhetorical contribution: *"we need to unbig in AI"* —
 - **DeepLearning.AI founder** — the *deeplearning.ai* specialization on Coursera, the *Batch* newsletter, and the AI Dev conference series.
 - **AI Fund** — managing general partner; venture firm focused on AI-native company formation.
 - **Landing AI** — founder/CEO; computer vision and industrial AI platform.
+- **LearnVector** — founder and CEO, as introduced on the [[2026-11-24-nyt-dealbook-future-of-work-and-purpose|DealBook panel of Nov 2026]], where he describes it as work on *"frontier human development labs"*. No other source in the wiki describes it yet.
 
 ## Open questions
 
@@ -115,3 +116,7 @@ Ng's prior wiki-relevant rhetorical contribution: *"we need to unbig in AI"* —
 ## Co-hosting Bain's Winning with AI, again (added 2026-10-25)
 
 [[2026-10-20-egeriis-bain-winning-with-ai-danske-bank|Egeriis (Danske Bank) on Bain's Winning with AI (Oct 2026)]]: as co-host, Ng suggests that CEOs present AI as cost savings because *"that's how CEOs have to explain it to Wall Street,"* even when they think in growth; that an *"ephemeral advantage"* can still buy *"quite durable"* market share; and that the ceiling for financial services is high because many more people would benefit from advice that AI makes cheaper to deliver.
+
+## On a DealBook panel for young people (added 2026-12-04)
+
+On [[2026-11-24-nyt-dealbook-future-of-work-and-purpose|the New York Times DealBook panel on the future of work and purpose (Nov 2026)]], introduced as founder and CEO of LearnVector, Ng restates his job-apocalypse counter-claim and the rise in software-engineering job postings. He separates *verifiable* tasks, where AI improves fast, from judgment tasks, where it improves *"much slower"*; cites an unnamed Penn study of a *"17% learning loss"* among students using chatbots; says he hired *"only AI native summer interns"*; and calls for *"frontier human development labs"* as a counterweight to the frontier AI labs.

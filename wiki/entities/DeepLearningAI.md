@@ -6,9 +6,9 @@ tags: [deeplearning-ai, ai-education, ai-conference, ai-dev, ai-dev-26, the-batc
 since: 2017
 website: "https://www.deeplearning.ai"
 confidence: 0.9
-last_confirmed: "2026-06-20"
-accessed_at: "2026-06-20"
-source_count: 5
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 6
 relationships:
   - type: employs
     target: Andrew-Ng

@@ -4,7 +4,7 @@ aliases: ["durable skills", "future-ready skills", "21st century skills", "21st-
 tags: [durable-skills, 21st-century-skills, future-ready-skills, ai-deskilling, scalable-assessment, psychometrics, ai-evaluation, hiring-criteria, leadership-skills]
 confidence: 0.95
 last_confirmed: "2026-12-04"
-source_count: 89
+source_count: 92
 relationships:
   - type: contradicts
     target: ai-deskilling
@@ -16,8 +16,7 @@ relationships:
     target: ai-benchmarks
     via: "measurement methodology — Vantage and similar protocols define new benchmark types for human skills (not model capability)"
 accessed_at: "2026-12-04"
-quality_score: 0.99
-quality_notes: ['1 near-empty section(s)']
+quality_score: 1
 ---
 
 # Durable Skills
@@ -123,6 +122,7 @@ The construct is recurring; the operational measurement is new in 2026; the vend
 Two things to hold. First, the terminal skill he names is **evaluation**, not direction — which converges with the verification-is-the-bottleneck finding running through [[2026-08-03-chowdhery-mirhoseini-stanford-cs329a-self-improving-agents-part-1|the CS329A lecture]] and [[2026-08-05-frey-bloomberg-trumponomics-why-ai-isnt-boosting-productivity|Frey's verification tax]], and makes evaluation the one competence three quite different sources independently place at the centre. Second, the fleet-management framing matches [[2026-08-10-miller-worklab-the-ai-shift-most-companies-didnt-see-coming|Miller's]] third hiring criterion and her 34-agent org chart, reached from advisory practice rather than economics — the same conclusion from two directions within ten days. His reframe of the acronym is the compact version: "when you hear AI, you should not think *artificial intelligence*. You should think **amplifying intention**."
 
 ## Debates and supersession
+- **Can the valuable skills be named ten years ahead? (added 2026-12-04)** This page collects lists of skills expected to last. Economist Daniel Susskind, in [[2026-11-29-ft-working-it-plan-for-a-job-that-doesnt-exist|FT Working It]], says that *"future-proofing"* is *"just too hard to do now"*: working out *"exactly what skills are most valuable and important."* His example is the UK's 2013 decision to teach every pupil to code, the skill generative AI is now *"best at doing."* His objection targets *"advanced skills"* such as coding; the same film's closing narration still says *"human skills will endure."* Open: whether lists of human skills hold up better than lists of technical ones, and over what horizon.
 
 ## *Expert generalists* + *renaissance developer* + the Anthropic-competition exhibit ([[2026-05-21-allen-aws-london-exec-forum-agentic-team-structures|Allen / AWS London Exec Forum 2026]])
 
@@ -432,3 +432,22 @@ The report frames safety by occupation (*"AI proof jobs"*); [[2026-10-07-richard
 ## Curiosity, agility, and communicating with a model (added 2026-12-04)
 
 The qualities Goldman's HR head lists for early-career hires on [[2026-12-02-argenti-arthur-goldman-sachs-exchanges-ai-workplace|Goldman Sachs Exchanges (Dec 2026)]] are *"smart, motivated, hungry, resilient, curious,"* plus *"AI fluency"* and communication: *"how do you communicate what you're trying to get out of something to teach an LLM? How do you build trust and relationships and confidence?"* Learning should be continuous, hands-on and specific to the role. CIO [[Marco Argenti]] repeats the frame of [[2026-06-12-argenti-hbr-thrive-alongside-ai-mindset-not-skillset|his HBR essay]]: *"not about skill sets, but… about mindset,"* and *"what will stay the same?"*
+
+## Learning quotient, at any age (added 2026-12-04)
+
+Claudia Harris, CEO of the tech-training firm Makers, gives this page's learning-ability cluster a name on [[2026-10-25-ft-working-it-infinite-career-why-we-cant-retire|FT Working It (Oct 2026)]]: *"learning quotient is the most important form of intelligence in the modern age,"* after IQ (cognitive) and, from the 1990s, EQ (relational); *"the ability to adapt… And anyone can build LQ. It's a muscle that can be built, whether you're younger or older."* Her evidence is behavioural: career switchers *"are not telling you that they are interested in learning and that they are willing to take risk. They are showing you,"* by *"going back to being a novice."* She sees no *"crucial difference delineated by your generation,"* which sets the claim beside [[2026-08-10-miller-worklab-the-ai-shift-most-companies-didnt-see-coming|Miller's]] *"sense of wonder"* that *"has nothing to do with age"* and next to Sadun's observation (above) that employers *"often conflate"* the ability to learn with experience. In the same film Alastair Campbell names curiosity (*"never go to bed without knowing something you didn't know when you got up"*), and Claer Barrett names AI skills as what keeps older workers employed. No measurement is offered; Makers is a training provider describing its own learners.
+
+## Judgment tasks, and hiring beginners for will (added 2026-12-04)
+
+On [[2026-11-24-nyt-dealbook-future-of-work-and-purpose|the DealBook panel (Nov 2026)]], [[Andrew Ng]] gives a technical reason why judgment stays with people. AI researchers distinguish verifiable tasks, *"with an objective right or wrong answer like solving a math problem,"* from judgment tasks such as *"what question do you ask someone in an interview or what's the right marketing slogan or how to prepare this legal brief."* AI improves fast on the first and *"much slower"* on the second, so judgment *"will remain the human edge for a long time to come,"* and teaching has to change to help people learn it. It is the verifiability account in [[jagged-frontier]], applied to the tasks inside jobs. The employers on the panel say what they hire beginners for: Emma Grede, *"attitude over experience"*; Chloe Malle (Vogue), *"will over skill"*; Mike Rowe's scholarship programme tests for *"work ethic and personal responsibility and a decent attitude and delayed gratification."* Grede also now needs every hire, whatever the role, *"to want to care about learning AI."* Statements of practice, with no measurement.
+
+## Human skills named by employers who hire the young (added 2026-12-04)
+
+In [[2026-11-29-ft-working-it-plan-for-a-job-that-doesnt-exist|FT Working It (Nov 2026)]], four employers and funders that take on apprentices or graduates name what they look for:
+
+- **Bank of America's arts lead**, a funder of the National Theatre's Skills Centre: employers want, *"especially in the advent of AI,"* *"human skills like empathy, like communication, like confidence, like collaboration."*
+- **Astroscale UK's HR director**: engineers and data scientists, plus *"critical thinking, collaboration, problem solving skills - as technology becomes more powerful, those other skills are becoming more and more important"*, and *"the ability to challenge what AI or automation is able to give us."*
+- **The National Quantum Computing Centre**: people who *"understand the applications"* in chemistry, materials, energy or finance, and people who can *"translate real-world problems into a language that quantum computing can understand."*
+- **The National Theatre's co-chief executive**: *"we are going to need human creativity more than ever."*
+
+Two pieces of personal advice close the film. Wavetable's founder: *"lean into the things that make you you… quirks, weird interests, hobbies."* FT data reporter John Burn-Murdoch says high-status jobs may *"crash through the floor"*, so *"think less about immediate salary prospects"* and more about how interesting and flexible the job is and *"what are the other people like."* Interviews, no measurement; confidence unchanged.

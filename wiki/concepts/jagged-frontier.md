@@ -5,7 +5,7 @@ tags: [jagged-frontier, jagged-intelligence, AI-capabilities, knowledge-work, pr
 confidence: 0.95
 last_confirmed: "2026-12-04"
 accessed_at: "2026-12-04"
-source_count: 27
+source_count: 28
 relationships:
   - type: supports
     target: automation-vs-augmentation

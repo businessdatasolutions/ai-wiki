@@ -3,9 +3,9 @@ type: concept
 aliases: ["expert generalist", "Expert Generalist", "expert generalists", "generalist-specialist blend"]
 tags: [expert-generalist, generalist-vs-specialist, t-shaped, fundamentals-over-tools, patterns, mechanical-sympathy, durable-skills, distributed-systems-fundamentals, hiring, llms-and-skills]
 confidence: 0.95
-last_confirmed: "2026-11-23"
-accessed_at: "2026-11-23"
-source_count: 16
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 17
 relationships:
   - type: supports
     target: durable-skills
@@ -115,3 +115,13 @@ That is the expert-generalist thesis stated as a complementarity result: breadth
 ## Builder squads that went back to their roles (added 2026-11-23)
 
 [[2026-11-22-mansour-lennys-podcast-everyone-becoming-a-builder|Sherif Mansour (Atlassian) on Lenny's Podcast (Nov 2026)]] reports a test of the builder model described in the sections above. Atlassian moved PMs and designers into a few squads in which *"everyone was the AI builder, there was no PM or designer."* In the first weeks a PM said they moved *"faster than ever before"*; after about a month *"everyone's gone back to doing their traditional jobs."* His reading: *"throughput's not our problem. Direction is our problem."* He holds that specialisation still matters (*"you can only get the AI to do something as good as your knowledge of the specialization is"*), that AI *"amplifies your weaknesses"* as much as your strengths, and that roles are not merging: everyone's circles *"are getting bigger,"* but *"the circles aren't overlapping."* He limits the claim to organisations with many engineers; in startups and zero-to-one projects *"everyone needs to do anything."* On PM types, he finds *"very few people"* who do all three of his triangle's types (general manager, scientist, artist) *"really well,"* and recommends complementary teams. The account is second-hand (one PM's report), covers a few squads over about a month, and gives no metrics. The disagreement with the builder-role reports is recorded in *Debates and supersession*.
+
+## Specialists where trust matters, "mongrel skills" elsewhere (added 2026-12-04)
+
+[[2026-11-29-ft-working-it-plan-for-a-job-that-doesnt-exist|FT Working It (Nov 2026)]] holds three views in one film.
+
+- **Howard Gray**, founder of the simulation company Wavetable, splits work by trust. In fields like dentistry or surgery *"there will be almost more of a focus on someone we really trust,"* and that expertise *"will almost definitely be augmented by AI."* Elsewhere he expects *"more of a generalist kind of environment"*: *"polymath"* or, his own word, *"mongrel kind of skills, where you've done a few different things and complementary skills."*
+- **John Burn-Murdoch**, FT data reporter, reports skills-based hiring at Palantir (tests instead of degrees). He expects it to spread as firms ask *"how much does specific, narrow human knowledge, narrow domain knowledge matter."*
+- **The director of the National Quantum Computing Centre** values people who know an application domain (chemistry, materials, energy, finance) and *"how quantum computing can play a role in driving value."* That is the domain-plus-tool combination [[2025-07-07-tambe-reskilling-workforce-for-ai-domain-expertise-algorithmic-literacy|Tambe]] measures above.
+
+The film's own close: *"high-tech companies are going to need deep domain specialists for jobs we can't yet imagine."* Interviews; confidence unchanged.

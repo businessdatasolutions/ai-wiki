@@ -4,9 +4,9 @@ kind: organization
 aliases: ["Google Research", "Google AI Research", "Google DeepMind Research"]
 tags: [google-research, google, ai-research, foundation-models, gemini, durable-skills]
 confidence: 0.80
-last_confirmed: "2026-11-28"
-accessed_at: "2026-11-28"
-source_count: 8
+last_confirmed: "2026-12-04"
+accessed_at: "2026-12-04"
+source_count: 9
 ---
 
 # Google Research

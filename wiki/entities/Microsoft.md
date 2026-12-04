@@ -7,7 +7,7 @@ website: "https://microsoft.com"
 confidence: 0.90
 last_confirmed: "2026-12-04"
 accessed_at: "2026-12-04"
-source_count: 28
+source_count: 29
 relationships:
   - type: employs
     target: GitHub

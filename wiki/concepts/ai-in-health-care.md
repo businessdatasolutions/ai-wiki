@@ -5,7 +5,7 @@ tags: [health-care, hospitals, clinical-ai, hospital-ai-adoption, pilot-to-scale
 confidence: 0.90
 last_confirmed: "2026-12-04"
 accessed_at: "2026-12-04"
-source_count: 22
+source_count: 23
 relationships:
   - type: instance-of
     target: enterprise-ai-adoption
@@ -92,6 +92,10 @@ An anecdote, not evidence: [[2026-12-03-imas-deepmind-podcast-ai-jobs-future-of-
 - **Comparability over time.** RIVM's jump from 13% (2024) to 53% of doctors (2025) follows new answer options; RIVM says the two years "cannot be compared well". The M&I panel grew from 46 to 52 hospitals between editions.
 - **Sponsorship.** Bessemer's index is investor- and vendor-sponsored, and one of its authors sits on the board of Qventus; Qventus's report recommends what Qventus sells; M&I is a consultancy. The peer-reviewed (Poon) and government sources (ASTP, RIVM, WHO, EC) point the same way.
 - **Open question.** Does the 8% large-scale share in Dutch hospitals grow with the middle (average scale rose from 33% to 46%), or does it stall where the general maturity measures stall? The next M&I edition will tell.
+
+## Foundation models as clinical decision support, in a survey (added 2026-12-04)
+
+The sources above measure adoption. [[2025-05-12-huang-foundation-models-intelligent-decision-making|Huang, Xu, Wang et al. (The Innovation, May 2025)]], a broad review, describes capability instead, across diagnosis, treatment, prognosis and clinical workflow. Its examples include GPT-4 at *"near-expert performance"* on medical question answering, MedSAM for segmentation, MUSK for oncology, genomic models (Nucleotide Transformer, scGPT, GET) and GatorTron for documentation. In dentistry, ChatGPT-4 scored 71.7% on 30 oral-surgery questions graded by an oral surgeon. The review lists the same cautions the adoption sources raise. Training data is mostly Western, and *"model performance on standardized evaluations does not always translate seamlessly to the variability of real-world practice"*. Liability is uncertain, and the FDA has been *"reluctant to certify LLMs as medical devices"*. It also states that Med-PaLM outperforms doctors *"in eight out of nine clinical dimensions in terms of diagnostic accuracy"* and that GPT-4's error rates rise 19% in low-resource settings. Both figures are secondary, and the wiki has not read the studies they cite.
 
 ## Related concepts
 

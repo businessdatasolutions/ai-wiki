@@ -5,7 +5,7 @@ tags: [ai-agents, agentic-ai, generative-ai, automation, ai-deployment]
 confidence: 0.95
 last_confirmed: "2026-12-04"
 accessed_at: "2026-12-04"
-source_count: 96
+source_count: 97
 relationships:
   - type: instance-of
     target: generative-ai
@@ -246,6 +246,7 @@ Nothing in this source is measured; see its scope warning.
 - **Agentic vs. agent.** "Agentic" is sometimes used to describe behavior (autonomous, goal-pursuing) while "agent" is the system. The wiki uses both interchangeably for now; future ingests may force more precision.
 - **Hype vs. capability gap.** RE-Bench shows agents losing to humans at 32-hour budgets. Many enterprise workflows have multi-day horizons. The [[2026-05-07-anthropic-managed-agents-decoupling-brain-hands|Managed Agents post]] partially reframes the gap as **architectural** (context-window saturation, brain/hands coupling) rather than purely capability-based — the brain/hands/session split is precisely the bet that long-horizon weakness is fixable with scaffolding. Open question: how much of the 32-hour gap closes with better orchestration vs. requires better models?
 - **Multi-agent systems are mostly aspirational.** MITTRI/Cisco frames the 3-stage progression as if multi-agent is on a near-term horizon, but production multi-agent systems remain rare. Discount accordingly.
+- **Does chain of thought make an agent's decisions transparent? (added 2026-12-04).** [[2025-05-12-huang-foundation-models-intelligent-decision-making|Huang et al. (2025)]] write in their agent section that CoT gives LLM agents *"highly transparent and interpretable decision-making processes"*. In their conclusion they say CoT *"can partially reveal"* the decision process, and they name instability in generation, uncontrollable granularity and misalignment with human reasoning. [[2025-03-14-baker-monitoring-reasoning-models-misbehavior-obfuscation|Baker et al. (OpenAI, 2025)]] found CoT monitoring effective at catching misbehaviour, and found that optimisation pressure on the CoT teaches models to hide intent in it. Open question: under what conditions the reasoning trace is a reliable record of the decision.
 
 ## Model size is a design variable (added 2026-09-04)
 
@@ -375,3 +376,7 @@ He expects the qualifier to disappear: *"In a few years we won't call them persi
 ## How long-running research agents explore (added 2026-12-04)
 
 Bespoke Labs' analysis of twelve models on its AutoResearchExam, read in [[2026-11-30-hugging-face-journal-club-idea-basins-agents|Hugging Face's journal club (Nov 2026)]], measures what agents do over 24-hour runs. Submissions cluster into a few *idea basins*. The average run visits 1.5 to 2 basins, and only 4 to 13% of a model's submissions try a different idea. A switch to a new idea is followed by about nine times the gain of a refinement step, almost all of it in the first six hours, and 58% of runs never visit the basin where their task's best solution came from. *"No model is a clear explorer."* Vendor research on the vendor's own benchmark.
+
+## Two agent traditions in one survey, and attacks aimed at agents (added 2026-12-04)
+
+[[2025-05-12-huang-foundation-models-intelligent-decision-making|Huang, Xu, Wang et al. (The Innovation, May 2025)]] review LLM agents alongside the older reinforcement-learning sense of an agent, which acts in an environment, receives rewards and learns a policy. They cover offline, meta, hierarchical and multi-agent RL and say the two traditions are *"increasingly intertwined"*. Their agent diagram, adapted from Lilian Weng's 2023 post, has five parts: perception, short-term memory (*"limited by the context window"*), long-term memory, planning (chain of thought, self-consistency, tree of thoughts), tools and action. Reflection, self-critique and subgoal decomposition feed back into planning. It names the same parts as the augmented LLM in [[2024-12-19-anthropic-building-effective-agents|Anthropic's Building effective agents]]. The survey names three limits of LLM agents: weak handling of non-text signals, latency in high-frequency control, and safety without alignment. It also lists attacks that exist only because an agent has memory, tools and demonstrations: prompt injection through tools, **agent memory poisoning** (misleading entries in the retrieval database) and backdoors planted in **plan-of-thought** demonstrations. Its defences are delimiters, paraphrasing, shuffling the demonstrations and perplexity checks on memory. Its strategic-reasoning examples are games: StarCraft, Werewolf, Minecraft and TMGBench.

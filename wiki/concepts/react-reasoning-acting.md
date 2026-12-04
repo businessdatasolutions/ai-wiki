@@ -5,7 +5,7 @@ tags: [react, reasoning-and-acting, agentic-loop, chain-of-thought, tool-use, ll
 confidence: 0.9
 last_confirmed: "2026-12-04"
 accessed_at: "2026-12-04"
-source_count: 10
+source_count: 11
 relationships:
   - type: authored-by
     target: Shunyu-Yao
@@ -103,3 +103,7 @@ ReAct's thought steps (planning, decomposition, exception handling) are the goal
 ## ReAct as a library one-liner (added 2026-12-04)
 
 In [[2026-11-13-ryan-stanford-cs329z-dspy-vs-langgraph|Ryan's CS329Z lecture (Oct 2026)]] ReAct is a built-in module: `dspy.ReAct("request -> summary", tools=tinycal.TOOLS)` is *"all that it takes to build an agent in DSPy,"* and it scheduled a meeting and edited calendar entries in one call. LangChain's `create_agent(llm, tools=…)` is the LangGraph equivalent; Ryan says *"I believe, under the hood, it's doing something like ReAct."* The lecture shows the original Thought–Act–Observation trace from Yao et al. as the reference.
+
+## ReAct in a decision-making survey's planning lineage (added 2026-12-04)
+
+[[2025-05-12-huang-foundation-models-intelligent-decision-making|Huang, Xu, Wang et al. (The Innovation, May 2025)]] place ReAct in a lineage of planning methods that starts before LLMs. First comes classical hierarchical task-network planning, then World Models (Ha & Schmidhuber 2018, planning in a learned latent space of the environment). Tool learning follows (Toolformer, ToolLLM, OS-Copilot), then ReAct, which *"combines CoT reasoning with dynamic tool usage"*, then world-knowledge models and Voyager. The survey credits ReAct to *"Google DeepMind"* and describes it twice in the same section; the [[2022-10-06-yao-et-al-react-synergizing-reasoning-acting|paper]] itself gives Princeton University and Google Research, Brain team. Cite the paper for authorship.

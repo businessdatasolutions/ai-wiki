@@ -83,9 +83,10 @@ The closing diagnostic: most public-company leadership behaviour optimises for f
 
 ## Linked entities and concepts
 
+- **Concept:** [[infinite-game]] — this keynote is the concept page's anchor primary source (`instance-of` in frontmatter): the finite-vs-infinite distinction and the five-element checklist above are what the concept page builds on.
 - **Promoted to an entity** (second-source rule, 2026-06-20): [[Simon Sinek]] — author of *Start With Why* (2009), *Leaders Eat Last* (2014), *The Infinite Game* (2019, which this 2018 talk previewed) and host of *A Bit of Optimism*. Promoted after the second substantive source ([[2026-06-16-mollick-simon-sinek-ai-skills-experience-edge|his June 2026 podcast with Ethan Mollick]]).
+- **Promoted to an entity** (second-source rule, 2026-12-04): [[New York Times Events]], the venue and publisher, on its second source ([[2026-11-24-nyt-dealbook-future-of-work-and-purpose|the DealBook panel on the future of work and purpose]], Nov 2026).
 - **Dangling** (single-source mention, deferred per author-entity rule):
-  - **New York Times Events** — venue/publisher.
   - **James P. Carse** — author of *Finite and Infinite Games* (1986), the originator of the framework Sinek adapts (named in the book but only implicitly in the talk).
   - **Vietnam War / Tet Offensive** — historical event used as opening anecdote.
   - **Apple, Microsoft** — referenced via the Zune/iPod-touch anecdote.
