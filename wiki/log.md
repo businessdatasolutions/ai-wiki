@@ -10,6 +10,44 @@ Ordering flipped on 2026-05-12 (GH [#3](https://github.com/businessdatasolutions
 
 ---
 
+## [2026-12-09] ingest | UWV, "De impact van AI op beroepen: wat we nu weten" (9 Dec 2026): Dutch WW claims, vacancies and employment in the 40% most AI-exposed occupations (1 source)
+
+The user asked to ingest UWV's press release *UWV: Effecten van AI nu al zichtbaar op Nederlandse arbeidsmarkt*.
+
+**Acquire.**
+- The press release summarises a report it does not link. The report was found on UWV's background page *Invloed van AI al zichtbaar in sommige beroepen*, whose links sit in web-component attributes rather than `<a>` tags. The source page is for the **report**; the release is kept as a second raw file. One page avoids counting UWV twice in every concept's `source_count`.
+- Report: 15-page PDF, plain curl, HTTP 200. Converted with PyMuPDF using per-line font and position rules: chart text between each "Figuur" title and its "Bron" caption is dropped, footnotes are kept with their link targets, and appendix 1 is rebuilt from `pdftotext -layout`. The colofon allows reuse with attribution, so the full text is in the committed markdown. The PDF is gitignored.
+- Raw files: `raw/reports/2026-12-09-uwv-impact-van-ai-op-beroepen.md` (+ `.pdf`), `raw/articles/2026-12-09-uwv-effecten-van-ai-nu-al-zichtbaar-op-nederlandse-arbeidsmarkt.md` (press release, verbatim), `raw/articles/2026-12-09-nos-uwv-ziet-minder-werk-door-ai-notes.md` (NOS coverage, notes and short quotes only).
+- Pre-flight: complete (summary to colofon), identity matches (authors Eskes, Faber, Kalkhoven and Verduijn; dated 9 December 2026). The ten figures are charts without tables, so their values were read from the rendered pages and marked approximate.
+
+**Process.** [[2026-12-09-uwv-impact-van-ai-op-beroepen|UWV (Dec 2026)]], `kind: report`:
+- **Method.** The 40% most-exposed ISCO occupations on the ILO index (Gmyrek et al. 2025): 158, narrowed to 48 where an AI effect was judged plausible (appendix 1 lists 49). WW claims are the main measure; vacancies and CBS employment are added, with employment for freelance creative occupations. Thirteen trade bodies were interviewed.
+- **Findings.** WW claims in the exposed group diverge from early 2024 (≈133 against ≈101, July 2026). The occupations fall into three categories: *clearly affected*, *AI plausible among other causes* and *no visible effect where one was expected*. There are no mass layoffs, and tasks shift within occupations. On young workers the data give *"geen eenduidig bewijs"*. In Q3 2026 no WMCO collective-dismissal notification named AI.
+- **Noted on the page:** the report gives total WW growth of +26% and +30% while its least-exposed line stays near 100, and does not reconcile them.
+- **Reception:** Femke Cnossen (RUG) via NOS. The design counts job losers, not graduates without a first job.
+- W&W: `digital-sensing/digital-scouting`, `digital-transforming/improving-digital-maturity`, `contextual/external-triggers`.
+
+**Neighbour scan** (grep across both paths, plus four qmd queries with `--no-bump`). Path A alone was noisy: 40 sources share two or more cells and cite `ai-employment-effects`, mostly agentic-engineering talks. The candidates came from the measurement cluster:
+- Edges filed: `supports` → [[2026-06-25-raboresearch-ai-it-zakelijke-dienstverlening|RaboResearch]] (same exposure index, potential against realised) and [[2026-10-21-stanford-del-canaries-dashboard|the Canaries Dashboard]] (divergence from 2024); `contradicts` → [[2026-03-05-massenkoff-mccrory-anthropic-labor-market-impacts-ai|Massenkoff & McCrory]] (unemployment by exposure: CPS null against Dutch claimant counts).
+- Considered without an edge, with reasons on the page: Canaries paper, Humlum & Vestergaard, Hatzius, BCG. Listed neutrally under *Related in this wiki*: CBS, LF Europe, DW Estonia, and Brynjolfsson, Li & Raymond.
+
+**Concepts.**
+- [[ai-employment-effects]]: *Dutch benefit claims by AI exposure, and three kinds of occupation*; new Debates bullet *Unemployment by exposure: US survey against Dutch benefit claims*. Confidence stays at the cap.
+- [[automation-vs-augmentation]]: *From augmentation to automation inside one trade* (marketing; KSF's two uses; post-editing).
+- [[micro-productivity-trap]]: *The gain shrinks as the frame widens* (Digitaal Talent Nederland: +30–50% / +3–20% / +2–4%, second-hand).
+- [[durable-skills]]: *AI use plus specialist knowledge, as a labour-market agency sees it*.
+- [[ai-washing]]: *A register where AI can be named, and nobody named it* (WMCO, Q3 2026).
+- [[warner-wager-process-model]]: count only.
+
+**Thread.** [[ai-employment-effects-measurement-dispute]]: *Evidence update (2026-12-09): a first non-US administrative series*. Item 5 is now partly answered. A claims series cannot see the age cohort, which the Canaries authors attribute to slowed hiring. The exposure split and the 2024 timing match the US; the all-ages Dutch gap is not small, but it is a count, not a rate. New acquisition targets: RaboResearch's ESB article on Dutch young workers and the SIEPR policy brief.
+
+**Entities.** None created. The four authors, UWV, Femke Cnossen and Gmyrek et al. / ILO are Dangling (first source).
+
+**Checks.**
+- `lint-page` clean on all nine touched pages.
+- `lint-source-count` 291/291 (recounted: ai-employment-effects 134, automation-vs-augmentation 112, micro-productivity-trap 109, durable-skills 93, ai-washing 7, warner-wager-process-model 34).
+- `lint-index-completeness` 469 sources; `lint-dangling-authors` 0; quality scores unchanged (0.99–1.00).
+
 ## [2026-12-04] ingest | Bastani et al., "Generative AI without guardrails can harm learning" (PNAS, 2025): the "Penn study" behind Andrew Ng's 17% learning loss (1 source)
 
 The user asked to ingest the Bastani paper, the study [[Andrew Ng]] cites without naming it on [[2026-11-24-nyt-dealbook-future-of-work-and-purpose|the DealBook panel]].

@@ -3,9 +3,9 @@ type: concept
 aliases: ["automation vs augmentation", "automation-vs-augmentation", "automate vs augment", "AI substitution vs complementarity", "AI labor substitution", "AI labor complementarity"]
 tags: [automation, augmentation, generative-ai, ai-deployment, ai-task-design, capability-reliability-gap]
 confidence: 0.95
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 111
+last_confirmed: "2026-12-09"
+accessed_at: "2026-12-09"
+source_count: 112
 relationships:
   - type: supports
     target: ai-employment-effects
@@ -604,3 +604,7 @@ In [[2025-06-25-bastani-generative-ai-without-guardrails-can-harm-learning|Basta
 - **Closed-book exam afterwards:** GPT Base students scored 17% lower than students who had practised without AI; GPT Tutor students scored the same.
 
 For this page, the difference between automating the task (supplying the answer) and supporting the person doing it (a hint) was set in the prompt, not in the model. The authors' conclusion is addressed to deployers: *"decision-makers must be cautious about design choices underlying generative AI deployments to preserve skill learning and long-term productivity."* The guardrailed version took two part-time teachers to write problem by problem, a cost the paper calls *"labor-intensive"*.
+
+## From augmentation to automation inside one trade (added 2026-12-09)
+
+[[2026-12-09-uwv-impact-van-ai-op-beroepen|UWV's report on AI and Dutch occupations (Dec 2026)]] uses this page's two terms for a change over time in advertising and marketing. At first some occupations *"vooral te profiteren"* from algorithms that made them more efficient: *"Hier is vooral sprake van augmentation, met andere woorden een aanvulling van de menselijke capaciteit."* In recent years AI has reached the executing work on the creative side: *"Omdat AI daar kerntaken overneemt leidt dit veelal tot automation, waarbij werk wordt overgenomen en goeddeels verdwijnt. Waar voorheen een heel team nodig was, volstaat nu soms slechts 1 persoon."* WW claims for advertising and marketing specialists more than doubled after the end of 2022. In customer contact, the trade body KSF names the same pair as its two uses of AI: *"AI ter ondersteuning van de medewerker en AI ter ondersteuning van direct klantcontact."* The second takes standard questions away from staff. The first supports them on the complex ones that remain. Translators show a third form, *post-editing*: AI drafts the translation, and the translator edits it *"tegen gereduceerd tarief"*. The work stays with the person, but the pay falls.

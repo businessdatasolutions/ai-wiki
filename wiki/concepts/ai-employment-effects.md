@@ -3,8 +3,8 @@ type: concept
 aliases: ["AI employment effects", "AI labor effects", "AI job displacement", "AI labor market", "AI employment impact"]
 tags: [employment, labor-market, ai-displacement, automation, labor-economics, age-effects]
 confidence: 0.95
-last_confirmed: "2026-12-04"
-source_count: 133
+last_confirmed: "2026-12-09"
+source_count: 134
 relationships:
   - type: supports
     target: automation-vs-augmentation
@@ -12,7 +12,7 @@ relationships:
   - type: caused
     target: ai-deskilling
     via: "task-composition shift is one mechanism within broader employment effects"
-accessed_at: "2026-12-04"
+accessed_at: "2026-12-09"
 quality_score: 0.99
 quality_notes: ['1 near-empty section(s)']
 ---
@@ -583,6 +583,7 @@ Brown adds one further figure worth holding: **81% of surveyed employers say the
 - **Juniors or the middle layer? (added 2026-11-04)** [[2026-10-30-lakhani-silicon-valley-girl-people-most-at-risk-from-ai|Lakhani on Silicon Valley Girl (Oct 2026)]] disagrees with [[2026-04-28-brynjolfsson-canaries-coal-mine|Canaries in the Coal Mine]] about where the risk sits: he holds that junior work is not settled to be automated and that the middle layer, which resists AI, is more exposed. His evidence is usage data and observation, not employment data, and he grants other causes for the soft early-career market. Recorded as a `contradicts` edge. Confidence is not lowered: one expert view without employment data does not offset large-N payroll evidence, but it is a reason to watch mid-career employment in exposed occupations, which the Canaries design does not isolate.
 - **Since late 2022, or since 2024? (added 2026-11-04)** The [[2026-10-21-stanford-del-canaries-dashboard|Canaries Dashboard]] reports the authors' February 2026 update: with the broadest set of controls, declines in AI-exposed occupations become statistically significant only **in 2024**, and *"the earlier declines are likely driven by non-AI factors."* The dashboard calls its own series correlational. This narrows the paper's reading that the effect starts *"around the time of rapid proliferation of generative AI tools."* The effect is now dated later and partly attributed to other causes, without being withdrawn. The update itself (*"Canaries, Interest Rates, and Timing"*) is not yet in the wiki.
 - **A youth-unemployment rise explained without AI (added 2026-12-04).** [[2026-11-29-ft-working-it-plan-for-a-job-that-doesnt-exist|Burn-Murdoch (FT Working It)]] dates the rise in high-income countries from about 2022 and names inflation, the cost of living and tariffs. The [[2026-10-21-stanford-del-canaries-dashboard|Canaries Dashboard]] reports that, with the broadest controls, US declines in AI-exposed occupations become significant only in 2024, and that earlier declines are *"likely driven by non-AI factors."* The two use different measures (a UK NEET share across all occupations; US payroll employment cut by AI exposure), and neither tests the other's cause. Open: whether the UK rise shows a split by AI exposure like the US one.
+- **Unemployment by exposure: US survey against Dutch benefit claims (added 2026-12-09).** [[2026-03-05-massenkoff-mccrory-anthropic-labor-market-impacts-ai|Massenkoff and McCrory]] find the change in the unemployment gap between top-exposed and unexposed US workers since ChatGPT *"statistically indistinguishable from zero"* (CPS). [[2026-12-09-uwv-impact-van-ai-op-beroepen|UWV]] finds WW claims for the 40% most-exposed Dutch occupations rising faster than for the rest from early 2024. The two differ in country, outcome (an unemployment rate against a count index of benefit claims), exposure index (Eloundou-based observed exposure against ILO) and data period. A claimant count can also rise with the size of an occupation, as UWV notes for ICT. Recorded as a `contradicts` edge between the two source pages. Open: whether the Dutch gap holds as a rate, and whether the US gap opens in data after early 2026. This also answers the *geographic* question above in part: the Netherlands shows an exposure gap from 2024, measured differently.
 
 ## Related concepts
 
@@ -879,3 +880,18 @@ Most of this page is about the first rung. [[2026-10-25-ft-working-it-infinite-c
 - **An unsourced forecast.** *"More than 20% of workers will have their roles changed"* over the next few years; no source is named.
 
 Confidence unchanged: one national statistic shown on a chart, and interviews.
+
+## Dutch benefit claims by AI exposure, and three kinds of occupation (added 2026-12-09)
+
+Almost all measurements on this page come from US payroll or survey data. [[2026-12-09-uwv-impact-van-ai-op-beroepen|UWV's *De impact van AI op beroepen* (Dec 2026)]] is the first in the wiki from Dutch administrative data. It counts **WW benefit claims** (unemployment insurance), vacancies and employment for the 40% of occupations most exposed on the ILO index (Gmyrek et al. 2025). It uses the same index as [[2026-06-25-raboresearch-ai-it-zakelijke-dienstverlening|RaboResearch's Netherlands sectoral study]] above.
+
+- **The aggregate.** WW claims in the most-exposed group grow faster than in the rest *"vanaf begin 2024"*, to about 133 against about 101 by July 2026 (January–March 2023 = 100, read from the chart). UWV calls the gap an indication: *"Uiteraard zijn er ook andere mogelijke verklaringen."* The year matches the one the [[2026-10-21-stanford-del-canaries-dashboard|Canaries Dashboard]] gives for US declines with the broadest controls. The measure is different: claimant counts at all ages, not employment by age.
+- **Three kinds of occupation.**
+  - *Clearly affected:* customer contact, controllers, financial analysts, creative occupations, advertising and marketing. Marketing WW more than doubled since end 2022, against +37% for the exposed group.
+  - *AI plausible among other causes:* transport planners, mbo-level secretaries, juristen, accountants, financial advisers, ICT. ICT WW claimants rose 94% from January 2023 to July 2026, on a workforce that grew 40% in 2020–2023.
+  - *No visible effect where one was expected:* data entry, administrative and payroll staff, specialised secretaries, advocaten. UWV's explanation is that earlier digitalisation had already removed much of this work.
+- **Freelancers are outside the WW.** For translators, authors and photographers, UWV uses CBS employment counts instead. Employment between 2022/23 and 2024/25: authors −8%, photographers −10%, translators and interpreters +1%, all occupations +2%. For freelancers the loss shows up as fewer commissions and lower income, not as job loss. The Boekmanstichting reports almost 20% of creative freelancers with lower income from generative AI.
+- **Young workers.** UWV's own data give *"geen eenduidig bewijs"* that the young are hit harder. Advocaten under 35 show no faster WW rise than older ones. Trade bodies in finance, creative work, marketing and ICT report junior roles disappearing. In ICT WW, the shares of 25–45-year-olds rise from end 2022. A Groningen researcher quoted by NOS names the gap in the design: WW counts people who lose a job, not *"de jonge mensen die nog niet aan hun eerste baan zijn gekomen."*
+- **No layoff wave.** *"Een massale AI-ontslaggolf is absoluut geen sprake."* The report's conclusion is a shift of tasks within occupations: *"niet zozeer het verdwijnen van banen, maar het veranderen van beroepen."*
+
+Confidence unchanged at the cap. This is a government agency's own administrative data with a stated method. Its aggregate shows exposed occupations diverging, and on young workers it neither confirms nor contradicts the payroll evidence. Its claimant counts run against the US unemployment finding of [[2026-03-05-massenkoff-mccrory-anthropic-labor-market-impacts-ai|Massenkoff and McCrory]] (see *Debates*).

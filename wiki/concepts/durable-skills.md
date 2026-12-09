@@ -3,8 +3,8 @@ type: concept
 aliases: ["durable skills", "future-ready skills", "21st century skills", "21st-century skills", "transferable skills", "human skills"]
 tags: [durable-skills, 21st-century-skills, future-ready-skills, ai-deskilling, scalable-assessment, psychometrics, ai-evaluation, hiring-criteria, leadership-skills]
 confidence: 0.95
-last_confirmed: "2026-12-04"
-source_count: 92
+last_confirmed: "2026-12-09"
+source_count: 93
 relationships:
   - type: contradicts
     target: ai-deskilling
@@ -15,7 +15,7 @@ relationships:
   - type: depends-on
     target: ai-benchmarks
     via: "measurement methodology — Vantage and similar protocols define new benchmark types for human skills (not model capability)"
-accessed_at: "2026-12-04"
+accessed_at: "2026-12-09"
 quality_score: 1
 ---
 
@@ -451,3 +451,7 @@ In [[2026-11-29-ft-working-it-plan-for-a-job-that-doesnt-exist|FT Working It (No
 - **The National Theatre's co-chief executive**: *"we are going to need human creativity more than ever."*
 
 Two pieces of personal advice close the film. Wavetable's founder: *"lean into the things that make you you… quirks, weird interests, hobbies."* FT data reporter John Burn-Murdoch says high-status jobs may *"crash through the floor"*, so *"think less about immediate salary prospects"* and more about how interesting and flexible the job is and *"what are the other people like."* Interviews, no measurement; confidence unchanged.
+
+## AI use plus specialist knowledge, as a labour-market agency sees it (added 2026-12-09)
+
+[[2026-12-09-uwv-impact-van-ai-op-beroepen|UWV's report on AI and Dutch occupations (Dec 2026)]] names the demand side from administrative data and interviews with 13 trade bodies. Employers *"zoeken steeds vaker medewerkers die AI kunnen inzetten én beschikken over specialistische kennis en menselijke vaardigheden zoals analyse, creativiteit, communicatie en oordeelsvermogen"* (press release). Where AI takes over starters' tasks at the base of a job ladder, *"worden vakkennis, aanpassingsvermogen en het effectief kunnen samenwerken met AI steeds belangrijker"* (Frank Verduijn, UWV). The report connects the list to a mismatch. Part of the workforce has experience in tasks that are shrinking, which raises the question of how to keep it *"wendbaar"*. The examples are concrete: customer-contact work moves to complaints and escalations that need *"beoordelingsvermogen, probleemoplossend vermogen en empathie"* (KSF). Graphic design moves toward concept and strategy (BNO), and photographers either adopt AI editing or move to niches *"waarin de totale ervaring en het daarbij behorende menselijke aspect een grote rol spelen"* (Dupho). The skills are named by employers and trade bodies; UWV does not measure them.

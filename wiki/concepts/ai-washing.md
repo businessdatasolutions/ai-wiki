@@ -3,9 +3,9 @@ type: concept
 aliases: ["AI washing", "AI-washing", "AI wash", "AI washing layoffs"]
 tags: [ai-washing, ai-employment-effects, labor-market, narrative, greenwashing, attribution, layoffs]
 confidence: 0.8
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 6
+last_confirmed: "2026-12-09"
+accessed_at: "2026-12-09"
+source_count: 7
 relationships:
   - type: part-of
     target: ai-employment-effects
@@ -105,3 +105,7 @@ The [[2026-11-10-ai100-ai-goes-mainstream-2026|AI100 2026 report]] uses the term
 ## Two kinds of AI job cut, and a bloated workforce (added 2026-12-04)
 
 [[2026-11-27-bloomberg-sap-plan-cut-10000-positions|Bloomberg Television on SAP (Nov 2026)]] reports a plan to cut at least 10,000 positions *"for the AI era"*. The analyst on air, Ruhell Amin, makes a distinction this page has not had: *"job cuts caused by AI efficiencies"* against *"job cuts to kind of fund AI expansion."* In the same answer he gives a reason unrelated to AI: SAP has *"a fairly bloated workforce"* of 113,000 that grew back after cuts *"a couple of years ago."* SAP's statement, shown on screen, says its environment *"is changing rapidly through AI"* and that *"no decisions have been made regarding any further measures."* Nobody in the segment says AI now does the work of the people whose jobs would go. The report does not settle which kind of cut this is.
+
+## A register where AI can be named, and nobody named it (added 2026-12-09)
+
+[[2026-12-09-uwv-impact-van-ai-op-beroepen|UWV's report on AI and Dutch occupations (Dec 2026)]] adds a data point from the opposite direction. WW benefit data say nothing about why someone claims. But notifications of collective dismissal under the Dutch WMCO record a cause, and *"AI kan hier door werkgevers als reden kan worden opgegeven. Dit kwam in het 3e kwartaal van 2026 niet voor."* In that quarter, no Dutch employer named AI as the reason for a collective dismissal. That is the reverse of the US *AI-as-#1-cited-reason* pattern on [[ai-employment-effects]]. The two are different instruments: a legal notification to a government agency against announcements and press counts. The report also names both of Amin's kinds of cut above. Reorganisations are sometimes announced *"om geld vrij te maken om te kunnen investeren in AI."* In the middle category of occupations, AI is *"eerder een versneller dan een veroorzaker"* of cuts driven by reorganisation, economic headwinds and cost-cutting. One quarter of one register; it does not measure the washing share, but it is the first count in the wiki from a channel where attribution is formally recorded.

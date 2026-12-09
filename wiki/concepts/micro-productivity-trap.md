@@ -3,8 +3,8 @@ type: concept
 aliases: ["micro-productivity trap", "micro-productivity-trap", "offering lock-in", "process lock-in"]
 tags: [micro-productivity-trap, AI-transformation, EBITDA, process-redesign, workflow-redesign, enterprise-ai, organizational-change-vs-tech-implementation]
 confidence: 0.95
-last_confirmed: "2026-12-04"
-source_count: 108
+last_confirmed: "2026-12-09"
+source_count: 109
 relationships:
   - type: instance-of
     target: enterprise-ai-adoption
@@ -12,7 +12,7 @@ relationships:
   - type: contradicts
     target: automation-vs-augmentation
     via: "process lock-in = automation without redesign; reinvent-the-business resists this trap"
-accessed_at: "2026-12-04"
+accessed_at: "2026-12-09"
 quality_score: 0.99
 quality_notes: ['1 near-empty section(s)']
 ---
@@ -512,3 +512,15 @@ Two staged models put individual productivity at the bottom of the path.
 ## One department faster, the others still adjusting (added 2026-12-04)
 
 [[2026-12-03-imas-deepmind-podcast-ai-jobs-future-of-economy|Imas (Google DeepMind: The Podcast, Dec 2026)]] gives the macro version of this page's diagnosis. Agentic AI has been productive for *"less than a year"*. When one part of a company, such as software engineering, gets much faster, *"every other parts of the company need to adjust"*, and that diffusion takes time. He expects it to go faster than for earlier technologies because agents talk in natural language: two departments that adopt AI *"are just plug and play."* The same frame appears at firm level in [[2026-11-23-de-halleux-github-universe-factory-mindset-agentic-workflows|the GitHub Universe factory session]] (*"if AI is only making coding faster… we're just moving the constraint again"*).
+
+## The gain shrinks as the frame widens (added 2026-12-09)
+
+[[2026-12-09-uwv-impact-van-ai-op-beroepen|UWV's report on AI and Dutch occupations (Dec 2026)]] passes on a summary of the productivity research by Digitaal Talent Nederland, a public-private body for ICT skills. The research is mostly on software developers:
+
+| Study design | Reported productivity gain |
+| --- | ---: |
+| Experiments with small groups, on tasks AI is good at (coding) | +30% to +50% |
+| Larger studies of people working with AI in realistic settings | +3% to +20% |
+| Studies of firms and occupations with high exposure | +2% to +4% |
+
+The conclusion as UWV relays it: *"de productiviteitswinst steeds verder afneemt naarmate je verder uitzoomt."* UWV reads it as a shift in tasks, *"maar niet in een dusdanige efficiëntieslag dat er sprake is van een brede daling van de werkgelegenheid."* This is the gap on this page, given as a gradient by study design. It is second-hand: neither UWV nor Digitaal Talent Nederland, as quoted, names the studies. [[2026-06-25-raboresearch-ai-it-zakelijke-dienstverlening|RaboResearch's chart of 18 studies]] shows a similar spread with the studies named. Digitaal Talent Nederland also reports a split by seniority: younger workers produce more with AI, while for seniors AI *"vanwege controle, correctie en integratie van output extra werk op"* levert, and some studies report a productivity *decline*.

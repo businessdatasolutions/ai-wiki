@@ -3,9 +3,9 @@ type: concept
 aliases: ["Warner-Wäger process model", "Warner & Wager process model", "W&W process model", "digital-transformation process model"]
 tags: [dynamic-capabilities, digital-transformation, microfoundations, warner-wager, wiki-vocabulary]
 confidence: 0.90
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 33
+last_confirmed: "2026-12-09"
+accessed_at: "2026-12-09"
+source_count: 34
 relationships:
   - type: instance-of
     target: dynamic-capabilities
