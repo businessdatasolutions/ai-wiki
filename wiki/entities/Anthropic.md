@@ -5,9 +5,9 @@ aliases: ["Anthropic", "Anthropic PBC", "Claude"]
 tags: [anthropic, ai-lab, foundation-models, claude, public-benefit-corporation, long-term-benefit-trust]
 since: 2021
 confidence: 0.95
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 104
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 107
 ---
 
 # Anthropic

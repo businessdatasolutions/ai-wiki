@@ -4,9 +4,9 @@ kind: organization
 aliases: ["ADP", "ADP Research", "Automatic Data Processing"]
 tags: [adp, adp-research, payroll-data, labor-market-data, canaries, stanford-digital-economy-lab, national-employment-report]
 confidence: 0.85
-last_confirmed: "2026-11-16"
-accessed_at: "2026-11-16"
-source_count: 5
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 6
 ---
 
 # ADP
@@ -21,6 +21,7 @@ ADP's payroll records are the data behind the corpus's most-cited empirical clai
 - [[2026-08-01-brynjolfsson-mckinsey-talks-talent-biggest-ai-opportunity|Brynjolfsson on McKinsey Talks Talent]] — the lab director on the monthly ADP series: the early-career decline *"up to 16 or 17% now."*
 - [[2026-10-07-richardson-reuters-econ-world-ai-at-work|Richardson on Reuters Econ World]] — Nela Richardson, ADP's chief economist, on the partnership from ADP's side: tasks rather than jobs, and wage premiums for job switchers.
 - [[2026-10-21-stanford-del-canaries-dashboard|Canaries Dashboard]] — the monthly public dashboard of the series, co-authored by ADP Research and the lab. Data through September 2026.
+- [[2026-12-01-wef-future-of-jobs-report-2027|Future of Jobs Report 2027]] — a different ADP dataset: the Global Workforce Survey of workers (39,049 in 37 countries), not payroll records.
 
 ## What the data can and cannot show
 

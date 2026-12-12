@@ -3,9 +3,9 @@ type: concept
 title: Agent oversight and delegation
 aliases: ["agent oversight", "delegation regret", "human-in-the-loop", "approval checkpoints", "per-task autonomy", "trust calibration", "agent governance"]
 confidence: 0.95
-last_confirmed: "2026-12-04"
-source_count: 54
-accessed_at: "2026-12-04"
+last_confirmed: "2026-12-12"
+source_count: 57
+accessed_at: "2026-12-12"
 tags: [oversight, delegation-regret, trust-calibration, reversibility, blast-radius, approval-checkpoints, least-privilege, imda, preview, cot-monitoring, risk-scoring]
 relationships:
   - type: part-of
@@ -77,6 +77,7 @@ Every existing framework for agent quality measures whether the agent was **righ
 
 - **Where exactly is the auto-approve threshold?** No source reports a **false-approve rate** for any risk-scored gate. Until someone does, the six dimensions are a defensible checklist and the threshold is a guess. **Open, and the most actionable gap.**
 - **Does graduated oversight actually happen?** [[2026-04-13-branco-lgtm-auto-merged-llm-agentic-prs]] finds repositories mostly auto-merge **all or none**. The middle path described here is a proposal more than a practice.
+- **A middle path reported in practice, without numbers.** (added 2026-12-12) [[2026-12-08-steinberger-stanford-gsb-personal-ai-agents|Steinberger (OpenAI, Nov 2026)]] describes one. Reviewers swamped by agent PRs began to *"stamp every PR that directionally looks good"*, and OpenAI settled on about 30% of PRs merging automatically and the rest reviewed by people, *"and then quality actually went up."* It is one firm, told by an insider, with no metric, period or false-approve rate, so it qualifies Branco's all-or-none finding rather than overturning it. The same talk calls prompt injection *"99.9% solved"*, which the wiki's security sources dispute (the source page's two `contradicts` edges).
 - **Does delegation regret transfer beyond students?** N=20, one agent, five tasks. Professionals with accountability may calibrate differently — plausibly more conservatively, which would strengthen rather than weaken the prescription. **Open.**
 - **IMDA is voluntary.** Its influence depends on citation by other jurisdictions, a mechanism not yet observable.
 
@@ -297,3 +298,16 @@ A self-account; the episode reports *"a lot"* of saved time and no counts.
 ## Delegation from day one (added 2026-12-04)
 
 Goldman's CIO [[Marco Argenti]] on [[2026-12-02-argenti-arthur-goldman-sachs-exchanges-ai-workplace|Goldman Sachs Exchanges (Dec 2026)]]: *"The time to delegation, the time to supervision, the time to management, and that kind of accountability has now become much shorter than before. It used to take a decade before you become a manager of something or someone. Now it's almost like day one because you have to manage your set of agents, you need to instruct them, you need to make sure that they don't misbehave."* He calls this apprenticeship of a new kind: *"mentoring another sort of a species… it's probably less judgment than the average human."* HR head Jacqueline Arthur keeps the accountability with the person: *"these tools do not, in any way, abdicate their responsibility for owning this output."*
+
+## Human gates declared in the factory definition (added 2026-12-12)
+
+[[2026-12-01-warp-factory-blueprints-software-factories-as-code|Warp's Factory Blueprints video (Dec 2026)]] writes the human checkpoints into the workflow file. *Gates* are stages *"where the agent can block a task waiting for human judgment."* In the example, implementation follows the spec only *"when: The requester approved the spec."* Between gates the agent picks its path from plain-language conditions, and it *"can even skip over stages based on human instruction."* The video also shows what a blocked decision looks like. The agent accepts a correction and narrows *"decision 1"* to two scopes, each with its cost: *"smaller, but primary-repo writes remain disabled"* or *"useful end to end, but expands the publication changes."* Then it asks: *"Which scope do you want?"* The factory view flags such waits with a banner, *"1 requires human review."* The delegation boundary thus sits in a version-controlled file that people and agents can both edit. [[2026-11-23-de-halleux-github-universe-factory-mindset-agentic-workflows|De Halleux's]] workflows also require sign-off before an agent writes. The demo gives no data on how often gates fire or are skipped.
+
+## Employers name running and assuring AI as new work (added 2026-12-12)
+
+[[2026-12-01-wef-future-of-jobs-report-2027|Future of Jobs Report 2027]] asked employers, in free text, which entirely new tasks AI will create in their organisations. A language model coded the answers in three passes, checked against a blind human recode of 300 statements. Two of the four groups are oversight work. *Run* (30% of answers) means orchestrating agents and human-AI teams and operating robots and autonomous equipment. *Assure* (28%) means verifying and correcting outputs and auditing and governing AI use. The other two are *Exploit* (44%: interpreting AI analysis and deciding) and *Shape* (28%: building, training and feeding AI tools, and redesigning work). In the same survey, employers expect 38% of roles to be automated end to end by 2032: 22% with regular human oversight and 16% with limited human intervention. And 41% expect to actively mitigate accountability and governance gaps, against 40% who expect to observe them without acting. These are employers' descriptions of expected tasks, not job postings.
+
+## Full access, and a second model at the exit (added 2026-12-12)
+
+[[2026-12-08-steinberger-stanford-gsb-personal-ai-agents|Steinberger at AI@GSB (Nov 2026)]], creator of OpenClaw and now at [[OpenAI]], argues for the open end of this page's range. Prompt injection, he says, is *"literally I would say to 99.9% solved"* with current top-tier models, so *"there's actually not a lot of reason you don't want to give them full access."* The control he describes sits at the exit instead of the door. At OpenAI the agent has wide rights in its sandbox, but when it wants to, say, upload a file, a second model, *Guardian*, asks what is in it and why, and the agent must argue its case. It *"triggers way less often than you'd think, but when it triggers, it's usually, like, for a good reason."* He expects the auto modes in Codex and Claude to *"catch almost everything that you should be worried about."* He gives no rates for either, the gap the auto-mode section above already names. One limit he keeps: an agent other people can reach should have fewer rights than one only he uses. Purchases still need his fingerprint.
+

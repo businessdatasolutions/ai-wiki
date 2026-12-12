@@ -5,9 +5,9 @@ aliases: ["Google DeepMind", "DeepMind", "GDM"]
 tags: [google-deepmind, gdm, ai-lab, gemini, antigravity, omni, autoharness, foundation-models, agent-harness, world-models, demis-hassabis]
 since: 2023
 confidence: 0.80
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 14
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 15
 relationships:
   - type: part-of
     target: Google

@@ -3,9 +3,9 @@ type: concept
 aliases: ["AI sovereignty", "sovereign AI", "digital sovereignty", "strategic autonomy in AI", "cultural autonomy", "full-stack sovereignty"]
 tags: [ai-sovereignty, sovereign-ai, digital-sovereignty, strategic-autonomy, own-vs-rent, cultural-autonomy, export-controls, industrial-policy, platform-governance, data-sovereignty]
 confidence: 0.95
-last_confirmed: "2026-11-23"
-accessed_at: "2026-11-23"
-source_count: 23
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 26
 relationships:
   - type: supports
     target: open-source-ai
@@ -173,3 +173,14 @@ A June 2026 U.S. ruling that denied non-U.S. users access to Anthropic's leading
 ## Sovereignty as a model that improves on your data (added 2026-11-23)
 
 [[2026-11-20-saedi-odd-lots-chinese-open-weight-models|Daniel Saedi (Minerva) on Odd Lots, Nov 2026]] ranks sovereignty and control second among the benefits of open weights, after cost. He cites *"Karp and Satya"* and expects it to be *"a huge issue in '27 as companies realize they're sending their data out to Anthropic and OpenAI, and they're not getting anything in return."* When a host notes the labs say they do not train on corporate client data, he agrees and changes the ground: *"The model doesn't get any better based on your use case,"* whereas with your own weights *"maybe I should be training it on my data as well so that it gets better."* His third benefit is bargaining power: a homegrown model makes the labs *"engage in value based pricing."* The same idea appears in Nadella's *"tacit knowledge … inside of model weights"* quoted in §Sovereignty for firms; Saedi's version comes from a startup that fine-tunes Qwen on its customers' data with their permission.
+
+## "A million models": ownership as a condition of democracy (added 2026-12-12)
+
+[[2026-12-02-babuschkin-yc-lightcone-betting-against-the-labs|Igor Babuschkin (River AI) on YC's Lightcone (Dec 2026)]] gives a political reason for firms and people to own their models. A host puts it as *"owning your own weights and running your own intelligence is actually sovereignty."* Babuschkin answers: *"I don't see how else we can have a democratic society the way we have now."* He wants to *"spread out the ownership"*, with *"like a million models"* rather than *"one mega model that everybody accesses."* He also argues resilience: if that one model *"is built in the wrong way or the API goes down"*, everyone who depends on it is stuck.
+
+[[2026-10-15-lin-stanford-ai-club-building-in-the-ai-era|Lin]] makes the case against concentration on economic grounds. Babuschkin makes it on democratic ones, as a seller: River AI trains and hosts companies' own models. He extends the argument to security. Open-weight models would make *"defensive tokens"* cheap for *"the bottom 99% of companies"*. Frontier labs give cyber-defence tools to big enterprises but not to small businesses, because such an agent *"could also… be used for offense."*
+
+## Owning capability to stay robust, and to control supply (added 2026-12-12)
+
+Two sources ten days apart give reasons to own AI capability that are about resilience rather than data. [[2026-12-10-lawrence-cambridge-next-chapter-of-ai-2027|Neil Lawrence (Cambridge, Dec 2026)]] says a recent Outlook collapse showed *"how dependent we had become on one company to provide our communications,"* and expects that *"a lot of people are going to start bringing some of those capabilities back in house so that they remain robust when these hyperscalers fail."* [[2026-11-30-gu-cnbc-tech-download-xpeng-ev-makers-become-ai-companies|Brian Gu of Xpeng (CNBC, Nov 2026)]] gives a manufacturer's version. Xpeng replaced NVIDIA chips with its own Turing chip, partly to *"control your destiny on the supply chain side,"* in quantity and in cost, and *"having control of that core part of your… tech stack is very strategic"* for a brand with global aims. Gu argues from efficiency and supply, not export controls. Both sit beside [[2026-09-30-murphy-koomen-diu-defense-ai-adoption|the DIU's failover to an owned model]] and the own-versus-rent arguments above. Neither source names a dated outage or a supply shock.
+

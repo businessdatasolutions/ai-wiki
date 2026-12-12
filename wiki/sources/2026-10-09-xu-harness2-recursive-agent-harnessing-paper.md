@@ -76,7 +76,7 @@ The editor and the selector are **Claude Opus 4.8** from [[Anthropic]], running 
 - **Benchmarks.**
   - *WorkBuddy-Bench* (Tencent): 40 Code, 35 Web and 25 Office test tasks, graded by a mix of deterministic checks and LLM/VLM judge items, with Gemini 3.5 Flash as judge.
   - *JobBench*: 34 professional test tasks, graded against a weighted rubric by Claude Opus 4.8.
-  - *LAB*, Harvey's legal agent benchmark: a 100-task test set drawn from 1,251 tasks. Graded by Claude Sonnet 4.6; the paper reports the per-criterion pass rate (*Partial*).
+  - *LAB* ([[Legal Agent Benchmark]]), [[Harvey]]'s legal agent benchmark: a 100-task test set drawn from 1,251 tasks. Graded by Claude Sonnet 4.6; the paper reports the per-criterion pass rate (*Partial*).
 - **Baselines.**
   - *ReasoningBank*: the harness stays fixed, and distilled strategies are retrieved into context.
   - *Meta-Harness*: offline search on the training halves (on LAB, on a 24-task development set), then deployed unchanged.
@@ -188,7 +188,7 @@ This is a method paper on optimizing agent harnesses, evaluated on benchmarks. I
 - **Concepts:** [[agent-harness]], [[ai-benchmarks]], [[reward-hacking]].
 - **Dangling** (single-source mention, deferred):
   - the nine authors, whose only other wiki page is the README, which names the code's owner rather than authors;
-  - the benchmarks JobBench, LAB and WorkBuddy-Bench, and their publishers Harvey and Tencent;
+  - the benchmarks JobBench and WorkBuddy-Bench, and the latter's publisher Tencent;
   - GLM-5, OpenCode, ReasoningBank and Harness Scaling.
 
 ## Debates and supersession

@@ -31,7 +31,7 @@ relationships:
 
 ## TL;DR
 
-A 26-minute recorded talk with a product demo on the **Warp** channel, published 19 October 2026. **Zach Lloyd**, Warp's founder and CEO and formerly a principal engineer who ran engineering for Google Docs, describes the *software factory* as the next stage after developers prompting coding agents on their laptops, and demonstrates Warp's product for it, Warp Factories. Five claims:
+A 26-minute recorded talk with a product demo on the **Warp** channel, published 19 October 2026. **Zach Lloyd**, Warp's founder and CEO and formerly a principal engineer who ran engineering for Google Docs, describes the *software factory* as the next stage after developers prompting coding agents on their laptops, and demonstrates Warp's product for it, [[Warp Factories]]. Two follow-ups on the same channel build on it: [[2026-11-02-holmes-warp-agentic-self-improvement-loop|Holmes]] on scoring runs and the self-improvement loop, and [[2026-12-01-warp-factory-blueprints-software-factories-as-code|the Factory Blueprints video]] on the file format for a factory defined as code. Five claims:
 
 1. **Local interactive agents have three problems:** they are *"bottlenecked by people,"* their costs cannot be optimised collectively, and *"there's no central layer for governing them"*; a compromise acts *"as the logged-in user."* Sandbox them in the cloud.
 2. **A software factory is a measurable loop.** Ideas come in; agents triage, write a spec, implement, review, verify with computer use, ship and monitor; people are looped in at review points. It runs in the cloud, because *"you can't have automations running off your laptops."*
@@ -153,7 +153,7 @@ The full talk (25:51, `length_seconds: 1551`) from the human-curated caption tra
 - [[concepts/dynamic-capabilities|dynamic-capabilities]] — the two cells tagged above.
 - [[Warp]] — channel and publisher; promoted to an entity page on 2026-11-04, when [[2026-11-02-holmes-warp-agentic-self-improvement-loop|Holmes's talk on the self-improvement loop]] became its second source. That talk is the worked example of the scoring and self-improvement steps above.
 
-**Dangling** (single-source mention, deferred): Zach Lloyd, Warp Factories.
+**Dangling** (single-source mention, deferred): Zach Lloyd.
 
 ## Scope and reliability
 

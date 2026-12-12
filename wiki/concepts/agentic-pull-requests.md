@@ -3,9 +3,9 @@ type: concept
 title: Agentic pull requests
 aliases: ["agentic pull requests", "agentic PRs", "agent-authored PRs", "Agentic-PR", "auto-merge", "AI code review"]
 confidence: 0.95
-last_confirmed: "2026-12-04"
-source_count: 22
-accessed_at: "2026-12-04"
+last_confirmed: "2026-12-12"
+source_count: 23
+accessed_at: "2026-12-12"
 tags: [agentic-pr, aidev, auto-merge, code-review, rejection-rate, risk-scoring, msr-2026, merge-queue, review-bottleneck, technical-debt]
 relationships:
   - type: part-of
@@ -76,6 +76,7 @@ Two of these have independent support. **Reversibility** and external visibility
 
 - **Is 46.41% rejection bad?** It is a rejection rate among *opened* PRs, not a defect rate, and the "low priority" category shows some rejections are targeting failures rather than quality failures. Against that, human PR rejection rates in comparable open-source projects are not reported in any source here, so **there is no baseline** — the number is alarming without being interpretable. **Open.**
 - **Do practitioner gates generalise?** [[2026-04-13-branco-lgtm-auto-merged-llm-agentic-prs]] finds the wild is bimodal and mature repositories decline auto-merge. Neither [[2026-08-05-vo-lennys-merge-mommy-ai-code-review-bot|Merge Mommy]] nor Land PR reports a **false-approve rate**, which is the only number that would establish whether the low-risk band is actually low-risk. **Open.**
+- **A lab's own auto-merge band, still without a false-approve rate.** (added 2026-12-12) [[2026-12-08-steinberger-stanford-gsb-personal-ai-agents|Steinberger]] reports OpenAI auto-merging about 30% of PRs, *"and then quality actually went up."* That is a mature engineering organisation adopting a graduated band, where Branco found mature open-source repositories declining auto-merge; the settings differ (an internal codebase against public repositories). The number the bullet above asks for is still missing: no metric, period or false-approve rate is given.
 - **All population data is public GitHub, five agents, self-identified attribution.** Enterprise and private-repo behaviour is entirely unobserved.
 
 ## Two opposite conventions, in one episode (added 2026-09-16)
@@ -149,3 +150,8 @@ The example on screen is his own merged PR, 24 files and 11,150 lines. Upstream,
 ## A classifier on every change, at the API's owner (added 2026-12-04)
 
 [[2026-11-25-lesse-pragmatic-engineer-how-anthropic-builds-software|Lesse on The Pragmatic Engineer (Nov 2026)]] describes Anthropic's Claude Platform team, which has no mandatory human review. *"It's a Claude but it's a classifier… it runs on every change and it decides does this need a human look? If so, how many humans and what teams does it need? Or is this something that can merge directly."* Mechanical changes such as SDK version bumps are opened by one Claude, checked by another, then merged and deployed with no human. Riskier changes, and changes in systems *"where we're not yet comfortable with zero humans"*, go to a person. The no-human share is *"a small number"* and *"ratcheting up"*; no figure is given. During the Python-to-Rust rewrite, the team would put about 80% of agent-opened PRs in the "not deeply read" category, with shadow traffic doing the checking. The same gate design as [[2026-08-05-vo-lennys-merge-mommy-ai-code-review-bot|Vo's risk-scored bot]], described by the team that owns the API.
+
+## Thirty percent merged without a human, and open source flooded (added 2026-12-12)
+
+[[2026-12-08-steinberger-stanford-gsb-personal-ai-agents|Steinberger at AI@GSB (Nov 2026)]] gives two views of agent PRs, one inside a lab and one in open source. At [[OpenAI]], where *"I don't think anybody at the company is still writing code manually,"* every PR first needed a human stamp. As everyone produced and reviewed many more PRs, swamped teams began to *"stamp every PR that directionally looks good"*. Once even the most security-minded staff saw that, the compromise became about 30% merged automatically and the rest reviewed by people, *"maybe even with a focus point of, like, what to review most."* He says quality went up and names no measure. Open source he calls *"mayhem"*: contribution rested on trust that a contributor had spent real time, and *"that contract is completely nixed"* now that an agent can open PRs to fifty projects unread. Maintainers see cases where *"there's like 100 PRs and maybe two are worth your time."* Some projects stop taking contributions or reject AI; he expects the latter to *"be steamrolled"*, though *"it's still acceptable to request that people understand what they ship."*
+

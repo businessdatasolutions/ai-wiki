@@ -3,9 +3,9 @@ type: concept
 aliases: ["AI washing", "AI-washing", "AI wash", "AI washing layoffs"]
 tags: [ai-washing, ai-employment-effects, labor-market, narrative, greenwashing, attribution, layoffs]
 confidence: 0.8
-last_confirmed: "2026-12-09"
-accessed_at: "2026-12-09"
-source_count: 7
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 8
 relationships:
   - type: part-of
     target: ai-employment-effects
@@ -109,3 +109,8 @@ The [[2026-11-10-ai100-ai-goes-mainstream-2026|AI100 2026 report]] uses the term
 ## A register where AI can be named, and nobody named it (added 2026-12-09)
 
 [[2026-12-09-uwv-impact-van-ai-op-beroepen|UWV's report on AI and Dutch occupations (Dec 2026)]] adds a data point from the opposite direction. WW benefit data say nothing about why someone claims. But notifications of collective dismissal under the Dutch WMCO record a cause, and *"AI kan hier door werkgevers als reden kan worden opgegeven. Dit kwam in het 3e kwartaal van 2026 niet voor."* In that quarter, no Dutch employer named AI as the reason for a collective dismissal. That is the reverse of the US *AI-as-#1-cited-reason* pattern on [[ai-employment-effects]]. The two are different instruments: a legal notification to a government agency against announcements and press counts. The report also names both of Amin's kinds of cut above. Reorganisations are sometimes announced *"om geld vrij te maken om te kunnen investeren in AI."* In the middle category of occupations, AI is *"eerder een versneller dan een veroorzaker"* of cuts driven by reorganisation, economic headwinds and cost-cutting. One quarter of one register; it does not measure the washing share, but it is the first count in the wiki from a channel where attribution is formally recorded.
+
+## Two guests on a WEF podcast call it out (added 2026-12-12)
+
+On the WEF's [[2026-12-09-gimbel-hart-wef-road-to-davos-future-of-jobs-2027|Road to Davos podcast about the Future of Jobs Report 2027 (Dec 2026)]], the host asks whether workers can trust employers who invest in AI and cut jobs. Coursera's CEO Greg Hart answers with the term: *"I think that there's a lot of sort of AI washing of job cuts that are actually being driven by other factors and that isn't necessarily that AI is itself delivering the productivity or efficiency. But it's a way to talk about job cuts."* [[Martha Gimbel]], executive director of [[The Budget Lab at Yale]], agrees: *"I just want to strongly associate myself with the AI washing comments. I think there has been a huge amount of this. It is not helpful on so many levels."* She places it in a wider loss of trust, where many people feel *"the compact between employer and employee has been broken"* and AI lands on top of that. Neither guest gives a figure or a named case. Like Edwards above, Gimbel is an economist who follows the data, speaking in an interview without measuring the share.
+

@@ -65,7 +65,7 @@ Two axes:
 
 **Lighthouse markets** are regulated, have *"a more constricted number of logos"*, and usually involve category creation — the thing does not exist yet, so you must prove it with big names. **Land-grab markets** have *"an established budget. People have been very used to and accustomed to paying for a type of service"*, so you *"show the end buyer the math"* against whatever they run today, software or human.
 
-The worked examples: **Harvey** as lighthouse — winning *"the right law firms for this very new, very theoretically high-risk initiative"*, after which *"that proof traveled like big time"* and exposed buyers concluded it was safe to follow. **Pylon** (AI-native customer support) as land grab, *"climbing up the ACV ladder"* from modest deals by out-executing. A third, an accounts-receivable company, is discussed at length — but the ASR mangles its name past recovery, and the raw file flags it rather than guessing.
+The worked examples: **[[Harvey]]** as lighthouse — winning *"the right law firms for this very new, very theoretically high-risk initiative"*, after which *"that proof traveled like big time"* and exposed buyers concluded it was safe to follow. **Pylon** (AI-native customer support) as land grab, *"climbing up the ACV ladder"* from modest deals by out-executing. A third, an accounts-receivable company, is discussed at length — but the ASR mangles its name past recovery, and the raw file flags it rather than guessing.
 
 ## The historical case: Meraki, and why land grab is a position not a preference
 
@@ -109,7 +109,7 @@ Two tactical asides worth keeping: **hire sales operations earlier than feels ne
 
 - Concepts: [[founder-led-sales]], [[strategy]], [[enterprise-ai-adoption]], [[ai-employment-effects]], [[strategic-foresight]]
 - Entities: [[a16z]]
-- **Dangling** (single-source mention, deferred): Joe Schmidt, Andy McCall, Elena Burger, Samsara, Meraki, Cisco, Harvey, Hebbia, Decagon, Pylon, Applied Intuition, Further AI
+- **Dangling** (single-source mention, deferred): Joe Schmidt, Andy McCall, Elena Burger, Samsara, Meraki, Cisco, Hebbia, Decagon, Pylon, Applied Intuition, Further AI
 
 ## Scope and reliability
 

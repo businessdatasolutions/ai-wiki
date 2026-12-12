@@ -4,17 +4,17 @@ kind: organization
 aliases: ["World Economic Forum", "WEF", "Davos", "Radio Davos", "Meet the Leader"]
 tags: [world-economic-forum, wef, davos, radio-davos, meet-the-leader, convening-body, ai-and-jobs, podcast-publisher]
 since: 1971
-confidence: 0.8
-last_confirmed: "2026-11-07"
-accessed_at: "2026-11-07"
-source_count: 3
+confidence: 0.85
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 5
 ---
 
 # World Economic Forum
 
 International organisation for public-private cooperation, based in Geneva, best known for its Annual Meeting in **Davos** and for the *Annual Meeting of the New Champions* ("Summer Davos") held in China. In this wiki the WEF appears in **two quite different roles**, and the distinction matters when weighing what it publishes.
 
-**As a publisher.** The WEF runs a podcast portfolio — *Radio Davos*, *Meet the Leader*, *Agenda Dialogues* — whose episodes reach the wiki as video sources. In this role the WEF is a **channel, not an author**: it supplies the interviewer and the framing, while the substantive claims belong to the guest. This is why WEF-published sources carry `author: ["World Economic Forum"]` per the video convention (author = channel) while the guest is named in body prose.
+**As a publisher.** The WEF runs a podcast portfolio — *Radio Davos*, *Meet the Leader*, *Agenda Dialogues* — whose episodes reach the wiki as video sources. In this role the WEF is a **channel, not an author**: it supplies the interviewer and the framing, while the substantive claims belong to the guest. This is why WEF-published sources carry `author: ["World Economic Forum"]` per the video convention (author = channel) while the guest is named in body prose. The WEF also authors research: see the [[2026-12-01-wef-future-of-jobs-report-2027|Future of Jobs Report 2027]].
 
 **As a convening body whose events produce other people's data.** Research and surveys are frequently *released at* Davos or presented at WEF meetings and then cited second-hand by others. The wiki holds several such traces, and in none of them is the WEF the researcher.
 
@@ -22,6 +22,8 @@ International organisation for public-private cooperation, based in Geneva, best
 
 - [[2026-09-10-sundararajan-wef-radio-davos-thrive-in-age-of-ai]] — *Radio Davos*, hosted by **Robin Pomeroy**, **co-produced with China's CGTN** and co-hosted by **Xin Guan**, CGTN's anchor and chief business news editor (10 Sep 2026; ~32:59, ASR captions, 17 chapters). Guest **Arun Sundararajan** of NYU Stern on non-employment work arrangements, the entry-level slowdown, one-person companies, and — for slightly under half the episode — AI governance and sovereignty. **The co-production is the thing to hold in view**: CGTN is a Chinese state broadcaster, the co-host supplies most of the China material, and the episode contains the corpus's most favourable characterisation of Chinese algorithmic governance and industrial policy. See that source's quality note.
 - [[2026-07-22-brown-wef-meet-the-leader-entry-level-jobs-in-an-ai-era]] — *Meet the Leader*, hosted by **Linda Lacina**, third instalment of her *AI and Jobs* series (22 Jul 2026). Guest **Peter Brown**, global workforce leader at [[PwC]], interviewed by WEF's Kateryna Gordiychuk at Summer Davos in Tianjin, built around a **WEF–PwC report on AI and entry-level skills**. Here the WEF is a **co-author of the underlying research**, not merely the channel — the one case in the wiki where that is true.
+- [[2026-12-01-wef-future-of-jobs-report-2027]] — **author**. *Future of Jobs Report 2027* (Centre for the New Economy and Society, December 2026; 1,568 large employers, 55 economies, horizon 2027–2032). The second case in the wiki where the WEF is the researcher, after the WEF–PwC report behind Brown, and the first WEF report read directly.
+- [[2026-12-09-gimbel-hart-wef-road-to-davos-future-of-jobs-2027]] — *Radio Davos*, Road to Davos series, hosted by **Robin Pomeroy** with **Till Leopold** (WEF, co-author of the report) as co-host (9 Dec 2026; 42:04). Guests [[Martha Gimbel]] ([[The Budget Lab at Yale]]) and Greg Hart ([[Coursera]], a data partner of the report). The publisher discussing its own report.
 
 ## Cited but not authored
 
@@ -32,11 +34,14 @@ International organisation for public-private cooperation, based in Geneva, best
 
 **Two WEF-published podcast episodes, both interviews. No WEF report has been ingested directly.** This is a real gap: the WEF's *Future of Jobs Report* is one of the most-cited artefacts in the AI-and-employment literature the wiki tracks across [[ai-employment-effects]] and [[durable-skills]], and the corpus currently reaches it only through other people's summaries — the same second-hand problem flagged on [[PwC]], where three PwC datasets arrive through interviews and none through the published report.
 
+*Gap closed (2026-12-12):* the [[2026-12-01-wef-future-of-jobs-report-2027|Future of Jobs Report 2027]] is now read directly: Part I in full, the Netherlands profile, and the acknowledgements. The 54 other economy profiles and the industry profiles were not read.
+
 ## Open questions
 
 - The **WEF–PwC entry-level skills report** behind the Brown interview has not been ingested. Its sampling frame and the operational definition of *"seniorized skills"* are both load-bearing for how the 7× figure reads, and neither is checkable from the interview.
 - The *AI and Jobs* series has three instalments; the wiki holds one. The other two may carry material relevant to [[ai-employment-effects]].
 - WEF podcast episodes are **routinely co-produced** with other broadcasters. The CGTN case shows the co-producer can materially shape the content, so the co-production credit should be checked on each future WEF ingest rather than assumed absent.
+- The Future of Jobs Report 2027 cites a 2026 WEF paper, *Artificial intelligence and the future of entry-level work: A framework for safeguarding and reinventing early career pathways* (endnote 95). Whether it is the WEF–PwC report behind Brown is not established.
 
 ## Related pages
 

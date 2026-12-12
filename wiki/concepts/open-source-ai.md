@@ -3,9 +3,9 @@ type: concept
 aliases: ["open source AI", "open-source AI", "open-weight models", "open weights", "open models", "own vs rent AI"]
 tags: [open-source-ai, open-weight-models, own-vs-rent, ai-sovereignty, concentration-of-power, china-open-models, safety-through-transparency, hugging-face]
 confidence: 0.95
-last_confirmed: "2026-11-27"
-accessed_at: "2026-11-27"
-source_count: 34
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 36
 relationships:
   - type: supports
     target: ai-sovereignty
@@ -182,6 +182,10 @@ He also names a motive that has no open-weights component at all: **cultural aut
 
 - **An in-domain tune, as anecdote (2026-10-03).** [[2026-09-30-murphy-koomen-diu-defense-ai-adoption|Murphy (DIU CTO), YC Root Access, Sep 2026]] reports that a weekend of tuning *"a well-known US open weights model"* with a software vendor raised *"track detection"* from *"something like 40-something%"* to 78%, *"just trying it out."* It bears on the Huang-versus-Pisaneschi disagreement in §Two limits only partly. There is no frontier or purpose-built comparison, the metric and test set are not defined, and the model and vendor are unnamed. Murphy's own caveat, *"we also need to be very clear about what we lose when we do that,"* names a cost none of this page's sources measures: what tuning for one task takes away elsewhere.
 
+- **Tan's owned asset, revisited by Tan (added 2026-12-12).** §Down another level says Tan's keynote *"keeps the frontier model **rented**"*, so that *"the owned asset is not weights but **accumulated context and executable procedure**."* On [[2026-12-02-babuschkin-yc-lightcone-betting-against-the-labs|the Lightcone with Babuschkin]], Tan asks whether his OpenClaw's *"600 skills"* and his daily feedback could be *"on an automated basis… turned into a special purpose much cheaper model… baked into the weights"*. He describes his skill work as a way *"to get what continual learning would give me but using in context."* The keynote's claim still stands for now: context is the asset he owns today. But it is now one stage, with weights as the place the context might later go. Babuschkin answers that the automated route is not solved yet (*"We don't really know how to do those super well yet"*).
+
+- **Scope, stated by a trainer (added 2026-12-12).** §Two limits leaves the Huang–Pisaneschi disagreement open: *"Huang is talking about a narrow domain with proprietary data and a real post-training capability, Pisaneschi about general capability available to a firm without one — but neither addresses the other."* [[2026-12-02-babuschkin-yc-lightcone-betting-against-the-labs|Babuschkin]] states the scope condition outright. *"If you have a narrow domain… and if you have high quality training data for that, a fine-tuned model can often outperform the best proprietary models,"* while frontier models are *"trained for generality."* He also says the post-training capability matters less than §Two limits assumes. Coding agents now do the training, and the host's run took *"about like 2 minutes of human time."* He concedes part of Pisaneschi's side: going from a quick tune to a reliable one is *"an 80/20 situation"*, and enterprises with working flywheels are still rare. This is a seller's view, backed by one test whose judging method is not described.
+
 ## Related concepts
 
 - [[agent-harness]] — the ownership locus of the own-vs-rent motif; open weights are the rented/owned *model*, the harness is the owned *specialization*.
@@ -311,3 +315,16 @@ A founder describing his own company, with no Minerva figures; confidence unchan
 ## What DeepSeek R1 meant inside China (added 2026-11-27)
 
 [[2026-11-23-afra-wang-odd-lots-town-of-vibecoders-chinese-economy|Afra Wang on Odd Lots (Nov 2026)]] gives the domestic side of the open-weights story. Before DeepSeek R1, Chinese tech workers posted that China *"cannot innovate."* R1 was trained on native Chinese text, felt Chinese rather than translated, and could quote Tang poetry. It was received as a sign of national destiny (*guoyun*, a term Xi Jinping uses). For a while, one of its most popular uses was reading users' bazi, Chinese astrology.
+
+## A fine-tune run by an agent, and a trainer's case for owning weights (added 2026-12-12)
+
+[[2026-12-02-babuschkin-yc-lightcone-betting-against-the-labs|Igor Babuschkin on YC's Lightcone (Dec 2026)]] gives the own-vs-rent case from the training side. He co-founded xAI and now runs River AI, which sells training, fine-tuning and inference. He no longer expects most AI to be bought by the token in ten years, because open-weight releases get stronger *"every week"*. Proprietary models *"are trained for generality"*. On a narrow domain with good data, *"a fine-tuned model can often outperform the best proprietary models."*
+
+Host [[Jared Friedman]] tested this on camera. With one prompt and $46 in River AI credits, Claude fine-tuned a Qwen 35B model to invent fake YC companies. In Claude's own comparison the fine-tune wrote slightly more convincing fakes than Claude Fable 5.2, at about a thousandth of the running cost.
+
+YC told founders not to train their own models in 2025. In 2026, Jared says, the advice *"has flipped back"*. Babuschkin gives two reasons: coding agents can now train models, and open base models are *"good enough for most tasks"*. The driver he ranks highest is not cost: *"own your own flywheel"*, or a lab may *"do your job better than you."* He is describing his own market, and the episode does not say how the test was judged.
+
+## Harness work instead of post-training, priced per task (added 2026-12-12)
+
+The open-model plateau recorded above ([[2026-03-11-allen-mcdonald-how-well-can-ai-do-strategy-simulation-benchmark|Allen & McDonald]]) was measured on models run *"with no post-training or harness work."* [[2026-12-06-niklaus-hugging-face-evolve-the-harness|Niklaus's study (via Hugging Face, Dec 2026)]] tests the harness half on legal work. Out of the box, DeepSeek V4 Pro passes 0% of Harvey's LAB tasks end to end. After an automated loop rewrote only its harness, it reached 5.0% all-pass and an 80.1% pooled criterion pass rate on a held-out test. The post places that between Sonnet 4.6 and Opus 4.6, with Sonnet about *"7x more expensive"* per task. That cost figure is an estimate from one shared token trace and excludes caching and model-specific verbosity. The framing matches [[2026-11-20-saedi-odd-lots-chinese-open-weight-models|Saedi]]'s *"cost per completed task."* Two limits apply. First, the harness transferred to DeepSeek V4 Flash but not to Nemotron-3 Ultra. Whether it survives a new release of the same model was not tested, and that is the cost Saedi records for fine-tunes. Second, Claude Fable 5 scored 13.3% on LAB, so the closed frontier kept its lead. Hugging Face distributes open models, and this is one unreplicated study.
+

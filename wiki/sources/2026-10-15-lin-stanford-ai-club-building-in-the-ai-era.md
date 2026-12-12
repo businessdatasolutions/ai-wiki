@@ -66,7 +66,7 @@ Fast is still slow. He dropped out of a Stanford PhD because the internet was ha
 
 ### Where the value is
 
-*"The models are clearly more powerful than we are using it for."* A partner (probably Pat Grady) *"loves to say there is value in the application layer."* Sequoia's examples: Harvey in law, OpenEvidence in medicine, Profound in marketing, Rogo in finance. Users on the other side *"are not going to go all the way down and understand how the model works."*
+*"The models are clearly more powerful than we are using it for."* A partner (probably Pat Grady) *"loves to say there is value in the application layer."* Sequoia's examples: [[Harvey]] in law, OpenEvidence in medicine, Profound in marketing, Rogo in finance. Users on the other side *"are not going to go all the way down and understand how the model works."*
 
 Then **owning intelligence**: *"How do you own your own intelligence for a pharmaceutical company? You're going to take open weight models and program it on your own data."* Economies do not let a few suppliers win: *"We don't like that concentration of power… we don't want to put all our data there."* Hence drug-discovery models (Chai Discovery, Isomorphic), developer tools (LangChain), open-weight model builders (Reflection). *"The diffusion gap is only getting bigger,"* so there is *"just a lot of work to do."*
 
@@ -119,7 +119,7 @@ The full talk and Q&A (56:49, `length_seconds: 3409`), from auto-generated capti
 - [[concepts/technology-adoption-theories|technology-adoption-theories]], [[concepts/ai-sovereignty|ai-sovereignty]], [[concepts/durable-skills|durable-skills]] — updated in this ingest.
 - [[concepts/dynamic-capabilities|dynamic-capabilities]] — the two cells tagged above.
 
-**Dangling** (single-source mention, deferred): Alfred Lin; Tony Xu; Harvey; OpenEvidence; Zappos.
+**Dangling** (single-source mention, deferred): Alfred Lin; Tony Xu; OpenEvidence; Zappos.
 
 ## Scope and reliability
 

@@ -39,7 +39,7 @@ relationships:
 
 ## TL;DR
 
-A ~28:56 [[Y Combinator]] *Startup School India* fireside (published 2026-05-19). Interviewer **Jared Friedman** (YC managing director); founder **Aadit Palicha**, co-founder and CEO of **Zepto**. Aadit and co-founder **Kaivalya Vohra** ("KB" / "Kavali" in the ASR) started Zepto at 17 during the COVID lockdowns, deliberately turning down Stanford admissions to pursue it. Today: tens of thousands of crores of topline (billions of dollars), customer base in the crores, *largest fruits-and-vegetables seller in India*, 200,000+ employees, ~650-person tech and data team (500 engineers, ~150 data science / analytics / PM / design), hundreds-of-millions ARR in ads revenue.
+A ~28:56 [[Y Combinator]] *Startup School India* fireside (published 2026-05-19). Interviewer **[[Jared Friedman]]** (YC); founder **Aadit Palicha**, co-founder and CEO of **Zepto**. Aadit and co-founder **Kaivalya Vohra** ("KB" / "Kavali" in the ASR) started Zepto at 17 during the COVID lockdowns, deliberately turning down Stanford admissions to pursue it. Today: tens of thousands of crores of topline (billions of dollars), customer base in the crores, *largest fruits-and-vegetables seller in India*, 200,000+ employees, ~650-person tech and data team (500 engineers, ~150 data science / analytics / PM / design), hundreds-of-millions ARR in ads revenue.
 
 **The substantive contributions are four:**
 
@@ -85,7 +85,7 @@ The transcript renders **Aadit** as *"Audit"* / *"Adit"* (ASR), **Kaivalya** as 
 - **Zepto** — Indian quick-commerce platform; YC alum. First wiki mention; promote on second source.
 - **Aadit Palicha** — co-founder and CEO, Zepto; turned down Stanford; 23 years old at filming. First wiki mention.
 - **Kaivalya Vohra** ("KB" / "Kavali") — co-founder, Zepto. First wiki mention.
-- **Jared Friedman** — YC partner / managing director; interviewer. First wiki mention.
+- [[Jared Friedman]] — YC partner; interviewer.
 - **Brian Chesky** — Airbnb CEO; cited by Palicha for the *five-star, seven-star* customer-experience framing. First wiki mention (in passing context).
 - **Justin Khan** ("Justin Khan") — likely *Justin Kan* (YC partner / Twitch co-founder); cited by Palicha for the *naivety of knowing how to build a company* advantage. First wiki mention.
 

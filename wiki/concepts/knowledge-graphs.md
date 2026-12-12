@@ -3,9 +3,9 @@ type: concept
 aliases: ["knowledge graph", "KG", "knowledge graphs", "knowledge-graph", "kg"]
 tags: [knowledge-graphs, kg, graph-rag, ai-grounding, ontology, relational-data, agent-harness, agentic-memory, etl, entity-extraction, relationship-extraction]
 confidence: 0.95
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 22
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 24
 relationships:
   - type: part-of
     target: agent-harness
@@ -220,7 +220,9 @@ This page and [[graph-engineering]] describe different things that share a word:
 
 ## Debates and supersession
 
-None substantive yet — the four wiki sources are aligned in framing. The construct itself is decades old (Leskovec) and well-established; the LLM-era re-adoption is what's recent (Martin / Manditereza / Bratanic) and the four sources converge rather than contradict.
+The four sources ingested before December 2026 are aligned in framing. The construct itself is decades old (Leskovec) and well-established; the LLM-era re-adoption is what's recent (Martin / Manditereza / Bratanic) and the four sources converge rather than contradict.
+
+- **Does an agent need a codified semantic layer? (added 2026-12-12)** Several sources on this page argue for codifying business meaning. Banholzer calls the ontology *"a digital twin to your operating model"*; Levin says *"context is the lifeblood of AI."* [[2026-12-09-mayhew-how-i-ai-metaview-ai-adoption-dashboard|Mayhew (Metaview)]] describes a working counter-case at one company: an MCP that writes arbitrary SQL, a few skill files, and no semantic layer. It rests on the *"bitter lesson"* bet that better models make the connector better. He admits to *"people like making bad SQL"* and relies on guardrails and engineers monitoring. The positions may differ by scale and stakes: internal analytics at one company, against an enterprise's decision structure or Levin's 0.2-second call-centre answer. The episode reports no error rate.
 
 ## Mentioned in
 
@@ -242,3 +244,12 @@ In [[2026-11-19-falkor-nvidia-omniverse-ai-agents-industrial-operations|Falkor's
 ## Context as the lifeblood of AI, and a latency requirement (added 2026-12-04)
 
 [[2026-11-27-mckinsey-strategy-room-ai-value-gap|Levin (McKinsey, Nov 2026)]] counts knowledge graphs among the capabilities of AI leaders: *"it's probably more apt to say context is the lifeblood of AI and so we need to build… knowledge graphs."* He gives two reasons. They let agents traverse the data and extract context, and they are fast enough. For a live AI voice in a call centre, an answer in 3 seconds *"is totally insufficient"*; it needs about 0.2 seconds.
+
+## No semantic layer: SQL plus skill files (added 2026-12-12)
+
+[[2026-12-09-mayhew-how-i-ai-metaview-ai-adoption-dashboard|Nick Mayhew (Metaview) on How I AI (Dec 2026)]] describes a company data layer for agents built without a semantic layer. [[Claire Vo]] asks whether Metaview's connector has *"more skills or even a semantic layer on top"*. His answer: *"We just write an MCP on top of this database that can run whatever SQL it feels is necessary… embrace the bitter lesson allow the agent to be more intelligent. So we just give it access to write SQLs and skill files."*
+
+The skill files exist because *"you don't want your connector to have to relearn the database every time it's used"*. They give it *"that initial context… on what data is where."* Beyond that, he trusts that the connector will improve as the models improve.
+
+In Turnbaugh's terms (§Semantic layer versus context layer), the skill files do part of the semantic layer's job, saying what data is where, informally and in prose. The episode says nothing about definitions of business terms. [[2026-05-27-koomen-yc-lightcone-inside-yc-ai-playbook|Koomen's account of YC]] describes the same arrangement: read-only SQL on one database plus *"a little bit of additional information about how the schema is laid out."*
+

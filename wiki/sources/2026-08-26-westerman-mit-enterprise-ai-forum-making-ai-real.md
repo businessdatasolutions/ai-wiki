@@ -68,7 +68,7 @@ He is writing it up as a case study. Still 1 has the slide.
 
 **4. Four smaller examples (12:21–18:13).**
 - **Synthesia:** the value is not the deepfake but *"integrated content management for video"*. A changed feature, typed in once, updates every video in every language.
-- **Harvey:** lawyers have twice cited case law that does not exist. The goal is to *"let your smart people be smart people, not paper pushers, not text typers."*
+- **[[Harvey]]:** lawyers have twice cited case law that does not exist. The goal is to *"let your smart people be smart people, not paper pushers, not text typers."*
 - **Cresta:** call-centre software that *"whispers"* advice on the agent's screen. *"Every single worker has a coach on every single call."* He cites a randomised trial at *"a company that looks like Cresta, I can't say which one"*: new workers quickly approach the best ones, and *"employee satisfaction went up and employee turnover went down… you're not replacing these people, you're augmenting them."* He does not name the study. Its details match [[2026-04-28-brynjolfsson-li-raymond-generative-ai-at-work|Brynjolfsson, Li and Raymond's study of a customer-support rollout]] (the least experienced agents gained most, attrition fell). That study used a staggered rollout, not a randomised trial; the identification is the wiki's inference.
 - **Adobe:** beyond editing images, it will *"plan and execute an entire marketing campaign autonomously."*
 
@@ -326,7 +326,7 @@ Between the columns are thumbnails of the growth slope and the six levers.
 
 - **Entities:** [[George Westerman]] (speaker; entity page created with this ingest, his second source), [[MIT Sloan Management Review]] (publisher of the frameworks on his slides), [[DBS Bank]] (on the case-company slide).
 - **Concepts:** [[enterprise-ai-adoption]] (the six levers and the pilot-to-scale problem), [[micro-productivity-trap]] (level 1 of the growth slope, and *"you're not going to get any value from the technology unless you do business differently"*), [[responsible-ai]] (HCA's committee and framework), [[ai-in-health-care]] (HCA's uses), [[automation-vs-augmentation]] (the Cresta coaching example).
-- **Dangling** (single-source mention, deferred): MIT Corporate Relations (channel), MIT Industrial Liaison Program, Rio Tinto, Dentsu Creative, Newport News Shipbuilding (HII), HCA Healthcare, Synthesia, Harvey, Cresta, Adobe, Ferrovial, Melissa Webster, Deborah Soule, Anand Eswaran.
+- **Dangling** (single-source mention, deferred): MIT Corporate Relations (channel), MIT Industrial Liaison Program, Rio Tinto, Dentsu Creative, Newport News Shipbuilding (HII), HCA Healthcare, Synthesia, Cresta, Adobe, Ferrovial, Melissa Webster, Deborah Soule, Anand Eswaran.
 
 ## Debates and supersession
 

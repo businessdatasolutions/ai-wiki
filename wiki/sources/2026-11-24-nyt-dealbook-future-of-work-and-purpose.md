@@ -190,8 +190,8 @@ None published. The video is a filmed round table at a single *DealBook Summit* 
 ## Linked entities and concepts
 
 - **Concepts:** [[ai-employment-effects]] (entry-level jobs, the trades, the applicant's side), [[durable-skills]] (judgment as the human edge; hiring beginners for attitude and will), [[ai-deskilling]] (the learning-loss claim), [[jagged-frontier]] (verifiable against judgment tasks), [[automation-vs-augmentation]] (AI *"automates a subset"* of a job; *"AI for job growth"*), [[warner-wager-process-model]].
-- **Entities:** [[New York Times Events]] (channel), [[Andrew Ng]] (panelist), [[DeepLearningAI]] (named in Ng's affiliation).
-- **Dangling** (single-source mention, deferred): Jodi Kantor, Chloe Malle, Ryan Gellert, Emma Grede, Mike Rowe, Ramit Sethi, The New York Times / DealBook, Vogue, Condé Nast, Patagonia, mikeroweWORKS Foundation, LearnVector, Coursera, Andrea Dutton.
+- **Entities:** [[New York Times Events]] (channel), [[Andrew Ng]] (panelist), [[DeepLearningAI]] (named in Ng's affiliation), [[Coursera]] (co-founded by Ng).
+- **Dangling** (single-source mention, deferred): Jodi Kantor, Chloe Malle, Ryan Gellert, Emma Grede, Mike Rowe, Ramit Sethi, The New York Times / DealBook, Vogue, Condé Nast, Patagonia, mikeroweWORKS Foundation, LearnVector, Andrea Dutton.
 
 ## Source quality
 

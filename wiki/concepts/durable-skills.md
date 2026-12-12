@@ -3,8 +3,8 @@ type: concept
 aliases: ["durable skills", "future-ready skills", "21st century skills", "21st-century skills", "transferable skills", "human skills"]
 tags: [durable-skills, 21st-century-skills, future-ready-skills, ai-deskilling, scalable-assessment, psychometrics, ai-evaluation, hiring-criteria, leadership-skills]
 confidence: 0.95
-last_confirmed: "2026-12-09"
-source_count: 93
+last_confirmed: "2026-12-12"
+source_count: 95
 relationships:
   - type: contradicts
     target: ai-deskilling
@@ -15,7 +15,7 @@ relationships:
   - type: depends-on
     target: ai-benchmarks
     via: "measurement methodology — Vantage and similar protocols define new benchmark types for human skills (not model capability)"
-accessed_at: "2026-12-09"
+accessed_at: "2026-12-12"
 quality_score: 1
 ---
 
@@ -455,3 +455,8 @@ Two pieces of personal advice close the film. Wavetable's founder: *"lean into t
 ## AI use plus specialist knowledge, as a labour-market agency sees it (added 2026-12-09)
 
 [[2026-12-09-uwv-impact-van-ai-op-beroepen|UWV's report on AI and Dutch occupations (Dec 2026)]] names the demand side from administrative data and interviews with 13 trade bodies. Employers *"zoeken steeds vaker medewerkers die AI kunnen inzetten én beschikken over specialistische kennis en menselijke vaardigheden zoals analyse, creativiteit, communicatie en oordeelsvermogen"* (press release). Where AI takes over starters' tasks at the base of a job ladder, *"worden vakkennis, aanpassingsvermogen en het effectief kunnen samenwerken met AI steeds belangrijker"* (Frank Verduijn, UWV). The report connects the list to a mismatch. Part of the workforce has experience in tasks that are shrinking, which raises the question of how to keep it *"wendbaar"*. The examples are concrete: customer-contact work moves to complaints and escalations that need *"beoordelingsvermogen, probleemoplossend vermogen en empathie"* (KSF). Graphic design moves toward concept and strategy (BNO), and photographers either adopt AI editing or move to niches *"waarin de totale ervaring en het daarbij behorende menselijke aspect een grote rol spelen"* (Dupho). The skills are named by employers and trade bodies; UWV does not measure them.
+
+## Employers rank AI literacy first, and seven of the top ten skills are human (added 2026-12-12)
+
+[[2026-12-01-wef-future-of-jobs-report-2027|Future of Jobs Report 2027]] gives the employer side in numbers. AI literacy (53%) and AI, automation and data application (52%) now top the list of core skills. Next come agility, flexibility and resilience (46%), analytical and systems thinking (45%) and creative thinking (42%), and seven of the top ten are non-technical. Both AI skills are also the hardest to hire (33% each), about ten points ahead of creative thinking, leadership and analytical thinking. Employers expect 40% of core skills to change by 2032, level with 2025. The report's new job-transition chapter names the skills that most often shorten a move from a declining to a growing role: analytical and systems thinking, curiosity and lifelong learning, and creative thinking. Learners combine the two as well. In the report's Coursera data, technology with human-centric skills is the most common pair of skills learners enrol in (22.8% of pairs), against 14.9% of the pairs that courses bundle. Coursera's CEO makes the same point on the [[2026-12-09-gimbel-hart-wef-road-to-davos-future-of-jobs-2027|companion podcast]]. The skill rankings come from employers and the pairing from enrolments; neither measures skill use.
+

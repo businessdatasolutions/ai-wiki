@@ -59,7 +59,7 @@ relationships:
 
 ## TL;DR
 
-A ~32-minute episode of *Inside the Strategy Room* on the **[[McKinsey & Company]]** channel, published 8 September 2026. Host **[[Sean Brown]]** talks with **Andy West** and **Sébastien Lacroix**, global co-leaders of McKinsey's Strategy and Corporate Finance Practice, and **Whitney Zimmerman**, a distinguished expert in strategy. The three co-wrote the July 2026 HBR article *How to Ensure Your Company Acts on Your New Strategy*. The research also feeds *Strategy and Value*, a forthcoming book by West, Zimmerman and Tim Koller.
+A ~32-minute episode of *Inside the Strategy Room* on the **[[McKinsey & Company]]** channel, published 8 September 2026. Host **[[Sean Brown]]** talks with **Andy West** and **[[Sebastien Lacroix|Sébastien Lacroix]]**, global co-leaders of McKinsey's Strategy and Corporate Finance Practice, and **Whitney Zimmerman**, a distinguished expert in strategy. The three co-wrote the July 2026 HBR article *How to Ensure Your Company Acts on Your New Strategy*. The research also feeds *Strategy and Value*, a forthcoming book by West, Zimmerman and Tim Koller. Lacroix returns on [[2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy|the December episode on always-on strategy]].
 
 The claim in one sentence: **between strategy and execution there is a third, separate piece of work, called *mobilization*, and it is what most distinguishes the companies that climb McKinsey's power curve.**
 
@@ -106,7 +106,7 @@ The full auto-generated (ASR) English caption track: 314 segments, ending at 31:
 - [[concepts/dynamic-capabilities|dynamic-capabilities]]: mobilization as a named, measured instance of Teece's *seizing*.
 - [[concepts/strategic-foresight|strategic-foresight]]: AI for weak signals of advantage, and the finding that markets price in erosion that firms may not yet see.
 
-**Dangling** (single-source mention, deferred per [author-entity promotion](../../CLAUDE.md#author-entity-promotion)): Andy West, Sébastien Lacroix, Whitney Zimmerman, Tim Koller, Andrew Marshall.
+**Dangling** (single-source mention, deferred per [author-entity promotion](../../CLAUDE.md#author-entity-promotion)): Andy West, Whitney Zimmerman, Tim Koller, Andrew Marshall. Sébastien Lacroix was promoted to [[Sebastien Lacroix|Sébastien Lacroix]] on 2026-12-12, at his second appearance ([[2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy|always-on strategy, Dec 2026]]).
 
 ## Source quality note
 

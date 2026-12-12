@@ -6,9 +6,9 @@ tags: [retail, cloud, ai-infrastructure, hyperscaler-parent, big-tech]
 ticker: "AMZN"
 website: "https://www.amazon.com"
 confidence: 0.83
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 11
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 12
 ---
 
 # Amazon

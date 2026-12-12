@@ -28,7 +28,7 @@ Put together, these are one frontier, not five footnotes: **the field measures h
 ## Candidate sources (to gather / ingest)
 
 - **Primary-source ingest of Pan et al. (arXiv:2603.25723)** — would replace the second-hand SWE-bench-verified numbers with the paper's own methodology and let us check whether its lift is executed-and-tested or plan-level.
-- **Primary-source ingest of Lee/Khattab Meta-Harness (arXiv:2603.28052)** — Terminal-Bench-2 76.4% is an *executed* benchmark; ingesting it would give the cluster its clearest executed-outcome anchor and let us verify the transferability claim.
+- **Primary-source ingest of Lee/Khattab Meta-Harness (arXiv:2603.28052)** — Terminal-Bench-2 76.4% is an *executed* benchmark; ingesting it would give the cluster its clearest executed-outcome anchor and let us verify the transferability claim. *Done: [[2026-03-30-lee-meta-harness-end-to-end-optimization]] is a primary ingest of the 12-page preprint (noted 2026-12-12).*
 - **Any end-to-end harness-evolution benchmark** that runs the full localize → plan → execute → test loop and reports a pass/fail (or accept-rate) outcome, not a judged plan score. None currently in the wiki. Watch SWE-bench / Terminal-Bench leaderboards and the Harness Handbook project page ([ruhan-wang.github.io/Harness-Handbook](https://ruhan-wang.github.io/Harness-Handbook/)) for a follow-up with execution results.
 - **A replication of Karten's capability-floor result on coding harnesses** *(still open as of 2026-09-09 — Prime Agent supplies executed coding results but only on strong models, so the floor is untested)* — would test whether "below a capability floor, harness engineering doesn't help" is a general property or a Pokémon-specific artifact.
 
@@ -48,6 +48,19 @@ Put together, these are one frontier, not five footnotes: **the field measures h
 4. **No end-to-end localize→plan→execute→test benchmark has appeared.** The gap named in the candidate-sources list above is unfilled; Prime Agent's evidence is executed but not on that pipeline.
 
 **Net effect on the validation-tier table** the resolving synthesis will need: Prime Agent enters at the **executed-benchmark** tier, joining Meta-Harness's Terminal-Bench-2 result (which the wiki still holds second-hand) and sitting above [[2026-07-14-wang-shi-harness-handbook-behavior-localization|Harness Handbook's]] LLM-judged plans. The cluster's centre of gravity has moved toward executed evidence; the specific question that opened this thread has not been answered.
+
+## Update — a held-out test and a leakage audit, on legal work (2026-12-12)
+
+[[2026-12-06-niklaus-hugging-face-evolve-the-harness|Joel Niklaus's study, walked through on the Hugging Face channel]] adds a harness-evolution result measured where this thread asks. An agent executes the task, its deliverables are graded, and the grading uses a test split the search never saw. A Meta-Harness-style loop rewrote only the harness of a frozen DeepSeek V4 Pro on Harvey's LAB. It chose candidates on a 24-task dev set, with three trials each and a blended promotion gate. A leakage audit rejected any iteration that read the test split. The result was then reported on the 100-task held-out test: pooled criterion pass rate 63.4% → 80.1%, all-pass 0% → 5.0%.
+
+**For the validation-tier table:**
+
+1. **Tier.** An executed benchmark with an LLM judge (a Sonnet judge grades deliverables against a rubric), on a held-out split. That puts it above judged plans and below a human-accepted outcome.
+2. **Dev and test reported apart.** The dev frontier is 83.3% pooled and the test result 80.1%, a small drop. This is the kind of reporting the thread's gap is about.
+3. **Transfer, measured.** The tuned harness carried over within the DeepSeek V4 family (+13.5, +14.4) and stayed flat on Nemotron-3 Ultra (+0.4). See the [[agent-harness]] Debates bullet of 2026-12-12.
+4. **Capability floor: not tested.** The base model scores 0% all-pass but 63% pooled, and the loop helped it. Nemotron's flat result is untuned transfer, not a floor.
+
+**Why the thread stays open.** The figures are reported by the author's group, from one model and one run. The video shows the post only in part. Its baseline sections, including one titled *"General agent harnesses were worse than vanilla LAB,"* were not read. The end-to-end localize → plan → execute → test benchmark is still missing. The [[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|Harness² paper]] reports LAB with the same split sizes and is the comparison to make when the synthesis is written.
 
 ## How this thread should resolve
 

@@ -3,9 +3,9 @@ type: concept
 aliases: ["foundation model", "foundation models", "FM", "frontier model", "frontier models"]
 tags: [foundation-models, generative-ai, ai-research]
 confidence: 0.95
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 55
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 57
 quality_score: 0.99
 quality_notes: ['1 near-empty section(s)']
 ---
@@ -274,3 +274,18 @@ Its verdict on scaling: the laws *"remain empirically useful within constrained 
 ## Foundation models inside decision systems (added 2026-12-04)
 
 The sources on this page mostly treat foundation models as products: their scale, cost, openness and who leads. [[2025-05-12-huang-foundation-models-intelligent-decision-making|Huang, Xu, Wang et al. (The Innovation, May 2025)]], a 71-author review, treats them as parts of a decision system. Drawing on Yang et al. (2023), it lists the roles a model can take: perceiver (turning text, images, audio and video into a state), planner, decision-maker, actor (executing through tools such as APIs and Python), environment and its designer (the model simulates the world or writes the reward and transition functions), encoder, and human-machine interactor. Its framework table gives each of three roles a typical technique and typical flaws. As agent, chain of thought and RL, with *"low inference efficiency, safety verification, and alignment"* as flaws. As environment, generative simulation, with a *"significant Sim2Real gap"*. As interactor, retrieval-augmented generation, with *"high hallucination risk"*. The review argues that FMs move decision models from scenario-specific to *"scenario-versatile"*, compressing *"large-scale decision-making episodes into large-scale model parameters"*, and that scaling them needs decision data that is risky to collect with real robots: *"a classic chicken-and-egg dilemma"*. Its three routes around that dilemma are vision-language-action models trained on demonstrations (OpenVLA, RT-2), learning from internet video, and generated simulation (RoboGen, Genesis). The robotics-data section above (Gao, Mecka) treats the same data problem. The review collects no data of its own.
+
+## A carmaker's model, chip and data loop (added 2026-12-12)
+
+[[2026-11-30-gu-cnbc-tech-download-xpeng-ev-makers-become-ai-companies|Brian Gu of Xpeng (CNBC, Nov 2026)]] describes a vertically integrated stack for models in the physical world. Xpeng trains its driving model in the cloud and deploys it *"on edge with our own chips"*. Its Turing chip replaced NVIDIA chips in all its vehicles, because a third-party chip *"not built to fit your software specifically"* wastes compute. His argument is co-design: *"the chip and the model and the software and the tool chain"* built together. *"The same infrastructure and training"* is to take the cars from level 2+ assistance to level 4. The same *"core of physical AI"* (chips, tools, models, training infrastructure, closed-loop data) is to power the Iron humanoid. On data he makes [[2026-10-20-gao-huang-sequoia-training-data-mecka-robot-data-factory|Gao]]'s point from *Robotics foundation models are bound by data* (above) from a deployer's side: *"the most important and valuable data came from robot… deployment itself."* Simulation and world models still fall short of doing a job *"really precisely."* Hence Iron goes into Xpeng's own stores and offices next year (2027) before external sales. These are company claims, untested.
+
+## Generality as a lab incentive, and why leads do not last (added 2026-12-12)
+
+[[2026-12-02-babuschkin-yc-lightcone-betting-against-the-labs|Igor Babuschkin on YC's Lightcone (Dec 2026)]] led engineering on xAI's Grok models and worked at DeepMind and OpenAI before that. He gives an insider's reading of two things on this page.
+
+The first is why general models leave room for narrow ones. Proprietary models *"are trained for generality"*, and the big labs, *"interested in AGI"*, have a reason to keep pushing generality. A fine-tune on a narrow domain with good data *"can often outperform"* them.
+
+The second is why the lead keeps changing hands, which bears on §Scale, and a narrowing gap between labs. Labs have similar compute, and the recipes *"are also not that complicated."* The exception would be recursive self-improvement: *"that's my biggest worry right now that RSI will enable someone to really race ahead and be way more advanced than anybody else on Earth."* In his view, open-weight models help others keep pace.
+
+He expects strong local models on phones and laptops in five to ten years, limited by memory (*"RAM is very expensive these days"*). He sells fine-tuning, so his first point is also his market.
+

@@ -70,7 +70,8 @@ Progress is consolidated via **structured integration with executable test-based
 ## Linked entities and concepts
 
 - Concepts: [[concepts/multi-agent-failure-modes|multi-agent-failure-modes]], [[concepts/agent-fleet-management|agent-fleet-management]], [[concepts/agent-harness|agent-harness]], [[concepts/ai-agents|ai-agents]], [[concepts/agentic-engineering|agentic-engineering]]
-- **Dangling** (single-source mention, deferred): Jiayi Geng, Graham Neubig
+- **Entities:** [[Graham Neubig]] (promoted 2026-12-12 on his second source, [[2026-12-10-neubig-cmu-11-768-agents-for-coding|the CMU coding-agents lecture]]).
+- **Dangling** (single-source mention, deferred): Jiayi Geng
 
 ## Scope and reliability
 

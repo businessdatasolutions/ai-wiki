@@ -3,9 +3,9 @@ type: concept
 aliases: ["strategy", "business strategy", "corporate strategy", "competitive strategy"]
 tags: [strategy, strategic-planning, value-creation, value-capture, theory-of-winning, playing-to-win, value-stick, roger-martin, felix-oberholzer-gee, harvard-business-review]
 confidence: 0.95
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 27
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 28
 relationships:
   - type: supports
     target: strategic-foresight
@@ -330,3 +330,8 @@ His example is an unnamed technology conglomerate whose most valuable AI asset t
 [[2026-11-27-mckinsey-strategy-room-ai-value-gap|Pimenta da Gama on Inside the Strategy Room (Nov 2026)]] puts the work in order: strategy, then sizing the value pools, then the transformation. But strategy *"cannot be an exercise for the next three years and that's it"*. It sets the north star, and governance keeps *"a recurrent pulse on the market"* to adapt it. Levin adds the focus of the companies profiled in *Rewired*. Toyota's north star is selling more cars, Freeport-McMoRan's is more copper from every rock, and each put its AI effort into two capabilities at that leverage point.
 
 [[2026-12-03-mckinsey-global-banking-annual-review-ai-disruption-dividend|McKinsey Live on banking (Dec 2026)]] judges the same choice by capital. Asked whether banks should put capital efficiency first or bet on AI, Martinez Arroyo says both: *"bet on AI but take a lens into how capital efficient is the business where you are investing."* McKinsey puts the gain from directing AI to the businesses where it raises returns most at up to 4% higher net revenue over risk-weighted assets. Sohoni expects early movers to gain. Dallerup gives banks *"a couple of years"*, not the decade that online and mobile banking took.
+
+## Always-on strategy: triggers instead of the calendar (added 2026-12-12)
+
+[[2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy|Banholzer, Lacroix and Stumpner on Inside the Strategy Room (Dec 2026)]] take the recurring pulse a step further: strategy as a standing system rather than a calendar event. Lacroix's case for urgency is the power curve of economic profit among the 20,000 largest companies, *"getting steeper,"* and three pillars: *"I need to see differently. I need to manage differently and I need to lead differently."* Banholzer keeps strategy week but changes what it produces. It should *"set the sensing and the triggers we agree upon to take action and to delegate the task,"* on the model of a commander's intent, so that *"you don't need to readjudicate the problem later."* Money then moves through envelopes of spend released on proof points, with a quarterly or semi-annual step back. Lacroix contrasts budgets that move *"three, 5% max"* a year with the 30% of resources he says long-term decisions require. The episode continues [[2026-09-08-west-lacroix-zimmerman-mckinsey-why-strategy-needs-mobilization|the September episode on mobilization]], with Lacroix again; it is McKinsey describing its own approach, with unnamed clients.
+

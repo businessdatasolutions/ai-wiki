@@ -102,7 +102,7 @@ The full ~33:56 transcript was read end-to-end. Vitucci is a high-substance foun
 - **David Lieb** — YC partner; ex-Bump / Google Photos co-founder. First wiki mention.
 - **Grant Thornton** — Vitucci's pre-YC employer; top-20 US accounting firm. First wiki mention.
 - **Lora** — legal AI startup cited by Tom Blomfield as a *Harvey-equivalent on a tear*. First wiki mention; second-source promotion candidate as the legal-AI cluster grows.
-- **Harvey** — legal AI startup cited as the canonical lawyer-vertical-AI-success-story. First wiki mention.
+- [[Harvey]] — legal AI startup cited as the canonical lawyer-vertical-AI-success-story.
 
 **Concept pages touched:**
 

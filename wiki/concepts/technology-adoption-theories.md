@@ -4,9 +4,9 @@ title: Technology adoption theories
 aliases: ["technology adoption theories", "adoption theories", "classical adoption theories", "TAM", "Technology Acceptance Model", "UTAUT", "UTAUT2", "Unified Theory of Acceptance and Use of Technology", "diffusion of innovations", "Diffusion of Innovation", "DOI theory", "Rogers' diffusion of innovations", "TOE framework", "technology-organization-environment", "technology–organization–environment framework"]
 tags: [adoption-theory, tam, utaut, diffusion-of-innovations, rogers, toe-framework, tornatzky-fleischer, information-systems-research, firm-level, individual-level, ai-adoption]
 confidence: 0.90
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 18
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 20
 relationships:
   - type: supports
     target: enterprise-ai-adoption
@@ -128,3 +128,12 @@ Two sources on reorganizing around a general-purpose technology:
 ## Absorption blocked by the same bottlenecks (added 2026-12-04)
 
 [[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Ezra Klein on Odd Lots (Dec 2026)]] argues that general-purpose technologies spread slowly because *"the expansion can only go as fast as the weakest link"*: it *"takes a long time to implement electricity in the factories."* His test case is AlphaFold. He counts no AlphaFold-derived drug in any testing phase, and cites a paper finding that AlphaFold changed which proteins labs studied, not how much experimental work they did. Every later stage of drug development still applies. His remedy is a deliberate shift from frontier capability to diffusion: frontier development should *"basically stop for a while"* while effort goes to deployment in hospitals and government and to clearing bottlenecks such as clinical-trial rules. One commentator's proposal; the AlphaFold count is unsourced in the episode.
+
+## An adoption curve, told by a carmaker (added 2026-12-12)
+
+[[2026-11-30-gu-cnbc-tech-download-xpeng-ev-makers-become-ai-companies|Brian Gu, president of Xpeng, on CNBC (Nov 2026)]] describes electric-vehicle adoption in China in terms close to DOI, though he names no theory. The government white paper Xpeng read at its 2020 IPO set a goal of over 25% electrification by 2025: *"we exceeded 50%."* His mechanism is observability. Once the curve *"crosses let's say 10 to 20%. It is actually accelerating because everyone around you… you will say oh my friends bought one and you know they know how to charge vehicles."* Compatibility followed through infrastructure and habit: in most Chinese cities *"charging is no longer an anxiety,"* and *"people's life are designed by charging rather than adding fuel."* He expects other markets to follow with a *"3 to 5 year gap."* He also says who wins a new category. Xpeng's unpublished survey found that *"on the EV front a legacy brand doesn't hold any advantages,"* as phones went from Nokia and BlackBerry to the iPhone and Xiaomi. Kharpal's narration adds the government push behind China's EV industry (see the state-policy section above). These are the president's figures, given from memory, about EVs rather than AI.
+
+## Firm size, industry and trial in official US data (added 2026-12-12)
+
+The Census [[Business Trends and Outlook Survey]], as analysed by [[2026-12-01-kendall-nunn-yale-budget-lab-rapid-adoption-of-ai-by-firms|Kendall and Nunn (Dec 2026)]], shows two TOE contexts in one series. **Organisational: size.** In 2026Q3, 51.9% of firms with 250 or more employees used AI in the last two weeks, against 25.2% with 1–4 employees and 23.3% with 5–9. Under the old wording the smallest firms reported more use than every class but 250+ in most quarters, the U-shape the [[2026-04-03-allen-fed-feds-note-monitoring-ai-adoption-us-economy|FEDS Note]] saw moderating. **Environmental: industry.** Adoption runs from 9.5% in agriculture to 52.5% in Information; the authors name usefulness plus *"liability and insurance concerns, consumer reaction, the difficulty of change management, and cost."* Firms also try and drop: 10.2% of adopters expect to stop within six months (Bonney et al. 2026, cited in the article), which the authors read as firms *"learning as they do so about how useful (or not) it is."* That is the firm-level version of the trialability question above. And the extensive margin depends on the instrument: 25.5% of firms here, against the 68.6% the [[2026-07-01-stanford-del-adoption-monitor|Adoption Monitor]] reports from an executive survey.
+

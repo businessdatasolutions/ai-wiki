@@ -3,9 +3,9 @@ type: concept
 aliases: ["dynamic capabilities", "dynamic-capabilities", "Teece dynamic capabilities", "sense seize transform"]
 tags: [dynamic-capabilities, teece, strategic-renewal, digital-transformation, microfoundations]
 confidence: 0.95
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 105
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 112
 relationships:
   - type: supports
     target: enterprise-ai-adoption
@@ -400,3 +400,12 @@ The interview touches four more cells. **Portfolio balance**: the "3+3+3" strate
 ## Two McKinsey sources on portfolios of AI bets (added 2026-12-04)
 
 `digital-seizing/balancing-digital-portfolios` appears twice in one week. [[2026-11-27-mckinsey-strategy-room-ai-value-gap|Inside the Strategy Room (Nov 2026)]] treats it as choosing two to four domains out of 10 to 20. The criteria are value, feasibility, time to accretion, predictability and synergies: *"5 × 2 is very different than 2 × 5."* [[2026-12-03-mckinsey-global-banking-annual-review-ai-disruption-dividend|McKinsey Live on banking (Dec 2026)]] turns it into a capital rule: AI investment goes first to the businesses where it raises returns per unit of risk-weighted assets most.
+
+## An EV maker becomes a supplier of physical AI (added 2026-12-12)
+
+[[2026-11-30-gu-cnbc-tech-download-xpeng-ev-makers-become-ai-companies|Brian Gu of Xpeng (CNBC, Nov 2026)]] is a second Chinese manufacturer describing its own renewal on CNBC, after [[2026-11-20-liu-cnbc-managing-asia-foxconn-beyond-iphone|Foxconn]] above. His `strategic-renewal/business-model` move is from carmaker to supplier of physical-AI technology. The Turing chip is sold to Volkswagen China. A new unit, Xpeng AI engineering, is to offer chips, models and *"the physical AI core"* to industries Xpeng is not in. Robotaxis will run through partners, with Xpeng supplying the tech and product stack: `digital-transforming/navigating-innovation-ecosystems`. On `digital-seizing/balancing-digital-portfolios` he weighs internal against external options: its own chip, but not BYD-style integration of routine parts, since *"our strategy is to really control the core stack."* The `contextual/external-triggers` are a domestic market past 50% EV penetration and EVs as a new category in which, by Xpeng's survey, *"a legacy brand doesn't hold any advantages."* The president's own account, without financial figures.
+
+## Sensing wired to reallocation (added 2026-12-12)
+
+[[2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy|Inside the Strategy Room on always-on strategy (Dec 2026)]] describes a process that joins sensing to seizing directly. `digital-sensing/digital-scouting` becomes a standing intelligence layer: internal and external data wired to AI, plus *"the context of how you create value."* `digital-sensing/digital-scenario-planning` becomes triggers agreed in advance. `digital-seizing/strategic-agility` is capital allocation *"on a more continuous basis."* Banholzer's envelopes of spend, released on proof points and rebalanced at a quarterly or semi-annual step back, set the pace for `digital-seizing/balancing-digital-portfolios`. The barrier named is `contextual/internal-barriers`: planning by the calendar, and budgets that move *"three, 5% max"* a year. Lacroix locates the limit in the organisation, not the data: *"you go as fast as your organization can digest."* With [[2026-11-27-mckinsey-strategy-room-ai-value-gap|the AI value gap episode]] and [[2026-12-03-mckinsey-global-banking-annual-review-ai-disruption-dividend|McKinsey Live on banking]], this is the third McKinsey source in two weeks on moving capital between AI-era priorities. All three describe McKinsey's own methods.
+

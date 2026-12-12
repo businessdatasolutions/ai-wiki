@@ -3,9 +3,9 @@ type: concept
 aliases: ["agentic engineering", "Agentic Engineering", "agentic-engineering", "agent engineering"]
 tags: [agentic-engineering, vibe-coding, software-3.0, ai-agents, agent-harness, software-engineering, hiring, karpathy, codex-case-study]
 confidence: 0.95
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 93
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 97
 relationships:
   - type: depends-on
     target: agent-harness
@@ -392,3 +392,12 @@ Both are consultants' observations; neither gives a count.
 ## Why, what, how: a CIO's division of labour (added 2026-12-04)
 
 [[Marco Argenti]], Goldman's CIO, on [[2026-12-02-argenti-arthur-goldman-sachs-exchanges-ai-workplace|Goldman Sachs Exchanges (Dec 2026)]]: AI *"really collapsed the roles of product management and developer. There is no developer today that just reads a spec and executes that."* Developers are *"shifting left"*. The *why* is *"very human,"* the *what* is *"discussed with the agent,"* and the *how* is *"almost entirely in the hands of the agents."* Engineers keep the *how* only as *"the guidelines by which our agents… are actually creating code."* He also prefers prototypes to documents: *"do time… not talk time,"* building in *"days or hours"* instead of a spec, a Figma and a PowerPoint.
+
+## The factory's process as a file, with stages added as patterns settle (added 2026-12-12)
+
+[[2026-12-01-warp-factory-blueprints-software-factories-as-code|Warp's Factory Blueprints video (Dec 2026)]] shows a format for the factories *"defined in code"* that [[2026-10-19-lloyd-warp-what-it-takes-to-build-a-software-factory|Lloyd]] argued for. A YAML file lists a factory's stages and the agent worker for each. Its transitions carry conditions written as plain sentences (*"when: The goal is a change, and no spec is needed"*). The agent chooses the path, and it can skip stages on human instruction. The file is version-controlled and *"accessible to both developers and agents,"* so either can change how the factory works. Warp's advice moves from loose to fixed: *"start from a factory with zero stages, and let the agent decide how it orchestrates everything."* Then encode stages *"as you find the patterns you like … to get more predictability in your system to measure and improve it."* [[2026-11-23-de-halleux-github-universe-factory-mindset-agentic-workflows|De Halleux]] describes the same process-engineering role in another format, markdown compiled to GitHub Actions. Warp adds structure for predictability and measurement, not for capability. That is how it sits beside the subtraction principle on [[agent-harness]], which removes scaffolding the model no longer needs. The video is a vendor's product demo and gives no figures.
+
+## Goals overnight, and questions that do not block (added 2026-12-12)
+
+[[2026-12-08-steinberger-stanford-gsb-personal-ai-agents|Steinberger at AI@GSB (Nov 2026)]] describes how he works now. Since January the field has *"moved one way up, like the third generation of how you use agents. Now you give agents high-level goals and let them orchestrate."* His routine for a backlog of ideas: talk them through with an agent, let it ask everything it needs, then *"I'm going to bed now. You work until the morning."* A question tool that *"blocks everything"* stops that, so OpenAI built *"an async question tool so it can keep working instead of just stopping the world."* At OpenAI, he says, *"coding is more or less done"*, while deciding what to build still takes people who care. Much of the remaining craft is pushing models past their defaults: they *"assume that you wrote the other stuff"* and fit new code around it, so he tells them *"This is all slop. This is all yours. Clean this up."* [[2026-09-02-github-podcast-demystifying-ai-terms-loop-engineering-squads-harness|The GitHub Podcast]] credits him with *"stop prompting your agents, design loops"*; he does not use that phrase in this talk.
+

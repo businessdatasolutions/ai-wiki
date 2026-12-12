@@ -6,9 +6,9 @@ tags: [accelerator, venture-capital, silicon-valley, startup-school, startup-sch
 since: 2005
 website: "https://www.ycombinator.com"
 confidence: 0.95
-last_confirmed: "2026-11-16"
-accessed_at: "2026-11-16"
-source_count: 39
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 40
 ---
 
 # Y Combinator
@@ -185,3 +185,7 @@ Also of institutional note: Tan's **"harness wars"** call for 2027 preceded [[20
 ## The Lightcone on AI coworkers (added 2026-11-16)
 
 [[2026-11-14-tan-ugarte-yc-lightcone-rise-of-ai-coworkers|The Rise Of AI Coworkers (Lightcone, Nov 2026)]]: Lauren Tan and Roman Ugarte on building Grok Bot, with [[Garry Tan]] among the hosts. Hosts describe two YC deployments: Quartermaster, YC's open-source bot project, which inherits the user's permissions in each Slack channel (*"me as a GP has certain access as opposed to, let's say, a software engineer"*), and a chat system where YC's coding agents talk to each other *"like an internal Stack Overflow,"* which a host calls *"Moltbook internally at YC."* Quartermaster is probably the QM harness in [[2026-09-07-yc-paper-club-why-the-harness-matters-more-than-the-model|the Paper Club session]] recorded above; neither source says so.
+
+## The Lightcone on training your own model (added 2026-12-12)
+
+[[2026-12-02-babuschkin-yc-lightcone-betting-against-the-labs|He Helped Build Grok. Now He's Betting Against the Labs (Lightcone, Dec 2026)]]: [[Jared Friedman]] says YC told founders in 2025 not to train their own models, and that in 2026 *"it feels like that has flipped back and a lot of the YC companies in recent batches are"* training their own. On camera he has Claude fine-tune a Qwen model through the guest's company, River AI, for $46. A host: *"we're like heavily invested in the success of open source models."*

@@ -5,9 +5,9 @@ aliases: ["Hugging Face", "HuggingFace", "🤗"]
 tags: [hugging-face, open-source-ai, open-weight-models, model-hub, datasets, ai-builders, clem-delangue, nemotron, reachy, agentic-evals, github-for-ai]
 since: 2016
 confidence: 0.75
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 8
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 10
 relationships:
   - type: supports
     target: 2026-07-08-jensen-huang-why-companies-need-open-agent-systems

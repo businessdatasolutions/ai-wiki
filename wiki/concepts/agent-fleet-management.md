@@ -3,9 +3,9 @@ type: concept
 title: Agent fleet management
 aliases: ["agent fleet management", "managing agent fleets", "agent manager", "human as agent manager", "parallel agents", "agent orchestration at scale"]
 confidence: 0.75
-last_confirmed: "2026-12-04"
-source_count: 32
-accessed_at: "2026-12-04"
+last_confirmed: "2026-12-12"
+source_count: 33
+accessed_at: "2026-12-12"
 tags: [agent-fleet, parallelism, cloud-agents, isolated-workspaces, decision-fatigue, priority-queue, span-of-control, delegation, playbooks, token-economics]
 relationships:
   - type: part-of
@@ -192,3 +192,14 @@ GitHub Next is building **central agentic ops** to run campaigns across thousand
 - one engineer's Slack channel per multi-agent team, which moved from one-shot ambitious goals to standing problems such as scanning a codebase for vulnerabilities.
 
 People work with *"one Claude"* across contexts, not a crowd of agent identities. The cloud agents run on a customised system *"like Claude Tag"*.
+
+## Workers as sandboxes, split or merged by latency, cost and quality (added 2026-12-12)
+
+[[2026-12-01-warp-factory-blueprints-software-factories-as-code|Warp's Factory Blueprints video (Dec 2026)]] shows how Warp splits its own factory across agents:
+- a **foreman** works with the user *"at the front door,"* in its own sandbox;
+- a **researcher**, with *"its own sandbox and set of permissions,"* investigates first and can end the run with a cited answer;
+- a **task worker** does *"most of the heavy lifting."* Triage, design exploration, spec, implementation, security check and review all run *"inside of that context window"* before the work returns to the foreman;
+- a separate QA graph reviews the output.
+
+In the file, each stage names its `worker:`. Splitting the work into more sandboxes or merging it into one is framed as weighing *"latency, cost, and quality."* Warp says it ships tools to *"measure and benchmark these factories,"* but the video shows neither figures nor tools. The factory view doubles as a status board for the fleet, with run counts per stage and a banner for items waiting on a person. This is the agent layout inside the factory [[2026-10-19-lloyd-warp-what-it-takes-to-build-a-software-factory|Lloyd]] described.
+

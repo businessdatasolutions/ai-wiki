@@ -6,9 +6,9 @@ tags: [anthropic-economic-index, ai-research, anthropic, claude, ai-adoption]
 parent: "[[Anthropic]]"
 since: 2025
 confidence: 0.85
-last_confirmed: "2026-11-04"
-accessed_at: "2026-11-04"
-source_count: 6
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 8
 relationships:
   - type: part-of
     target: Anthropic

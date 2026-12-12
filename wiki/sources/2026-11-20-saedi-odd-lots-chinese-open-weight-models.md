@@ -68,7 +68,7 @@ What it adds to the wiki:
 1. **A buyer's model mix, stated as an operating rule.** Frontier models while building the product (the hosts call it the CapEx side), open-weight models for repeatable tasks in production (the OpEx side), judged by *"cost per completed task"* rather than price per million tokens.
 2. **A worked fine-tune.** Minerva fine-tuned Qwen on *"a few thousand"* graded examples of natural-language audience queries turned into SQL, and reports a model faster than the closed ones *"for our use case"* and better at the task.
 3. **The benefits of open weights, ranked by a user:** cost first, sovereignty and control second, bargaining power against the labs third.
-4. **Costs the corpus did not have:** the durability problem (a fine-tune does not carry over to the next release), fine-tuning prices at Fireworks AI, Harvey's reported $6 million in compute for its legal model, and what a data broker pays for a company's data.
+4. **Costs the corpus did not have:** the durability problem (a fine-tune does not carry over to the next release), fine-tuning prices at Fireworks AI, [[Harvey]]'s reported $6 million in compute for its legal model, and what a data broker pays for a company's data.
 5. **An abliterated DeepSeek model** at about $0.30 per million tokens, *"1/100 of the cost"* of Anthropic's Fable, and the guest's view that this, not data leaking to China, is the risk of open weights.
 6. **A distillation gauge and a compute heuristic.** Reflection AI's US open-weight model trailing the Chinese ones, and *"about a GPU's worth of token consumption per year"* per AI-native knowledge worker.
 
@@ -180,7 +180,7 @@ After Saedi leaves, the hosts draw out the points:
 - **Entities:** [[Bloomberg Podcasts]] (author), [[Anthropic]], [[OpenAI]], [[NVIDIA]], [[Cognition]].
 - **Neighbour sources (typed):** [[2026-08-11-huang-sequoia-own-your-intelligence-sovereign-ai]], [[2026-07-10-hugging-face-ceo-companies-done-renting-their-ai]], [[2026-10-05-chase-langchain-interrupt-nyc-opening-keynote]], [[2026-10-20-hamalainen-lala-takkar-mckinsey-economics-of-enterprise-ai]], [[2026-09-18-bloomberg-originals-how-china-plans-to-win-global-ai-race]], [[2026-09-18-reuters-on-assignment-inside-chinas-ai-race]], [[2026-09-30-chow-metalware-ai-firmware-vulnerability-research]], [[2026-11-10-ai100-ai-goes-mainstream-2026]], [[2026-10-07-ramineni-browserbase-fireflies-gives-software-away-free]].
 - **Also cited in the body (no typed edge):** [[2026-10-15-lin-stanford-ai-club-building-in-the-ai-era]], [[2026-10-21-lewis-nadeau-mckinsey-strategy-room-frontier-ai-cybersecurity]], [[2026-11-14-tan-ugarte-yc-lightcone-rise-of-ai-coworkers]].
-- **Dangling** (single-source mention, deferred): Odd Lots (the show; Bloomberg Podcasts is the author), Joe Weisenthal, Tracy Alloway, Daniel Saedi, Minerva, Bridgewater, Reflection AI, Modal, Thinking Machines, micro1, Silicon Data, Coinbase / Brian Armstrong, Greg Brockman. Named in several sources but without entity pages: Harvey, Fireworks AI, DeepSeek, Qwen (Alibaba), Kimi (Moonshot AI).
+- **Dangling** (single-source mention, deferred): Odd Lots (the show; Bloomberg Podcasts is the author), Joe Weisenthal, Tracy Alloway, Daniel Saedi, Minerva, Bridgewater, Reflection AI, Modal, Thinking Machines, micro1, Silicon Data, Coinbase / Brian Armstrong, Greg Brockman. Named in several sources but without entity pages: Fireworks AI, DeepSeek, Qwen (Alibaba), Kimi (Moonshot AI).
 
 ## Source quality
 

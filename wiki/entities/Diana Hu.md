@@ -6,9 +6,9 @@ tags: [diana-hu, y-combinator, ai-native-company, closed-loop-company, ai-founde
 affiliation: "[[Y Combinator]]"
 role: "General Partner, Y Combinator; ex-Co-founder/CTO of Escher Reality (YC S17; acquired by Niantic); ex-Head of AR Platform at Niantic; ex-Data Science Lead at OnCue TV (acquired by Verizon)"
 confidence: 0.85
-last_confirmed: "2026-11-17"
-accessed_at: "2026-11-17"
-source_count: 5
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 6
 ---
 
 # Diana Hu

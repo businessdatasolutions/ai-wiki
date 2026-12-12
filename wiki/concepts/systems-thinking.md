@@ -3,9 +3,9 @@ type: concept
 aliases: ["systems thinking", "systems-thinking"]
 tags: [systems-thinking, innovation, sustainability, design-thinking, breakthrough-thinking, wicked-problems]
 confidence: 0.95
-last_confirmed: "2026-11-23"
-accessed_at: "2026-11-23"
-source_count: 16
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 17
 relationships:
   - type: supports
     target: enterprise-ai-adoption
@@ -209,3 +209,8 @@ SORT file.name ASC
 ## Throughput or direction (added 2026-11-23)
 
 [[2026-11-22-mansour-lennys-podcast-everyone-becoming-a-builder|Sherif Mansour (Atlassian) on Lenny's Podcast (Nov 2026)]] names the constraint after Atlassian's all-builder squads went back to their roles: *"throughput's not our problem. Direction is our problem. Throughput's getting cheaper."* With many engineers, *"there's more throughput, so I need more people to steer the ship."* [[2026-09-25-charles-lennys-podcast-what-product-looks-like-when-coding-is-solved|Charles (Ramp)]], in *Bottleneck-chasing in product development* above, follows the constraint from coding to review, testing and human attention; [[2026-05-20-ng-deeplearningai-ai-dev-26-sf-future-of-software-engineering|Ng]] names deciding what to build as the new bottleneck. Mansour's internal post was titled *"direct the ship, don't row it."* A practitioner's framing without a formal method.
+
+## Ten steps to nine and a half (added 2026-12-12)
+
+On [[2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy|Inside the Strategy Room (Dec 2026)]] Banholzer warns about how AI time savings are counted: *"if only one person's workflow that's a chain of 10 others happens, you've effectively cut the time from… 10 steps to n[ine] and a half steps."* The unit of redesign has to be *"an end-to-end domain and workflow."* In his finance case the team set the aspiration for the whole function, redesigned the process, and only then added agents. Lacroix moves the constraint off the data: *"the limiting factor… is not the data, is the speed at which you can mobilize your organization."* The point sits beside [[2026-11-22-mansour-lennys-podcast-everyone-becoming-a-builder|Mansour]]'s *"throughput's not our problem. Direction is our problem"* above: a faster step leaves the rest of the chain, and the people who decide, as the limit. The episode's own results (insight to action from two weeks to a day; close to insight from 16 business days to one) do not say whether they measure one step or the chain.
+

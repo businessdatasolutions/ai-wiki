@@ -45,7 +45,7 @@ The **methodological primary source** behind the "observed exposure" labor measu
 
 - **Humility about forecasting.** Past approaches over-predicted: offshorability flagged ~¼ of US jobs as vulnerable, most of which kept healthy growth; government occupational forecasts "added little predictive value beyond linear extrapolation." The paper's aim is to **establish a measure now, before effects emerge, and revisit periodically** — so future analyses separate signal from noise rather than rationalising post-hoc.
 - **AI is more like the internet / China-trade than COVID.** Effects are likely gradual and confounded by the business cycle and trade policy — "most useful when the effects are ambiguous," not when they're unmistakable.
-- **Unemployment chosen as the priority outcome** (over job-postings or occupation-mix shifts à la Gimbel et al.) because it most directly captures *harm*: a decline in postings for one exposed role may be offset by openings in a related one, but an unemployed worker wants a job and hasn't found one.
+- **Unemployment chosen as the priority outcome** (over job-postings or occupation-mix shifts à la [[Martha Gimbel|Gimbel]] et al.) because it most directly captures *harm*: a decline in postings for one exposed role may be offset by openings in a related one, but an unemployed worker wants a job and hasn't found one.
 
 ## What was actually ingested
 

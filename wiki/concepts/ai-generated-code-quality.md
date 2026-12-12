@@ -3,9 +3,9 @@ type: concept
 title: AI-generated code quality and security
 aliases: ["AI-generated code quality", "AI code security", "slopsquatting", "package hallucination", "AI technical debt", "AI-introduced defects"]
 confidence: 0.95
-last_confirmed: "2026-12-04"
-source_count: 10
-accessed_at: "2026-12-04"
+last_confirmed: "2026-12-12"
+source_count: 11
+accessed_at: "2026-12-12"
 tags: [code-quality, security, owasp, slopsquatting, package-hallucination, technical-debt, code-smells, supply-chain, static-analysis, flat-scaling]
 relationships:
   - type: part-of
@@ -120,3 +120,8 @@ The [[2026-11-10-ai100-ai-goes-mainstream-2026|AI100 2026 report]] states the co
 ## Gates an agent cannot edit, and slopsquatting stopped at the lock file (added 2026-11-23)
 
 [[2026-11-23-google-cloud-tech-why-agent-demos-break-in-production|Google Cloud Tech's four-layer video (Nov 2026)]] has Aron Eidelman restate, as one layer of a blueprint, the workflow he showed in [[2026-10-20-pettit-eidelman-galloway-google-cloud-security-review-with-agents|the October livestream]]. *"A prompt is just advice."* His deterministic checks: compilers, type checkers, tests with fixed inputs, lint rules, secret scanners, *"source component analysis"* and rule-based security tests, which are *"less expensive than using tokens"* and point to the exact file and line. Security is *"a part of quality"*: an agent that *"ignores helper functions you already have"* does harm without a vulnerability. On every commit he runs secret scanning and static analysis (*"SQL queries with string concatenation or unvalidated user input"*), and pins and scans new packages in lock files, which *"stops slopsquatting"*. The mechanism is measured in [[2025-06-12-spracklen-package-hallucinations-code-generating-llms|Spracklen et al.]]. A worked failure on screen: rule `tenant-filter-required` in `api/invoices.py` at line 87, failing `assert status == 403`, sent *"straight back to the agent"*, with three retries before a human takes over. The agent must never be able to edit gate configurations or hook scripts.
+
+## What the training signal rewards (added 2026-12-12)
+
+[[2026-12-10-neubig-cmu-11-768-agents-for-coding|Neubig (CMU 11-768, Dec 2026)]] explains code quality from the training side. Coding models are trained by reinforcement learning on whether tests pass, so the reward sees correctness and little else. Efficiency, for single-step code, was *"mostly not factored into training"*; NoFunEval, which also scores runtime, maintainability and security, is the exception he names. Asked why models write so many comments, he offers only hypotheses: training code has them, comments may buy thinking tokens, and providers now add a code-quality judgement to the reward. Someone in the room adds that readability judgements from human annotators feed reward models. The tests themselves are weak: loose tests pass wrong code, and tasks often leave out checks the tests make. On maintainability across many changes, he calls *"making a huge mess of the code base"* *"a big problem with some coding agents"*, the gap the SWE Milestone benchmark targets. The correct-is-not-good theme on this page has a training-time cause here: the signal rewards what the tests check.
+

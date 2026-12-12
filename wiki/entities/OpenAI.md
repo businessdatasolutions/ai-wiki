@@ -5,9 +5,9 @@ aliases: ["OpenAI"]
 tags: [openai, ai-lab, foundation-models, chatgpt, gpt-4, gpt-5, codex, agentic-engineering, sora, custom-gpts, public-benefit-corporation, nonprofit-foundation]
 since: 2015
 confidence: 0.95
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 71
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 75
 relationships:
   - type: published-by
     target: 2025-10-05-patwardhan-et-al-openai-gdpval
@@ -140,3 +140,4 @@ In [[2026-11-20-saedi-odd-lots-chinese-open-weight-models|Saedi's Odd Lots inter
 
 - On [[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Odd Lots (Dec 2026)]] Ezra Klein says OpenAI *"casually solved the two fundamental unsolved problems"* in his father's field of mathematics on the day it released a new model; neither the problems nor the model are named.
 - ChatGPT is one of the three assistants on McKinsey's 2026 banking consumer slide ([[2026-12-03-mckinsey-global-banking-annual-review-ai-disruption-dividend|McKinsey Live, Dec 2026]]).
+- [[2026-12-08-steinberger-stanford-gsb-personal-ai-agents|Steinberger at AI@GSB (Nov 2026)]], from inside: the agent *Dots*, a second model (*Guardian*) that checks risky agent actions such as file uploads, an async question tool, and about 30% of pull requests merging automatically.

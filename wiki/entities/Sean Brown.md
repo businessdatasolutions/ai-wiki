@@ -6,9 +6,9 @@ tags: [mckinsey, inside-the-strategy-room, podcasting, strategy, corporate-finan
 affiliation: "[[McKinsey & Company]]"
 role: "Host, Inside the Strategy Room (McKinsey Strategy & Corporate Finance Practice)"
 confidence: 0.80
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 6
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 7
 relationships:
   - type: part-of
     target: McKinsey & Company
@@ -49,3 +49,7 @@ Hosts [[2026-10-30-houssard-kordestani-liu-lundberg-mckinsey-ma-ai-value-creatio
 ## Host on the AI value gap (added 2026-12-04)
 
 - **[[2026-11-27-mckinsey-strategy-room-ai-value-gap]]** (27 Nov 2026): host, with Rob Levin, José Pimenta da Gama and Ana Paula Guimarães, on why AI adoption has not reached earnings and on domains as the unit of transformation.
+
+## Host on always-on strategy (added 2026-12-12)
+
+- **[[2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy]]** (10 Dec 2026): host, with [[Sebastien Lacroix|Sébastien Lacroix]], [[Matt Banholzer]] and Peter Stumpner, on replacing the planning calendar with agreed triggers and continuous reallocation. He raises the McKinsey finding that an LLM gives different answers about a company's finances depending on context, and asks whether people will become too dependent on the tools.

@@ -6,9 +6,9 @@ tags: [garry-tan, y-combinator, gstack, gbrain, ai-founder-type, startup-school,
 affiliation: "[[Y Combinator]]"
 role: "President & CEO, Y Combinator (since 2023); founder/engineer; ex-Palantir #10; Posterous co-founder"
 confidence: 0.95
-last_confirmed: "2026-11-16"
-accessed_at: "2026-11-16"
-source_count: 10
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 12
 ---
 
 # Garry Tan
@@ -152,3 +152,7 @@ At [[2026-09-30-yc-root-access-startup-industrial-base-dc|The Startup Industrial
 ## Review at tens of millions of tokens (added 2026-11-16)
 
 Hosting [[2026-11-14-tan-ugarte-yc-lightcone-rise-of-ai-coworkers|the Lightcone with Lauren Tan and Roman Ugarte (Nov 2026)]], Tan describes his software factory, Cappy: a captain agent over *"10 or 15 threads working all the time"* that learns from his transcripts *"when do I intervene, when do I say just do it."* GStack's ship skill *"always consumes like tens of millions of tokens"*; he wants 10 million a run, and his agent, which has come down from 50 to 30 million, cites held-out evals on 30 bug types and will go no lower. Lauren Tan names GStack as the inspiration for her own skill set, PStack.
+
+## Skills into weights? (added 2026-12-12)
+
+Hosting [[2026-12-02-babuschkin-yc-lightcone-betting-against-the-labs|the Lightcone with Igor Babuschkin (Dec 2026)]], Tan puts his personal OpenClaw at *"like 600 skills"* and *"like $100,000 a year"*. He asks whether his daily feedback could be *"baked into the weights"* of a cheaper model, and calls his harness and GBrain work an attempt *"to get what continual learning would give me but using in context."* Compare the keynote above, where the frontier model stays rented and the owned asset is context.

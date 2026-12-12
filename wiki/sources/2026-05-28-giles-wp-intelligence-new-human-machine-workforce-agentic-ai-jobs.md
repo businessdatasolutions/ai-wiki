@@ -54,7 +54,7 @@ relationships:
     confidence: 0.75
   - type: supports
     target: 2025-11-25-yee-mgi-agents-robots-and-us-skill-partnerships
-    via: "Convergent on the **skills-matter-more-than-job-titles** macro-trend and the **agent-centric occupation cluster** prediction. Giles names *'a world in which skills matter more than formal job titles'* and *'more gig-like work within companies'* as expected outcomes in the lead key-takeaways. MGI (Nov 2025) quantifies the same shift via the **Skill Change Index** + the **agent-centric quadrant** (30% of US workforce, $70k avg pay — knowledge-work occupations where the wage-premium is at risk). The Coursera 2026 Job Skills Report Giles cites — *120% YoY growth in critical-thinking-course enrollments* across 6M learners — is the demand-side empirical anchor for MGI's *skill-evolution-not-elimination* finding."
+    via: "Convergent on the **skills-matter-more-than-job-titles** macro-trend and the **agent-centric occupation cluster** prediction. Giles names *'a world in which skills matter more than formal job titles'* and *'more gig-like work within companies'* as expected outcomes in the lead key-takeaways. MGI (Nov 2025) quantifies the same shift via the **Skill Change Index** + the **agent-centric quadrant** (30% of US workforce, $70k avg pay — knowledge-work occupations where the wage-premium is at risk). The [[Coursera]] 2026 Job Skills Report Giles cites — *120% YoY growth in critical-thinking-course enrollments* across 6M learners — is the demand-side empirical anchor for MGI's *skill-evolution-not-elimination* finding."
     confidence: 0.75
   - type: supports
     target: 2026-04-30-ai-index-report-2026

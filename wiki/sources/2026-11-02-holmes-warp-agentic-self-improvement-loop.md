@@ -57,7 +57,7 @@ Warp released the method as an open-source skill, **Skill Doctor**, for any harn
 
 ### Warp Factories, team-wide
 
-In the factory product, runs from the whole team are scored by a lightweight model, plotted over time per scorer, and costed; a self-improvement agent opens pull requests against the factory definition. His example: the triage agent could not spawn a subagent because of missing harness configuration, and *"kept wasting tool calls trying to figure out what was wrong."* The point of visible scores: you can see whether a shipped skill change improved anything, or whether a model change degraded a scorer. *"They'll always report back that something worked."*
+In the factory product, [[Warp Factories]], runs from the whole team are scored by a lightweight model, plotted over time per scorer, and costed; a self-improvement agent opens pull requests against the factory definition. His example: the triage agent could not spawn a subagent because of missing harness configuration, and *"kept wasting tool calls trying to figure out what was wrong."* The point of visible scores: you can see whether a shipped skill change improved anything, or whether a model change degraded a scorer. *"They'll always report back that something worked."*
 
 ## Visual canon
 
@@ -148,7 +148,7 @@ The full talk (18:34, `length_seconds: 1114`) from the transcript panel, 188 lin
 - [[concepts/agent-development-lifecycle|agent-development-lifecycle]], [[concepts/agent-harness|agent-harness]], [[concepts/agent-fleet-management|agent-fleet-management]], [[concepts/agentic-engineering|agentic-engineering]] — updated in this ingest.
 - [[concepts/dynamic-capabilities|dynamic-capabilities]] — the cell tagged above.
 
-**Dangling** (single-source mention, deferred): Benjamin Holmes, Skill Doctor, Warp Factories, Kent C. Dodds, Matt Pocock, AI Engineer (New York).
+**Dangling** (single-source mention, deferred): Benjamin Holmes, Skill Doctor, Kent C. Dodds, Matt Pocock, AI Engineer (New York).
 
 ## Scope and reliability
 

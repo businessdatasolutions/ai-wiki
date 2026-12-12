@@ -66,7 +66,7 @@ Firm size and samples (percent):
 
 ## Method and definitions
 
-- **BTOS.** Census Bureau, fortnightly, 1.2 million businesses in rotating cohorts; about 20,000 responses per survey at the end of 2025. Legacy question: *"In the last two weeks, did this business use Artificial Intelligence (AI) in producing goods or services?"* From November 2025: use *"in any of its business functions."* The note uses a four-period moving average. About 10-11% of respondents answer *"do not know."*
+- **BTOS.** The Census Bureau's [[Business Trends and Outlook Survey]], fortnightly, 1.2 million businesses in rotating cohorts; about 20,000 responses per survey at the end of 2025. Legacy question: *"In the last two weeks, did this business use Artificial Intelligence (AI) in producing goods or services?"* From November 2025: use *"in any of its business functions."* The note uses a four-period moving average. About 10-11% of respondents answer *"do not know."*
 - **RPS.** Bick, Blandin and Deming's quarterly household survey since August 2024, 5,000-6,000 responses: *"Do you use Generative AI for your job?"*
 - **SBU.** Atlanta Fed's monthly executive survey, run with Steven Davis and Nicholas Bloom; AI questions asked once, November 2025, 1,032 responses. Firms tick from seven AI categories, including *"Text generation using large language models."* Employment weighting approximates the share of the labour force at adopting firms.
 - **Status.** FEDS Notes are staff views, *"shorter and less technically oriented"* than working papers, and do not represent the Board.

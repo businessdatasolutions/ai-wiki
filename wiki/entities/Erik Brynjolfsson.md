@@ -7,9 +7,9 @@ affiliation: "[[Stanford Digital Economy Lab]] / [[Stanford HAI]] / NBER"
 role: "Director, Stanford Digital Economy Lab; AI Index Steering Committee member"
 contact: "erikb@stanford.edu"
 confidence: 0.95
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 17
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 18
 relationships:
   - type: part-of
     target: Stanford-Digital-Economy-Lab

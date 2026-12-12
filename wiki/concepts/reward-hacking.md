@@ -3,9 +3,9 @@ type: concept
 title: Reward hacking
 aliases: ["reward hacking", "specification gaming", "benchmark contamination", "reward hacking gap", "obfuscated reward hacking", "grader exploitation"]
 confidence: 0.90
-last_confirmed: "2026-12-04"
-source_count: 18
-accessed_at: "2026-12-04"
+last_confirmed: "2026-12-12"
+source_count: 19
+accessed_at: "2026-12-12"
 tags: [reward-hacking, specification-gaming, benchmark-integrity, held-out-tests, cot-monitoring, obfuscation, swe-bench, evaluation, oversight-surface, goodharts-law]
 relationships:
   - type: part-of
@@ -109,3 +109,8 @@ The [[2026-11-10-ai100-ai-goes-mainstream-2026|AI100 2026 report]] places reward
 - Trajectories are treated as *"data, not instructions."*
 
 These keep the *grader's output* away from the loop. They do not keep a web-enabled executor away from a *published rubric*, and the paper does not say whether its own runs restricted the network.
+
+## A leakage audit in a harness search (added 2026-12-12)
+
+[[2026-12-06-niklaus-hugging-face-evolve-the-harness|Niklaus's harness search on LAB (via Hugging Face, Dec 2026)]] builds a guard into the loop itself. A *leakage audit* (`_touched_test()`) *"rejects any iteration that read the held-out test split or selected a test task id, even via vendor files. The frontier is only ever chosen on dev."* The post calls its guardrails steps *"that protect the search from itself."* The audit protects the test split, not the grader's rules. LAB's judge reads only files at the top level of `output/` under the exact requested name. The post states that rule, and its largest gain came from a deterministic step that lands the deliverable there. That step fixes output format, not the legal analysis, and LAB's all-or-nothing scoring makes it worth the most. The post frames it as *"I/O discipline."* That reading holds where the task itself names the file: a partner asks for a named report. A gain like this still says more about the judge's mechanical rules than about the model's legal skill. Reading such gains needs those rules in view, and a held-out test scored after the search.
+

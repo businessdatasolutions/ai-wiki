@@ -6,9 +6,9 @@ tags: [github, microsoft-subsidiary, github-copilot, copilot-coding-agent, agent
 parent: "[[Microsoft]]"
 website: "https://github.com"
 confidence: 0.85
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 14
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 15
 relationships:
   - type: part-of
     target: Microsoft

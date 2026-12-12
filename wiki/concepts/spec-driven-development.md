@@ -4,9 +4,9 @@ title: Spec-driven development
 aliases: ["spec-driven development", "Spec-driven development", "specification-driven development", "SDD", "spec-first development", "spec-anchored development", "spec-as-source", "truth-driven development", "agent specs"]
 tags: [spec-driven-development, sdd, specifications, spec-first, spec-anchored, spec-as-source, spec-kit, kiro, openspec, ears, gherkin, rfc-2119, constitution, spec-drift, under-specification, intent, vibe-coding, agentic-engineering, coding-agents, review-shift]
 confidence: 0.75
-last_confirmed: "2026-11-22"
-accessed_at: "2026-11-22"
-source_count: 9
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 10
 relationships:
   - type: part-of
     target: agentic-engineering
@@ -79,6 +79,10 @@ From Kmiecik, the only source that lists them:
 ## Spec, evals and context as a team's stack (added 2026-11-22)
 
 A slide in [[2026-11-19-george-hrncirik-ignite-becoming-a-frontier-firm|Microsoft's Ignite 2026 session]] puts the spec at the base of an "AI-first stack" for a whole product team rather than one developer. *"Zero-base the work: don't add agents to today's process. Build the stack the agent runs on."* The stack is **SPEC** (*"write the intent"*), **EVALS** (*"define what's good"*) and **CONTEXT** (*"set context for agents"*). The team that built Copilot Cowork was nine people (three meta-engineers, three meta-designers, three meta-PMs) with agents, *"working from a shared context and evals"*. Its shared layer is *"context · evals · agent definitions."* The slide reports 18.6K commits and a first release in 35 days. Neither speaker discusses the slide. [[2026-09-16-microsoft-becoming-a-frontier-firm-second-edition|Microsoft's Frontier Playbook, second edition (Sept 2026)]] names the method: the squad *"truly 'zero-based' the work by taking an 'automate everything' mindset and implementing a spec-driven development approach."* It counts *"the spec, prompt, eval, skill, agent behavior, operating rule, or architecture pattern"* as the reusable prize, to be published to a shared library. Neither source says how the specs were written or reviewed. It places the spec alongside evals as the inputs a team maintains.
+
+## The spec as a gated stage in a factory (added 2026-12-12)
+
+In [[2026-12-01-warp-factory-blueprints-software-factories-as-code|Warp's Factory Blueprints video (Dec 2026)]], the spec is a stage in a factory definition rather than a team habit. The triage stage decides whether a spec is needed: one of its outputs is *"spec: whether a spec is needed, and why."* It routes to the spec stage *"when: A spec is needed, or the requester asked for one,"* and otherwise straight to implementation or back to the requester. The spec stage produces *"the draft pull request holding the committed spec"* and *"the choices the requester made, and the assumptions recorded."* It hands on to implementation only *"when: The requester approved the spec."* Until then, the narration says, the agent *"will cycle with you until you reach consensus."* In the taxonomy above, that spec is at least spec-anchored when written, since it is committed in a pull request. Whether it is kept in sync with the code afterwards is not shown. The design makes the spec a decision per task, taken at triage. It also writes §5's upstream review into the workflow as a declared gate.
 
 ## When it is and is not the right tool
 

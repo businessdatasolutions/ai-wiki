@@ -3,9 +3,9 @@ type: concept
 aliases: ["AI agent", "AI agents", "agentic AI", "autonomous agents", "agent", "agents"]
 tags: [ai-agents, agentic-ai, generative-ai, automation, ai-deployment]
 confidence: 0.95
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 97
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 99
 relationships:
   - type: instance-of
     target: generative-ai
@@ -380,3 +380,8 @@ Bespoke Labs' analysis of twelve models on its AutoResearchExam, read in [[2026-
 ## Two agent traditions in one survey, and attacks aimed at agents (added 2026-12-04)
 
 [[2025-05-12-huang-foundation-models-intelligent-decision-making|Huang, Xu, Wang et al. (The Innovation, May 2025)]] review LLM agents alongside the older reinforcement-learning sense of an agent, which acts in an environment, receives rewards and learns a policy. They cover offline, meta, hierarchical and multi-agent RL and say the two traditions are *"increasingly intertwined"*. Their agent diagram, adapted from Lilian Weng's 2023 post, has five parts: perception, short-term memory (*"limited by the context window"*), long-term memory, planning (chain of thought, self-consistency, tree of thoughts), tools and action. Reflection, self-critique and subgoal decomposition feed back into planning. It names the same parts as the augmented LLM in [[2024-12-19-anthropic-building-effective-agents|Anthropic's Building effective agents]]. The survey names three limits of LLM agents: weak handling of non-text signals, latency in high-frequency control, and safety without alignment. It also lists attacks that exist only because an agent has memory, tools and demonstrations: prompt injection through tools, **agent memory poisoning** (misleading entries in the retrieval database) and backdoors planted in **plan-of-thought** demonstrations. Its defences are delimiters, paraphrasing, shuffling the demonstrations and perplexity checks on memory. Its strategic-reasoning examples are games: StarCraft, Werewolf, Minecraft and TMGBench.
+
+## The personal agent, from OpenClaw's author (added 2026-12-12)
+
+[[2026-12-08-steinberger-stanford-gsb-personal-ai-agents|Steinberger at AI@GSB (Nov 2026)]], creator of OpenClaw and now working on OpenAI's agent *Dots*, explains why a personal agent is hard to make useful. Good AI is invisible: *"one of those chat boxes in the lower right corner that can actually do anything, then it's bad AI."* Each use case has to be hill-climbed until it needs no extra step, or people do it themselves. He bets on one agent for many tasks over swarms of bots, which are *"a massive token burner"*, and keeps separate agents only for separate permissions. He expects teams to be the stronger case: OpenClaw's second phase is an agent a whole team prompts together, the multiplayer property in the persistent-agents section above. Next he wants an agent that *"constantly thinks about"* what could help him, and agents that improve their weights overnight instead of re-reading text files; both are *"impossibly expensive"* today. His lesson from OpenClaw: *"reliability is the product,"* so an agent for most people must be hosted. His warning that an agent buying on Amazon *"will probably get blocked"* matches the closed-doors section above.
+

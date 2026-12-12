@@ -3,9 +3,9 @@ type: concept
 aliases: ["ReAct", "Reason+Act", "reason-act-observe loop", "reasoning and acting", "ReAct framework", "ReAct paradigm"]
 tags: [react, reasoning-and-acting, agentic-loop, chain-of-thought, tool-use, llm-agents, interpretability, human-in-the-loop, foundational]
 confidence: 0.9
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 11
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 12
 relationships:
   - type: authored-by
     target: Shunyu-Yao
@@ -107,3 +107,8 @@ In [[2026-11-13-ryan-stanford-cs329z-dspy-vs-langgraph|Ryan's CS329Z lecture (Oc
 ## ReAct in a decision-making survey's planning lineage (added 2026-12-04)
 
 [[2025-05-12-huang-foundation-models-intelligent-decision-making|Huang, Xu, Wang et al. (The Innovation, May 2025)]] place ReAct in a lineage of planning methods that starts before LLMs. First comes classical hierarchical task-network planning, then World Models (Ha & Schmidhuber 2018, planning in a learned latent space of the environment). Tool learning follows (Toolformer, ToolLLM, OS-Copilot), then ReAct, which *"combines CoT reasoning with dynamic tool usage"*, then world-knowledge models and Voyager. The survey credits ReAct to *"Google DeepMind"* and describes it twice in the same section; the [[2022-10-06-yao-et-al-react-synergizing-reasoning-acting|paper]] itself gives Princeton University and Google Research, Brain team. Cite the paper for authorship.
+
+## Agentless: a fixed pipeline that briefly beat the loop (added 2026-12-12)
+
+[[2026-12-10-neubig-cmu-11-768-agents-for-coding|Neubig's CMU lecture on coding agents (Dec 2026)]] teaches the coding agent's loop as localize, edit, verify: find the code and reproduce the behaviour, change it, run the tests, and let the failures guide the next step. That is this page's reason–act–observe cycle applied to a repository. He sets it against **Agentless**, a fixed pipeline that predicts files, then functions, then lines, and writes one patch without a tool loop. It was *"for a short time, frustratingly effective"*. His explanation is about training, not architecture: models *"were trained very heavily to be good at single-step code resolution, and they were not trained very heavily to be good at agentic tool calling and verification loops."* Once they were, the loop won: *"Typically now everybody uses agents."* On this account the loop's advantage depended on the model being trained for it.
+

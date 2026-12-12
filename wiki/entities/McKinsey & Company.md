@@ -4,9 +4,9 @@ kind: organization
 aliases: ["McKinsey", "McKinsey & Company", "McKinsey and Company", "QuantumBlack"]
 tags: [mckinsey, mgi, mckinsey-talks-operations, mckinsey-talks-talent, global-business-services, built-environment, management-consulting, quantumblack, ai-research, tech-ai-transformation, agent-augmented-workforce, outcome-underwriting, post-controversy-governance, future-arenas, omniscalers, skill-change-index, workforce-skills, corporate-venture-building]
 confidence: 0.95
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 36
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 37
 relationships:
   - type: employs
     target: Roberta-Fusaro
@@ -83,6 +83,8 @@ Global management consulting firm; runs **QuantumBlack** as its AI arm and **[[M
 - **Jason Bello** — McKinsey **Senior Partner**; interviewee on [[2026-07-01-bello-mckinsey-podcast-serial-builder-advantage|the serial-builder-advantage episode]], the source of the corporate-venture-building research discussed there. First wiki mention; deferred (single source).
 - **Tanguy Catlin** — McKinsey **Senior Partner** and [[McKinsey Global Institute|MGI]] Director; interviewee on *[[2026-07-09-catlin-mckinsey-podcast-real-ai-advantage|The real AI advantage]]*, source of the productivity-vs-reinvention thesis discussed there. First wiki mention; deferred (single source).
 - [[Lucia Rahilly]] — named in the stock sign-off outro on [[2026-06-18-ramaswamy-mckinsey-every-company-software-company|the Ramaswamy episode]], [[2026-07-01-bello-mckinsey-podcast-serial-builder-advantage|the Bello episode]], and [[2026-07-09-catlin-mckinsey-podcast-real-ai-advantage|the Catlin episode]] — three mentions, still sign-off-only every time. **Promoted to an entity page on this ingest** per the MGI-precedent 3rd-mention threshold, rather than deferring indefinitely; her actual role (fixed co-host vs. rotating interviewer) remains an open question on her page.
+- [[Matt Banholzer]] — senior partner, Chicago; global leader of the strategic growth and innovation practice; Inside the Strategy Room guest (Aug and Dec 2026)
+- [[Sebastien Lacroix|Sébastien Lacroix]] — senior partner, Paris; global co-leader of the strategy and corporate finance practice; Inside the Strategy Room guest (Sep and Dec 2026)
 
 ## MGI directors and partners
 
@@ -140,3 +142,7 @@ SORT file.name ASC
 
 - [[2026-11-27-mckinsey-strategy-room-ai-value-gap]]: Rob Levin (QuantumBlack), José Pimenta da Gama and Ana Paula Guimarães on why AI adoption has not reached earnings and on domains as the unit of transformation.
 - [[2026-12-03-mckinsey-global-banking-annual-review-ai-disruption-dividend]]: the first McKinsey Live webcast in the wiki; Vik Sohoni, Klaus Dallerup and Javier Martinez Arroyo present the Global Banking Annual Review 2026 (record profits of $1.3 trillion, a benchmark of 52 agentic builds, ROE scenarios to 2028).
+
+## Always-on strategy on Inside the Strategy Room (added 2026-12-12)
+
+- [[2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy]]: [[Sebastien Lacroix|Sébastien Lacroix]], [[Matt Banholzer]] and Peter Stumpner (Dangling) on moving strategy from a planning calendar to agreed triggers, live signals and continuous reallocation; McKinsey's *Rewired* 1:3:5 effort rule, the executive desk, and an FP&A case. Both Lacroix and Banholzer get entity pages on this ingest.

@@ -3,9 +3,9 @@ type: concept
 aliases: ["OSINT", "open-source intelligence", "open source intelligence"]
 tags: [osint, cybersecurity, infosec, reconnaissance, attack-surface, threat-intelligence]
 confidence: 0.75
-last_confirmed: "2026-10-03"
-accessed_at: "2026-10-03"
-source_count: 3
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 4
 relationships:
   - type: part-of
     target: attack-surface-management

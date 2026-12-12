@@ -5,10 +5,10 @@ aliases: ["Neil Thompson", "Neil C. Thompson"]
 tags: [neil-thompson, mit, futuretech, economist, expertise, task-bundling, automation-economics]
 affiliation: "MIT (FutureTech project; cross-appointed at CSAIL and the MIT Initiative on the Digital Economy)"
 role: "Director, MIT FutureTech research project; studies the economic and technical foundations of progress in computing"
-confidence: 0.75
-last_confirmed: "2026-07-14"
-accessed_at: "2026-07-14"
-source_count: 2
+confidence: 0.8
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 3
 relationships:
 ---
 

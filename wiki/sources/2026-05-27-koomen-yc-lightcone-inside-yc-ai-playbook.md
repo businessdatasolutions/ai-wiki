@@ -54,7 +54,7 @@ A ~46:30 talk + panel on the [[Y Combinator]] *Lightcone* podcast, published 27 
 - **[[Garry Tan]]** — YC President and CEO; hosts. Already a substantive entity in the wiki via [[2026-04-23-tan-yc-how-to-make-claude-code-your-ai-engineering-team-gstack|GStack talk]] and the [[2026-05-20-tan-hu-stanford-cs153-ai-native-company-1000x-engineer|Stanford CS153 talk with Diana Hu]].
 - **[[Diana Hu]]** — YC partner; co-host. Already substantive.
 - **Harge Taggar** — YC partner; co-host. *First-mention; deferred.*
-- **Jared Friedman** — YC partner; mentioned by Koomen as the engineer who built the first SQL-against-production-database tools. *First-mention; deferred.*
+- [[Jared Friedman]] — YC partner; mentioned by Koomen as the engineer who built the first SQL-against-production-database tools.
 
 This source is the wiki's **substantive architecture-and-organisation talk on YC's internal AI infrastructure** — the same project [[2026-05-19-garg-yc-internal-ai-agent-evolves-itself|Garg's 5-minute talk]] introduced at the IC altitude, now described at the org-architecture altitude by the partner who built it.
 
@@ -143,7 +143,7 @@ The W&W tagging (8 cells — among the broadest cell coverage in the wiki, along
 **Dangling first-mentions (single-source, deferred per [§Lifecycle author-entity promotion](../../CLAUDE.md)):**
 - Pete Koomen — YC partner; co-founder Optimizely; author of *Horseless Carriages* essay.
 - Harge Taggar — YC partner.
-- Jared Friedman — YC partner; built the first SQL-against-production tools.
+- [[Jared Friedman]] — YC partner; built the first SQL-against-production tools.
 - *"Tom"* — YC partner; authored the two-sentence-pitch skill.
 - Boris (Cherny) — *"Boris obsessed with simplicity"* re: Claude Code design philosophy.
 - Diana — appears in dialogue but with the existing [[Diana Hu]] entity.

@@ -3,9 +3,9 @@ type: concept
 aliases: ["automation vs augmentation", "automation-vs-augmentation", "automate vs augment", "AI substitution vs complementarity", "AI labor substitution", "AI labor complementarity"]
 tags: [automation, augmentation, generative-ai, ai-deployment, ai-task-design, capability-reliability-gap]
 confidence: 0.95
-last_confirmed: "2026-12-09"
-accessed_at: "2026-12-09"
-source_count: 112
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 114
 relationships:
   - type: supports
     target: ai-employment-effects
@@ -608,3 +608,12 @@ For this page, the difference between automating the task (supplying the answer)
 ## From augmentation to automation inside one trade (added 2026-12-09)
 
 [[2026-12-09-uwv-impact-van-ai-op-beroepen|UWV's report on AI and Dutch occupations (Dec 2026)]] uses this page's two terms for a change over time in advertising and marketing. At first some occupations *"vooral te profiteren"* from algorithms that made them more efficient: *"Hier is vooral sprake van augmentation, met andere woorden een aanvulling van de menselijke capaciteit."* In recent years AI has reached the executing work on the creative side: *"Omdat AI daar kerntaken overneemt leidt dit veelal tot automation, waarbij werk wordt overgenomen en goeddeels verdwijnt. Waar voorheen een heel team nodig was, volstaat nu soms slechts 1 persoon."* WW claims for advertising and marketing specialists more than doubled after the end of 2022. In customer contact, the trade body KSF names the same pair as its two uses of AI: *"AI ter ondersteuning van de medewerker en AI ter ondersteuning van direct klantcontact."* The second takes standard questions away from staff. The first supports them on the complex ones that remain. Translators show a third form, *post-editing*: AI drafts the translation, and the translator edits it *"tegen gereduceerd tarief"*. The work stays with the person, but the pay falls.
+
+## Employers' deployment split: growing roles augmented, declining roles automated (added 2026-12-12)
+
+[[2026-12-01-wef-future-of-jobs-report-2027|Future of Jobs Report 2027]] asked employers how deeply AI will be deployed in each role by 2032 (Figure 5.11). Across roles, 40% are expected to be augmented: 15% at the level of tasks, 25% at the level of workflows. Another 38% are expected to be automated end to end: 22% with regular human oversight, 16% with limited human intervention. 16% say it is too early to tell. The split follows the job's trajectory. Growing roles lean to augmentation (44% against 35% automation), declining roles to automation (48% against 27%). The report's examples at the most autonomous end are software testers, accounting and payroll clerks, and web developers. The same employers expect AI productivity gains of at least 5% in 81% of growing roles and 60% of declining ones. The report's conclusion makes augmentation one of three elements of a *"new workforce paradigm"*. Yet only 26% of employers name redesigning structures, workflows and jobs as a way to turn AI into productivity. These are expectations by role, not observed deployments.
+
+## A computer like pen and paper (added 2026-12-12)
+
+[[2026-12-10-lawrence-cambridge-next-chapter-of-ai-2027|Neil Lawrence (Cambridge, Dec 2026)]] frames augmentation as a question of control: *"The real power of this technology is when it becomes back within our individual control, so that we think of a computer as… we might think of a pen and paper,"* for a nurse, teacher, taxi driver or plumber. *"The promise with this wave of technology is that finally, the computer can understand us,"* so people can start *"bending the computer more to our will."* His example is lawyers using AI to find where computer systems fail, for clients such as the subpostmasters in the Horizon case. He names two obstacles. The powerful companies deploy centrally *"because that's how you make money,"* and there are security reasons to keep the strongest versions out of *"the wrong hands."* The axis here is who controls the tool, not whether it replaces the task.
+

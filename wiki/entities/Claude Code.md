@@ -5,9 +5,9 @@ aliases: ["Claude Code", "Claude Cowork", "Claude Co-work"]
 tags: [claude-code, anthropic, coding-agent, agent-harness, agentic-engineering, cli, routines, goal-loop, hooks, subagents, agents-md, auto-mode, permission-classifier, dynamic-workflows, claude-cowork, vertex-ai]
 affiliation: "Anthropic"
 confidence: 0.9
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 30
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 32
 relationships:
   - type: part-of
     target: Anthropic

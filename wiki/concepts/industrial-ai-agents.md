@@ -3,8 +3,8 @@ type: concept
 aliases: ["industrial AI agents", "industrial agentic AI", "OT AI agents", "manufacturing AI agents"]
 tags: [industrial-ai-agents, ai-agents, ot-it-convergence, manufacturing, ontology, semantic-data-layer, knowledge-graph, unified-namespace, mqtt, scada, mes, cmms, qms, erp]
 confidence: 0.75
-last_confirmed: "2026-11-23"
-source_count: 10
+last_confirmed: "2026-12-12"
+source_count: 11
 relationships:
   - type: instance-of
     target: ai-agents
@@ -12,7 +12,7 @@ relationships:
   - type: depends-on
     target: agent-harness
     via: "the runtime layer is still required; industrial-AI agents add a semantic-data-layer dependency on top"
-accessed_at: "2026-11-23"
+accessed_at: "2026-12-12"
 quality_score: 1
 ---
 
@@ -183,3 +183,8 @@ This page covers AI in industrial and operational environments; [[2026-10-20-gao
 Three of the open questions above get an answer from this source. **Foundation-model integration:** through MCP. *"We exposed those operations through MCP. In no more than three working days, we had the first version of what we now call the semantic reasoner."* The agents run on frontier models in Claude and Codex. **Ontology evolution:** changes are dated as they enter the graph, but for facilities that have run for 20 years *"the data quality is a big issue."* **Outcome measurement:** still none. The demos use open or neutral data, and production use is aimed for March 2027.
 
 The source also restates the first property of the working definition from the agent's side: *"an agent's working memory is small compared to a [plant]… Contextualization ties the pieces together. So the agent… spends his memory on the work instead of guessing the structure."* Its governance sits at the level of claims rather than action preconditions. Every part of a drawing-built model is traced to a drawing or *"marked as assumed or unknown"*, every claim carries its evidence, and a validator agent on a different model recounts the task runner's work blind before a human validates.
+
+## Humanoid, factory form, or robotic arm (added 2026-12-12)
+
+[[2026-11-30-gu-cnbc-tech-download-xpeng-ev-makers-become-ai-companies|Brian Gu of Xpeng (CNBC, Nov 2026)]] separates three kinds of factory robot. A humanoid doing heavy lifting *"is not efficient"*: there is no need for *"a slim nice body… with very expensive dexter hand."* For factories Xpeng would design something shorter and bulkier, with simple strong hands and perhaps *"a very simple lower cost… wheelbase."* But it does not want to build *"a robotic arm either,"* because arms from ABB (the captions say "AB") and others already do one task routinely. The aim is something *"more common purpose. So it can replace a job here, it can be put another job there."* [[2026-10-20-gao-huang-sequoia-training-data-mecka-robot-data-factory|Gao]] (above) expects robots to enter *"constrained"* industrial work first; Gu aims at general purpose. Gu also sorts Chinese humanoid makers by capability (motion control, the brain, dexterous hands) and claims Xpeng is *"the only company that actually does all three in one stack."* These are plans and claims, with no deployment figures.
+

@@ -3,9 +3,9 @@ type: concept
 aliases: ["jagged frontier", "jagged-frontier", "jagged technological frontier", "AI capability frontier", "jagged intelligence", "jagged skills", "jagged-intelligence", "animals vs ghosts", "ghosts not animals"]
 tags: [jagged-frontier, jagged-intelligence, AI-capabilities, knowledge-work, productivity, automation, augmentation, verifiability, animals-vs-ghosts]
 confidence: 0.95
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 29
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 30
 relationships:
   - type: supports
     target: automation-vs-augmentation
@@ -172,6 +172,7 @@ SORT file.name ASC
 - **Is the jaggedness fixable or structural?** Three causal accounts disagree on permanence. [[Andrej Karpathy]]: jaggedness tracks *verifiability + what labs choose to reward* — implying it shifts as labs build more RL environments (contingent, movable). [[2026-06-25-guilbeault-stanford-gsb-what-ai-cant-do-and-why|Guilbeault]]: the rough side reflects a *structural* mismatch between optimization-over-clean-data and the human capacity for conceptual leaps / meaning-from-disorder (a deeper, possibly permanent floor). These aren't mutually exclusive — verifiability may set the *near-term* shape, cognition the *asymptote* — but they predict different long-run trajectories.
 - **Parity-on-bounded-tasks vs. ceiling-on-open-tasks.** [[2024-12-01-csaszar-ketkar-kim-ai-strategic-decision-making|Csaszar, Ketkar & Kim]] find LLMs reach *parity* with entrepreneurs/investors on realistic strategy tasks — evidence the frontier is *less* jagged on high-judgment work than feared. [[2026-06-25-guilbeault-stanford-gsb-what-ai-cant-do-and-why|Guilbeault]] argues the optimization approach has a *ceiling* on open-ended insight/social-learning. The tension resolves on **task scope**: bounded, well-structured judgment (where Csaszar measures) vs. open-ended leap-requiring tasks (where Guilbeault locates the limit) may simply be different regions of the same frontier.
 - **The frontier moves.** Any specific jaggedness claim risks being superseded by the next model generation; longitudinal measurement (see Open questions) is the standing caveat on every task-level finding here.
+- **Is abstract reasoning past the jag?** [[2026-12-10-lawrence-cambridge-next-chapter-of-ai-2027|Lawrence (Dec 2026)]] says *"almost any abstract deductive thinking process"* can now be done by a machine. The AI100 section above quotes the report's conclusion that *"current AI systems remain jagged"*: *"on one prompt they perform at expert level, on the next they exhibit factual errors, bias, or lack of commonsense reasoning."* [[2026-10-28-williams-harvard-first-proof-ai-math|Williams]] reports correct proofs with failing citations. Lawrence's is an unmeasured year-end view. Both can hold if "can be done" means what the best attempts reach rather than what is reliable on every prompt; the sources do not settle which he means.
 
 ## Open questions
 
@@ -228,3 +229,8 @@ On [[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Odd Lots (Dec 2026)]] th
 ## Errors the students did not check (added 2026-12-04)
 
 [[2025-06-25-bastani-generative-ai-without-guardrails-can-harm-learning|Bastani et al. (PNAS, 2025)]] measured the jag on school maths and what users did with it. In fall 2023 GPT-4, asked *"What is the answer?"* ten times on each of 57 high-school practice problems, was right **51%** of the time. It made logical errors in 42% of answers and arithmetic errors in 8%, varying widely by problem: 16 problems drew no logical error, 7 drew one every time. Students using it as an unrestricted tutor scored lower on practice problems where it was more often wrong. Arithmetic errors, which students should catch most easily, hurt about as much as logical ones. The authors' reading: *"students are either unable to detect these failures or unwilling to spend the effort needed to check correctness."* A second tutor whose prompt contained the correct solution avoided the problem by design. This is the frontier's *invisible* side in a classroom: some problems lay outside it, and the practice scores show the errors went through.
+
+## Abstract reasoning done, social intelligence not (added 2026-12-12)
+
+[[2026-12-10-lawrence-cambridge-next-chapter-of-ai-2027|Neil Lawrence (Cambridge, Dec 2026)]] draws the line between kinds of intelligence rather than between tasks. His headline for 2026: *"almost any abstract deductive thinking process that humans have engaged in in the past can now be done by a machine."* But abstract thinking is *"only one aspect of our intelligence,"* and *"arguably not the most important one"*: *"How we relate to each other as social intelligence."* Machines doing better at chess-like or mathematical work *"is not a global crisis for us."* Like [[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Klein]]'s split above (the abstract and digital ahead, the physical behind), this puts the jag between domains. Lawrence offers no measurement, and his claim is broader than the evidence on this page. AI100 and [[2026-10-28-williams-harvard-first-proof-ai-math|Williams]] find failures inside reasoning tasks themselves (see *Debates*).
+

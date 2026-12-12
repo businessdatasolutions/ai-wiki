@@ -3,9 +3,9 @@ type: concept
 aliases: ["vibe coding", "Vibe coding", "vibe-coding", "vibe-code", "v-coding"]
 tags: [vibe-coding, agentic-engineering, software-3.0, ai-agents, accessibility, hobbyist-coding, karpathy, pm-tooling, prototype-as-influence-tool, december-2025-phase-change, replit, ai-native-builders, post-prompting]
 confidence: 0.95
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 38
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 40
 relationships:
   - type: instance-of
     target: software-3.0
@@ -199,3 +199,16 @@ It lists agent-specific risks (insecure dependencies, exposed credentials, under
 ## Unread code in a production system, made safe by an oracle (added 2026-12-04)
 
 This page treats not reading the code as fine for throwaway work and wrong for a serious production codebase. [[2026-11-25-lesse-pragmatic-engineer-how-anthropic-builds-software|Lesse (Nov 2026)]] gives a case between the two: the API layer that serves every Claude token. In its rewrite from Python to Rust, *"80% of the pull requests that got opened by agents, they didn't like deeply read through"*, according to the team. What replaced reading was an oracle: shadow traffic compared the Rust system's output with the Python system's on live requests until the difference was *"near perfect"*. *"As long as you can really boil something down to… make it verifiable… you don't have to look at every single line."* The figure is the team's estimate, and the oracle existed because a working system was being replaced.
+
+## Slop as a moving target, judged in a student demo session (added 2026-12-12)
+
+At [[2026-12-08-steinberger-stanford-gsb-personal-ai-agents|AI@GSB (Nov 2026)]] three Stanford MBA students showed tools built with Claude in their own time: an emotion-painting journal, a morning dashboard over WhatsApp groups, the Canvas course system, email and calendar, and an agent-to-agent privacy prototype. Steinberger judged the design more than the function. Of the dashboard, built with Opus 5.5: *"How did you get Opus 5.5 to make something with such an ugly design?"* It was *"one more prompt away"* from not looking like slop, for instance by dragging in screenshots the builder likes. His point is that slop moves: a site an agent built a year ago would have amazed people, *"but now, because we've seen it so much, we degraded it to slop."* Taste stays with the builder, and *"it's hard to explain taste to an agent."* Readers notice: *"as soon as my brain registers, 'Oh, this reads like AI,' I will downgrade it."* He named the hardest skill in fast building as *"saying no"* to features.
+
+## Ops and finance build the company's analytics database (added 2026-12-12)
+
+[[2026-12-09-mayhew-how-i-ai-metaview-ai-adoption-dashboard|Mayhew (Metaview) on How I AI (Dec 2026)]] describes non-engineers building shared infrastructure, not personal tools. Metaview's internal data used to live in a master spreadsheet *"run by one person who knew all the SQL."* Its ops team and head of finance moved the data into a database *"built almost entirely by non-engineers"* with Claude Code. *"The engineering team was able to consult."*
+
+The head of finance, hired about four months earlier, pushed to *"do it all through agentic coding tools"*. Per the episode description, the head of finance has since started shipping PRs. People who build financial models already know the idea of *"a single source of truth"*. *"You give them Opus and it can be that translator."*
+
+Mayhew does not claim it went cleanly (*"people like making bad SQL"*), and Metaview *"built guard rails and systems so that engineers can monitor."* [[Claire Vo]] describes the engineers' new job as designing *"a system by which anybody can be successful in this codebase."* Compare Remote's Labs scaffold in [[2026-10-29-van-der-voort-bnr-remote-builds-everything-with-ai|Van der Voort]], where all internal apps share one database.
+

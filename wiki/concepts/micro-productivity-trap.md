@@ -3,8 +3,8 @@ type: concept
 aliases: ["micro-productivity trap", "micro-productivity-trap", "offering lock-in", "process lock-in"]
 tags: [micro-productivity-trap, AI-transformation, EBITDA, process-redesign, workflow-redesign, enterprise-ai, organizational-change-vs-tech-implementation]
 confidence: 0.95
-last_confirmed: "2026-12-09"
-source_count: 109
+last_confirmed: "2026-12-12"
+source_count: 111
 relationships:
   - type: instance-of
     target: enterprise-ai-adoption
@@ -12,7 +12,7 @@ relationships:
   - type: contradicts
     target: automation-vs-augmentation
     via: "process lock-in = automation without redesign; reinvent-the-business resists this trap"
-accessed_at: "2026-12-09"
+accessed_at: "2026-12-12"
 quality_score: 0.99
 quality_notes: ['1 near-empty section(s)']
 ---
@@ -524,3 +524,14 @@ Two staged models put individual productivity at the bottom of the path.
 | Studies of firms and occupations with high exposure | +2% to +4% |
 
 The conclusion as UWV relays it: *"de productiviteitswinst steeds verder afneemt naarmate je verder uitzoomt."* UWV reads it as a shift in tasks, *"maar niet in een dusdanige efficiëntieslag dat er sprake is van een brede daling van de werkgelegenheid."* This is the gap on this page, given as a gradient by study design. It is second-hand: neither UWV nor Digitaal Talent Nederland, as quoted, names the studies. [[2026-06-25-raboresearch-ai-it-zakelijke-dienstverlening|RaboResearch's chart of 18 studies]] shows a similar spread with the studies named. Digitaal Talent Nederland also reports a split by seniority: younger workers produce more with AI, while for seniors AI *"vanwege controle, correctie en integratie van output extra werk op"* levert, and some studies report a productivity *decline*.
+
+## Adoption on the dashboard, cost off it (added 2026-12-12)
+
+[[2026-12-09-mayhew-how-i-ai-metaview-ai-adoption-dashboard|Mayhew (Metaview) on How I AI (Dec 2026)]] shows 88% weekly AI use across one company and says plainly what that number does not show: *"where's the money pit"*, meaning spend per user and per type of work. *"Spending on AI is an incredible investment but it can also be an incredible wasteful investment."*
+
+[[Claire Vo]] notes the dashboard shows adoption but not cost. She hears from CFOs who say *"they asked me to token max and then I did."* Her first lever is the default model: teams whose spend is *"40 50% fable"* are *"writing a lot of very expensive CSS."* Neither speaker reports an output or value measure. The episode measures breadth of use, which this page treats as a starting point, not a result.
+
+## Fifteen percent of the week on code: a 2019 survey cited in a coding-agents lecture (added 2026-12-12)
+
+[[2026-12-10-neubig-cmu-11-768-agents-for-coding|Neubig's CMU lecture on coding agents (Dec 2026)]] ends on the same arithmetic as the Danske Bank finding above, from the research side. He cites a 2019 [[Microsoft]] survey of its developers: asked how much of their time they spent coding, *"the answer was 15%"*, with 25% on meetings and email, 14% on debugging and 8% on running tests. He adds that *"this might be different than it is now."* His point is about what agents can be trained on. The inner loop (fix, test, iterate) has verifiable rewards and public data. The outer loop of code review, deployment, maintenance, planning and requirements is *"harder to define and also harder to find training data for."* An agent that speeds up only the coding share is capped by that share: Danske measured 35%, the survey 15%. The wiki has not read the survey itself.
+

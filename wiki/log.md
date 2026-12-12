@@ -10,6 +10,82 @@ Ordering flipped on 2026-05-12 (GH [#3](https://github.com/businessdatasolutions
 
 ---
 
+## [2026-12-12] ingest | Two Budget Lab at Yale pages (firm AI adoption against industry hiring; the AI labour-market tracker), the WEF Future of Jobs Report 2027 and its Road to Davos podcast, and ten YouTube videos: harness evolution on legal work (Hugging Face), software factories as code (Warp), coding agents (CMU 11-768), Steinberger at AI@GSB, always-on strategy (McKinsey), Neil Lawrence, Xpeng (CNBC), Babuschkin on the Lightcone, Metaview on How I AI (13 sources, 15 stills, 12 chart views)
+
+The user sent two Budget Lab at Yale pages, the WEF report PDF and 12 YouTube links, with stills for two of the videos. For the Yale firm-adoption article the instruction was to read it carefully, follow its directions for navigating the data, and include the charts with the main learning each one gives.
+
+**Scope.**
+- **Skipped, already in the wiki with stills:** two links. XIuZWuY_MB0 is [[2026-12-03-imas-deepmind-podcast-ai-jobs-future-of-economy|Imas on Google DeepMind: The Podcast]], and LiqhJ7C5m3Y is [[2026-12-02-argenti-arthur-goldman-sachs-exchanges-ai-workplace|Argenti & Arthur on Goldman Sachs Exchanges]].
+- **Stills:** only for yZS9o1nhwBw (Hugging Face) and PV7m8p-fsxc (Warp), as asked.
+
+**Acquire.**
+- **Transcripts.** Ten via the transcript skill, each complete to the end of the video.
+- **Stills by hand.** `extract_stills.py` returned HTTP 402 again (Gemini prepaid credits depleted), so both videos went through the §Video stills "Without Gemini" procedure:
+  - a 360p copy, frames every 5 s (Hugging Face) or 2 s (Warp, an edited video), contact sheets, and cuts at ≤1080p;
+  - the Hugging Face stream refused seeks (HTTP 403), so its 1080p file was downloaded and cut locally;
+  - manifests at `raw/videos/<slug>.stills.md`;
+  - published: 10 of 15 Hugging Face stills and all 5 of Warp's.
+- **Yale article.** The page text and footnotes are in `raw/articles/2026-12-01-yale-budget-lab-rapid-adoption-of-ai-by-firms.md`. The five charts' data came from their embeds as CSV, in a sibling folder.
+  - Seven chart views were rendered with Playwright: Figures 1–3, and Figures 4 and 5 each with two industries selected.
+  - The drop-down in those charts is a custom list box in the chart title. It switches industry and keeps Total private for comparison.
+- **Yale tracker.** The research page carries only its takeaways; the tracker is an app in an iframe.
+  - Its `manifest.json` (release 1.0, updated 1 Dec 2026) and all 28 chart CSVs plus two crosswalks went to a dated dashboard snapshot, `raw/dashboards/2026-12-01-yale-budget-lab-ai-labor-market-tracker.md`, per the Canaries precedent.
+  - Seven views were rendered from the app's deep links.
+- **WEF report.** The 345-page PDF went through pdftotext:
+  - reading order for Part I, `-layout` for the profiles, with page markers;
+  - the converted text is committed, following the Cisco and Accenture precedent; the PDF stays local.
+
+**Method.** Six drafting agents, one to three sources each, worked under one brief: source page, published images, and a proposals file for shared pages. The orchestrator ran every qmd neighbour lookup before fan-out (CLAUDE.md §Memory) and merged shared pages serially. Concept sections and Debates bullets went in by script, with placement checked afterwards; entity and back-link edits went in by an exact-match script; the index and this entry were written by hand.
+
+**Sources.**
+- [[2026-12-01-kendall-nunn-yale-budget-lab-rapid-adoption-of-ai-by-firms|Kendall and Nunn (Budget Lab at Yale)]]: Census BTOS adoption at 25.5% of firms (36.0% employment-weighted) against JOLTS hiring and layoffs by industry.
+  - The page carries a guide to the interactive charts and seven published chart views, each with its learning.
+  - It adds per-industry correlations, labelled as the wiki's own calculation from the published CSVs, with caveats: 12 quarters, the wording break, correlation is not effect, and monetary policy as a confound.
+- [[2026-12-01-yale-budget-lab-ai-labor-market-tracker|The Budget Lab's tracker]] (`kind: dashboard`): churn and synthetic difference-in-differences comparisons, read as no large-scale disruption.
+  - From the published intervals, the unemployment difference is positive in 15 of 16 post-2022 quarters and excludes zero in four. That goes to the Debates section of [[ai-employment-effects]] and to the measurement thread.
+  - The AI Metrics tab is hidden in this release. The page `depends-on` the article.
+- [[2026-12-01-wef-future-of-jobs-report-2027|WEF, Future of Jobs Report 2027]]: 1,568 employers forecast to 2032, net +89 million jobs.
+  - AI is the largest gross mover but nets +0.4 million. 40% of core skills change; 53% of employers see skill erosion, 29% act on it.
+  - The page covers the Netherlands profile. No figures are reproduced (© WEF).
+- [[2026-12-09-gimbel-hart-wef-road-to-davos-future-of-jobs-2027|Road to Davos]]: the WEF's podcast on its own report (`depends-on`). Hart's *"18%"* tackling skill erosion is the report's 29%; 18% is the share calling the risk irrelevant.
+- [[2026-12-06-niklaus-hugging-face-evolve-the-harness|Hugging Face on Niklaus's harness evolution]]: a frozen DeepSeek V4 Pro on Harvey's LAB, 63.4% → 80.1% pooled on a held-out test.
+  - The gain transferred within the DeepSeek family and not to Nemotron.
+  - The spoken *"pooled 43%"* is 83.3% (dev) on screen.
+  - The presenter is not Niklaus.
+- [[2026-12-01-warp-factory-blueprints-software-factories-as-code|Warp, Factory Blueprints]]: a factory's stages, gates and workers as YAML. `depends-on` Lloyd's factory talk.
+- [[2026-12-10-neubig-cmu-11-768-agents-for-coding|Neubig, CMU 11-768 lecture 6]]: how coding models are trained and graded, edit formats, and multi-harness training.
+- [[2026-12-08-steinberger-stanford-gsb-personal-ai-agents|Steinberger at AI@GSB]]: the wiki's first first-person Steinberger source. Typed `contradicts` against two security sources, on prompt injection being *"99.9% solved"*.
+- [[2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy|McKinsey, always-on strategy]]: triggers instead of the strategy calendar. `depends-on` the August and September episodes by the same guests.
+- [[2026-12-10-lawrence-cambridge-next-chapter-of-ai-2027|Neil Lawrence]]: a year-end reflection without data.
+- [[2026-11-30-gu-cnbc-tech-download-xpeng-ev-makers-become-ai-companies|Xpeng's president on CNBC]]: an in-house chip, vision-only autonomy, and a humanoid trained on deployment data.
+- [[2026-12-02-babuschkin-yc-lightcone-betting-against-the-labs|Babuschkin on the Lightcone]]: a $46 fine-tune run by Claude, and YC's reversal on training your own model.
+- [[2026-12-09-mayhew-how-i-ai-metaview-ai-adoption-dashboard|Mayhew on How I AI]]: an adoption dashboard, and an analytics database built by ops and finance with Claude Code.
+
+**Shared pages.**
+- **Concepts:** 54 dated sections on 33 concept pages. 13 Debates bullets on 8 pages: agent-harness 4, enterprise-ai-adoption 2, open-source-ai 2, and one each on ai-employment-effects, agent-oversight-and-delegation, agentic-pull-requests, knowledge-graphs and jagged-frontier.
+- **Entities created (11):**
+  - [[Graham Neubig]], [[Matt Banholzer]] and [[Sebastien Lacroix|Sébastien Lacroix]]: second appearance.
+  - [[Jared Friedman]]: named on four earlier pages.
+  - [[Harvey]]: substantive on 11 source pages, promoted on recurrence; the Chase page's earlier note against promotion was removed.
+  - [[Legal Agent Benchmark]], [[Warp Factories]], [[The Budget Lab at Yale]], [[Martha Gimbel]] and [[Coursera]].
+  - [[Business Trends and Outlook Survey]], the first `kind: dataset`.
+  - Lacroix's file name drops the diacritic, per the Sorensen precedent.
+- **Entities updated:** 15 with text, among them Peter Steinberger (now with a first-person source), World Economic Forum (first report read directly), CNBC International, Warp, Y Combinator and Garry Tan.
+- **Back-links:** 24 existing source pages now link a new entity, for honest counts.
+- **Threads:** two evidence updates on [[ai-employment-effects-measurement-dispute]] (Budget Lab; WEF) and one on [[harness-evolution-validation-frontier]]. The thread's Meta-Harness candidate is marked done.
+- **Counts:** `source_count` recounted on 65 pages; all 302 concept and entity pages match. Dangling authors 0; index complete; quality scores unchanged (62 pages, none below 0.65).
+- **Merge decisions:**
+  - Martha Gimbel's `part-of` edge was dropped as a duplicate of the Budget Lab's `employs`.
+  - The tracker's planned `supports` edge to Massenkoff and McCrory was replaced by a Debates bullet.
+  - Holmes → Lloyd stays `supports`: different presenters, so the same-author follow-up rule does not clearly apply.
+
+**Open.**
+- OpenClaw is named on about 30 source pages and still has no entity page; promotion needs a survey across them.
+- No entity pages yet for Tufan Erginbilgiç and Rolls-Royce (about 10 pages each) or xAI; BYD and Xiaomi have only passing mentions.
+- What unit the tracker's unemployment panel uses, and which exposure measure its comparisons use.
+- Unverified claims: Lawrence treats a computer proof of the Riemann hypothesis as settled; the Hugging Face presenter is named only by the description's handles; the Agentless author is unidentified.
+- Flagged in an earlier session and still open: the RaboResearch page links "Gmyrek et al. 2025, ILO" to the Erik Brynjolfsson entity.
+
 ## [2026-12-09] ingest | UWV, "De impact van AI op beroepen: wat we nu weten" (9 Dec 2026): Dutch WW claims, vacancies and employment in the 40% most AI-exposed occupations (1 source)
 
 The user asked to ingest UWV's press release *UWV: Effecten van AI nu al zichtbaar op Nederlandse arbeidsmarkt*.

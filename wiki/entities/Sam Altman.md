@@ -6,9 +6,9 @@ tags: [sam-altman, openai-ceo, yc-ex-president, ai-washing, agi-bull, gpt-5]
 affiliation: "[[OpenAI]]"
 role: "CEO of OpenAI (since 2019); ex-President of [[Y Combinator]] (2014-2019); co-founder of Loopt"
 confidence: 0.85
-last_confirmed: "2026-11-27"
-accessed_at: "2026-11-27"
-source_count: 5
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 6
 relationships:
   - type: part-of
     target: OpenAI

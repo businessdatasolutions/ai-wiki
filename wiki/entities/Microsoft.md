@@ -5,9 +5,9 @@ aliases: ["Microsoft", "Microsoft Corporation", "Microsoft Visual Studio", "Micr
 tags: [microsoft, azure, azure-devops, visual-studio-code, vs-code, github-parent, copilot, responsible-ai, azure-sre-agent, openai-partner, developer-tools, agentic-devops]
 website: "https://microsoft.com"
 confidence: 0.90
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 29
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 30
 relationships:
   - type: employs
     target: GitHub

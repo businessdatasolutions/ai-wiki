@@ -3,9 +3,9 @@ type: concept
 aliases: ["AI benchmark", "AI benchmarks", "AI evaluation", "AI evals"]
 tags: [ai-benchmarks, ai-evaluation, foundation-models, capability-reliability-gap, scar-fragmentation]
 confidence: 0.95
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 45
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 47
 relationships:
   - type: depends-on
     target: reward-hacking
@@ -302,3 +302,12 @@ All three benchmarks grade with an LLM judge, so *what the judge is* belongs nex
 ## Heavy submitters and the hidden test set (added 2026-12-04)
 
 In Bespoke Labs' AutoResearchExam, discussed in [[2026-11-30-hugging-face-journal-club-idea-basins-agents|Hugging Face's journal club (Nov 2026)]], agents submit repeatedly against a visible score and are judged on a hidden test set. The post finds that *"heavy submitters mostly refine, and they overfit the most"*: the highest-volume models switch least per submission and *"lose the most score on the hidden test set."* The Hugging Face team caps agents' submissions in its own runs (for example at one or two an hour) for the same reason. The post reports scores as test AUARC, a metric it does not expand in what was shown.
+
+## LAB, scored three ways (added 2026-12-12)
+
+Harvey's Legal Agent Benchmark (LAB), on this page since the Harness² paper, appears under three different scores in [[2026-12-06-niklaus-hugging-face-evolve-the-harness|Hugging Face's walk-through of Niklaus's study (Dec 2026)]]. **All-pass** credits a task only if every rubric criterion passes, so a misnamed file zeroes it. It is LAB's headline number, and Niklaus calls it *"sparse and noisy"* on a small set. The **pooled criterion pass rate**, which the Harness² paper calls *Partial*, is dense, so his loop optimizes it. Artificial Analysis publishes a third, a **hallucination-gated all-pass** on LAB-AA v1.1, which zeroes a task on any material hallucination. In December 2026 a legal model with its own search index led that board at 20.8%, and Claude Opus 5.5 scored 4.2%. Niklaus's tuned open model reaches 80.1% pooled but 5.0% all-pass on the same test set. According to his post, Anthropic's Fable 5 launch was the first frontier release to put a legal agent benchmark in its headline comparison. LAB was its weakest result there: 13.3%, self-reported, against 95% on SWE-bench Verified. A LAB figure needs its metric, version and judge stated beside it.
+
+## SWE-bench from the inside, and benchmarks turned into training environments (added 2026-12-12)
+
+[[2026-12-10-neubig-cmu-11-768-agents-for-coding|Neubig's CMU lecture on coding agents (Dec 2026)]] describes how SWE-bench is graded. The issue is the task, the repository before the fixing PR is the start state, and the PR's own tests check the patch. A full suite on a repository like Django can take five to ten minutes per example, so grading runs only **fail-to-pass** tests (they test the fix) and **pass-to-pass** tests (they catch regressions). He names test quality as the field's weak point: *"for every famous benchmark that you will find, there is a paper complaining about how bad the unit tests are"*. Loose tests pass wrong code, tasks leave out checks the tests make, and scores fall when dependency versions move. He also describes the benchmark format becoming a training resource. SWE-Gym, SWE-rebench (new PRs from December 2024 to June 2026) and SWE-smith (bugs injected into working code) build SWE-bench-style environments for reinforcement learning: *"if you can generate lots of evaluations, you can actually perform reinforcement learning."* The tests that score a model now also train it.
+

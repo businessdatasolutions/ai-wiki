@@ -3,9 +3,9 @@ type: concept
 aliases: ["attack surface management", "ASM", "external attack surface", "EASM", "external attack surface management"]
 tags: [attack-surface-management, cybersecurity, infosec, exposure-management, shadow-it]
 confidence: 0.85
-last_confirmed: "2026-11-23"
-accessed_at: "2026-11-23"
-source_count: 18
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 19
 relationships:
   - type: depends-on
     target: osint
@@ -138,3 +138,8 @@ The report predicts *"a game of cat and mouse"* in which AI also defends. In [[2
 ## Abliterated open-weight models at a hundredth of the price (added 2026-11-23)
 
 [[2026-11-20-saedi-odd-lots-chinese-open-weight-models|Daniel Saedi (Minerva) on Odd Lots, Nov 2026]] tried an abliterated DeepSeek release (*"they turned off the neurons that tell the model to say no"*), which he puts below Claude Mythos but at *"about $0.30 per million [tokens] blended,"* about a hundredth of Fable's price. *"The theory on the internet is people are running swarms of these DeepSeek obliterated models"* in current hacks; his image is *"a thousand of these Mr. Robots now running in the cloud."* It is an online theory he relays, not evidence. The same direction appears in [[2026-09-30-chow-metalware-ai-firmware-vulnerability-research|Chow's]] report of Mythos-level results in an open-weight model with safeguards removed, abliteration among the methods.
+
+## Patches that cause outages, and one provider for communications (added 2026-12-12)
+
+[[2026-12-10-lawrence-cambridge-next-chapter-of-ai-2027|Neil Lawrence (Cambridge, Dec 2026)]] expects cybersecurity to be AI's main societal impact in 2027: machines can now work out *"how to trigger cyber breaches"* as well as how to defend against them. He adds a side effect of defence. Companies are *"rushing to protect their systems,"* some *"trying to rapidly patch their systems and triggering outages themselves."* And a concentration risk: until the Outlook collapse *"a couple of weeks ago, very few people realised how dependent we had become on one company to provide our communications."* He names neither the attacks on *"pensions and social security systems"* nor the date of the outage. The concentration point is the fourth-party mechanism that [[2026-10-21-lewis-nadeau-mckinsey-strategy-room-frontier-ai-cybersecurity|Lewis and Nadeau]] describe above.
+

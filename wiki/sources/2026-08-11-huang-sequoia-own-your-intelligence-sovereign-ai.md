@@ -53,7 +53,7 @@ A **~17.5-minute opening keynote** by **Sonya Huang**, partner at **[[Sequoia Ca
 
 **4. The slogan, and its lineage.** She explicitly ports it from crypto: *"in the crypto days, there was this meme for the DeFi degens — not your keys, not your crypto. If somebody was custodying your crypto for you, it fundamentally wasn't yours. I hereby present the AI version of this meme: **not your weights, not your product**."*
 
-**5. The strategic reframe — the race moves down a layer.** Building on a prior Sequoia slide about the AGI labs and application companies converging on the user-facing product from opposite ends: *"I think we're seeing a new dynamic emerge now, which is actually that battleground is increasingly becoming not just the race for the application layer but **the race for the intelligence layer**… It's actually about who can own the intelligence itself and shape better intelligence in the product. So the product is the intelligence."* Her evidence is applied research shipping from application companies: *"the hottest neolabs in my opinion are actually the applied research that we see coming out of companies right now like Harvey, like Factory, Glean, OpenEvidence, Sourcegraph… the research is spanning everything from evals and benchmarks to harness engineering to new algorithmic techniques for fine-tuning."* Hence: **"the application companies are the newest neolabs."**
+**5. The strategic reframe — the race moves down a layer.** Building on a prior Sequoia slide about the AGI labs and application companies converging on the user-facing product from opposite ends: *"I think we're seeing a new dynamic emerge now, which is actually that battleground is increasingly becoming not just the race for the application layer but **the race for the intelligence layer**… It's actually about who can own the intelligence itself and shape better intelligence in the product. So the product is the intelligence."* Her evidence is applied research shipping from application companies: *"the hottest neolabs in my opinion are actually the applied research that we see coming out of companies right now like [[Harvey]], like Factory, Glean, OpenEvidence, Sourcegraph… the research is spanning everything from evals and benchmarks to harness engineering to new algorithmic techniques for fine-tuning."* Hence: **"the application companies are the newest neolabs."**
 
 **6. The four-step roadmap.**
 
@@ -101,7 +101,7 @@ ASR cleanup was applied to proper nouns and jargon (*GBT* → GPT, *nail labs* �
 - [[2026-07-08-jensen-huang-why-companies-need-open-agent-systems|Jensen Huang / NVIDIA via LangChain]] — the substrate-vendor version of the specialize-on-open-weights argument, and referenced inside this talk.
 - [[2026-07-29-ng-washington-post-china-open-source-ai-competitiveness|Ng / Washington Post]] — the policy vantage on open-weight availability.
 
-**Dangling** (single-source mention, deferred per [author-entity promotion](../../CLAUDE.md#author-entity-promotion)): Sonya Huang, Harvey, Factory, Glean, OpenEvidence, Sourcegraph, Turbopuffer, Engram, Mercor, Fireworks, Trajectory, Kimi K3, GLM-5.2, Winston Weinberg, Alex Karp.
+**Dangling** (single-source mention, deferred per [author-entity promotion](../../CLAUDE.md#author-entity-promotion)): Sonya Huang, Factory, Glean, OpenEvidence, Sourcegraph, Turbopuffer, Engram, Mercor, Fireworks, Trajectory, Kimi K3, GLM-5.2, Winston Weinberg, Alex Karp.
 
 ## Source quality note
 

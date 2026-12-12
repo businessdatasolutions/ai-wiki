@@ -6,9 +6,9 @@ tags: [andrew-ng, ai-researcher, ai-educator, stanford, deeplearning-ai, courser
 affiliation: "LearnVector (founder/CEO, per the Nov 2026 DealBook panel); [[DeepLearningAI]] (founder); Stanford University (adjunct professor); AI Fund (managing general partner); Landing AI (founder/CEO); Coursera (co-founder); ex-Google Brain (founder); ex-Baidu (chief scientist)"
 role: "Founder and CEO of LearnVector (per the Nov 2026 DealBook panel); founder of DeepLearning.AI; adjunct professor at Stanford; managing general partner at AI Fund; founder/CEO of Landing AI; co-founder of Coursera; founding lead of the Google Brain team; ex-chief scientist at Baidu"
 confidence: 0.95
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 12
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 13
 ---
 
 # Andrew Ng

@@ -5,9 +5,9 @@ aliases: ["NVIDIA", "Nvidia", "NVIDIA Omniverse"]
 tags: [nvidia, gpu, semiconductors, nemotron, openshell, dgx, open-weight-models, jensen-huang, nvidia-research, small-language-models, slm]
 since: 1993
 confidence: 0.90
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 20
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 24
 relationships:
   - type: supports
     target: small-language-models
@@ -95,3 +95,6 @@ In [[2026-11-20-saedi-odd-lots-chinese-open-weight-models|Saedi's Odd Lots inter
 ## Mentioned in December 2026 (added 2026-12-04)
 
 On [[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Odd Lots (Dec 2026)]] Ezra Klein says Jensen Huang *"really thinks it's stupid"* that AI poses takeover risk, yet proposed labs spend 80% of capacity on safety and verification; a host says Trump *"rescued Jensen by reinstating him at Nvidia"*. The episode description mentions *"the Nvidia scandal"*; the corpus holds no source on it.
+- In [[2026-12-10-neubig-cmu-11-768-agents-for-coding|Neubig's CMU lecture (Dec 2026)]] the Nemotron reports are the example of a model trained on "five or more" harnesses on purpose.
+- On [[2026-11-30-gu-cnbc-tech-download-xpeng-ev-makers-become-ai-companies|CNBC's The Tech Download (Nov 2026)]], Xpeng's president says all Xpeng vehicles now run on its own Turing chip, which replaced the NVIDIA chips it used before; a third-party chip *"not built to fit your software"* wastes compute.
+- [[2026-12-01-wef-future-of-jobs-report-2027]] — Inception programme data on AI-native startups (Box 1.1): more than 42,000 member startups, a self-selected programme, not a census.

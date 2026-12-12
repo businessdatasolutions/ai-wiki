@@ -3,9 +3,9 @@ type: concept
 aliases: ["RAI", "responsible AI", "AI ethics", "AI governance", "AI safety"]
 tags: [responsible-ai, ai-ethics, ai-governance, ai-safety, ai-policy]
 confidence: 0.95
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 73
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 74
 relationships:
   - type: part-of
     target: enterprise-ai-adoption
@@ -466,3 +466,8 @@ The risk section of [[2025-05-12-huang-foundation-models-intelligent-decision-ma
 - **Social management and alignment.** Mass-produced false content and the *"information cocoon"*.
 
 For value alignment it describes Microsoft Research Asia's BaseAlign, which places a model's behaviour in Schwartz's space of basic human values and aligns it by minimising the distance to a target vector. It names the *"alignment tax"* and scalable oversight as open problems, and calls for sector-specific compliance frameworks, mandatory bias audits for LLMs and cross-cultural alignment benchmarks. A review; it tests none of the defences it lists.
+
+## Governments, the race, and "computer says no" (added 2026-12-12)
+
+[[2026-12-10-lawrence-cambridge-next-chapter-of-ai-2027|Neil Lawrence (Cambridge, Dec 2026)]] questions the race framing: *"if it is a race, it's not clear to me what we're racing for."* Governments, he says, are drawn to *"the Situation Room complex"* and to *"an international geopolitical conversation around an AI race,"* while *"our citizens have been consistently asking for the same things from technology that's improvements in education, social care, health care, and security. And so far, as a society, we fail to deliver."* His cautionary case is the UK's Horizon scandal: *"centralised digital deployment on a population of vulnerable people,"* capable people *"who had no answer when being told the computer says no."* What he hopes for is the reverse, *"the digital systems we have adapt to us."* He expects central deployment to persist, *"because that's how you make money,"* and for security reasons. One academic's view, without data. It approaches AI100's framing of governance as national security (above) from the opposite side: the citizen rather than the state.
+

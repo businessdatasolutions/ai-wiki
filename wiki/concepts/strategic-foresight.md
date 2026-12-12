@@ -3,9 +3,9 @@ type: concept
 aliases: ["strategic foresight", "strategic-foresight", "corporate foresight", "futures thinking"]
 tags: [strategic-foresight, scenarios, futures, signal-detection, FTSG, webb, arena-creation-potion, arenas-radar, MGI]
 confidence: 0.87
-last_confirmed: "2026-11-22"
-accessed_at: "2026-11-22"
-source_count: 26
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
+source_count: 27
 relationships:
   - type: part-of
     target: dynamic-capabilities
@@ -261,3 +261,14 @@ The [[2026-11-10-ai100-ai-goes-mainstream-2026|AI100 2026 report]] ends by audit
 - no anticipation of a chat window reaching 100 million users
 
 The report traces all four to one cause: a panel *"drawn almost entirely from inside the field"* underweighted continued scaling. Its lesson for itself: *"where the field's own leading insiders converge on what is ahead, they may be converging on the previous paradigm's limits, not on the next paradigm's trajectory."* Asking the same questions every five years is what makes such an audit possible. The report also declines to forecast: *"This report will be out of date by the time you read it."*
+
+## Agreed triggers instead of the strategy calendar (added 2026-12-12)
+
+LaBerge's two-mode taxonomy on [[2026-08-10-banholzer-laberge-mckinsey-how-to-maximize-competitive-advantage|the August episode]] (batch scans and always-on tracking with triggers) gets an operating design four months later on [[2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy|Banholzer, Lacroix and Stumpner (Dec 2026)]]:
+
+- **Triggers set in advance.** Strategy week agrees *"what's going to change our answer"*, and the triggers can be quantified as metrics.
+- **A precision rule.** *"Will the incremental data change our answer and is the answer reversible"* (the speaker is probably Banholzer). The counterfactual is not perfection but *"the right direction plus or minus 10 degrees"* with *"the ability to tack later."*
+- **Live signals.** Stumpner's examples: an M&A target seen *"when it pops up, not like when you're in a strategy review meeting"*; lost customers visible in operational data before the financial close; falling logins as a leading sign of non-renewal in software.
+
+Banholzer adds a second kind of overload: besides the news, the synthesis, now that AI makes *"multi-page memos"* cheap. No named case shows how the triggers were chosen.
+

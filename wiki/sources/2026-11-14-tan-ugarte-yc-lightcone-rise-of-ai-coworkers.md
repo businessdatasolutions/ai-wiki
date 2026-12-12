@@ -211,9 +211,9 @@ Title: **whenever you correct your agent**. An inverted triangle in four bands, 
 
 ## Linked entities and concepts
 
-- **Entities:** [[Y Combinator]] (channel; Quartermaster; the internal agent forum), [[Garry Tan]] (host; GStack, Cappy), [[Diana Hu]] (host, named in the closing credits), [[Cursor]] (cloud agents, projects, plugins repository), [[Steve Yegge]] (Gas Town).
+- **Entities:** [[Y Combinator]] (channel; Quartermaster; the internal agent forum), [[Garry Tan]] (host; GStack, Cappy), [[Diana Hu]] (host, named in the closing credits), [[Jared Friedman]] (host, named in the closing credits), [[Cursor]] (cloud agents, projects, plugins repository), [[Steve Yegge]] (Gas Town).
 - **Concepts:** [[agentic-engineering]], [[agentic-pull-requests]], [[agent-harness]], [[ai-generated-code-quality]], [[agent-oversight-and-delegation]], [[agent-fleet-management]], [[ai-agents]], [[multi-agent-failure-modes]], [[attack-surface-management]], [[spec-driven-development]].
-- **Dangling** (single-source mention, deferred): Lauren Tan, Roman Ugarte, Grok Bot, Jared Friedman (host, named in the closing credits), Quartermaster, PStack, Cappy, Sandy, Moltbook (also in [[2026-02-03-loukides-radar-trends-february-2026|Loukides, Feb 2026]]), Jack Dorsey and Block (referenced in several YC sources, never as a subject), Tom Dale, Leah Silber.
+- **Dangling** (single-source mention, deferred): Lauren Tan, Roman Ugarte, Grok Bot, Quartermaster, PStack, Cappy, Sandy, Moltbook (also in [[2026-02-03-loukides-radar-trends-february-2026|Loukides, Feb 2026]]), Jack Dorsey and Block (referenced in several YC sources, never as a subject), Tom Dale, Leah Silber.
 
 The bots described here are [[ai-agents]] placed inside a company's chat and identity systems.
 

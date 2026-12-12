@@ -49,7 +49,7 @@ The README of **Harness²**, an open-source framework from the **[[Google Resear
    - plugins are middleware.
 5. **Two ways to spend more compute.** *Parallel* recursion probes *k* general and *k* domain-specific candidate harnesses and composes *k* refinements from the shared evidence (*"explores wider"*). *Sequential* recursion carries the refined harness and its evidence through *k* successive steps (*"refines deeper"*). The budget is the `--k` flag.
 6. **Headline results, as stated in the README.** Across three professional benchmarks and four model–harness configurations, a single step improves **GLM-5** and **Gemini 3.5 Flash** over their base harnesses. The gains are up to 11.5 points on **WorkBuddy-Bench**, 4.5 points on **JobBench**, and 11.8 percentage points on **LAB**'s partial pass rate. A larger recursion budget brings further gains (no figures given).
-7. **What ships.** OpenCode (default) and Codex as executors; JobBench (professional work), LAB (legal work) and WorkBuddy-Bench (office, web and code) as benchmarks. A local demo runs both recursion modes with deterministic editors and needs no model credentials. Model-backed runs use Vertex AI and *"incur API costs"*.
+7. **What ships.** OpenCode (default) and Codex as executors; JobBench (professional work), [[Legal Agent Benchmark|LAB]] (legal work) and WorkBuddy-Bench (office, web and code) as benchmarks. A local demo runs both recursion modes with deterministic editors and needs no model credentials. Model-backed runs use Vertex AI and *"incur API costs"*.
 8. **A warning about its own benchmarks.** Executor network access is unrestricted, and Codex runs with its sandbox disabled. *"Public benchmark rubrics may be accessible online"*, so users must restrict network access before evaluating, or the agent can find answers and grading criteria.
 
 ## The figures, from their alt text
@@ -94,7 +94,7 @@ A research framework for optimizing agent harnesses is agent engineering. It has
 
 - **Entities:** [[Google Research]].
 - **Concepts:** [[agent-harness]], [[ai-benchmarks]], [[reward-hacking]].
-- **Dangling** (single-source mention, deferred): the benchmarks JobBench, LAB and WorkBuddy-Bench; GLM-5; OpenCode. The nine authors are listed on the [[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|paper page]], not here: the README names its owner, not authors.
+- **Dangling** (single-source mention, deferred): the benchmarks JobBench and WorkBuddy-Bench; GLM-5; OpenCode. The nine authors are listed on the [[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|paper page]], not here: the README names its owner, not authors.
 
 ## Debates and supersession
 

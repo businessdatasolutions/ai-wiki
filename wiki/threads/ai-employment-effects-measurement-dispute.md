@@ -110,8 +110,32 @@ Item 5 asked whether the disagreement replicates outside the US. [[2026-12-09-uw
 
 **What it changes.** The leading hypothesis was built on US data. In the Netherlands the *aggregate* gap is not small, but it is measured as claimant counts, so this does not yet contradict the hypothesis. A like-for-like test would need Dutch claimant *rates* by exposure, or Dutch payroll data by age. **New acquisition targets:** the ESB article by RaboResearch on Dutch young workers in exposed occupations (cited by UWV) and the SIEPR policy brief *What is really happening to jobs?* (cited twice). Item 5 is now **partly answered**: one non-US series, which supports the timing and the exposure split, and is silent on age.
 
+## Evidence update (2026-12-12): a published-method aggregate, and a third unit
+
+Two same-day publications by [[The Budget Lab at Yale]] bear on the *aggregate* side of the dispute.
+
+- **The aggregate question.** The Lab's [[2026-12-01-yale-budget-lab-ai-labor-market-tracker|tracker]] compares AI-exposed with synthetic unexposed occupations in the CPS by synthetic difference-in-differences, a design documented in the Lab's own papers (not yet ingested). Employment-share and wage differences span zero in all 16 quarters since late 2022, and the Lab reads its results as *"not consistent with any large-scale disruption to date."* That gives the sceptical column a source with a published method, which the table above lacks for Hatzius. One panel does not fit the headline: the unemployment difference is positive in 15 of 16 quarters and excludes zero in 2023Q2–Q3 and 2025Q2–Q3 (2026Q3: +1.14, interval −0.19 to +2.48; unit ambiguous). The Lab's update does not discuss it.
+- **The cohort question (Canaries).** Not tested. The tracker has no age-by-exposure cut. Its one view by age, the occupational dissimilarity between recent and older college graduates (annual means between 30.9 in 2022 and 33.6 in 2026 so far), measures occupational mix, is not split by exposure, and carries no reading from the Lab.
+- **A third unit: the industry.** [[2026-12-01-kendall-nunn-yale-budget-lab-rapid-adoption-of-ai-by-firms|Kendall and Nunn]] set Census firm adoption against JOLTS hiring by industry. Hiring fell from 5.0% (2021Q4) to about 3.6% by late 2024 and has held since, while measured adoption rose from 6.5% to 25.5%, partly through a change of question wording. The authors name monetary-policy tightening as a likely cause of the low-hire, low-fire market. That is a second confound on the same timeline, beside Sundararajan's remote-work one, and neither the payroll design nor the exposure designs separate it. The wiki's per-industry correlations (on the source page) change sign in 10 of 15 series at the wording break, so they cannot carry a trend reading.
+
+**What it changes.** Nothing in the leading hypothesis: an all-ages aggregate null without an age cut is what the decomposition predicts. It gives the sceptical side a published method. It also adds a US aggregate series whose unemployment panel leans positive; the [[ai-employment-effects]] Debates section records it beside Massenkoff and McCrory and UWV.
+
+## Evidence update (2026-12-12): an employer forecast that separates gross from net
+
+The [[2026-12-01-wef-future-of-jobs-report-2027|WEF's Future of Jobs Report 2027]] is a third kind of instrument beside payroll records and benefit claims: a survey of 1,568 large employers about 2027–2032, scaled to ILO employment counts. It belongs in the *employer intentions* column with Brown / WEF–PwC, but unlike that report it is read in full and states its method.
+
+- **Gross against net.** Employers attribute 19 million created and 18 million displaced jobs to generative and agentic AI, net +0.4 million. The design shows how a large gross movement can coexist with a near-zero net. That is the aggregation point of the leading hypothesis, at a global scale rather than within an age cell. The report says its pattern *"matches"* firm-level evidence ([[2026-10-01-yotzov-barrero-bloom-nber-w34836-firm-data-on-ai|Yotzov et al.]]) and points the same way as the US and Danish nulls.
+- **Age.** The report has no age breakdown. It cites the Canaries paper for entry-level declines and does not test it. Employers name early-career talent as the pool of rising importance most often (49%).
+- **Netherlands.** Globally, employers expect data entry clerks to be among the steepest declines (−26%). UWV finds no visible effect for data entry and administrative staff in Dutch claims and attributes that to earlier digitalisation. One is a global expectation, the other a national outcome, so they do not test each other.
+- **A voice on the cause.** On the [[2026-12-09-gimbel-hart-wef-road-to-davos-future-of-jobs-2027|companion podcast]], Martha Gimbel (The Budget Lab at Yale) says *"most economists feel there's something going on with entry-level jobs. It's really not clear that it's AI,"* and calls the Stanford study *"a subject of debate amongst researchers."* Her lab's [[2026-12-01-yale-budget-lab-ai-labor-market-tracker|tracker]], filed in the same batch, is the relevant measurement; see the update above.
+
+**What it changes.** Nothing is resolved: an expectation to 2032 cannot confirm or reject a realised effect. It adds a published-method source to the *effect is small in net terms* side, and it decomposes gross and net explicitly, which item 3 asks for in another form.
+
 ## Related pages
 
+- [[2026-12-01-yale-budget-lab-ai-labor-market-tracker]] — the Budget Lab's CPS-based tracker: churn and SDID comparisons, no age cut (2026-12-12 update).
+- [[2026-12-01-kendall-nunn-yale-budget-lab-rapid-adoption-of-ai-by-firms]] — firm adoption against industry hiring, and the monetary-policy confound (2026-12-12 update).
+- [[2026-12-01-wef-future-of-jobs-report-2027]] — the WEF employer survey: gross and net job effects to 2032, AI near net zero (2026-12-12 update).
 - [[2026-12-09-uwv-impact-van-ai-op-beroepen]] — UWV's Dutch WW-claims series by AI exposure (2026-12-09 update).
 - [[2026-10-21-stanford-del-canaries-dashboard]] — the monthly dashboard behind the 2026-11-04 evidence update.
 - [[2026-11-10-ai100-ai-goes-mainstream-2026]] — the AI100 2026 report, which holds both levels together (2026-11-22 update).
