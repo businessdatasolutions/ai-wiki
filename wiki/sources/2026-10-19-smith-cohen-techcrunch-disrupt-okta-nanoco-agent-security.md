@@ -50,7 +50,7 @@ A 28-minute stage conversation at TechCrunch Disrupt 2026, on the **[[TechCrunch
 
 ### Why NanoClaw exists
 
-Cohen started at the end of January 2026 by connecting frontier agents (through OpenClaw) *"to everything,"* setting security aside. *"I got tremendous value from it. It did the work of an employee,"* but with *"major major security gaps,"* so he built NanoClaw to give the same value without the compromise. Agents also need protecting: *"If the agent has a browser, that browser has to be patched,"* or an attacker can take over the agent's accounts.
+Cohen started at the end of January 2026 by connecting frontier agents (through [[OpenClaw]]) *"to everything,"* setting security aside. *"I got tremendous value from it. It did the work of an employee,"* but with *"major major security gaps,"* so he built NanoClaw to give the same value without the compromise. Agents also need protecting: *"If the agent has a browser, that browser has to be patched,"* or an attacker can take over the agent's accounts.
 
 ### Two layers of control
 

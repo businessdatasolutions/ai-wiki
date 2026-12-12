@@ -36,7 +36,7 @@ The month's structural story is **AI becoming infrastructure**: tools that used 
 - **Kimi K2.5 enables swarms of 100 subagents** out of the box; **Qwen-3-Max-Thinking** claims parity with Opus 4.5 and Gemini 3.
 - **MCP Apps becomes an official MCP extension for UI components** — the wiki's first source on **MCP-as-UI-substrate, not just MCP-as-tool-substrate**.
 - **Moltbook social network for agents** — agents share thoughts; users can observe. First wiki source on **agent-to-agent social infrastructure** as a discrete category.
-- **OpenClaw publishes** — provides LLMs *persistent memory for always-on local agent operation*. (March digest will name this as the month's compound story.)
+- **[[OpenClaw]] publishes** — provides LLMs *persistent memory for always-on local agent operation*. (March digest will name this as the month's compound story.)
 - **Anthropic publishes the Claude constitution** — detailed behavioral training framework as a transparency document.
 - **Kent Beck reframes AI's effect on engineering** — AI augments junior developers and accelerates learning cycles, rather than replacing them. **Communications and soft skills emerge as the engineer's most important capabilities** in this digest's editorial.
 - **A new ChatGPT exfiltration attack** — leaks private user info without machine traces. **Fine-tuning on bad code tasks causes misbehavior spillover to other contexts** (model-quality / safety inversion, named as a fundamental finding).
@@ -66,7 +66,7 @@ The month's structural story is **AI becoming infrastructure**: tools that used 
 - [[Mike Loukides]] — see January.
 - [[O'Reilly Media]] — see January.
 
-Plus dangling first-mentions of: Steve Yegge, Kent Beck, Genie 3, Kimi K2.5, Qwen-3-Max-Thinking, MCP Apps, Moltbook, OpenClaw, Anthropic Claude constitution, NanoLang, Gleam, Ghostty, Gas Town, DeepMind, Vera Rubin.
+Plus dangling first-mentions of: Steve Yegge, Kent Beck, Genie 3, Kimi K2.5, Qwen-3-Max-Thinking, MCP Apps, Moltbook, Anthropic Claude constitution, NanoLang, Gleam, Ghostty, Gas Town, DeepMind, Vera Rubin. ([[OpenClaw]] was promoted to an entity page on 2026-12-12.)
 
 ## Source-quality notes
 

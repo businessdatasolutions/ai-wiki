@@ -106,7 +106,7 @@ This is the wiki's first **vendor-altitude end-to-end W&W operationalisation sou
 
 Mapped to the Teece sense / seize / transform clusters:
 
-| Teece cluster | Erginbilgiç's operationalisation (Rolls-Royce 2023–2026) |
+| Teece cluster | [[Tufan Erginbilgic|Erginbilgiç]]'s operationalisation ([[Rolls-Royce]] 2023–2026) |
 |---|---|
 | **Sensing** | *External benchmarking commissioned Sept '22* before the Jan '23 start date — *"put the mirror up for the organisation. You cannot say the things you just said without data"* (~2:01–2:32). Resilience-as-scenario-rehearsal (~21:14–21:32): *"It's not about actually predicting the world, it is about how your company now thinks about dealing with external shocks."* Sensing here is *organisational habit of dealing with shocks*, not forecasting accuracy. |
 | **Seizing** | The Jan '23 burning-platform speech as the speed-of-commitment moment + the four-pillars framework (people + granular strategy + commercial discipline + performance culture, ~11:03–18:42, with two pillars explicitly named) as the resource-reallocation logic. CEO-to-CEO contract renegotiation (~13:46–15:44) as direct seizing of margin restructuring. |

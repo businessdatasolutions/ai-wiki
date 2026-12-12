@@ -22,7 +22,7 @@ Promoted to an entity page on 25 June 2026 after the second `author:`-value appe
 - [[2026-05-21-jones-stanford-gsb-ai-and-our-economic-future|Jones — A.I. and Our Economic Future]] (GSB Spring Reunions, May 2026) — economist Chad Jones on AI and long-run growth ([[ai-employment-effects]]).
 - [[2026-04-28-carroll-sorensen-strategy-analogy|Carroll & Sørensen — strategy by analogy]] — GSB-affiliated strategy scholarship anchoring [[analogical-reasoning]].
 - [[2026-06-25-carroll-stanford-gsb-making-organizational-culture-great|Carroll — "On Making Organizational Culture Great"]] (GSBooks, 25 Jun 2026) — [[Glenn R. Carroll]] on organizational culture as a social-control system aligned to strategy; the wiki's anchor for the `strategic-renewal/organizational-culture` cell ([[warner-wager-process-model]]).
-- [[2026-12-08-steinberger-stanford-gsb-personal-ai-agents|Steinberger — Personal AI Agents]] (AI@GSB event, 16 Nov 2026, published 8 Dec 2026) — Peter Steinberger, creator of OpenClaw and now at OpenAI, in conversation with an unnamed host, with three GSB student demos and audience Q&A ([[ai-agents]], [[agent-oversight-and-delegation]], [[agentic-pull-requests]]).
+- [[2026-12-08-steinberger-stanford-gsb-personal-ai-agents|Steinberger — Personal AI Agents]] (AI@GSB event, 16 Nov 2026, published 8 Dec 2026) — Peter Steinberger, creator of [[OpenClaw]] and now at OpenAI, in conversation with an unnamed host, with three GSB student demos and audience Q&A ([[ai-agents]], [[agent-oversight-and-delegation]], [[agentic-pull-requests]]).
 
 A related GSB-channel source not yet linked here is the [[2026-05-05-stanford-ai-club-chamath-on-how-to-win-in-the-ai-era|Stanford AI Club / Chamath]] talk.
 

@@ -71,7 +71,7 @@ It is still one of the densest sources the corpus has on what the **agentic Inte
   | Merged GitHub PRs in public repos | +153% |
   | Cloudflare's Wrangler CLI downloads | +942% |
 
-- **OpenClaw** is *"the fastest-growing repository in GitHub history"*: what React reached in 13 years, OpenClaw passed in 3 months.
+- **[[OpenClaw]]** is *"the fastest-growing repository in GitHub history"*: what React reached in 13 years, OpenClaw passed in 3 months.
 - **Developers on Cloudflare** grew from 350,000 (Nov 2021) to 5.5M+ (Mar 2026). Its Vite plugin takes more than 10% of Vite's downloads because *"when AI coding agents generate modern web applications, they increasingly default to Vite."*
 
 ### 2. Why agents must write code

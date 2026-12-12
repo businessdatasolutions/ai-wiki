@@ -231,7 +231,7 @@ Blomfield decomposes the agent loop into five named parts and then uses it as an
 
 The closure condition is the point: *"if you can do this entire loop **without a human**, your product starts improving itself when you're sleeping."* His diagnosis of why most deployments do not is the **human-as-gating-mechanism** failure — *"you ask the agent to go and do something, it goes away until it gets stuck, and it comes back to you… if it stops halfway through at 3 in the morning, it's waiting on input from you, it can't go anymore"* — which caps outcomes at *"making engineers 20% more productive."*
 
-He also sketches the next construct up: an **AI employee** is an agent given a VM with web search, an internal-directory crawler, Slack-history search, code execution, and **persistent file storage** so *"it can come up with a plan and write the plan to disk — so if it fails halfway through, it can resume."* Named instance: OpenClaw. Beyond that he expects loop-to-loop communication, which nothing in the corpus yet evidences.
+He also sketches the next construct up: an **AI employee** is an agent given a VM with web search, an internal-directory crawler, Slack-history search, code execution, and **persistent file storage** so *"it can come up with a plan and write the plan to disk — so if it fails halfway through, it can resume."* Named instance: [[OpenClaw]]. Beyond that he expects loop-to-loop communication, which nothing in the corpus yet evidences.
 
 Nothing in this source is measured; see its scope warning.
 

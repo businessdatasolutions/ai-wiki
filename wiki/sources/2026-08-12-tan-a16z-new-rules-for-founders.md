@@ -54,7 +54,7 @@ Its distinctive contributions over the Startup School talk are three: **token ma
 
 The frontier labs are, in Tan's account, rationing:
 
-> *"The frontier model labs that are letting you use ChatGPT or Claude — I think that they're still pretty constrained on cost and pretty constrained on amount of compute they want to give you. And so if you really want to token max, you actually have to use something like Hermes agent or OpenClaw… let me load a million tokens or 800,000 tokens into any given request."*
+> *"The frontier model labs that are letting you use ChatGPT or Claude — I think that they're still pretty constrained on cost and pretty constrained on amount of compute they want to give you. And so if you really want to token max, you actually have to use something like Hermes agent or [[OpenClaw]]… let me load a million tokens or 800,000 tokens into any given request."*
 
 The stated price and the stated payoff:
 
@@ -109,7 +109,7 @@ He pairs this with **Venkatesh Rao's "above the API line"** and inverts it: *"I 
 
 - Concepts: [[agentic-engineering]], [[agent-harness]], [[llm-wiki]], [[enterprise-ai-adoption]], [[agent-fleet-management]], [[open-source-ai]], [[ai-employment-effects]], [[strategy]]
 - Entities: [[Garry Tan]], [[Y Combinator]], [[a16z]], [[Claude Code]], [[Boris Cherny]], [[Peter Steinberger]], [[Microsoft]]
-- **Dangling** (single-source mention, deferred): Anish Acharya, Palantir, Pedro Franceschi (Brex), Brex, Crabtrap, OpenClaw, ClawVisor, Hermes agent, GBrain, GStack, garryslist.org, Venkatesh Rao, Chris Dixon, Joe Lonsdale, Stephen Cohen, Peter Thiel, Derek Sivers, Daniel Lurie, Mario Savio
+- **Dangling** (single-source mention, deferred): Anish Acharya, Palantir, Pedro Franceschi (Brex), Brex, Crabtrap, ClawVisor, Hermes agent, GBrain, GStack, garryslist.org, Venkatesh Rao, Chris Dixon, Joe Lonsdale, Stephen Cohen, Peter Thiel, Derek Sivers, Daniel Lurie, Mario Savio
 
 ## Scope and reliability
 

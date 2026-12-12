@@ -136,9 +136,9 @@ The field is `roles:` (not `audience:` or `personas:`) to mirror the existing pe
 
 W&W (2019) derives its cell vocabulary from 27 senior-executive interviews on **digital** transformation — the *digital-* prefix on `digital-sensing/*`, `digital-seizing/*`, and `digital-transforming/*` reflects that empirical setting. The wiki's working hypothesis is that the cells are **transformation primitives whose digital-flavour reflects the original sample, not a load-bearing scope restriction.** [[2026-05-24-erginbilgic-bloomberg-leaders-rolls-royce-turnaround-playbook|Erginbilgiç 2026]] is the wiki's **first pure non-digital test case** for that hypothesis.
 
-The Rolls-Royce 2023–2026 turnaround maps gracefully onto three cells from the closed vocabulary:
+The [[Rolls-Royce]] 2023–2026 turnaround maps gracefully onto three cells from the closed vocabulary:
 
-| Cell | Erginbilgiç's operationalisation | Mapping note |
+| Cell | [[Tufan Erginbilgic|Erginbilgiç]]'s operationalisation | Mapping note |
 |---|---|---|
 | `strategic-renewal/organizational-culture` | Refreshing legacy culture toward *non-compromise on mediocrity*, *performance-management discipline*, *fast-and-flexible cadence* (~7:36–8:23, ~17:42–18:42). | The cell description names *"digital-mindset, entrepreneurial, fast-and-flexible cultures"*. The *fast-and-flexible* clause carries the weight in non-digital cases; *digital-mindset* is the optional element this source does not claim. |
 | `digital-seizing/strategic-agility` | The resilience playbook (~20:17–22:04): mindset + response capability + agility + action-orientation. *"Build the company resilience before the trouble"*; *"we couldn't do half of what we are doing three years ago, probably 10%."* | The cell description — *"rapidly reallocating resources; accepting redirection and change; pacing strategic responses"* — is **non-digital-specific** in its wording. The *digital-* prefix is the bucket label, not a content restriction. |

@@ -33,7 +33,7 @@ Hu's load-bearing structural-systems claim, articulated cleanly in [[2026-05-20-
 
 > *"Normally today pre-AI companies are basically run as a open loop. People make decisions and a lot of those decisions take a while to come back and is basically lossy. There's no concrete tight feedback loop... information lives in people's heads, side conversations, DMs and Slack, meeting notes that are not written, just vibes how they feel about a particular decision. And all very lossy — this is basically how decisions in companies are made. And now the ability is to change all of that into a closed loop system where you tie these agents that Gary described into basically the fabric of how you make decisions for a company."*
 
-The operationalisation: the agent (Hermes / OpenClaw / Claude Code) needs **read access to every single artifact the company produces** — codebase, Discord, recorded meetings — and feeds the next-action suggestion or bug fix back into the team's memory layer ("D-brain" / GBrain).
+The operationalisation: the agent (Hermes / [[OpenClaw]] / Claude Code) needs **read access to every single artifact the company produces** — codebase, Discord, recorded meetings — and feeds the next-action suggestion or bug fix back into the team's memory layer ("D-brain" / GBrain).
 
 ### 2. The three-role org structure
 

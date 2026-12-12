@@ -30,7 +30,7 @@ relationships:
 >
 > *— Channel description, [[How-I-AI|How I AI]] (episode hosted by [[Claire Vo]])*
 
-A **~29-minute explainer episode** of the [[How-I-AI|How I AI]] podcast, hosted by [[Claire Vo]] (creator of ChatPRD), demystifying the practitioner term **"loop"** — an *automated prompt*, where an agent prompts itself rather than waiting for a human to type each turn. The episode's framing claim, borrowed from a tweet by "Pete at OpenClaw," is deliberately provocative — *"prompts are out and loops are in"* — but Vo's substantive contribution is the opposite of hype: a plain-English taxonomy of loop types, a checklist of what every effective loop needs, a management mental model for *designing* loops, two live builds, and an honest set of warnings about cost. It sits at the **product-leader / accessibility** altitude of the wiki's [[agentic-engineering]] cluster, complementing the engineer-altitude treatments by [[2026-06-19-lopopolo-ai-native-devcon-harness-engineering|Lopopolo]] and [[2026-05-15-osmani-agent-harness-engineering|Osmani]].
+A **~29-minute explainer episode** of the [[How-I-AI|How I AI]] podcast, hosted by [[Claire Vo]] (creator of ChatPRD), demystifying the practitioner term **"loop"** — an *automated prompt*, where an agent prompts itself rather than waiting for a human to type each turn. The episode's framing claim, borrowed from a tweet by "Pete at [[OpenClaw]]," is deliberately provocative — *"prompts are out and loops are in"* — but Vo's substantive contribution is the opposite of hype: a plain-English taxonomy of loop types, a checklist of what every effective loop needs, a management mental model for *designing* loops, two live builds, and an honest set of warnings about cost. It sits at the **product-leader / accessibility** altitude of the wiki's [[agentic-engineering]] cluster, complementing the engineer-altitude treatments by [[2026-06-19-lopopolo-ai-native-devcon-harness-engineering|Lopopolo]] and [[2026-05-15-osmani-agent-harness-engineering|Osmani]].
 
 ## TL;DR
 
@@ -73,7 +73,7 @@ Full ~29-minute episode transcript (auto-generated English captions, ASR-cleaned
 
 - Concepts: [[agent-harness]], [[agentic-engineering]], [[react-reasoning-acting]], [[ai-agents]], [[automation-vs-augmentation]].
 - Entities: [[Claire Vo]] (host), [[How-I-AI|How I AI]] (channel/podcast), [[Addy Osmani]] (cited for the *loop engineering* article), [[OpenAI]] (Codex), [[Anthropic]] (Claude Code / Claude Cowork).
-- **Dangling** (single-source mention, deferred per the second-source promotion rule): **OpenClaw** (the agent harness whose "feels alive" framing seeded the loops discourse), **ChatPRD** (Vo's product, the demo target).
+- **Dangling** (single-source mention, deferred per the second-source promotion rule): **ChatPRD** (Vo's product, the demo target). [[OpenClaw]], the agent harness whose "feels alive" framing seeded the loops discourse, has had an entity page since 2026-12-12.
 
 (Note: [[Claire Vo]] and [[How-I-AI|How I AI]] were promoted to entity pages on this ingest — both reached their second source here, the first being [[2025-12-01-marily-nika-pms-who-use-ai-will-replace-those-who-dont|the Marily Nika episode]].)
 

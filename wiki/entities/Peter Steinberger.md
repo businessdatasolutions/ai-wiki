@@ -3,15 +3,15 @@ type: entity
 kind: person
 aliases: ["Peter Steinberger", "P. Steinberger", "Steinberger", "steipete"]
 tags: [peter-steinberger, openclaw, clawdbot, agent-harness, loop-engineering, agentic-engineering, open-source]
-confidence: 0.8
+confidence: 0.85
 last_confirmed: "2026-12-12"
 accessed_at: "2026-12-12"
-source_count: 3
+source_count: 4
 ---
 
 # Peter Steinberger
 
-Creator of **OpenClaw** — the always-on persistent agent the wiki has tracked since [[2026-02-03-loukides-radar-trends-february-2026|February 2026]], originally released as *Clawdbot* in November 2025, and characterised by [[Andrej Karpathy]] (via [[2026-03-03-loukides-radar-trends-march-2026|Loukides, March 2026]]) as *"the next layer on top of AI agents."* Promoted to an entity page on second named mention per the CLAUDE.md cross-page-presence rule. Since December 2026 the wiki also holds a first-person source: [[2026-12-08-steinberger-stanford-gsb-personal-ai-agents|his AI@GSB conversation at Stanford GSB]]. He joined [[OpenAI]] earlier in 2026 to work on personal agents and supports OpenClaw on the side as a foundation; before that he led a document-technology company for about 13 years (host's introduction).
+Creator of **[[OpenClaw]]** — the always-on persistent agent the wiki has tracked since [[2026-02-03-loukides-radar-trends-february-2026|February 2026]], originally released as *Clawdbot* in November 2025, and characterised by [[Andrej Karpathy]] (via [[2026-03-03-loukides-radar-trends-march-2026|Loukides, March 2026]]) as *"the next layer on top of AI agents."* Promoted to an entity page on second named mention per the CLAUDE.md cross-page-presence rule. Since December 2026 the wiki also holds a first-person source: [[2026-12-08-steinberger-stanford-gsb-personal-ai-agents|his AI@GSB conversation at Stanford GSB]]. He joined [[OpenAI]] earlier in 2026 to work on personal agents and supports OpenClaw on the side as a foundation; before that he led a document-technology company for about 13 years (host's introduction).
 
 ## Where the wiki has him on record
 
@@ -41,5 +41,5 @@ SORT file.name ASC
 ## Open questions
 
 - **The "design loops" post itself.** A first-person source now exists ([[2026-12-08-steinberger-stanford-gsb-personal-ai-agents|AI@GSB]]), but it does not contain the phrase the GitHub Podcast attributes to him. The viral post, or an OpenClaw design write-up, would still be the better anchor for that claim.
-- **OpenClaw has no entity page.** It is named in about **thirty** source pages (29 before the 2026-12-12 ingest, by grep for openclaw or clawdbot in `wiki/sources/`) and has been the subject of a monthly-digest headline twice; it is the largest un-promoted entity the wiki currently carries. Promoting it needs a survey across those sources rather than a side-effect of this ingest.
+- ~~**OpenClaw has no entity page.**~~ Resolved 2026-12-12: [[OpenClaw]] now has its own page, written from a survey of the 26 source pages that link it. The release history (Clawdbot, November 2025) still rests on Karten et al.'s citation and on Steinberger's own account; no source has read the repository.
 - **The second name in the podcast's attribution is unresolved.** The GitHub hosts credit the same framing to a second person whose name the ASR renders *"Baris Turnier"* and whose pronunciation the speaker herself flags as a guess. Deliberately not matched to any person; see that source's *Loose ends*.

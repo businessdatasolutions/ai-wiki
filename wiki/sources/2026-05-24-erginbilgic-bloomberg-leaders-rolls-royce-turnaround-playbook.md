@@ -28,7 +28,7 @@ relationships:
 
 # Erginbilgiç — Rolls-Royce CEO Tufan Erginbilgiç Shares His Turnaround Playbook
 
-> How do you turn around a struggling industrial giant? On this episode of Leaders With Francine Lacqua, Rolls-Royce CEO Tufan Erginbilgiç explains the decisions, mindset shifts and leadership principles behind the UK enginemaker's comeback — and why he believes British businesses must be willing to challenge old habits to stay competitive. — *Bloomberg Podcasts episode description*
+> How do you turn around a struggling industrial giant? On this episode of Leaders With Francine Lacqua, [[Rolls-Royce]] CEO [[Tufan Erginbilgic|Tufan Erginbilgiç]] explains the decisions, mindset shifts and leadership principles behind the UK enginemaker's comeback — and why he believes British businesses must be willing to challenge old habits to stay competitive. — *Bloomberg Podcasts episode description*
 
 A ~24-minute interview-format episode of [[Bloomberg Podcasts]]' *Leaders With Lacqua* series (delivered as both audio podcast and YouTube vodcast — this is the vodcast track). Host **Francine Lacqua** (Bloomberg Television anchor) interviews **Tufan Erginbilgiç**, CEO of Rolls-Royce since January 2023 and previously a 25+ year BP executive who exited after losing the BP CEO race and spent two years in private equity. The episode is anchored on his "burning platform" speech (Jan 2023) and the four-pillars transformation framework he subsequently executed; Erginbilgiç's tenure has been cited by McKinsey as *"a case study in the art of corporate transformation"* (~1:05). Since 2023 Rolls-Royce shares have risen more than 10× (~8:33–8:39).
 
@@ -154,11 +154,13 @@ The [[warner-wager-process-model|W&W process model]]'s cell vocabulary stretches
 - [[dynamic-capabilities]] — pure-industrial application; supplies a non-AI control case for the wiki's AI-era dynamic-capabilities anchors.
 - [[durable-skills]] — leadership named by Erginbilgiç as the subject he'd teach now (~22:50); history-as-durable-skill via *"human behaviour doesn't change a lot"* (~23:20–23:26).
 
+**Entities**:
+- [[Tufan Erginbilgic|Tufan Erginbilgiç]] (subject) — Rolls-Royce CEO since Jan 2023; previously BP (25+ years) and PE. Entity page since 2026-12-12.
+- [[Rolls-Royce]] (subject organisation) — UK aerospace/defence engine manufacturer. Entity page since 2026-12-12.
+- [[Bloomberg Podcasts]] (channel/publisher) — Bloomberg L.P. podcast division. Entity page since 2026-08-12.
+
 **Dangling (single-source mention, deferred per [§Author-entity promotion](../../CLAUDE.md#author-entity-promotion))**:
-- **Tufan Erginbilgiç** (subject) — Rolls-Royce CEO since Jan 2023; previously BP (25+ years) and PE.
 - **Francine Lacqua** (host) — Bloomberg Television anchor; *Leaders With Lacqua* series host.
-- **Bloomberg Podcasts** (channel/publisher) — Bloomberg L.P. podcast division.
-- **Rolls-Royce** (subject organisation) — UK aerospace/defence engine manufacturer.
 - **BP** (former employer) — UK oil & gas major; Erginbilgiç was a 25+ year executive.
 
 ## Notes on source quality

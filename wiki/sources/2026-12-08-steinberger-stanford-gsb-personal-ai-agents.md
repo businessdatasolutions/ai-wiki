@@ -36,7 +36,7 @@ relationships:
 
 # Steinberger — Personal AI agents (AI@GSB, Stanford GSB, Nov 2026)
 
-> Peter Steinberger, creator of OpenClaw, now works on personal agents at OpenAI. At an AI@GSB event at Stanford GSB on November 16, 2026, he talks about how he uses agents day to day, how much access to give them, why taste still matters, and what it takes to build agents for everyone. Three GSB students then demo tools they built with AI and get his feedback, followed by audience Q&A.
+> Peter Steinberger, creator of [[OpenClaw]], now works on personal agents at OpenAI. At an AI@GSB event at Stanford GSB on November 16, 2026, he talks about how he uses agents day to day, how much access to give them, why taste still matters, and what it takes to build agents for everyone. Three GSB students then demo tools they built with AI and get his feedback, followed by audience Q&A.
 >
 > — channel description, Stanford Graduate School of Business (chapter list omitted)
 
@@ -140,7 +140,7 @@ The raw file lists a manual English track among many auto-generated ones, read f
 
 - **Entities:** [[Peter Steinberger]] (guest), [[Stanford GSB]] (channel and host institution), [[OpenAI]] (his employer; Dots, Guardian, the async question tool, the 30% auto-merge), [[Amazon]] (blocking agents), [[Anthropic]] (Claude, Opus 5.5 and its question tool, as named by Steinberger and the students), [[Sam Altman]] (robotics forecast relayed by an audience member).
 - **Concepts:** [[ai-agents]] (personal and proactive agents, one agent or many, reliability and hosting), [[agent-oversight-and-delegation]] (full access, Guardian, auto mode, the review compromise), [[agentic-pull-requests]] (30% auto-merged at OpenAI; open-source maintainers flooded), [[agentic-engineering]] (coding *"more or less done"*, high-level goals overnight, async questions), [[vibe-coding]] (student prototypes, slop, taste), [[agent-harness]] (*"most of that is the model"*), [[dynamic-capabilities]] (the two cells above).
-- **Dangling** (single-source mention, deferred): the host (unnamed); students Candy, Michael and Jasper Burns; Nadia (audience); OpenClaw, Dots, Muse, Guardian, Linus Torvalds, Meta and Notion have no entity pages. OpenClaw is the largest un-promoted entity in the wiki (see [[Peter Steinberger]]).
+- **Dangling** (single-source mention, deferred): the host (unnamed); students Candy, Michael and Jasper Burns; Nadia (audience); Dots, Muse, Guardian, Linus Torvalds, Meta and Notion have no entity pages. [[OpenClaw]] was promoted to an entity page on 2026-12-12, after this ingest.
 
 ## Debates and supersession
 

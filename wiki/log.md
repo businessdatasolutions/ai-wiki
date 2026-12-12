@@ -10,6 +10,34 @@ Ordering flipped on 2026-05-12 (GH [#3](https://github.com/businessdatasolutions
 
 ---
 
+## [2026-12-12] bulk-refactor | Promote OpenClaw, Rolls-Royce and Tufan Erginbilgiç to entity pages
+
+The user asked for the three entities the previous ingest report listed as still missing. All three were named on several source pages without a page of their own. [[Peter Steinberger]]'s page called OpenClaw the largest un-promoted entity in the wiki and said promoting it needed *"a survey across those sources rather than a side-effect"* of an ingest.
+
+**New pages (3):**
+
+- [[OpenClaw]] (`kind: project`, confidence 0.9, 26 sources). Written from a survey of every source page that names it. Sections: how it is built (the CS329Z slide), growth (Loukides, Cloudflare, WEF Radio Davos, Odd Lots, Tan), use as a reference harness, and security and oversight (Loukides's March and April digests, NanoClaw, the Pochampally delegation study, Steinberger). Debates: Steinberger's *"99.9% solved"* prompt-injection claim against the early-2026 incidents; the GitHub-record claim is Cloudflare's; nobody has read the repository. Edges: `authored-by` Peter Steinberger, `instance-of` agent-harness.
+- [[Rolls-Royce]] (`kind: organization`, 0.75, 2 sources): the Bloomberg interview and McKinsey's *Strategy Room* episode. Edge: `employs` Tufan Erginbilgic. Debates: the two sources give different start years for the CEO (2022 vs January 2023), and both are favourable to him.
+- [[Tufan Erginbilgic|Tufan Erginbilgiç]] (`kind: person`, 0.75, 2 sources). Filename without the diacritic, as with Jesper B. Sorensen; the accented form is an alias.
+
+**Back-links.** Each source page gets a link at its first real mention, so `source_count` counts it:
+
+- 26 source pages now link OpenClaw.
+- Two source pages link Rolls-Royce and Erginbilgiç.
+- Three pages are left unlinked on purpose, because there "openclaw" was an ASR mishearing of OpenCode or an unclear coinage: Masad, Chopra and Chamath. The OpenClaw page lists them.
+
+**Other edits:**
+
+- *Dangling lists:* OpenClaw, Rolls-Royce and Erginbilgiç were removed from the Dangling lists on 12 source pages and on [[Garry Tan]].
+- *Steinberger:* the open question on [[Peter Steinberger]] is marked resolved. On the Karten page, his line now links to his page.
+- *Links on existing pages:* first-mention links were added on seven concepts (agent-harness, agent-oversight-and-delegation, ai-agents, open-source-ai, dynamic-capabilities, strategy, warner-wager-process-model), one synthesis (knowledge-architectures-for-llm-agents), and the entities Diana Hu, Y Combinator, Mike Loukides, Stanford GSB, Sebastien Lacroix and Bloomberg Podcasts.
+- *Typo:* "Erginbiç" was corrected to "Erginbilgiç" three times on Bloomberg Podcasts.
+- *`index.md`:* three new entity bullets, and the Steinberger bullet now links OpenClaw.
+
+**Counts.** Peter Steinberger's `source_count` went from 3 to 4 (the Karten link) and its confidence from 0.8 to 0.85. `lint-source-count`: 55/55 concepts and 250/250 entities match. Index completeness: 0 missing.
+
+**Reversibility.** Delete the three entity pages and revert the link edits with `git revert` of this commit. No content was removed except entries in the Dangling lists.
+
 ## [2026-12-12] ingest | Two Budget Lab at Yale pages (firm AI adoption against industry hiring; the AI labour-market tracker), the WEF Future of Jobs Report 2027 and its Road to Davos podcast, and ten YouTube videos: harness evolution on legal work (Hugging Face), software factories as code (Warp), coding agents (CMU 11-768), Steinberger at AI@GSB, always-on strategy (McKinsey), Neil Lawrence, Xpeng (CNBC), Babuschkin on the Lightcone, Metaview on How I AI (13 sources, 15 stills, 12 chart views)
 
 The user sent two Budget Lab at Yale pages, the WEF report PDF and 12 YouTube links, with stills for two of the videos. For the Yale firm-adoption article the instruction was to read it carefully, follow its directions for navigating the data, and include the charts with the main learning each one gives.

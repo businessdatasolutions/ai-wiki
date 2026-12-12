@@ -129,7 +129,7 @@ The wiki has been carrying three primary-source ingest open questions on [[conce
 
 - **K. Khattab + DSPy team** — co-author on Meta-Harness (reference [10]). Omar Khattab is a known DSPy/Databricks researcher. **First wiki mention with verifiable arxiv ID.** Dangling pending direct ingest of arXiv:2603.28052.
 - **Y. Lee, R. Nair, Q. Zhang, K. Lee, C. Finn** — Meta-Harness co-authors. **Dangling.**
-- **P. Steinberger** — OpenClaw author (reference [19]; arXiv-equivalent: github.com/psteinb/openclaw, originally released as Clawdbot, November 2025). **First wiki mention with concrete project link.** Dangling pending second mention.
+- **P. Steinberger** — [[OpenClaw]] author (reference [19]; arXiv-equivalent: github.com/psteinb/openclaw, originally released as Clawdbot, November 2025). **First wiki mention with concrete project link.** Promoted since: [[Peter Steinberger]].
 - **Nous Research** — Hermes agent (reference [13]). **First wiki mention.** Dangling.
 - **K. Opsahl-Ong, M. J. Ryan, J. Purtell, D. Broman, C. Potts, M. Zaharia, O. Khattab** — DSPy-prompt-optimisation 2024 paper (reference [14]). Co-author overlap with [10] confirms the **DSPy team identity** Osmani referenced via Viv.
 

@@ -41,7 +41,7 @@ Tan is the wiki's **first first-party-operating AI-founder-type-archetype** anch
 
 ### 2. As the architect of an autonomous-knowledge-base — GBrain ([[2026-04-27-liu-rag-llm-wiki-or-gbrain-how-your-agent-remembers|Liu 2026]] + [[2026-04-09-oceanbase-ex-brain-knowledge-base-that-thinks|OceanBase 2026]])
 
-**GBrain** — Tan's second open-source project; **24 autonomous skills + 21 cron jobs + 17,888-page brain repo** on **Postgres + pgvector**. Built for personal AI agents (OpenClaw, Hermes, Claude Code). README: *"Your AI agent is smart but forgetful. GBrain gives it a brain."*
+**GBrain** — Tan's second open-source project; **24 autonomous skills + 21 cron jobs + 17,888-page brain repo** on **Postgres + pgvector**. Built for personal AI agents ([[OpenClaw]], Hermes, Claude Code). README: *"Your AI agent is smart but forgetful. GBrain gives it a brain."*
 
 Architectural principles Liu names:
 
@@ -108,7 +108,7 @@ Direct operationalisation of [[2026-04-24-hu-yc-how-to-build-a-company-with-ai-f
 - **GStack adoption metrics** — *"more GitHub stars than Ruby on Rails"* is a velocity claim from April 2026; 3-month / 6-month adoption arc worth tracking.
 - **GBrain enterprise extensions** — Liu notes GBrain *"optimizes for one power user's workflows, not organizational deployment."* If Tan or the YC community open-sources an enterprise extension, the pattern's scalability becomes empirically testable.
 - **Conductor as a distinct entity** — Tan uses Conductor as the multi-session shell for GStack. First-party documentation on Conductor as a separate tool is an open ingest target.
-- **OpenClaw and Hermes** — named by Liu as the personal AI agents GBrain is built for. Both currently Dangling first-mention; primary-source targets.
+- **[[OpenClaw]] and Hermes** — named by Liu as the personal AI agents GBrain is built for. OpenClaw has had an entity page since 2026-12-12; Hermes is still dangling.
 
 ## The Startup School keynote: the doctrine stated in full ([[2026-08-06-garry-tan-own-your-intelligence|Aug 2026]])
 

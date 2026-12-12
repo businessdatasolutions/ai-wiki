@@ -124,7 +124,7 @@ The general industrial-AI strategy claim from Carrier: *"Our ability to adopt an
 
 ### Strategy as participation, not document — *Erginbilgiç at Rolls-Royce*
 
-[[2026-05-24-erginbilgic-bloomberg-leaders-rolls-royce-turnaround-playbook|Erginbilgiç 2026]] (Rolls-Royce CEO since Jan 2023; McKinsey-named *"case study in the art of corporate transformation"*) supplies a substantive **strategy-formation doctrine** that complements rather than competes with the Martin / Oberholzer-Gee lenses. Where Martin asks *what is the theory of winning* and Oberholzer-Gee asks *where does value come from*, Erginbilgiç answers an orthogonal question: *how does an organisation arrive at — and align around — a strategy?*
+[[2026-05-24-erginbilgic-bloomberg-leaders-rolls-royce-turnaround-playbook|Erginbilgiç 2026]] ([[Rolls-Royce]] CEO since Jan 2023; McKinsey-named *"case study in the art of corporate transformation"*) supplies a substantive **strategy-formation doctrine** that complements rather than competes with the Martin / Oberholzer-Gee lenses. Where Martin asks *what is the theory of winning* and Oberholzer-Gee asks *where does value come from*, [[Tufan Erginbilgic|Erginbilgiç]] answers an orthogonal question: *how does an organisation arrive at — and align around — a strategy?*
 
 The doctrine: **strategy is produced via participation, not delivered as a document.**
 

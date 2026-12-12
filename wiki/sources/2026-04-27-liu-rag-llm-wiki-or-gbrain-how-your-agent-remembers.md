@@ -66,7 +66,7 @@ Six substantive contributions:
 
    - **24 autonomous skills + 21 cron jobs + 17,888-page brain repo** (vs Karpathy's ~100 pages).
    - **Postgres + pgvector** backend — deterministic data (SQL) + latent knowledge (embeddings).
-   - **Built for personal AI agents** — specifically OpenClaw, Hermes, and Claude Code. README: *"Your AI agent is smart but forgetful. GBrain gives it a brain."*
+   - **Built for personal AI agents** — specifically [[OpenClaw]], Hermes, and Claude Code. README: *"Your AI agent is smart but forgetful. GBrain gives it a brain."*
    - **"Thin harness, fat skills" architecture**: harness is ~200 lines of code (model execution + read/write files + safety). All intelligence in the skills.
    - **CLAUDE.md + RESOLVER.md as routing**: RESOLVER.md dispatches user intent to skills across six categories (always-on / brain ops / content ingestion / thinking / operational / setup). **Key insight Liu names**: *"the skill descriptions themselves function as the resolver. The model reads the descriptions and matches intent automatically. No explicit routing code needed."*
    - **Fat skill = workflow contract**: each skill is *"not a prompt template, but an entire workflow: when to fire, what to check, how to chain with other skills, what quality bar to enforce."* Frontmatter includes `name`, `version`, `description` (with triggers), `tools`, `mutating`, `writes_to`.
@@ -164,7 +164,7 @@ None substantive. Liu's framing is descriptive and balanced; the three-way decis
 
 - **The 2024 RAG-failure-points paper** — Liu cites *"a 2024 research paper mapped into seven distinct failure points"*; primary-source target.
 - **GBrain GitHub repo** — Liu describes the architecture in detail; primary-source ingest of RESOLVER.md, THIN_HARNESS_FAT_SKILLS.md, and the SKILL.md schema would substantiate the *thin-harness/fat-skills* framing.
-- **OpenClaw and Hermes** — Liu names these as personal AI agents GBrain is built for. Both are Dangling first-mention; primary-source ingest targets.
+- **[[OpenClaw]] and Hermes** — Liu names these as personal AI agents GBrain is built for. OpenClaw has had an entity page since 2026-12-12; Hermes is still dangling.
 - **Neo4j knowledge layers** — Liu references *"enterprise platforms like Neo4j are building knowledge layers that combine graph databases, vector search, and semantic reasoning"*; primary-source target on the specific Neo4j product or initiative.
 - **The "RAG era / Wiki + Skills emerge / Convergence" timeline** — Liu's three-phase prediction is high-level; specific milestones / vendor announcements that mark phase transitions would substantiate.
 - **Liu's other-articles cluster** — the article references *"The 9 Sections Every DESIGN.md Needs"*, *"The 4 Lines Every CLAUDE.md Needs"*, *"Harness Engineering: What Every AI Engineer Needs to Know in 2026"*. All convergent with the wiki's existing clusters; potential future-ingest targets.

@@ -34,7 +34,7 @@ The paper that names the failure mode nobody had a word for.
 
 That distinction is the contribution. Every existing framework for agent quality measures **whether the agent was right**. This measures **whether the agent was authorised** — and the two come apart. Finding 3 is the sharp version: *"delegation regret appeared consistently when the agent executed actions without preview, even when the output was rated as successful."* **A correct outcome does not repair an unauthorised action.**
 
-**Design.** 20 university students, five common daily tasks with an agent (**OpenClaw**), tasks chosen to vary in **privacy, stakes and reversibility**. Trust, perceived control, transparency, supervision burden and approval preference measured on 5-point Likert scales, plus thematic coding of free-text reflections.
+**Design.** 20 university students, five common daily tasks with an agent (**[[OpenClaw]]**), tasks chosen to vary in **privacy, stakes and reversibility**. Trust, perceived control, transparency, supervision burden and approval preference measured on 5-point Likert scales, plus thematic coding of free-text reflections.
 
 **Three findings:**
 

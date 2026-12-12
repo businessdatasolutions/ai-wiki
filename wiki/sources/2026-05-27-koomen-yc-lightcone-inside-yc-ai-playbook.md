@@ -62,7 +62,7 @@ This source is the wiki's **substantive architecture-and-organisation talk on YC
 
 Seven substantive contributions:
 
-**1. The multiplayer-harness gap and its primitive set** — the single most-load-bearing contribution. Koomen's framing: *"we're still kind of in the single-player era of agents where the harnesses that have gotten really popular — Claude Code, Codex, Pi, OpenClaw, Hermes — they're all designed to be used by a single human running on a single machine. ... one of the big problems that I don't think has been solved well yet by anybody is the multiplayer harness — enabling that kind of superpower but on a team or an organizational level."* YC's proposed primitive set for the multiplayer-harness gap:
+**1. The multiplayer-harness gap and its primitive set** — the single most-load-bearing contribution. Koomen's framing: *"we're still kind of in the single-player era of agents where the harnesses that have gotten really popular — Claude Code, Codex, Pi, [[OpenClaw]], Hermes — they're all designed to be used by a single human running on a single machine. ... one of the big problems that I don't think has been solved well yet by anybody is the multiplayer harness — enabling that kind of superpower but on a team or an organizational level."* YC's proposed primitive set for the multiplayer-harness gap:
 
 | Primitive | What it is | Why it matters |
 |---|---|---|

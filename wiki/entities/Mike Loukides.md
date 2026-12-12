@@ -4,8 +4,8 @@ kind: person
 aliases: ["Mike Loukides"]
 tags: [mike-loukides, oreilly, oreilly-radar, radar-trends, editor, trend-curation]
 confidence: 0.85
-last_confirmed: "2026-05-16"
-accessed_at: "2026-05-16"
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
 source_count: 6
 relationships:
   - type: part-of
@@ -23,7 +23,7 @@ The wiki promoted Loukides to entity status in the **16 May 2026 batch ingest** 
 
 - **Genre shift in [[2026-04-07-loukides-radar-trends-april-2026|April 2026]]**: from chronicling toward signal-detection. *"News from the future"* framing via William Gibson. Adopts scenario-planning language compatible with [[2026-04-28-webb-strategic-foresight|Webb's strategic-foresight methodology]].
 - **AI co-authorship in [[2026-05-05-loukides-radar-trends-may-2026|May 2026]]**: Claude added as named co-author. **First time the digest carries an explicit human-AI co-byline** — transparency from the publisher about AI-assisted curation.
-- **Recurring threads**: agent harnesses / MCP / Skills / OpenClaw / agent-runtimes-becoming-HaaS / prompt-injection-as-first-class-threat / model-release cadence (GPT, Claude, Gemini, Kimi, Qwen, DeepSeek, Mistral, Nemotron).
+- **Recurring threads**: agent harnesses / MCP / Skills / [[OpenClaw]] / agent-runtimes-becoming-HaaS / prompt-injection-as-first-class-threat / model-release cadence (GPT, Claude, Gemini, Kimi, Qwen, DeepSeek, Mistral, Nemotron).
 
 ## Appears in this wiki via
 

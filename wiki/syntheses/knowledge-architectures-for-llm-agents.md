@@ -6,8 +6,8 @@ derived_from: [knowledge-architectures-for-llm-agents]
 opened: 2026-04-27
 closed: 2026-05-12
 confidence: 0.90
-last_confirmed: "2026-05-29"
-accessed_at: "2026-09-05"
+last_confirmed: "2026-12-12"
+accessed_at: "2026-12-12"
 source_count: 8
 relationships:
   - type: supports
@@ -167,7 +167,7 @@ Each a single transferable claim:
 - **Enterprise-scale LLM Wiki** — Liu and Raju both flag this as a different infrastructure-shaped problem (RBAC, ACID, semantic graph + LLM agent maintaining it). No enterprise-scale implementation source ingested.
 - **The agentic-search-vs-RAG empirical disagreement** between [[Boris Cherny]] (Anthropic / Claude Code) and Huber (Chroma). Huber promised data *"next week"* (mid-May 2026). Open primary-source target.
 - **Neo4j knowledge layers** — Liu references *"enterprise platforms like Neo4j are building knowledge layers that combine graph databases, vector search, and semantic reasoning"*. Primary-source target on the specific Neo4j product or initiative.
-- **OpenClaw and Hermes** — Liu names these as personal AI agents GBrain is built for. Both currently Dangling first-mention; primary-source targets.
+- **[[OpenClaw]] and Hermes** — Liu names these as personal AI agents GBrain is built for. Both currently Dangling first-mention; primary-source targets.
 - **The point of role-convergence between IC/DRRI/AI-founder-type (Hu) and product-builder (Singhal)** — both predict role-collapse via Claude Code's emergence as a general builder substrate. Worth tracking whether *knowledge architecture choice* and *organisational role choice* end up making the same kinds of decisions.
 
 ## Related syntheses

@@ -26,7 +26,7 @@ relationships:
 
 # Loukides — Radar Trends to Watch: March 2026
 
-The **third installment** of the monthly digest, published **3 March 2026**, covering February 2026. **Opening framing**: *OpenClaw's explosive growth in February* — agent-only social networks and games emerge, multiple security-focused clones appear, and Loukides positions OpenClaw as *"the next layer on top of AI agents"* per [[Andrej Karpathy]]'s assessment.
+The **third installment** of the monthly digest, published **3 March 2026**, covering February 2026. **Opening framing**: *[[OpenClaw]]'s explosive growth in February* — agent-only social networks and games emerge, multiple security-focused clones appear, and Loukides positions OpenClaw as *"the next layer on top of AI agents"* per [[Andrej Karpathy]]'s assessment.
 
 The month's structural story is **security adjacent to agent infrastructure**: the OpenClaw ecosystem produces immediate exploit-bait (HackMyClaw, IronClaw, credential-theft active operations), and the same digest cycle reports **AI finding 12 vulnerabilities in OpenSSL via Claude** and **500 zero-days discovered via Claude Opus 4.6**. The harness-as-attack-surface theme that [[2026-05-15-osmani-agent-harness-engineering|Osmani's harness-engineering essay]] later names is implicit throughout.
 
@@ -65,7 +65,7 @@ The month's structural story is **security adjacent to agent infrastructure**: t
 - [[Mike Loukides]] — see January.
 - [[O'Reilly Media]] — see January.
 
-Plus dangling first-mentions of: OpenClaw, IronClaw, HackMyClaw, Agentsh, Claude Sonnet 4.6, Gemini 3.1 Pro/Flash, Lyria 3, Waymo World Model, WebMCP, Agent-2-Human protocol, Pi coding agent, Showboat, Rodney, Babyshark, Moonshine Note Taker.
+Plus dangling first-mentions of: IronClaw, HackMyClaw, Agentsh, Claude Sonnet 4.6, Gemini 3.1 Pro/Flash, Lyria 3, Waymo World Model, WebMCP, Agent-2-Human protocol, Pi coding agent, Showboat, Rodney, Babyshark, Moonshine Note Taker. ([[OpenClaw]] was promoted to an entity page on 2026-12-12.)
 
 ## Source-quality notes
 
