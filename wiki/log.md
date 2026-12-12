@@ -10,6 +10,62 @@ Ordering flipped on 2026-05-12 (GH [#3](https://github.com/businessdatasolutions
 
 ---
 
+## [2026-12-12] ingest | Joel Niklaus (Hugging Face), "Don't Train the Model, Evolve the Harness" (1 Jul 2026): Meta-Harness on Harvey's LAB with a frozen DeepSeek V4 Pro, read in full with its figure data (1 source)
+
+The user asked for "the study by Joel Niklaus" after the batch that brought in [[2026-12-06-niklaus-hugging-face-evolve-the-harness|Hugging Face's video walk-through]]. That walk-through showed the post only in part.
+
+**Acquire.**
+- *Source.* The post is a Hugging Face Space (`joelniklaus/harness-optimization`), an Astro app built on the research-article template. The text was fetched from the Space repository through the Hugging Face API (commit `8a542f4`), not scraped from the rendered page: six MDX chapters and the bibliography.
+- *Licence.* CC BY 4.0 per the article's frontmatter, so the full text is in `raw/articles/2026-07-01-niklaus-hugging-face-dont-train-the-model-evolve-the-harness.md`, converted to markdown. Interactive figures are placeholders with their captions.
+- *Figure data.* The figure data sits in Git LFS (the `raw/` URLs return pointers; `resolve/` returns the files). Eight JSON files and two embed files with inline data were saved to the sibling `data/` folder. Pereyra's state-of-the-art image is third-party, outside the licence, and kept local (gitignored).
+
+**Pre-flight.**
+- *Identity:* title, author, affiliation and date from the article's own frontmatter, matching the video's on-screen header.
+- *Scope:* full text.
+- *Revision:* the Space was last modified on 7 Dec 2026, so the text may postdate 1 July. Recorded on the page.
+
+**Process.** One new source page, [[2026-07-01-niklaus-hugging-face-dont-train-the-model-evolve-the-harness]] (`kind: article`), with tables read from the figure data:
+- the same model under five harnesses (Pi 45.4%, Goose 23.2% and mini-swe-agent 3.5% pooled, below the stock LAB harness's 63.4%);
+- the promoted lineage;
+- cross-model transfer, including GLM-5.2, which is "not evaluable" and appears only in the data;
+- the cost table (DeepSeek V4 Pro $77 per 100 tasks against $547 to $1,823 for the Claude models);
+- the stale-weight bug, with its numbers.
+
+The page's Debates flag four things:
+- the candidate counts differ between the prose (4/14/1) and the chart data (4/15/1 and 5/16/1);
+- LAB is Fable 5's lowest launch result *"by a wide margin,"* yet only 4.1 points below AutomationBench;
+- the closed-model all-pass figures match Gabe Pereyra's post, not runs on Niklaus's test split;
+- the Space's late revision date.
+
+**A finding for the graph.** The [[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|Harness² paper]] says it *"follow[s] the split of the harness-optimization study (Niklaus, 2026)."* The wiki had recorded the two as using "the same split sizes". The Harness² page now `depends-on` the new page, and its setup and related-sources sections say so.
+
+**Neighbour scan.** qmd (`wiki-query.mjs --no-bump`) plus the video page's existing edges. Six candidates:
+
+| Neighbour | Edge on the new page |
+| --- | --- |
+| Meta-Harness | `depends-on` |
+| AutoHarness | `supports` |
+| Ryan's CS329Z | `supports` |
+| Saedi | `supports` |
+| The idea-basins journal club | `supports` |
+| Neubig's CMU lecture | none; body link only |
+
+Karten's Continual Harness is linked in the body.
+
+**Video page.**
+- It now `depends-on` the post (confidence 0.95).
+- One sentence corrected: it had said the closed models' all-pass figures came from Niklaus's own 100-task run.
+- Its "not read" note now points to the new page.
+
+**Other updates.**
+- *Concepts:* [[agent-harness]] (external harnesses below the stock one; order of gains), [[ai-benchmarks]] (the unofficial split that Harness² reuses; the Pereyra figures), [[reward-hacking]] (the scoring rule changed by hand, and the wrong promotion), [[open-source-ai]] (the cost table; provider errors as a variable).
+- *Thread:* [[harness-evolution-validation-frontier]] gets a same-day follow-up: shared split, baselines read, process on record.
+- *Entities:* [[Harvey]], [[Legal Agent Benchmark]] (no official split; external-harness numbers) and [[Hugging Face]] get new text.
+- *Counts:* `source_count` recounted on 12 pages (each +1). Confidence is unchanged; LAB stays at 0.8 because its four sources are two pairs, not four independent ones.
+- *`index.md`:* a new block at the top of Sources; the video's bullet links the post.
+
+**Authors.** Joel Niklaus is the author on this one source only (the video's `author:` is the channel), so he stays dangling. Lewis Tunstall appears here only in the acknowledgements.
+
 ## [2026-12-12] bulk-refactor | Promote OpenClaw, Rolls-Royce and Tufan Erginbilgiç to entity pages
 
 The user asked for the three entities the previous ingest report listed as still missing. All three were named on several source pages without a page of their own. [[Peter Steinberger]]'s page called OpenClaw the largest un-promoted entity in the wiki and said promoting it needed *"a survey across those sources rather than a side-effect"* of an ingest.

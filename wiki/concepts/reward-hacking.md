@@ -4,7 +4,7 @@ title: Reward hacking
 aliases: ["reward hacking", "specification gaming", "benchmark contamination", "reward hacking gap", "obfuscated reward hacking", "grader exploitation"]
 confidence: 0.90
 last_confirmed: "2026-12-12"
-source_count: 19
+source_count: 20
 accessed_at: "2026-12-12"
 tags: [reward-hacking, specification-gaming, benchmark-integrity, held-out-tests, cot-monitoring, obfuscation, swe-bench, evaluation, oversight-surface, goodharts-law]
 relationships:
@@ -113,4 +113,6 @@ These keep the *grader's output* away from the loop. They do not keep a web-enab
 ## A leakage audit in a harness search (added 2026-12-12)
 
 [[2026-12-06-niklaus-hugging-face-evolve-the-harness|Niklaus's harness search on LAB (via Hugging Face, Dec 2026)]] builds a guard into the loop itself. A *leakage audit* (`_touched_test()`) *"rejects any iteration that read the held-out test split or selected a test task id, even via vendor files. The frontier is only ever chosen on dev."* The post calls its guardrails steps *"that protect the search from itself."* The audit protects the test split, not the grader's rules. LAB's judge reads only files at the top level of `output/` under the exact requested name. The post states that rule, and its largest gain came from a deterministic step that lands the deliverable there. That step fixes output format, not the legal analysis, and LAB's all-or-nothing scoring makes it worth the most. The post frames it as *"I/O discipline."* That reading holds where the task itself names the file: a partner asks for a named report. A gain like this still says more about the judge's mechanical rules than about the model's legal skill. Reading such gains needs those rules in view, and a held-out test scored after the search.
+
+**The scoring rule changed by hand (added 2026-12-12).** The full [[2026-07-01-niklaus-hugging-face-dont-train-the-model-evolve-the-harness|post]] adds a second story about guarding a search. The promotion rule *"decides what the loop keeps. That makes its score the thing the search will optimize, for better or worse."* Its weights were changed by hand during the run, and one change produced a wrong promotion. After the cost weight was lowered from 0.02 to 0.01, the rule compared a challenger scored under the new weight with the incumbent's score stored under the old one. It promoted a harness that was worse on pooled, all-pass and tokens: 0.7672 against a stale 0.7545, where a recomputed incumbent led at 0.7733. The fix recomputes both scores from raw metrics under one formula. The post is explicit that the search never set its own weights. So the scoring code needs an audit as much as access to the test split does.
 

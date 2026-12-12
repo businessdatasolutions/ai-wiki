@@ -1,0 +1,16 @@
+{
+  "n_iterations": 21,
+  "dev": {
+    "baseline_pooled": 0.6309,
+    "frontier_pooled": 0.833,
+    "frontier_all_pass": 0.0423,
+    "delta_pp": 20.2
+  },
+  "test": {
+    "baseline_pooled": 0.6339,
+    "landing_gate_pooled": 0.7686,
+    "frontier_pooled": 0.8008,
+    "frontier_all_pass": 0.05,
+    "delta_pp": 16.7
+  }
+}

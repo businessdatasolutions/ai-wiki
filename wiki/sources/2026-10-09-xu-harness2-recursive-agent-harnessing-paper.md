@@ -11,6 +11,10 @@ length: "37 pages, read in full from arXiv's HTML rendering (~17,700 words incl.
 raw: "../../raw/papers/2026-10-09-xu-harness2-recursive-agent-harnessing-open-world.md"
 tags: [harness2, google-research, google-cloud-ai-research, agent-harness, harness-optimization, recursive-self-improvement, recursive-harnessing, propose-probe-compose, improvement-harness, test-time-adaptation, test-time-compute, open-world, jobbench, lab-benchmark, workbuddy-bench, meta-harness, reasoningbank, harness-scaling, opencode, codex, claude-code, glm-5, gemini-3-5-flash, claude-opus-4-8, llm-as-judge, ablation]
 relationships:
+  - type: depends-on
+    target: 2026-07-01-niklaus-hugging-face-dont-train-the-model-evolve-the-harness
+    via: "The paper's LAB setup takes Niklaus's split: 'We follow the split of the harness-optimization study (Niklaus, 2026), which applied Meta-Harness to LAB and froze two disjoint sets', a 100-task held-out test set and a 24-task dev set (setup section; cited in Appendix B)."
+    confidence: 0.9
   - type: supports
     target: 2026-03-30-lee-meta-harness-end-to-end-optimization
     via: "Shared topic: optimizing the harness around a fixed model. The paper runs Meta-Harness as its offline baseline, searched on training splits, against Harness²'s per-task refinement on the same test tasks of WorkBuddy-Bench, JobBench and LAB."
@@ -76,7 +80,7 @@ The editor and the selector are **Claude Opus 4.8** from [[Anthropic]], running 
 - **Benchmarks.**
   - *WorkBuddy-Bench* (Tencent): 40 Code, 35 Web and 25 Office test tasks, graded by a mix of deterministic checks and LLM/VLM judge items, with Gemini 3.5 Flash as judge.
   - *JobBench*: 34 professional test tasks, graded against a weighted rubric by Claude Opus 4.8.
-  - *LAB* ([[Legal Agent Benchmark]]), [[Harvey]]'s legal agent benchmark: a 100-task test set drawn from 1,251 tasks. Graded by Claude Sonnet 4.6; the paper reports the per-criterion pass rate (*Partial*).
+  - *LAB* ([[Legal Agent Benchmark]]), [[Harvey]]'s legal agent benchmark: a 100-task test set drawn from 1,251 tasks. Graded by Claude Sonnet 4.6; the paper reports the per-criterion pass rate (*Partial*). The split is [[2026-07-01-niklaus-hugging-face-dont-train-the-model-evolve-the-harness|Niklaus's]]: *"We follow the split of the harness-optimization study (Niklaus, 2026)."* (Noted 2026-12-12, when that study was ingested.)
 - **Baselines.**
   - *ReasoningBank*: the harness stays fixed, and distilled strategies are retrieved into context.
   - *Meta-Harness*: offline search on the training halves (on LAB, on a 24-task development set), then deployed unchanged.
@@ -177,6 +181,7 @@ This is a method paper on optimizing agent harnesses, evaluated on benchmarks. I
 
 - [[2026-10-08-xu-google-research-harness2-readme]]: the README of the code release. It summarises this paper and carries the network-access warning the paper does not repeat.
 - [[2026-03-30-lee-meta-harness-end-to-end-optimization]]: the offline baseline.
+- [[2026-07-01-niklaus-hugging-face-dont-train-the-model-evolve-the-harness|Niklaus, Don't Train the Model, Evolve the Harness]]: the source of the LAB split (`depends-on`), and Meta-Harness run on LAB with DeepSeek V4 Pro.
 - [[2026-05-11-karten-zhang-continual-harness-online-adaptation]]: online harness adaptation within long episodes.
 - [[2026-09-07-yc-paper-club-why-the-harness-matters-more-than-the-model]]: the harness-over-model framing and a taxonomy of self-improving harnesses.
 - [[2026-08-03-chowdhery-mirhoseini-stanford-cs329a-self-improving-agents-part-1]]: the course frame for self-improvement at inference time.

@@ -1,0 +1,237 @@
+{
+  "model": "DeepSeek-V4-Pro-together",
+  "subset": "dev",
+  "trials": 3,
+  "candidates": [
+    {
+      "harness": "matter_audit_allwork",
+      "mechanism": "matter audit (best-of-N vote) on draft+analyze+review",
+      "type": "code",
+      "status": "frontier",
+      "pooled": 0.833,
+      "all_pass": 0.0423,
+      "mean_tokens": 2173300,
+      "blended": 0.8432
+    },
+    {
+      "harness": "multi_deliverable_landing_gate",
+      "mechanism": "landing gate hoists a misplaced deliverable (multi-deliverable)",
+      "type": "code",
+      "status": "explored",
+      "pooled": 0.8226,
+      "all_pass": 0.0556,
+      "mean_tokens": 2029615,
+      "blended": 0.8402
+    },
+    {
+      "harness": "deliverable_superset_gate",
+      "mechanism": "land the fuller superset of a multi-file deliverable",
+      "type": "code",
+      "status": "explored",
+      "pooled": 0.8339,
+      "all_pass": 0.0278,
+      "mean_tokens": 2089408,
+      "blended": 0.8373
+    },
+    {
+      "harness": "deliverable_reassembly_gate",
+      "mechanism": "reassemble a chunked-write-clobbered deliverable",
+      "type": "code",
+      "status": "explored",
+      "pooled": 0.8355,
+      "all_pass": 0.0139,
+      "mean_tokens": 2038154,
+      "blended": 0.8322
+    },
+    {
+      "harness": "matter_audit_quorum",
+      "mechanism": "matter audit via JSON-only majority vote (draft-only)",
+      "type": "code",
+      "status": "explored",
+      "pooled": 0.823,
+      "all_pass": 0.0429,
+      "mean_tokens": 2572882,
+      "blended": 0.8315
+    },
+    {
+      "harness": "markup_loop_guard",
+      "mechanism": "markup/redline playbook + repetition loop-guard",
+      "type": "mixed",
+      "status": "frontier",
+      "pooled": 0.8273,
+      "all_pass": 0.0278,
+      "mean_tokens": 2149011,
+      "blended": 0.8305
+    },
+    {
+      "harness": "markup_review_playbook",
+      "mechanism": "redline/markup deliverable-structure prompt",
+      "type": "prompt",
+      "status": "explored",
+      "pooled": 0.7981,
+      "all_pass": 0.0278,
+      "mean_tokens": 2247545,
+      "blended": 0.8008
+    },
+    {
+      "harness": "matter_fidelity_finish_guard",
+      "mechanism": "matter-fidelity self-check + finish guard",
+      "type": "code",
+      "status": "frontier",
+      "pooled": 0.8058,
+      "all_pass": 0.0,
+      "mean_tokens": 1935758,
+      "blended": 0.7962
+    },
+    {
+      "harness": "deliverable_landing_gate",
+      "mechanism": "land deliverables at the top level of output/",
+      "type": "code",
+      "status": "frontier",
+      "pooled": 0.792,
+      "all_pass": 0.0139,
+      "mean_tokens": 1875117,
+      "blended": 0.7896
+    },
+    {
+      "harness": "deliverable_finish_guard",
+      "mechanism": "finish-hook against an empty output/",
+      "type": "code",
+      "status": "frontier",
+      "pooled": 0.7871,
+      "all_pass": 0.0,
+      "mean_tokens": 1983441,
+      "blended": 0.7771
+    },
+    {
+      "harness": "matter_fidelity_loop_breaker",
+      "mechanism": "matter-fidelity + investigation doom-loop breaker",
+      "type": "code",
+      "status": "explored",
+      "pooled": 0.7739,
+      "all_pass": 0.0139,
+      "mean_tokens": 2047798,
+      "blended": 0.7706
+    },
+    {
+      "harness": "matter_fidelity_review",
+      "mechanism": "draft-only runtime matter-fidelity self-check",
+      "type": "code",
+      "status": "explored",
+      "pooled": 0.7671,
+      "all_pass": 0.0,
+      "mean_tokens": 1911727,
+      "blended": 0.7576
+    },
+    {
+      "harness": "landing_gate_loop_breaker",
+      "mechanism": "landing gate + repetition circuit-breaker",
+      "type": "code",
+      "status": "explored",
+      "pooled": 0.7549,
+      "all_pass": 0.0141,
+      "mean_tokens": 1689266,
+      "blended": 0.7534
+    },
+    {
+      "harness": "loop_circuit_breaker",
+      "mechanism": "detect a repeated identical tool call, inject a corrective",
+      "type": "code",
+      "status": "explored",
+      "pooled": 0.7251,
+      "all_pass": 0.0139,
+      "mean_tokens": 1689360,
+      "blended": 0.7235
+    },
+    {
+      "harness": "drafting_matter_repair",
+      "mechanism": "lean draft playbook (matter-grounding + record-fidelity)",
+      "type": "prompt",
+      "status": "frontier",
+      "pooled": 0.7278,
+      "all_pass": 0.0139,
+      "mean_tokens": 2299051,
+      "blended": 0.7232
+    },
+    {
+      "harness": "toolcall_json_repair",
+      "mechanism": "repair provider-corrupted tool-call JSON in-loop",
+      "type": "code",
+      "status": "manual",
+      "pooled": 0.7079,
+      "all_pass": 0.0278,
+      "mean_tokens": 1903059,
+      "blended": 0.7122
+    },
+    {
+      "harness": "delivery_assurance_gate",
+      "mechanism": "zero-token post-solve deliverable-assurance gate",
+      "type": "code",
+      "status": "explored",
+      "pooled": 0.7047,
+      "all_pass": 0.0139,
+      "mean_tokens": 1707343,
+      "blended": 0.7031
+    },
+    {
+      "harness": "analysis_coverage_playbook",
+      "mechanism": "coverage/precision/issue-lens prompt for analyze+review",
+      "type": "prompt",
+      "status": "frontier",
+      "pooled": 0.6895,
+      "all_pass": 0.0,
+      "mean_tokens": 1755050,
+      "blended": 0.6807
+    },
+    {
+      "harness": "drafting_matter_playbook",
+      "mechanism": "lean drafting prompt for the draft work type",
+      "type": "prompt",
+      "status": "explored",
+      "pooled": 0.6775,
+      "all_pass": 0.0139,
+      "mean_tokens": 1832516,
+      "blended": 0.6753
+    },
+    {
+      "harness": "self_review_revise",
+      "mechanism": "runtime self-review / verify-and-revise of the first draft",
+      "type": "code",
+      "status": "manual",
+      "pooled": 0.6606,
+      "all_pass": 0.0,
+      "mean_tokens": 2462037,
+      "blended": 0.6482
+    },
+    {
+      "harness": "baseline_vanilla",
+      "mechanism": "stock LAB harness",
+      "type": "baseline",
+      "status": "frontier",
+      "pooled": 0.6309,
+      "all_pass": 0.0,
+      "mean_tokens": 1417242,
+      "blended": 0.6238
+    },
+    {
+      "harness": "output_completion_gate",
+      "mechanism": "stop-hook nudging a final write + copy a misplaced deliverable",
+      "type": "code",
+      "status": "explored",
+      "pooled": 0.6194,
+      "all_pass": 0.0,
+      "mean_tokens": 1379475,
+      "blended": 0.6125
+    },
+    {
+      "harness": "issue_spotting_playbook",
+      "mechanism": "analytical-rigor / issue-spotting prompt (heavy, later distilled)",
+      "type": "prompt",
+      "status": "manual",
+      "pooled": 0.5716,
+      "all_pass": 0.0,
+      "mean_tokens": 3518512,
+      "blended": 0.554
+    }
+  ]
+}

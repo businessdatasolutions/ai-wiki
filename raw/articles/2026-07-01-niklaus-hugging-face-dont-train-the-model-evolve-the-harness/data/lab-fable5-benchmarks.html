@@ -1,0 +1,104 @@
+<div class="lab-fable5"></div>
+<style>
+  .lab-fable5 { position: relative; }
+  .lab-fable5 .chart-card { background: var(--surface-bg); border: 1px solid var(--border-color); border-radius: 10px; padding: 12px 14px 8px; }
+  .lab-fable5 .axes path, .lab-fable5 .axes line { stroke: var(--axis-color); }
+  .lab-fable5 .axes text { fill: var(--tick-color); font-size: 11px; }
+  .lab-fable5 .grid line { stroke: var(--grid-color); }
+  .lab-fable5 .axis-label { fill: var(--text-color); font-size: 12px; font-weight: 700; }
+  .lab-fable5 .bench-label { fill: var(--text-color); font-size: 12px; }
+  .lab-fable5 .bench-label.legal { fill: var(--primary-color); font-weight: 700; }
+  .lab-fable5 .bar { fill: var(--muted-color); opacity: .75; cursor: default; transition: opacity .12s ease; }
+  .lab-fable5 .bar.legal { fill: var(--primary-color); opacity: 1; }
+  .lab-fable5 .bar:hover { opacity: .95; }
+  .lab-fable5 .bench-label { cursor: default; }
+  .lab-fable5 .val { fill: var(--text-color); font-size: 11px; font-weight: 600; }
+  .lab-fable5 .d3-tooltip { position: absolute; top: 0; left: 0; transform: translate(-9999px,-9999px); pointer-events: none; padding: 8px 10px; border-radius: 8px; font-size: 11.5px; line-height: 1.4; border: 1px solid var(--border-color); background: var(--surface-bg); color: var(--text-color); box-shadow: 0 4px 18px rgba(0,0,0,.18); opacity: 0; transition: opacity .1s ease; max-width: 260px; z-index: var(--z-tooltip); }
+  .lab-fable5 .d3-tooltip b { color: var(--text-color); }
+</style>
+<script>
+  (() => {
+    const ensureD3 = (cb) => {
+      if (window.d3 && typeof window.d3.select === 'function') return cb();
+      let s = document.getElementById('d3-cdn-script');
+      if (!s) { s = document.createElement('script'); s.id = 'd3-cdn-script'; s.src = 'https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js'; document.head.appendChild(s); }
+      s.addEventListener('load', () => { if (window.d3) cb(); }, { once: true });
+      if (window.d3) cb();
+    };
+
+    const bootstrap = () => {
+      const container = document.querySelector('.lab-fable5');
+      if (!container || container.dataset.mounted === 'true') return;
+      container.dataset.mounted = 'true';
+
+      // Claude Fable 5 self-reported launch scores (%-comparable benchmarks), sorted.
+      // Source: Claude Fable 5 launch, Anthropic (June 2026):
+      // https://www.anthropic.com/news/claude-fable-5-mythos-5
+      const data = [
+        { name: 'SWE-bench Verified', v: 95.0 },
+        { name: 'SWE-bench Pro', v: 80.0 },
+        { name: "Humanity's Last Exam (tools)", v: 64.5 },
+        { name: 'Blueprint-Bench 2', v: 38.6 },
+        { name: 'GDP.pdf', v: 29.8 },
+        { name: 'AutomationBench', v: 17.4 },
+        { name: 'Legal Agent Benchmark', v: 13.3 },
+      ].sort((a, b) => b.v - a.v);
+      const isLegal = (n) => /Legal Agent/.test(n);
+
+      // Short, factual descriptions of each benchmark (see linked sources).
+      const DESC = {
+        'SWE-bench Verified': "A 500-task, human-validated subset of SWE-bench: fix real GitHub issues so the project's test suite passes. The most-cited coding benchmark.",
+        'SWE-bench Pro': 'Scale AI\u2019s harder, contamination-resistant coding benchmark: 1,865 long-horizon, multi-file tasks across 41 repositories, including private commercial code.',
+        "Humanity's Last Exam (tools)": 'Thousands of very hard, expert-level questions across many academic fields. The (tools) setting lets the model use search and code.',
+        'Blueprint-Bench 2': 'An agentic spatial-reasoning benchmark: read and plan over architectural blueprints and floor plans. Multimodal.',
+        'GDP.pdf': 'A document-vision benchmark: read and reason over economically valuable knowledge-work documents as PDFs, with no tools.',
+        'AutomationBench': 'Zapier\u2019s tool-use benchmark: orchestrate business workflows across 47 real apps via REST APIs, graded only on the final system state.',
+        'Legal Agent Benchmark': 'Harvey\u2019s benchmark of realistic legal matters: work a closed document set and produce a deliverable graded against a rubric. The subject of this post.',
+      };
+
+      const card = document.createElement('div'); card.className = 'chart-card'; container.appendChild(card);
+      const svg = d3.select(card).append('svg').attr('width', '100%').style('display', 'block');
+      const gRoot = svg.append('g');
+      const gGrid = gRoot.append('g').attr('class', 'grid');
+      const gAxes = gRoot.append('g').attr('class', 'axes');
+      const gBars = gRoot.append('g');
+      const tip = document.createElement('div'); tip.className = 'd3-tooltip'; container.appendChild(tip);
+      const showTip = (d) => { tip.innerHTML = `<b>${d.name}</b> &middot; ${d.v}%<div style="margin-top:3px;color:var(--muted-color)">${DESC[d.name] || ''}</div>`; tip.style.opacity = '1'; };
+      const moveTip = (ev) => { const [mx, my] = d3.pointer(ev, container); tip.style.transform = `translate(${Math.min(mx + 12, container.clientWidth - tip.offsetWidth - 6)}px, ${Math.max(0, my - 8)}px)`; };
+      const hideTip = () => { tip.style.opacity = '0'; tip.style.transform = 'translate(-9999px,-9999px)'; };
+
+      const margin = { top: 10, right: 44, bottom: 48, left: 210 };
+      function render() {
+        const width = Math.floor(svg.node().getBoundingClientRect().width) || container.clientWidth || 720;
+        const rowH = 34, height = margin.top + margin.bottom + data.length * rowH;
+        svg.attr('height', height);
+        const iw = width - margin.left - margin.right, ih = height - margin.top - margin.bottom;
+        gRoot.attr('transform', `translate(${margin.left},${margin.top})`);
+        const x = d3.scaleLinear().domain([0, 100]).range([0, iw]);
+        const y = d3.scaleBand().domain(data.map(d => d.name)).range([0, ih]).padding(0.3);
+
+        gGrid.selectAll('line').data(x.ticks(5)).join('line').attr('y1', 0).attr('y2', ih).attr('x1', d => x(d)).attr('x2', d => x(d)).attr('shape-rendering', 'crispEdges');
+        gAxes.selectAll('*').remove();
+        gAxes.append('g').attr('transform', `translate(0,${ih})`).call(d3.axisBottom(x).ticks(5).tickFormat(d => d + '%'));
+        gAxes.append('text').attr('class', 'axis-label').attr('x', iw / 2).attr('y', ih + 42).attr('text-anchor', 'middle').text('Claude Fable 5 score (self-reported)');
+
+        gBars.selectAll('text.bench-label').data(data).join('text')
+          .attr('class', d => 'bench-label' + (isLegal(d.name) ? ' legal' : ''))
+          .attr('x', -10).attr('y', d => y(d.name) + y.bandwidth() / 2).attr('text-anchor', 'end').attr('dominant-baseline', 'middle')
+          .text(d => d.name)
+          .on('mouseenter', (ev, d) => showTip(d)).on('mousemove', moveTip).on('mouseleave', hideTip);
+        gBars.selectAll('rect.bar').data(data).join('rect')
+          .attr('class', d => 'bar' + (isLegal(d.name) ? ' legal' : ''))
+          .attr('x', 0).attr('y', d => y(d.name)).attr('height', y.bandwidth()).attr('rx', 3).attr('width', d => x(d.v))
+          .on('mouseenter', (ev, d) => showTip(d)).on('mousemove', moveTip).on('mouseleave', hideTip);
+        gBars.selectAll('text.val').data(data).join('text')
+          .attr('class', 'val').attr('x', d => x(d.v) + 6).attr('y', d => y(d.name) + y.bandwidth() / 2).attr('dominant-baseline', 'middle')
+          .text(d => d.v + '%');
+      }
+      render();
+      if (window.ResizeObserver) new ResizeObserver(() => render()).observe(container);
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => ensureD3(bootstrap), { once: true });
+    else ensureD3(bootstrap);
+  })();
+</script>

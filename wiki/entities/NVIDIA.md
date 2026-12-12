@@ -7,7 +7,7 @@ since: 1993
 confidence: 0.90
 last_confirmed: "2026-12-12"
 accessed_at: "2026-12-12"
-source_count: 24
+source_count: 25
 relationships:
   - type: supports
     target: small-language-models

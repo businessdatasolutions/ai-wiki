@@ -5,7 +5,7 @@ tags: [ai-benchmarks, ai-evaluation, foundation-models, capability-reliability-g
 confidence: 0.95
 last_confirmed: "2026-12-12"
 accessed_at: "2026-12-12"
-source_count: 47
+source_count: 48
 relationships:
   - type: depends-on
     target: reward-hacking
@@ -306,6 +306,8 @@ In Bespoke Labs' AutoResearchExam, discussed in [[2026-11-30-hugging-face-journa
 ## LAB, scored three ways (added 2026-12-12)
 
 Harvey's Legal Agent Benchmark (LAB), on this page since the Harness² paper, appears under three different scores in [[2026-12-06-niklaus-hugging-face-evolve-the-harness|Hugging Face's walk-through of Niklaus's study (Dec 2026)]]. **All-pass** credits a task only if every rubric criterion passes, so a misnamed file zeroes it. It is LAB's headline number, and Niklaus calls it *"sparse and noisy"* on a small set. The **pooled criterion pass rate**, which the Harness² paper calls *Partial*, is dense, so his loop optimizes it. Artificial Analysis publishes a third, a **hallucination-gated all-pass** on LAB-AA v1.1, which zeroes a task on any material hallucination. In December 2026 a legal model with its own search index led that board at 20.8%, and Claude Opus 5.5 scored 4.2%. Niklaus's tuned open model reaches 80.1% pooled but 5.0% all-pass on the same test set. According to his post, Anthropic's Fable 5 launch was the first frontier release to put a legal agent benchmark in its headline comparison. LAB was its weakest result there: 13.3%, self-reported, against 95% on SWE-bench Verified. A LAB figure needs its metric, version and judge stated beside it.
+
+**From the post itself (added 2026-12-12).** [[2026-07-01-niklaus-hugging-face-dont-train-the-model-evolve-the-harness|Niklaus's article]] adds two points. Harvey does not publish its train/test split, so he built one over the 1,251 public tasks. It has a 24-task dev set and a 100-task test set, balanced on practice area, work type, rubric size and file types, with the hardest case on each dimension forced in. The [[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|Harness² paper]] follows that split. Its LAB results and Niklaus's are therefore on the same 100 test tasks with the same judge, Sonnet 4.6, and can be set side by side once the executor is stated. Second, the closed-model all-pass figures in his cost chart match Gabe Pereyra's post on the state of the art; they are not runs on his test split. In Figure 2's data, Fable 5's 13.3% on LAB is the lowest of seven launch benchmarks, 4.1 points below AutomationBench (17.4).
 
 ## SWE-bench from the inside, and benchmarks turned into training environments (added 2026-12-12)
 

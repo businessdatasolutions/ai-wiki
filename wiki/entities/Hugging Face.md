@@ -7,7 +7,7 @@ since: 2016
 confidence: 0.75
 last_confirmed: "2026-12-12"
 accessed_at: "2026-12-12"
-source_count: 10
+source_count: 11
 relationships:
   - type: supports
     target: 2026-07-08-jensen-huang-why-companies-need-open-agent-systems
@@ -66,3 +66,7 @@ SORT file.name ASC
 ## A research journal club on idea basins and agent swarms (added 2026-12-04)
 
 [[2026-11-30-hugging-face-journal-club-idea-basins-agents|The research team's journal club (Nov 2026)]] shows the company's own agent work: community collaborations in which heterogeneous agents optimised a Gemma throughput task, and a multi-agent project (captioned "Pybot", spelling unconfirmed) whose seeded idea basins merged into one the swarm could not leave. Team members Ben Burtenshaw, Lewis Tunstall, Amine Dirhoussi and Carlos Patiño describe capping submissions, staggering agent joins and curator agents as the remedies.
+
+## A harness search on legal work, by a Hugging Face researcher (added 2026-12-12)
+
+[[2026-07-01-niklaus-hugging-face-dont-train-the-model-evolve-the-harness|Joel Niklaus's article (Jul 2026)]], published as a Hugging Face Space under CC BY 4.0, freezes DeepSeek V4 Pro and lets a Claude proposer rewrite its harness on Harvey's LAB: 63.4% → 80.1% pooled and 0% → 5.0% all-pass on a held-out test. The model was served through Hugging Face Inference Providers, and the run artefacts sit in a Hugging Face bucket. The company's channel walked through the post in December ([[2026-12-06-niklaus-hugging-face-evolve-the-harness|video]]). It fits the company's case for open models: an open model brought near closed ones on one benchmark, priced per task.

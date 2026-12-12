@@ -15,6 +15,10 @@ dynamic_capabilities:
   - digital-seizing/balancing-digital-portfolios
 relationships:
   - type: depends-on
+    target: 2026-07-01-niklaus-hugging-face-dont-train-the-model-evolve-the-harness
+    via: "The video is a walk-through of Niklaus's post by a colleague: its figures, numbers and argument come from the post, shown on screen and narrated."
+    confidence: 0.95
+  - type: depends-on
     target: 2026-03-30-lee-meta-harness-end-to-end-optimization
     via: "The video presents Niklaus's study as the Meta-Harness loop applied to Harvey's LAB ('here is exactly the same loop as I described in the Meta-Harness section'), and the description calls it 'an automated Meta-Harness loop': a proposer reads earlier results and traces and edits the harness of a fixed model."
     confidence: 0.75
@@ -44,7 +48,7 @@ relationships:
 
 ## TL;DR
 
-A 16-minute video on the [[Hugging Face]] channel, published 6 December 2026. The presenter walks through Joel Niklaus's post *Don't Train the Model, Evolve the Harness*, a Hugging Face Space published on 1 July 2026, and detours through three related pieces: Alex L. Zhang's *mismanaged geniuses* blog post, the [[2026-03-30-lee-meta-harness-end-to-end-optimization|Meta-Harness paper]] and Harvey's Legal Agent Benchmark (LAB). The study keeps an open model's weights fixed and lets an automated loop rewrite only the [[agent-harness|harness]] around it: code, tool definitions and prompts. The post's introduction, on screen at [1:13](https://www.youtube.com/watch?v=yZS9o1nhwBw&t=73s), gives the result:
+A 16-minute video on the [[Hugging Face]] channel, published 6 December 2026. The post itself has been a source since the same day this page was written: [[2026-07-01-niklaus-hugging-face-dont-train-the-model-evolve-the-harness|Niklaus, Don't Train the Model, Evolve the Harness (Jul 2026)]], read in full with its figure data. The presenter walks through Joel Niklaus's post *Don't Train the Model, Evolve the Harness*, a Hugging Face Space published on 1 July 2026, and detours through three related pieces: Alex L. Zhang's *mismanaged geniuses* blog post, the [[2026-03-30-lee-meta-harness-end-to-end-optimization|Meta-Harness paper]] and Harvey's Legal Agent Benchmark (LAB). The study keeps an open model's weights fixed and lets an automated loop rewrite only the [[agent-harness|harness]] around it: code, tool definitions and prompts. The post's introduction, on screen at [1:13](https://www.youtube.com/watch?v=yZS9o1nhwBw&t=73s), gives the result:
 
 > *"A frozen open model that solves 0% of Harvey's Legal Agent Benchmark (LAB) end to end is not as weak as that score looks. We left its weights alone and let an automated loop rewrite only the code around it. On a held-out test set the loop never saw, whole-task success went from 0% to 5.0% and criterion pass rate from 63.4% to 80.1%, putting the open model between Sonnet 4.6 and Opus 4.6 on LAB's headline metric. Zero model weights changed."*
 
@@ -107,7 +111,7 @@ Harness optimization is *"a very active area of research."* The announced follow
 
 - **The final score.** Spoken *"pooled 43%"*; on screen *pooled 83.3%* (dev). The held-out result is 80.1%.
 - **Which all-pass.** The spoken *"4.2 all-pass"* is the dev figure; the post's headline is 5.0% on the held-out test.
-- **Which leaderboard.** The presenter's opening numbers (Astra for Law 20.8%, Opus 5.5 4.2%) come from Artificial Analysis's *hallucination-gated* all-pass on LAB-AA v1.1, viewed in December 2026. Niklaus's Figure 1 uses all-pass on his own 100-task run with mid-2026 models (Fable 5, Opus 4.7, Sonnet 4.6, Opus 4.6). The two are different metrics on different versions at different dates. Both happen to contain a 4.2% figure, for different models.
+- **Which leaderboard.** The presenter's opening numbers (Astra for Law 20.8%, Opus 5.5 4.2%) come from Artificial Analysis's *hallucination-gated* all-pass on LAB-AA v1.1, viewed in December 2026. Niklaus's Figure 1 combines his own test-split runs of the tuned open models with closed-model all-pass figures (Fable 5, Opus 4.7, Sonnet 4.6, Opus 4.6) that match Gabe Pereyra's post on the state of the art (corrected 2026-12-12 from the [[2026-07-01-niklaus-hugging-face-dont-train-the-model-evolve-the-harness|post's data]]; this line first said all of them came from his own 100-task run). The two are different metrics on different versions at different dates. Both happen to contain a 4.2% figure, for different models.
 - **"Small" models.** The narration and the description call the tuned models small. The cross-model chart names Nemotron-3 Ultra 550B, and no size is given for DeepSeek V4 Pro. What separates them from the closed models in Figure 1 is cost per task.
 - **Meta-Harness's benchmarks.** *"For coding benchmarks"*: the figure he shows pairs TerminalBench-2 with a text-classification search.
 
@@ -282,7 +286,7 @@ Dev pooled criterion pass rate (55–85%) against mean tokens per run (cost, 1.5
 ## Related sources
 
 - [[2026-03-30-lee-meta-harness-end-to-end-optimization|Lee et al., Meta-Harness]]: the loop this study applies (`depends-on`). A proposer reads earlier candidates and traces from a filesystem and edits the harness; the video shows its Figure 1 (still 4).
-- [[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|The Harness² paper (Google Research)]]: harness optimization on LAB with the same split sizes (24-task development set, 100-task test set), a Sonnet 4.6 judge and a per-criterion pass rate. It runs Meta-Harness as one of its baselines, on GLM-5 and Gemini 3.5 Flash.
+- [[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|The Harness² paper (Google Research)]]: harness optimization on LAB with Niklaus's own split, which the paper says it follows (24-task development set, 100-task test set), a Sonnet 4.6 judge and a per-criterion pass rate. It runs Meta-Harness as one of its baselines, on GLM-5 and Gemini 3.5 Flash.
 - [[2026-11-20-saedi-odd-lots-chinese-open-weight-models|Saedi (Minerva) on Odd Lots]]: a buyer's case for open-weight models judged by *"cost per completed task."* Figure 1 here plots that quantity on LAB. Saedi also raises the durability of a fine-tune across model releases, which this study avoids by not training.
 - [[2026-11-30-hugging-face-journal-club-idea-basins-agents|Hugging Face's journal club on idea basins]]: agents that submit repeatedly against a visible score and lose most on a hidden test set. Here the loop scores on a dev set, audits for test leakage and reports a held-out test.
 - [[2026-07-10-hugging-face-ceo-companies-done-renting-their-ai|Delangue (Hugging Face CEO) on Equity]]: the company's argument that firms move production work to open models when frontier costs bite. Same company; no typed edge.
@@ -292,7 +296,7 @@ Dev pooled criterion pass rate (55–85%) against mean tokens per run (cost, 1.5
 
 The full video (15:58, `length_seconds: 958`), transcript and 15 candidate stills, of which 10 are published, each checked against its pixels. Three frames of on-screen text are quoted, not published: the post's header and introduction (0:40, 1:13), Zhang's MRCRv2 passage (4:50) and the four candidate families with the *five of the top six* paragraph (13:05, 14:10). The tooltip at 15:00 was read from a 1080p frame cut during Process.
 
-**Not read:** Niklaus's post beyond what the video shows (its baseline sections, including one titled *"General agent harnesses were worse than vanilla LAB"*, its heatmap, appendix and PDF), Zhang's blog post beyond two screens, Harvey's LAB announcement, the Artificial Analysis methodology, and the *Artificial Lawyer* article on Harvey's stop hooks.
+**Not read at the time:** Niklaus's post beyond what the video shows (its baseline sections, including one titled *"General agent harnesses were worse than vanilla LAB"*, its heatmap, appendix and PDF). The post was ingested in full the same day: [[2026-07-01-niklaus-hugging-face-dont-train-the-model-evolve-the-harness]]. Still not read: Zhang's blog post beyond two screens, Harvey's LAB announcement, the Artificial Analysis methodology, and the *Artificial Lawyer* article on Harvey's stop hooks.
 
 ## Scope and reliability
 

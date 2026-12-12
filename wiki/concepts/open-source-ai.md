@@ -5,7 +5,7 @@ tags: [open-source-ai, open-weight-models, own-vs-rent, ai-sovereignty, concentr
 confidence: 0.95
 last_confirmed: "2026-12-12"
 accessed_at: "2026-12-12"
-source_count: 36
+source_count: 37
 relationships:
   - type: supports
     target: ai-sovereignty
@@ -327,4 +327,6 @@ YC told founders not to train their own models in 2025. In 2026, Jared says, the
 ## Harness work instead of post-training, priced per task (added 2026-12-12)
 
 The open-model plateau recorded above ([[2026-03-11-allen-mcdonald-how-well-can-ai-do-strategy-simulation-benchmark|Allen & McDonald]]) was measured on models run *"with no post-training or harness work."* [[2026-12-06-niklaus-hugging-face-evolve-the-harness|Niklaus's study (via Hugging Face, Dec 2026)]] tests the harness half on legal work. Out of the box, DeepSeek V4 Pro passes 0% of Harvey's LAB tasks end to end. After an automated loop rewrote only its harness, it reached 5.0% all-pass and an 80.1% pooled criterion pass rate on a held-out test. The post places that between Sonnet 4.6 and Opus 4.6, with Sonnet about *"7x more expensive"* per task. That cost figure is an estimate from one shared token trace and excludes caching and model-specific verbosity. The framing matches [[2026-11-20-saedi-odd-lots-chinese-open-weight-models|Saedi]]'s *"cost per completed task."* Two limits apply. First, the harness transferred to DeepSeek V4 Flash but not to Nemotron-3 Ultra. Whether it survives a new release of the same model was not tested, and that is the cost Saedi records for fine-tunes. Second, Claude Fable 5 scored 13.3% on LAB, so the closed frontier kept its lead. Hugging Face distributes open models, and this is one unreplicated study.
+
+**The cost table behind Figure 1 (added 2026-12-12).** In the [[2026-07-01-niklaus-hugging-face-dont-train-the-model-evolve-the-harness|post's data]], the tuned DeepSeek V4 Pro costs an estimated $77 for 100 tasks at 5.0% all-pass. Sonnet 4.6 costs $547 (5.4%), Opus 4.7 and Opus 4.6 $912 each (7.1% and 4.2%), and Fable 5 $1,823 (13.3%). DeepSeek V4 Flash with the mid-run harness reaches 2.0% for $25. Every model is priced on one token trace. The closed models' all-pass figures come from Gabe Pereyra's post, not from runs on the same 100 tasks. The post also shows the inference router as a variable. Nemotron first scored about 1 in 100 because the adapter did not retry a server error on the first turn; a one-line fix made the measurement fair.
 

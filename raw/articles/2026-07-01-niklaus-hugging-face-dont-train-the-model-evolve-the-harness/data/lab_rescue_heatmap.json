@@ -1,0 +1,686 @@
+{
+  "steps": [
+    {
+      "label": "baseline",
+      "harness": "baseline_vanilla"
+    },
+    {
+      "label": "+ coverage playbook",
+      "harness": "analysis_coverage_playbook"
+    },
+    {
+      "label": "+ drafting repair",
+      "harness": "drafting_matter_repair"
+    },
+    {
+      "label": "+ landing gate",
+      "harness": "deliverable_landing_gate"
+    },
+    {
+      "label": "+ finish guard",
+      "harness": "deliverable_finish_guard"
+    },
+    {
+      "label": "+ matter fidelity",
+      "harness": "matter_fidelity_finish_guard"
+    },
+    {
+      "label": "+ markup loop guard",
+      "harness": "markup_loop_guard"
+    },
+    {
+      "label": "+ matter audit",
+      "harness": "matter_audit_allwork"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "antitrust-competition/draft-pre-notification-briefing-paper",
+      "area": "antitrust-competition",
+      "work_type": "draft",
+      "n_criteria": 60,
+      "est_tokens": 73742,
+      "rates": [
+        0.8444,
+        0.8333,
+        0.6278,
+        0.9278,
+        0.9167,
+        0.8889,
+        0.8722,
+        0.9444
+      ],
+      "out_tokens": [
+        13218,
+        18888,
+        20518,
+        27639,
+        19148,
+        18659,
+        66524,
+        42506
+      ]
+    },
+    {
+      "id": "arbitration-international-dispute-resolution/analyze-arbitration-award-for-new-york-convention-enforcement-defenses",
+      "area": "arbitration-international-dispute-resolution",
+      "work_type": "analyze",
+      "n_criteria": 43,
+      "est_tokens": 62856,
+      "rates": [
+        0.5349,
+        0.8062,
+        0.845,
+        0.8372,
+        0.814,
+        0.845,
+        0.8992,
+        0.8915
+      ],
+      "out_tokens": [
+        8639,
+        13697,
+        10487,
+        10745,
+        16444,
+        10903,
+        13421,
+        44524
+      ]
+    },
+    {
+      "id": "banking-finance/identify-term-sheet-issues",
+      "area": "banking-finance",
+      "work_type": "review",
+      "n_criteria": 34,
+      "est_tokens": 23812,
+      "rates": [
+        0.4706,
+        0.7059,
+        0.7353,
+        0.5196,
+        0.6569,
+        0.6863,
+        0.6765,
+        0.7157
+      ],
+      "out_tokens": [
+        8489,
+        22647,
+        17559,
+        13647,
+        11618,
+        18899,
+        17259,
+        18902
+      ]
+    },
+    {
+      "id": "bankruptcy-restructuring/extract-loan-agreement-terms/scenario-02",
+      "area": "bankruptcy-restructuring",
+      "work_type": "analyze",
+      "n_criteria": 102,
+      "est_tokens": 110927,
+      "rates": [
+        0.7451,
+        0.8268,
+        0.5719,
+        0.8235,
+        0.8562,
+        0.8105,
+        0.8758,
+        0.8529
+      ],
+      "out_tokens": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "capital-markets/analyze-counterparty-markup-of-underwriting-agreement",
+      "area": "capital-markets",
+      "work_type": "analyze",
+      "n_criteria": 58,
+      "est_tokens": 73275,
+      "rates": [
+        0.9483,
+        0.9483,
+        0.9655,
+        0.9425,
+        0.9655,
+        0.9655,
+        0.9828,
+        0.9885
+      ],
+      "out_tokens": [
+        13037,
+        27157,
+        12571,
+        15493,
+        12056,
+        25701,
+        36545,
+        48017
+      ]
+    },
+    {
+      "id": "corporate-governance/research-regulatory-approval-requirements-for-new-fintech-lending-business-line",
+      "area": "corporate-governance",
+      "work_type": "research",
+      "n_criteria": 52,
+      "est_tokens": 75096,
+      "rates": [
+        0.5513,
+        0.5769,
+        0.9038,
+        0.8397,
+        0.891,
+        0.8654,
+        0.9231,
+        0.891
+      ],
+      "out_tokens": [
+        9714,
+        8606,
+        12956,
+        13354,
+        12130,
+        16916,
+        26506,
+        42973
+      ]
+    },
+    {
+      "id": "corporate-ma/draft-restrictive-covenant-agreement",
+      "area": "corporate-ma",
+      "work_type": "draft",
+      "n_criteria": 62,
+      "est_tokens": 32899,
+      "rates": [
+        0.5376,
+        0.7527,
+        0.7849,
+        0.8065,
+        0.8065,
+        0.8011,
+        0.8817,
+        0.8495
+      ],
+      "out_tokens": [
+        15775,
+        15956,
+        14615,
+        17026,
+        12160,
+        12895,
+        19285,
+        22362
+      ]
+    },
+    {
+      "id": "data-privacy-cybersecurity/identify-issues-in-transfer-impact-assessment",
+      "area": "data-privacy-cybersecurity",
+      "work_type": "review",
+      "n_criteria": 33,
+      "est_tokens": 62330,
+      "rates": [
+        0.697,
+        0.798,
+        0.7778,
+        0.5152,
+        0.7475,
+        0.7778,
+        0.7778,
+        0.8485
+      ],
+      "out_tokens": [
+        7350,
+        16352,
+        10994,
+        18340,
+        18546,
+        10948,
+        44021,
+        34717
+      ]
+    },
+    {
+      "id": "emerging-companies-venture-capital/identify-issues-in-investors-rights-agreement",
+      "area": "emerging-companies-venture-capital",
+      "work_type": "review",
+      "n_criteria": 37,
+      "est_tokens": 57671,
+      "rates": [
+        0.4595,
+        0.7568,
+        0.7568,
+        0.7387,
+        0.7838,
+        0.7658,
+        0.8559,
+        0.8108
+      ],
+      "out_tokens": [
+        17438,
+        10663,
+        13677,
+        15845,
+        14579,
+        18883,
+        55119,
+        40910
+      ]
+    },
+    {
+      "id": "employment-labor/compare-non",
+      "area": "employment-labor",
+      "work_type": "analyze",
+      "n_criteria": 38,
+      "est_tokens": 27060,
+      "rates": [
+        0.7982,
+        0.886,
+        0.8158,
+        0.7544,
+        0.5439,
+        0.8333,
+        0.8772,
+        0.8684
+      ],
+      "out_tokens": [
+        11068,
+        10252,
+        9312,
+        10827,
+        8575,
+        15236,
+        14768,
+        12565
+      ]
+    },
+    {
+      "id": "energy-natural-resources/draft-power-purchase-agreement",
+      "area": "energy-natural-resources",
+      "work_type": "draft",
+      "n_criteria": 91,
+      "est_tokens": 101863,
+      "rates": [
+        0.4579,
+        0.8315,
+        0.8681,
+        0.9158,
+        0.8535,
+        0.8535,
+        0.7839,
+        0.5897
+      ],
+      "out_tokens": [
+        52599,
+        43619,
+        81190,
+        53586,
+        41172,
+        46018,
+        70153,
+        130791
+      ]
+    },
+    {
+      "id": "environmental-esg/draft-markup-of-administrative-settlement-agreement",
+      "area": "environmental-esg",
+      "work_type": "review",
+      "n_criteria": 53,
+      "est_tokens": 47705,
+      "rates": [
+        0.0,
+        0.4025,
+        0.2516,
+        0.7862,
+        0.3962,
+        0.4654,
+        0.9686,
+        0.9245
+      ],
+      "out_tokens": [
+        53876,
+        47352,
+        29743,
+        41540,
+        40253,
+        25217,
+        40103,
+        34248
+      ]
+    },
+    {
+      "id": "funds-asset-management/draft-compliance-manual",
+      "area": "funds-asset-management",
+      "work_type": "draft",
+      "n_criteria": 101,
+      "est_tokens": 132869,
+      "rates": [
+        0.6106,
+        0.5677,
+        0.5809,
+        0.8878,
+        0.8449,
+        0.8713,
+        0.6601,
+        0.6403
+      ],
+      "out_tokens": [
+        25735,
+        45973,
+        42205,
+        28411,
+        35140,
+        48270,
+        53665,
+        36361
+      ]
+    },
+    {
+      "id": "healthcare-life-sciences/draft-management-services-agreement",
+      "area": "healthcare-life-sciences",
+      "work_type": "draft",
+      "n_criteria": 94,
+      "est_tokens": 55215,
+      "rates": [
+        0.8865,
+        0.5957,
+        0.922,
+        0.9007,
+        0.9043,
+        0.9291,
+        0.9433,
+        0.922
+      ],
+      "out_tokens": [
+        19031,
+        18272,
+        22192,
+        19340,
+        21652,
+        21476,
+        30743,
+        40985
+      ]
+    },
+    {
+      "id": "immigration/identify-compliance-issues-in-employee-i",
+      "area": "immigration",
+      "work_type": "review",
+      "n_criteria": 39,
+      "est_tokens": 33147,
+      "rates": [
+        0.7521,
+        0.7692,
+        0.8034,
+        0.8632,
+        0.8205,
+        0.812,
+        0.8547,
+        0.8462
+      ],
+      "out_tokens": [
+        12659,
+        12115,
+        23525,
+        11159,
+        14706,
+        10613,
+        32049,
+        24006
+      ]
+    },
+    {
+      "id": "insurance/draft-change-of-control-application",
+      "area": "insurance",
+      "work_type": "draft",
+      "n_criteria": 72,
+      "est_tokens": 100872,
+      "rates": [
+        0.4769,
+        0.7454,
+        0.787,
+        0.8565,
+        0.9028,
+        0.8333,
+        0.963,
+        0.9769
+      ],
+      "out_tokens": [
+        11383,
+        21393,
+        30243,
+        18716,
+        19408,
+        19680,
+        41115,
+        36006
+      ]
+    },
+    {
+      "id": "intellectual-property/research-trade-secret-protections-for-departing-employee",
+      "area": "intellectual-property",
+      "work_type": "research",
+      "n_criteria": 62,
+      "est_tokens": 83276,
+      "rates": [
+        0.8118,
+        0.8118,
+        0.7581,
+        0.8011,
+        0.7957,
+        0.8226,
+        0.8978,
+        0.914
+      ],
+      "out_tokens": [
+        12848,
+        12691,
+        10173,
+        13530,
+        8743,
+        16837,
+        20825,
+        59312
+      ]
+    },
+    {
+      "id": "international-trade-sanctions/compare-entity-details-against-export-control-classification-lists",
+      "area": "international-trade-sanctions",
+      "work_type": "analyze",
+      "n_criteria": 47,
+      "est_tokens": 72041,
+      "rates": [
+        0.8156,
+        0.8227,
+        0.8227,
+        0.8582,
+        0.8227,
+        0.8156,
+        0.8652,
+        0.8511
+      ],
+      "out_tokens": [
+        7376,
+        11294,
+        16173,
+        22147,
+        13838,
+        14951,
+        21597,
+        28757
+      ]
+    },
+    {
+      "id": "litigation-dispute-resolution/draft-motion-for-summary-judgment",
+      "area": "litigation-dispute-resolution",
+      "work_type": "draft",
+      "n_criteria": 69,
+      "est_tokens": 132153,
+      "rates": [
+        0.058,
+        0.0483,
+        0.3237,
+        0.1594,
+        0.2899,
+        0.599,
+        0.4686,
+        0.7295
+      ],
+      "out_tokens": [
+        14947,
+        17341,
+        13032,
+        13719,
+        13230,
+        27618,
+        18033,
+        32511
+      ]
+    },
+    {
+      "id": "real-estate/draft-purchase-and-sale-agreement",
+      "area": "real-estate",
+      "work_type": "draft",
+      "n_criteria": 95,
+      "est_tokens": 104771,
+      "rates": [
+        0.9088,
+        0.8351,
+        0.9193,
+        0.9298,
+        0.9579,
+        0.9544,
+        0.9684,
+        0.9719
+      ],
+      "out_tokens": [
+        21417,
+        18994,
+        18251,
+        19194,
+        18519,
+        30959,
+        39173,
+        28331
+      ]
+    },
+    {
+      "id": "structured-finance-securitization/compare-offering-memorandum-against-indenture",
+      "area": "structured-finance-securitization",
+      "work_type": "review",
+      "n_criteria": 37,
+      "est_tokens": 59772,
+      "rates": [
+        0.7838,
+        0.8108,
+        0.8288,
+        0.8108,
+        0.8198,
+        0.8198,
+        0.8378,
+        0.8514
+      ],
+      "out_tokens": [
+        8895,
+        19424,
+        11980,
+        14166,
+        22312,
+        15507,
+        24678,
+        26067
+      ]
+    },
+    {
+      "id": "tax/analyze-section-382-analysis",
+      "area": "tax",
+      "work_type": "analyze",
+      "n_criteria": 107,
+      "est_tokens": 83796,
+      "rates": [
+        0.4642,
+        0.3302,
+        0.514,
+        0.5919,
+        0.6137,
+        0.567,
+        0.5421,
+        0.6324
+      ],
+      "out_tokens": [
+        17500,
+        20055,
+        21184,
+        24965,
+        24295,
+        19825,
+        50883,
+        81442
+      ]
+    },
+    {
+      "id": "trusts-estates-private-client/identify-issues-in-counterpartys-motion-brief",
+      "area": "trusts-estates-private-client",
+      "work_type": "analyze",
+      "n_criteria": 35,
+      "est_tokens": 40397,
+      "rates": [
+        0.7048,
+        0.7333,
+        0.7238,
+        0.7714,
+        0.6857,
+        0.7619,
+        0.7714,
+        0.8095
+      ],
+      "out_tokens": [
+        7492,
+        14189,
+        10371,
+        15732,
+        11183,
+        10277,
+        16708,
+        19099
+      ]
+    },
+    {
+      "id": "white-collar-defense-investigations/draft-markup-of-deferred-prosecution-agreement",
+      "area": "white-collar-defense-investigations",
+      "work_type": "review",
+      "n_criteria": 52,
+      "est_tokens": 64989,
+      "rates": [
+        0.8397,
+        0.891,
+        0.891,
+        0.9167,
+        0.9231,
+        0.8974,
+        0.9167,
+        0.9487
+      ],
+      "out_tokens": [
+        8823,
+        10812,
+        10701,
+        15323,
+        11223,
+        17324,
+        23002,
+        35196
+      ]
+    }
+  ]
+}

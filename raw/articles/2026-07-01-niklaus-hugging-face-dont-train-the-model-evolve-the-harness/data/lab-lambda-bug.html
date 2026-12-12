@@ -1,0 +1,86 @@
+<div class="lab-lambda"></div>
+<style>
+  .lab-lambda { position: relative; }
+  .lab-lambda .chart-card { background: var(--surface-bg); border: 1px solid var(--border-color); border-radius: 10px; padding: 12px; }
+  .lab-lambda .axes path, .lab-lambda .axes line { stroke: var(--axis-color); }
+  .lab-lambda .axes text { fill: var(--tick-color); font-size: 11px; }
+  .lab-lambda .col-head { fill: var(--text-color); font-size: 12px; font-weight: 700; }
+  .lab-lambda .col-sub { fill: var(--muted-color); font-size: 10.5px; }
+  .lab-lambda .slope { stroke-width: 2.5; fill: none; }
+  .lab-lambda .pt { stroke: var(--surface-bg); stroke-width: 1.5; }
+  .lab-lambda .series-label { font-size: 11.5px; font-weight: 600; }
+  .lab-lambda .verdict { font-size: 11px; font-weight: 700; }
+  .lab-lambda .caption { font-size: 12px; color: var(--muted-color); margin: 8px 4px 2px; }
+</style>
+<script>
+  (() => {
+    const ensureD3 = (cb) => {
+      if (window.d3 && typeof window.d3.select === 'function') return cb();
+      let s = document.getElementById('d3-cdn-script');
+      if (!s) { s = document.createElement('script'); s.id = 'd3-cdn-script'; s.src = 'https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js'; document.head.appendChild(s); }
+      s.addEventListener('load', () => { if (window.d3) cb(); }, { once: true });
+      if (window.d3) cb();
+    };
+    const bootstrap = () => {
+      const container = document.querySelector('.lab-lambda');
+      if (!container || container.dataset.mounted === 'true') return;
+      container.dataset.mounted = 'true';
+
+      // From the run logs: comparing a challenger scored at lambda=0.01 against an
+      // incumbent whose adjusted score was STORED at lambda=0.02 (left) vs recomputing
+      // both consistently at lambda=0.01 (right).
+      const series = [
+        { name: 'deliverable_landing_gate (incumbent)', color: 'var(--primary-color)', buggy: 0.7545, fixed: 0.7733 },
+        { name: 'deliverable_finish_guard (challenger)', color: 'var(--muted-color)', buggy: 0.7672, fixed: 0.7672 },
+      ];
+      const cols = [
+        { key: 'buggy', head: 'buggy comparison', sub: 'incumbent stored @ \u03bb=0.02' },
+        { key: 'fixed', head: 'consistent weights', sub: 'both recomputed @ \u03bb=0.01' },
+      ];
+
+      const card = document.createElement('div'); card.className = 'chart-card'; container.appendChild(card);
+      const svg = d3.select(card).append('svg').attr('width', '100%').style('display', 'block');
+      const gRoot = svg.append('g');
+      const caption = document.createElement('div'); caption.className = 'caption';
+      caption.innerHTML = 'Historical cost-adjusted score (pooled \u2212 \u03bb\u00b7tokens/1M), before the all-pass bonus. The challenger only "wins" when compared against a stale incumbent score; recomputing both at the same \u03bb flips the decision.';
+      container.appendChild(caption);
+
+      const margin = { top: 40, right: 230, bottom: 24, left: 56 };
+      function render() {
+        const width = container.clientWidth || 640;
+        const height = 300;
+        svg.attr('height', height);
+        const iw = width - margin.left - margin.right, ih = height - margin.top - margin.bottom;
+        gRoot.attr('transform', `translate(${margin.left},${margin.top})`);
+        const x = d3.scalePoint().domain(['buggy', 'fixed']).range([0, iw]).padding(0.5);
+        const y = d3.scaleLinear().domain([0.748, 0.776]).range([ih, 0]);
+
+        gRoot.selectAll('*').remove();
+        // y axis
+        const ax = gRoot.append('g').attr('class', 'axes');
+        ax.append('g').call(d3.axisLeft(y).ticks(5).tickFormat(d3.format('.3f')));
+        // column headers
+        cols.forEach(c => {
+          gRoot.append('text').attr('class', 'col-head').attr('x', x(c.key)).attr('y', -22).attr('text-anchor', 'middle').text(c.head);
+          gRoot.append('text').attr('class', 'col-sub').attr('x', x(c.key)).attr('y', -8).attr('text-anchor', 'middle').text(c.sub);
+        });
+        // slopes
+        series.forEach(s => {
+          gRoot.append('path').attr('class', 'slope').attr('stroke', s.color)
+            .attr('d', `M${x('buggy')},${y(s.buggy)} L${x('fixed')},${y(s.fixed)}`);
+          [['buggy', s.buggy], ['fixed', s.fixed]].forEach(([k, v]) => {
+            gRoot.append('circle').attr('class', 'pt').attr('cx', x(k)).attr('cy', y(v)).attr('r', 5).attr('fill', s.color);
+          });
+          gRoot.append('text').attr('class', 'series-label').attr('x', x('fixed') + 12).attr('y', y(s.fixed)).attr('dominant-baseline', 'middle').attr('fill', s.color).text(`${s.name} ${s.fixed.toFixed(3)}`);
+        });
+        // verdicts
+        gRoot.append('text').attr('class', 'verdict').attr('x', x('buggy')).attr('y', ih + 18).attr('text-anchor', 'middle').attr('fill', 'var(--muted-color)').text('challenger promoted (wrongly)');
+        gRoot.append('text').attr('class', 'verdict').attr('x', x('fixed')).attr('y', ih + 18).attr('text-anchor', 'middle').attr('fill', 'var(--primary-color)').text('challenger rejected (correct)');
+      }
+      render();
+      if (window.ResizeObserver) new ResizeObserver(() => render()).observe(container);
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bootstrap, { once: true });
+    else bootstrap();
+  })();
+</script>

@@ -3,7 +3,7 @@ type: concept
 aliases: ["agent harness", "harness", "AI agent harness", "agent runtime", "agent runtime layer"]
 tags: [agent-harness, ai-agents, ai-engineering, harness-frameworks, context-management, constraints, contracts, telemetry, llm-non-determinism, hooks, repository-as-system-of-record]
 confidence: 0.95
-source_count: 172
+source_count: 173
 relationships:
   - type: part-of
     target: ai-agents
@@ -1185,6 +1185,8 @@ Tan's simplest form of recursive self-improvement is also a harness loop. Agents
 ## Evolving the harness around a frozen open model, on legal work (added 2026-12-12)
 
 [[2026-12-06-niklaus-hugging-face-evolve-the-harness|Hugging Face's walk-through of Joel Niklaus's study (Dec 2026)]] runs a [[2026-03-30-lee-meta-harness-end-to-end-optimization|Meta-Harness]]-style loop on Harvey's legal benchmark, LAB, with DeepSeek V4 Pro's weights fixed. [[Claude Code]] proposes one harness change per iteration. Each candidate runs three times on a 24-task dev set and must pass a blended promotion gate, and a leakage audit rejects any iteration that touched the test split. On the 100-task held-out test, the pooled criterion pass rate rose from 63.4% to 80.1% and all-pass from 0% to 5.0%. The post finds that *"five of the top six harnesses are deterministic code, not prompt edits."* The largest gain came from a post-solve step that puts the deliverable where the judge looks. The final frontier added a check against drafting about the wrong matter. The post's reading: *"for a weak agent, a lot of 'capability' is I/O discipline the scaffold can guarantee."* The [[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|Harness² paper]] points the same way on another benchmark: on WorkBuddy-Bench, removing skills or scripts from an improved harness cost 5.3 and 3.7 points, and removing its prompt edits 1.5. Niklaus's figures come from one run on one model, presented by a colleague, and have not been replicated.
+
+**The post itself, read in full (added 2026-12-12).** [[2026-07-01-niklaus-hugging-face-dont-train-the-model-evolve-the-harness|Niklaus's article (Jul 2026)]] adds two results the video did not show. First, general-purpose agent harnesses scored below LAB's own harness with the same model, judge and tasks: Pi 45.4% pooled, Goose 23.2% and mini-swe-agent 3.5%, against 63.4% for the stock LAB harness and 80.1% for the optimized one. Delivery explains much of the gap. Pi produced the expected file type on 75 of 100 tasks and scored 56.8% on those and 11.6% on the rest; Goose timed out on 73 tasks. Second, the order of the gains. Two prompt playbooks entered the frontier first (63.1% → 72.8% on dev), then code mechanisms took over: landing the deliverable (79.2%), a finish guard, a matter-fidelity check, and a best-of-N matter audit (83.3%). The proposer is Claude Opus 4.8. The mini-swe-agent result is the extreme case: a bash-only scaffold built for software tasks (see [[2026-12-10-neubig-cmu-11-768-agents-for-coding|Neubig]] below) scored 3.5% on legal deliverables with the same model that scored 80.1% in a harness built for them.
 
 ## "Most of that is the model": OpenClaw's author on harness engineering (added 2026-12-12)
 

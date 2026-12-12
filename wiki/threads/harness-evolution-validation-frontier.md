@@ -60,7 +60,13 @@ Put together, these are one frontier, not five footnotes: **the field measures h
 3. **Transfer, measured.** The tuned harness carried over within the DeepSeek V4 family (+13.5, +14.4) and stayed flat on Nemotron-3 Ultra (+0.4). See the [[agent-harness]] Debates bullet of 2026-12-12.
 4. **Capability floor: not tested.** The base model scores 0% all-pass but 63% pooled, and the loop helped it. Nemotron's flat result is untuned transfer, not a floor.
 
-**Why the thread stays open.** The figures are reported by the author's group, from one model and one run. The video shows the post only in part. Its baseline sections, including one titled *"General agent harnesses were worse than vanilla LAB,"* were not read. The end-to-end localize → plan → execute → test benchmark is still missing. The [[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|Harness² paper]] reports LAB with the same split sizes and is the comparison to make when the synthesis is written.
+**Why the thread stays open.** The figures are reported by the author's group, from one model and one run. The video shows the post only in part. Its baseline sections, including one titled *"General agent harnesses were worse than vanilla LAB,"* were not read (they were, later the same day; see below). The end-to-end localize → plan → execute → test benchmark is still missing. The [[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|Harness² paper]] reports LAB on the same split and is the comparison to make when the synthesis is written.
+
+**Follow-up the same day: the post read in full.** [[2026-07-01-niklaus-hugging-face-dont-train-the-model-evolve-the-harness|Niklaus's article]] is now a source of its own, read with the data behind its figures. Three things change for this thread:
+
+1. **The split is shared, not just alike.** The Harness² paper says it *"follow[s] the split of the harness-optimization study (Niklaus, 2026)."* The two LAB results are on the same 100 test tasks with the same judge, so they can be compared directly. Only the executors differ: GLM-5 and Gemini 3.5 Flash against DeepSeek V4 Pro.
+2. **The baselines are read.** General agent harnesses scored below LAB's stock harness on the same model: Pi 45.4%, Goose 23.2%, mini-swe-agent 3.5% pooled. The spread between harnesses on one model (3.5% to 80.1%) is larger than anything the loop added on top of the stock harness.
+3. **The process is on record.** The objective's weights were changed by hand three times, and one change promoted a worse harness through a stale stored score. Provider errors made one model look incapable until a retry was added. The prose and the chart data give slightly different candidate counts. None of this moves the headline numbers, but each is the kind of detail a validation tier has to ask for.
 
 ## How this thread should resolve
 

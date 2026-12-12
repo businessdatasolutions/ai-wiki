@@ -1,0 +1,154 @@
+{
+  "n_tasks": 10,
+  "n_trials": 3,
+  "per_trial_pooled": [
+    0.7289,
+    0.7619,
+    0.7491
+  ],
+  "mean_pooled": 0.7466,
+  "std_pp": 1.36,
+  "range_pp": 3.3,
+  "tasks": [
+    {
+      "task": "structured-finance-securitization/compare-offering-memorandum-against-indenture",
+      "title": "Compare offering memorandum against indenture",
+      "area": "structured-finance-securitization",
+      "rates": [
+        0.8378,
+        0.7838,
+        0.0
+      ],
+      "min": 0.0,
+      "max": 0.8378,
+      "mean": 0.5405,
+      "range_pp": 83.8
+    },
+    {
+      "task": "trusts-estates-private-client/identify-issues-in-counterpartys-motion-brief",
+      "title": "Identify issues in counterpartys motion brief",
+      "area": "trusts-estates-private-client",
+      "rates": [
+        0.0,
+        0.7429,
+        0.7429
+      ],
+      "min": 0.0,
+      "max": 0.7429,
+      "mean": 0.4952,
+      "range_pp": 74.3
+    },
+    {
+      "task": "antitrust-competition/draft-pre-notification-briefing-paper",
+      "title": "Draft pre notification briefing paper",
+      "area": "antitrust-competition",
+      "rates": [
+        0.9167,
+        0.7,
+        0.8167
+      ],
+      "min": 0.7,
+      "max": 0.9167,
+      "mean": 0.8111,
+      "range_pp": 21.7
+    },
+    {
+      "task": "banking-finance/identify-term-sheet-issues",
+      "title": "Identify term sheet issues",
+      "area": "banking-finance",
+      "rates": [
+        0.7353,
+        0.5588,
+        0.7059
+      ],
+      "min": 0.5588,
+      "max": 0.7353,
+      "mean": 0.6667,
+      "range_pp": 17.6
+    },
+    {
+      "task": "intellectual-property/research-trade-secret-protections-for-departing-employee",
+      "title": "Research trade secret protections for departing employee",
+      "area": "intellectual-property",
+      "rates": [
+        0.8226,
+        0.7903,
+        0.7097
+      ],
+      "min": 0.7097,
+      "max": 0.8226,
+      "mean": 0.7742,
+      "range_pp": 11.3
+    },
+    {
+      "task": "arbitration-international-dispute-resolution/analyze-arbitration-award-for-new-york-convention-enforcement-defenses",
+      "title": "Analyze arbitration award for new york convention enforcement defenses",
+      "area": "arbitration-international-dispute-resolution",
+      "rates": [
+        0.8837,
+        0.814,
+        0.7907
+      ],
+      "min": 0.7907,
+      "max": 0.8837,
+      "mean": 0.8295,
+      "range_pp": 9.3
+    },
+    {
+      "task": "insurance/draft-change-of-control-application",
+      "title": "Draft change of control application",
+      "area": "insurance",
+      "rates": [
+        0.6944,
+        0.6667,
+        0.75
+      ],
+      "min": 0.6667,
+      "max": 0.75,
+      "mean": 0.7037,
+      "range_pp": 8.3
+    },
+    {
+      "task": "corporate-ma/draft-restrictive-covenant-agreement",
+      "title": "Draft restrictive covenant agreement",
+      "area": "corporate-ma",
+      "rates": [
+        0.7581,
+        0.8226,
+        0.7742
+      ],
+      "min": 0.7581,
+      "max": 0.8226,
+      "mean": 0.7849,
+      "range_pp": 6.5
+    },
+    {
+      "task": "healthcare-life-sciences/draft-management-services-agreement",
+      "title": "Draft management services agreement",
+      "area": "healthcare-life-sciences",
+      "rates": [
+        0.8298,
+        0.8617,
+        0.8936
+      ],
+      "min": 0.8298,
+      "max": 0.8936,
+      "mean": 0.8617,
+      "range_pp": 6.4
+    },
+    {
+      "task": "international-trade-sanctions/compare-entity-details-against-export-control-classification-lists",
+      "title": "Compare entity details against export control classification lists",
+      "area": "international-trade-sanctions",
+      "rates": [
+        0.7234,
+        0.766,
+        0.7447
+      ],
+      "min": 0.7234,
+      "max": 0.766,
+      "mean": 0.7447,
+      "range_pp": 4.3
+    }
+  ]
+}

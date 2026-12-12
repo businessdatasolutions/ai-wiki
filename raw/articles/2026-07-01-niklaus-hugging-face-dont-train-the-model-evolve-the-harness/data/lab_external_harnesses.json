@@ -1,0 +1,75 @@
+{
+  "n_test": 100,
+  "rows": [
+    {
+      "harness": "Optimized LAB",
+      "short": "Optimized LAB",
+      "pooled": 0.801,
+      "macro": 0.802,
+      "all_pass": 0.05,
+      "mean_tokens_m": 2.19,
+      "timeout_runs": null,
+      "expected_file_type": null,
+      "note": "final meta-harness frontier (matter_audit_allwork)",
+      "kind": "optimized",
+      "delta_vs_vanilla_pp": 16.7,
+      "delta_vs_frontier_pp": 0.0
+    },
+    {
+      "harness": "Vanilla LAB",
+      "short": "Vanilla LAB",
+      "pooled": 0.634,
+      "macro": 0.65,
+      "all_pass": 0.0,
+      "mean_tokens_m": 1.76,
+      "timeout_runs": null,
+      "expected_file_type": null,
+      "note": "stock LAB loop/tools/skills",
+      "kind": "lab",
+      "delta_vs_vanilla_pp": 0.0,
+      "delta_vs_frontier_pp": -16.7
+    },
+    {
+      "harness": "Pi",
+      "short": "Pi",
+      "pooled": 0.454,
+      "macro": 0.455,
+      "all_pass": 0.0,
+      "mean_tokens_m": null,
+      "timeout_runs": 25,
+      "expected_file_type": 75,
+      "note": "strongest general harness, but 18.0pp below vanilla LAB",
+      "kind": "external",
+      "delta_vs_vanilla_pp": -18.0,
+      "delta_vs_frontier_pp": -34.7
+    },
+    {
+      "harness": "Goose",
+      "short": "Goose",
+      "pooled": 0.232,
+      "macro": 0.226,
+      "all_pass": 0.0,
+      "mean_tokens_m": null,
+      "timeout_runs": 73,
+      "expected_file_type": 26,
+      "note": "frequent timeout and delivery failures",
+      "kind": "external",
+      "delta_vs_vanilla_pp": -40.2,
+      "delta_vs_frontier_pp": -56.9
+    },
+    {
+      "harness": "mini-swe-agent",
+      "short": "mini-swe",
+      "pooled": 0.035,
+      "macro": 0.031,
+      "all_pass": 0.0,
+      "mean_tokens_m": 2.47,
+      "timeout_runs": 13,
+      "expected_file_type": 7,
+      "note": "bash-only SWE scaffold is a poor LAB fit",
+      "kind": "external",
+      "delta_vs_vanilla_pp": -59.9,
+      "delta_vs_frontier_pp": -76.6
+    }
+  ]
+}

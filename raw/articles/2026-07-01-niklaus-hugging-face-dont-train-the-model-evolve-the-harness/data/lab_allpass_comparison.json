@@ -1,0 +1,147 @@
+{
+  "closed": [
+    {
+      "model": "Fable 5",
+      "all_pass": 0.133,
+      "cost_usd": 1823.1,
+      "input_price_per_mtok": 10.0,
+      "output_price_per_mtok": 50.0,
+      "pricing_source": "Anthropic",
+      "long_context_runs": 0
+    },
+    {
+      "model": "Opus 4.7",
+      "all_pass": 0.071,
+      "cost_usd": 911.6,
+      "input_price_per_mtok": 5.0,
+      "output_price_per_mtok": 25.0,
+      "pricing_source": "Anthropic",
+      "long_context_runs": 0
+    },
+    {
+      "model": "Sonnet 4.6",
+      "all_pass": 0.054,
+      "cost_usd": 546.9,
+      "input_price_per_mtok": 3.0,
+      "output_price_per_mtok": 15.0,
+      "pricing_source": "Anthropic",
+      "long_context_runs": 0
+    },
+    {
+      "model": "Opus 4.6",
+      "all_pass": 0.042,
+      "cost_usd": 911.6,
+      "input_price_per_mtok": 5.0,
+      "output_price_per_mtok": 25.0,
+      "pricing_source": "Anthropic",
+      "long_context_runs": 0
+    },
+    {
+      "model": "GPT-5.5",
+      "all_pass": 0.021,
+      "cost_usd": 919.1,
+      "input_price_per_mtok": 5.0,
+      "output_price_per_mtok": 30.0,
+      "pricing_source": "OpenAI",
+      "long_context_runs": 0
+    },
+    {
+      "model": "Gemini 3.5 Flash",
+      "all_pass": 0.008,
+      "cost_usd": 275.7,
+      "input_price_per_mtok": 1.5,
+      "output_price_per_mtok": 9.0,
+      "pricing_source": "Google",
+      "long_context_runs": 0
+    },
+    {
+      "model": "GPT-5.4",
+      "all_pass": 0.004,
+      "cost_usd": 459.5,
+      "input_price_per_mtok": 2.5,
+      "output_price_per_mtok": 15.0,
+      "pricing_source": "OpenAI",
+      "long_context_runs": 0
+    },
+    {
+      "model": "Gemini 3.1 Pro",
+      "all_pass": 0.0,
+      "cost_usd": 367.6,
+      "input_price_per_mtok": 2.0,
+      "output_price_per_mtok": 12.0,
+      "pricing_source": "Google",
+      "long_context_runs": 0
+    },
+    {
+      "model": "GPT-5.4 mini",
+      "all_pass": 0.0,
+      "cost_usd": 137.9,
+      "input_price_per_mtok": 0.75,
+      "output_price_per_mtok": 4.5,
+      "pricing_source": "OpenAI",
+      "long_context_runs": 0
+    },
+    {
+      "model": "Gemini 3 Flash",
+      "all_pass": 0.0,
+      "cost_usd": 91.9,
+      "input_price_per_mtok": 0.5,
+      "output_price_per_mtok": 3.0,
+      "pricing_source": "Google",
+      "long_context_runs": 0
+    },
+    {
+      "model": "Gemini 3.1 Flash-Lite",
+      "all_pass": 0.0,
+      "cost_usd": 46.0,
+      "input_price_per_mtok": 0.25,
+      "output_price_per_mtok": 1.5,
+      "pricing_source": "Google",
+      "long_context_runs": 0
+    }
+  ],
+  "ours": [
+    {
+      "model": "DeepSeek V4 Pro",
+      "baseline_all_pass": 0.0,
+      "optimized_all_pass": 0.05,
+      "harness": "full frontier",
+      "cost_usd": 77.3,
+      "input_price_per_mtok": 0.435,
+      "output_price_per_mtok": 0.87,
+      "pricing_source": "DeepSeek",
+      "long_context_runs": 0
+    },
+    {
+      "model": "Nemotron-3 Ultra 550B",
+      "baseline_all_pass": 0.0,
+      "optimized_all_pass": 0.03,
+      "harness": "landing gate",
+      "cost_usd": 90.7,
+      "input_price_per_mtok": 0.5,
+      "output_price_per_mtok": 2.2,
+      "pricing_source": "OpenRouter",
+      "long_context_runs": 0
+    },
+    {
+      "model": "DeepSeek V4 Flash",
+      "baseline_all_pass": 0.0,
+      "optimized_all_pass": 0.02,
+      "harness": "landing gate",
+      "cost_usd": 24.9,
+      "input_price_per_mtok": 0.14,
+      "output_price_per_mtok": 0.28,
+      "pricing_source": "DeepSeek",
+      "long_context_runs": 0
+    }
+  ],
+  "n_test": 100,
+  "cost_assumption": {
+    "kind": "agent_rollout_only",
+    "token_trace": "DeepSeek V4 Pro baseline on the 100-task test split",
+    "runs": 100,
+    "input_tokens": 174799637,
+    "output_tokens": 1502524,
+    "limitations": "Uses the same input/output token counts for every model; excludes the common Sonnet judge cost, model-specific verbosity/tokenization differences, caching, and long-context surcharges."
+  }
+}
