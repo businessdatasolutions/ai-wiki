@@ -10,6 +10,15 @@ Ordering flipped on 2026-05-12 (GH [#3](https://github.com/businessdatasolutions
 
 ---
 
+## [2026-12-12] refactor | Unlink the Gmyrek et al. citation on the RaboResearch page from the Erik Brynjolfsson entity
+
+The TL;DR of [[2026-06-25-raboresearch-ai-it-zakelijke-dienstverlening|the RaboResearch study]] cited "Gmyrek et al. 2025, ILO Working Paper 140" as a link to the Erik Brynjolfsson entity page, with a hedge after it ("*not* Brynjolfsson; see note below"). Readers who followed the link reached the wrong person. This was flagged in the UWV ingest of 2026-12-09 and left open until now.
+
+- The citation is now plain text with "no wiki page yet". The wiki has no page for the ILO working paper, for Gmyrek, or for the ILO. The paper is the method for this study and for [[2026-12-09-uwv-impact-van-ai-op-beroepen|UWV's report]], but as a cited work, not an author, so the author-promotion rule does not apply.
+- The page's other Brynjolfsson link stays: it marks his row in the study's productivity table (Brynjolfsson, Li & Raymond 2024, +14%).
+
+No `source_count` or `confidence` changes. The page still links the Brynjolfsson entity once, so his count holds.
+
 ## [2026-12-12] ingest | Joel Niklaus (Hugging Face), "Don't Train the Model, Evolve the Harness" (1 Jul 2026): Meta-Harness on Harvey's LAB with a frozen DeepSeek V4 Pro, read in full with its figure data (1 source)
 
 The user asked for "the study by Joel Niklaus" after the batch that brought in [[2026-12-06-niklaus-hugging-face-evolve-the-harness|Hugging Face's video walk-through]]. That walk-through showed the post only in part.
