@@ -3,8 +3,8 @@ type: concept
 aliases: ["micro-productivity trap", "micro-productivity-trap", "offering lock-in", "process lock-in"]
 tags: [micro-productivity-trap, AI-transformation, EBITDA, process-redesign, workflow-redesign, enterprise-ai, organizational-change-vs-tech-implementation]
 confidence: 0.95
-last_confirmed: "2026-12-12"
-source_count: 111
+last_confirmed: "2026-12-13"
+source_count: 112
 relationships:
   - type: instance-of
     target: enterprise-ai-adoption
@@ -12,7 +12,7 @@ relationships:
   - type: contradicts
     target: automation-vs-augmentation
     via: "process lock-in = automation without redesign; reinvent-the-business resists this trap"
-accessed_at: "2026-12-12"
+accessed_at: "2026-12-13"
 quality_score: 0.99
 quality_notes: ['1 near-empty section(s)']
 ---
@@ -535,3 +535,6 @@ The conclusion as UWV relays it: *"de productiviteitswinst steeds verder afneemt
 
 [[2026-12-10-neubig-cmu-11-768-agents-for-coding|Neubig's CMU lecture on coding agents (Dec 2026)]] ends on the same arithmetic as the Danske Bank finding above, from the research side. He cites a 2019 [[Microsoft]] survey of its developers: asked how much of their time they spent coding, *"the answer was 15%"*, with 25% on meetings and email, 14% on debugging and 8% on running tests. He adds that *"this might be different than it is now."* His point is about what agents can be trained on. The inner loop (fix, test, iterate) has verifiable rewards and public data. The outer loop of code review, deployment, maintenance, planning and requirements is *"harder to define and also harder to find training data for."* An agent that speeds up only the coding share is capped by that share: Danske measured 35%, the survey 15%. The wiki has not read the survey itself.
 
+## Platform plus AI, not recruiter plus AI (added 2026-12-13)
+
+[[2026-12-11-bloomberg-randstad-van-t-noordende-ai-at-scale-2027|Randstad's chief executive on Bloomberg (Dec 2026)]] describes his firm's way out of the trap. Randstad runs a platform where clients and talent meet, with AI agents that validate, interview and onboard candidates: *"platform plus AI versus recruiter plus AI"*. *"Just putting AI in the hands of the professionals that you have today is not going to cut it. You really need to change your model end to end."* Clients who do that *"are reaping the benefits versus just saying to everybody, well, use AI and be more productive. That's not typically how things work."* The claim is his, about his own model and unnamed clients; the interview shows no results.

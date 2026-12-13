@@ -3,8 +3,8 @@ type: concept
 aliases: ["AI employment effects", "AI labor effects", "AI job displacement", "AI labor market", "AI employment impact"]
 tags: [employment, labor-market, ai-displacement, automation, labor-economics, age-effects]
 confidence: 0.95
-last_confirmed: "2026-12-12"
-source_count: 138
+last_confirmed: "2026-12-13"
+source_count: 140
 relationships:
   - type: supports
     target: automation-vs-augmentation
@@ -12,7 +12,7 @@ relationships:
   - type: caused
     target: ai-deskilling
     via: "task-composition shift is one mechanism within broader employment effects"
-accessed_at: "2026-12-12"
+accessed_at: "2026-12-13"
 quality_score: 0.99
 quality_notes: ['1 near-empty section(s)']
 ---
@@ -905,3 +905,8 @@ Confidence unchanged at the cap. This is a government agency's own administrativ
 
 [[The Budget Lab at Yale]] runs a standing US tracker on CPS data, snapshotted at [[2026-12-01-yale-budget-lab-ai-labor-market-tracker|release 1.0 (1 Dec 2026)]]. Its reading: occupational churn and the comparisons of exposed and unexposed workers are *"not consistent with any large-scale disruption to date."* Churn 47 months after ChatGPT is 5.55 points, against 4.89 for the internet era, 4.57 for computers and 5.07 for a pre-2020 control period at the same horizon. In its synthetic difference-in-differences comparisons, employment-share and wage differences span zero in all 16 quarters since late 2022. The unemployment difference leans positive: above zero in 15 of 16 quarters, with intervals excluding zero in 2023Q2–Q3 and 2025Q2–Q3, and +1.14 in 2026Q3 (interval −0.19 to +2.48; the panel's unit is ambiguous). The tracker's update does not discuss that panel, and the tracker has no age-by-exposure cut. The companion article by [[2026-12-01-kendall-nunn-yale-budget-lab-rapid-adoption-of-ai-by-firms|Kendall and Nunn]] works by industry: JOLTS hiring fell from 5.0% (2021Q4) to about 3.6% by late 2024 and has held since, while measured firm adoption rose to 25.5%. The authors name monetary tightening as a likely cause and do not attribute the low-hire, low-fire market to AI.
 
+## A degree's value in British opinion, and a recruiter's list of jobs under pressure (added 2026-12-13)
+
+[[2026-08-24-ft-working-it-are-graduates-prepared-for-the-ai-era|FT Working It, "Are graduates prepared for the AI era?" (Aug 2026)]] shows one chart, from The National Centre for Social Research. Asked whether *"university education is not worth the amount of time and money it usually takes"*, UK respondents barely moved between 2005 and 2018. By 2025 agreement had risen from about 18% to 34% and disagreement had fallen from 46% to 22% (values read from the chart). The film links this to scarce graduate entry jobs, but the chart shows opinion, not employment, and does not separate AI from cost or other causes. FT employment columnist Sarah O'Connor still thinks university is worth it: *"what the labour market data is telling us"*, she says without naming a study, is that people with *"deep kind of domain expertise"* get the most out of AI tools.
+
+[[2026-12-11-bloomberg-randstad-van-t-noordende-ai-at-scale-2027|Randstad's chief executive on Bloomberg (Dec 2026)]] gives a recruiter's view of where the pressure falls. *"Everything with clerical, your call center, your customer service, design, marketing, those are the jobs most under pressure"*, while electricians, mechanics, mathematicians and statisticians are rising. He also sees tech hiring move out of the tech sector into banking, health care and consumer goods, as those firms implement AI *"at scale"*. His list overlaps the declining roles in the [[2026-12-01-wef-future-of-jobs-report-2027|Future of Jobs Report 2027]] and the occupations [[2026-12-09-uwv-impact-van-ai-op-beroepen|UWV]] sees in Dutch benefit claims, except clerical work, where UWV finds no visible effect. It comes from Randstad's own business, with no data shown.

@@ -4,9 +4,9 @@ kind: venue
 aliases: ["Bloomberg Podcasts", "Bloomberg", "Trumponomics", "Bloomberg Leaders", "Bloomberg Audio Studios", "Bloomberg Tech", "Odd Lots", "Bloomberg Television"]
 tags: [bloomberg, bloomberg-podcasts, trumponomics, bloomberg-leaders, business-journalism, economics-podcast, financial-media]
 confidence: 0.75
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 10
+last_confirmed: "2026-12-13"
+accessed_at: "2026-12-13"
+source_count: 11
 relationships:
   - type: published-by
     target: 2026-08-05-frey-bloomberg-trumponomics-why-ai-isnt-boosting-productivity
@@ -23,6 +23,9 @@ relationships:
   - type: published-by
     target: 2026-11-27-bloomberg-sap-plan-cut-10000-positions
     via: "Bloomberg Television segment from Daybreak Europe: Stephen Carroll and Ruhell Amin on a Bloomberg scoop that SAP plans to cut at least 10,000 positions (27 November 2026)"
+  - type: published-by
+    target: 2026-12-11-bloomberg-randstad-van-t-noordende-ai-at-scale-2027
+    via: "Bloomberg Television interview from The Pulse with Francine Lacqua: Randstad CEO Sander van 't Noordende on AI at scale in 2027, jobs under pressure, flexible talent and training (11 December 2026)"
 ---
 
 # Bloomberg Podcasts
@@ -60,3 +63,7 @@ Bloomberg's interview formats are host-led and generally give the guest room to 
 
 - ***Bloomberg Television*** is the TV network's YouTube channel; [[2026-11-27-bloomberg-sap-plan-cut-10000-positions|a Daybreak Europe segment on SAP's planned job cuts]] (Nov 2026) is in the corpus.
 - [[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Ezra Klein / Odd Lots, December 2026]]: the columnist on why very capable AI may leave productivity unchanged: physical bottlenecks, weak links, an unpopular future, and a pause on frontier work in favour of diffusion. It is the third *Odd Lots* episode in the wiki, after [[2026-11-20-saedi-odd-lots-chinese-open-weight-models|Daniel Saedi]] and [[2026-11-23-afra-wang-odd-lots-town-of-vibecoders-chinese-economy|Afra Wang]].
+
+## A second Bloomberg Television source (added 2026-12-13)
+
+- [[2026-12-11-bloomberg-randstad-van-t-noordende-ai-at-scale-2027|Van 't Noordende / The Pulse with Francine Lacqua, December 2026]]: Randstad's chief executive on 2027 as the year AI operates at scale, the jobs under pressure (clerical, call-centre, customer service, design, marketing), flexible talent, *"platform plus AI versus recruiter plus AI"*, and *"100% of workers"* needing training. With the SAP segment, it makes *Bloomberg Television* a two-source author; it was already an alias here, so no new page was created. Lacqua also hosts the Erginbilgiç and Hill episodes above.

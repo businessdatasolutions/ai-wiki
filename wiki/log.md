@@ -10,6 +10,40 @@ Ordering flipped on 2026-05-12 (GH [#3](https://github.com/businessdatasolutions
 
 ---
 
+## [2026-12-13] ingest | FT Working It, "Are graduates prepared for the AI era?" (Aug 2026), and Randstad's CEO on Bloomberg, "Companies to Deploy AI at Scale in 2027" (Dec 2026) (2 sources, 4 stills)
+
+The user asked for the FT film *"with interesting charts"*, then added the Bloomberg interview mid-turn. Both videos were new to the wiki (checked by video id).
+
+**Acquire.**
+- *Transcripts.* Both from YouTube's transcript panel. FT: 167 lines to 18:44 of 19:00, the human-written en-GB track. Bloomberg: 62 lines to 8:41 of 8:52. YouTube lists a human track, but the text has uncorrected errors (*"Sandra"* for Sander, *"on the app"* for *"on the up"*). Raw files: `raw/videos/are-graduates-prepared-for-the-ai-era.md`, `raw/videos/companies-to-deploy-ai-at-scale-in-2027-randstad-ceo.md`.
+- *Stills, by hand.* `extract_stills.py` failed with HTTP 402 (Gemini prepaid credits used up), so per §Video stills the Find step was done by hand. FT is an edited film, so it got a 2-second grid: 570 frames at 360p, merged to 343 tiles on ten contact sheets. The merge hid most name captions, so unmerged 2-second frames were checked where each unnamed speaker first appears; that identified Sarah O'Connor, Kathleen deLaski and Laura Flynn-Coley. Bloomberg: 266 frames, 47 tiles, two sheets. Five frames were cut at 1080p by seeking the stream (no download); four are published as webp.
+- *What the stills hold.* The FT film has only one data graphic, NatCen's chart of falling confidence in a degree's value, with numbers read from the marker positions. The second FT still is a laptop screen that the narration never describes: Southampton's 100-minute *"Cyborg Challenge"* course, whose last module sorts students as human, centaur or cyborg. Bloomberg shows no chart; its two summary cards are published, one with an *"86% of employers growing tech teams"* that nobody says and the card credits only to *"Randstad findings"*.
+
+**Process.**
+- *Source pages.* [[2026-08-24-ft-working-it-are-graduates-prepared-for-the-ai-era]] and [[2026-12-11-bloomberg-randstad-van-t-noordende-ai-at-scale-2027]]. The FT transcript names few speakers, so quotes are attributed to the on-screen name captions (listed in the stills manifest). One sentence that named NatCen's survey series from outside knowledge was removed before commit: the film does not name the survey.
+- *Tags.* FT: `contextual/external-triggers`, `digital-sensing/digital-mindset-crafting`, `digital-transforming/improving-digital-maturity`, `digital-transforming/navigating-innovation-ecosystems`. Bloomberg: `contextual/external-triggers`, `digital-transforming/redesigning-internal-structures`, `digital-transforming/improving-digital-maturity`, `strategic-renewal/business-model`.
+- *Neighbour scan* (qmd, then the pages read):
+
+| New source | Candidate | Edge | Turns on |
+| --- | --- | --- | --- |
+| FT graduates | [[2026-12-01-wef-future-of-jobs-report-2027]] | `supports` 0.6 | degrees losing weight as a signal (23% of employers, 45% in 2023); AI literacy first |
+| FT graduates | [[2026-01-28-liu-wang-wijma-business-school-genai-entry-level-graduate-jobs]] | `supports` 0.6 | what higher education should change for AI-era graduates |
+| FT graduates | [[2026-06-16-mollick-simon-sinek-ai-skills-experience-edge]] | `supports` 0.55 | domain expertise makes AI use discerning (O'Connor); Pike's "AI natives" is the opposite view, noted in the via |
+| FT graduates | [[2026-07-22-brown-wef-meet-the-leader-entry-level-jobs-in-an-ai-era]] | `supports` 0.55 | PwC on early careers in an AI era |
+| FT graduates | [[2025-06-25-bastani-generative-ai-without-guardrails-can-harm-learning]], [[2026-04-28-dellacqua-jagged-technological-frontier]] | body link only | AI in learning; the centaur/cyborg terms (the course does not cite the paper) |
+| FT graduates | [[2026-11-29-ft-working-it-plan-for-a-job-that-doesnt-exist]], [[2026-10-25-ft-working-it-infinite-career-why-we-cant-retire]] | body link only | same series, not a continuation |
+| Randstad | [[2026-12-01-wef-future-of-jobs-report-2027]] | `supports` 0.6 | jobs under pressure; the training figure Lacqua cites (64 in 100), which he calls low |
+| Randstad | [[2026-12-09-uwv-impact-van-ai-op-beroepen]] | `supports` 0.55 | customer-contact and creative jobs; they part on clerical work |
+| Randstad | [[2026-10-25-ft-working-it-infinite-career-why-we-cant-retire]] | `supports` 0.5 | multiple income streams, as preference vs. necessity |
+| Randstad | [[2026-11-27-bloomberg-sap-plan-cut-10000-positions]] | body link only | same channel, different story |
+| Randstad | [[2026-12-01-kendall-nunn-yale-budget-lab-rapid-adoption-of-ai-by-firms]] | none | adoption by firm size vs. a hiring cycle by firm size: not the same claim |
+
+- *Concepts* (one dated section each, `source_count` recounted, dates bumped): [[ai-employment-effects]] (138 → 140), [[durable-skills]] (95 → 97), [[jagged-frontier]] (30 → 31), [[expert-generalist]] (18 → 19), [[micro-productivity-trap]] (111 → 112), [[enterprise-ai-adoption]] (227 → 228). Confidence unchanged (all at 0.95).
+- *Entities:* [[Financial Times]] (3 → 4; confidence 0.75 → 0.8), [[Bloomberg Podcasts]] (10 → 11; new `published-by` edge; *Bloomberg Television* is now a two-source author, already an alias here, so no new page), [[Google]] (46 → 47; London AI Campus), [[PwC]] (7 → 8; Pike and Cameron), [[World Economic Forum]] (5 → 6; cited by Lacqua).
+- *Dangling* (first source): Sander van 't Noordende, Randstad, Sarah O'Connor, Kathleen deLaski and the other interviewees, NatCen, Atheni, University of Southampton, NotebookLM. Isabel Berwick and Francine Lacqua each present three sources but are presenters, not authors, so the promotion rule does not apply.
+
+**Checks.** `lint-page` clean on both new pages; `lint-source-count` 55/55 concepts and 250/250 entities; `lint-index-completeness` 0 missing; `lint-dangling-authors` 0.
+
 ## [2026-12-12] refactor | Unlink the Gmyrek et al. citation on the RaboResearch page from the Erik Brynjolfsson entity
 
 The TL;DR of [[2026-06-25-raboresearch-ai-it-zakelijke-dienstverlening|the RaboResearch study]] cited "Gmyrek et al. 2025, ILO Working Paper 140" as a link to the Erik Brynjolfsson entity page, with a hedge after it ("*not* Brynjolfsson; see note below"). Readers who followed the link reached the wrong person. This was flagged in the UWV ingest of 2026-12-09 and left open until now.

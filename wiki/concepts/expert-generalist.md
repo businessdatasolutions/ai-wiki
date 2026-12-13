@@ -3,9 +3,9 @@ type: concept
 aliases: ["expert generalist", "Expert Generalist", "expert generalists", "generalist-specialist blend"]
 tags: [expert-generalist, generalist-vs-specialist, t-shaped, fundamentals-over-tools, patterns, mechanical-sympathy, durable-skills, distributed-systems-fundamentals, hiring, llms-and-skills]
 confidence: 0.95
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 18
+last_confirmed: "2026-12-13"
+accessed_at: "2026-12-13"
+source_count: 19
 relationships:
   - type: supports
     target: durable-skills
@@ -130,3 +130,6 @@ The film's own close: *"high-tech companies are going to need deep domain specia
 
 [[2026-12-01-wef-future-of-jobs-report-2027|Future of Jobs Report 2027]] measures breadth with O*NET skill profiles. More than half of the roles employers expect to grow combine three or more skill groups, against 14% of declining roles. The median growing role has 13 important skills, a declining one 8. Analytical and systems thinking shows the widest gap: it is important in 76% of growing roles and 25% of declining ones. In their core-skill picks, 94% of employers combine skills from at least two groups, and technology and human-centric skills appear together in all three leading combinations. The report links breadth to mobility. The skills that most often shorten a move from a declining to a growing role are analytical and systems thinking, curiosity and lifelong learning, and creative thinking. The evidence is O*NET profiles and employer rankings, and the report calls its pathway results *"directional signals"*.
 
+## Broader experts, in a recruiter's forecast (added 2026-12-13)
+
+[[2026-12-11-bloomberg-randstad-van-t-noordende-ai-at-scale-2027|Randstad's chief executive on Bloomberg (Dec 2026)]] expects AI to *"flatten organizations and make roles of individual professionals broader"*. His example: *"if you are a commercial person, you don't need a legal person anymore to evaluate a contract or to draft the contract."* *"The expert role is still important, but broader experts who actually know how to … put things into action is becoming much more important."* Bloomberg's card condenses it as *"Specialists going broader"*. It is a forecast from the head of a recruiting firm, with no data shown.

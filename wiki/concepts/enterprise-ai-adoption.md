@@ -3,9 +3,9 @@ type: concept
 aliases: ["AI adoption", "enterprise AI use", "business AI adoption", "organizational AI adoption", "AI maturity"]
 tags: [ai-adoption, enterprise-ai, ai-strategy, ai-maturity, ai-foundation, omniscalers, future-arenas]
 confidence: 0.95
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 227
+last_confirmed: "2026-12-13"
+accessed_at: "2026-12-13"
+source_count: 228
 relationships:
   - type: uses
     target: automation-vs-augmentation
@@ -1201,3 +1201,6 @@ What the dashboard cannot show, Mayhew says, is *"where's the money pit"*: spend
 
 On [[2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy|Inside the Strategy Room (Dec 2026)]] Banholzer addresses the gap between 88% of companies that have deployed gen AI and the *"94% [who] still don't think they're going to get real EBIT from this"* (an unnamed McKinsey survey; [[2025-11-05-mckinsey-state-of-ai-2025|the State of AI 2025]] reports 88% regular use and about 6% high performers). *"It's not about the model, it's the operating model."* McKinsey's *Rewired* rule of thumb puts one unit of effort on the technology, three on process redesign and five on change management, *"doubly true… on strategy."* Two other splits appear in McKinsey-channel sources: Laura Hines-Pierce's 70% people, 20% process, 10% technology on [[2026-07-30-hines-pierce-mckinsey-ai-physical-world-more-valuable|the McKinsey Podcast]], and Covington's $5 for adoption per $1 of technology on [[2026-11-16-pralong-mckinsey-strategy-room-gen-ai-outside-in-diligence|the diligence episode]]. The worked case is a finance (FP&A) function: aspiration first, then process redesign, then agents. Forecast accuracy improved, and Lacroix gives the cycle from close to insight as 16 business days cut to one. A first release took three to four months. *"It wasn't though a way to remove people."*
 
+## 2027 as the year AI operates at scale, in a recruiter's view (added 2026-12-13)
+
+[[2026-12-11-bloomberg-randstad-van-t-noordende-ai-at-scale-2027|Randstad's chief executive on Bloomberg (Dec 2026)]] says companies have moved from asking how to develop AI use cases to asking what scale means for roles, processes and workers: *"2027 is really going to be a big year … for changes in the workplace because AI will start operating at scale."* He reads it in Randstad's hiring data: non-tech firms in banking, health care and consumer goods now hire technology staff *"to start implementing AI in their businesses at scale"*, and AI skill needs move *"faster than your classic annual hiring plan"*, which raises demand for flexible staff. Bloomberg's card adds *"86% of employers growing tech teams"*, credited only to *"Randstad findings"*.

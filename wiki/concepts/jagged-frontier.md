@@ -3,9 +3,9 @@ type: concept
 aliases: ["jagged frontier", "jagged-frontier", "jagged technological frontier", "AI capability frontier", "jagged intelligence", "jagged skills", "jagged-intelligence", "animals vs ghosts", "ghosts not animals"]
 tags: [jagged-frontier, jagged-intelligence, AI-capabilities, knowledge-work, productivity, automation, augmentation, verifiability, animals-vs-ghosts]
 confidence: 0.95
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 30
+last_confirmed: "2026-12-13"
+accessed_at: "2026-12-13"
+source_count: 31
 relationships:
   - type: supports
     target: automation-vs-augmentation
@@ -234,3 +234,6 @@ On [[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Odd Lots (Dec 2026)]] th
 
 [[2026-12-10-lawrence-cambridge-next-chapter-of-ai-2027|Neil Lawrence (Cambridge, Dec 2026)]] draws the line between kinds of intelligence rather than between tasks. His headline for 2026: *"almost any abstract deductive thinking process that humans have engaged in in the past can now be done by a machine."* But abstract thinking is *"only one aspect of our intelligence,"* and *"arguably not the most important one"*: *"How we relate to each other as social intelligence."* Machines doing better at chess-like or mathematical work *"is not a global crisis for us."* Like [[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Klein]]'s split above (the abstract and digital ahead, the physical behind), this puts the jag between domains. Lawrence offers no measurement, and his claim is broader than the evidence on this page. AI100 and [[2026-10-28-williams-harvard-first-proof-ai-math|Williams]] find failures inside reasoning tasks themselves (see *Debates*).
 
+## Centaur and cyborg in a university induction course (added 2026-12-13)
+
+[[2026-08-24-ft-working-it-are-graduates-prepared-for-the-ai-era|FT Working It's film on graduates (Aug 2026)]] shows the course behind the University of Southampton's compulsory AI training for undergraduates: *"The Cyborg Challenge: An Introduction to AI and Responsible Academic Use"*, seven modules over 100 minutes. Its last module, *"Human, Centaur or Cyborg?"*, sorts each student into four types: *Human (Just Me)*, *Human (Collaborative)*, *Centaur* and *Cyborg*. The centaur result on screen reads *"You decide when to work independently, when to use AI, and when to seek input from other people"*, and warns that this *"relies on making good decisions about when each approach is appropriate"*. The two AI types carry the names [[2026-04-28-dellacqua-jagged-technological-frontier|Dell'Acqua et al.]] gave to two working patterns they observed among consultants; the course screen does not cite the paper. Here the typology is a self-assessment for students, where the paper's coding described how experienced professionals worked.

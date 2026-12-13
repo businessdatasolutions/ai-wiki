@@ -5,9 +5,9 @@ aliases: ["Google", "Google LLC", "Alphabet (operating subsidiary)", "Google for
 tags: [google, big-tech, hyperscaler, ai-lab, foundation-models, gemini, google-cloud, google-research, google-brain, gemini-api, file-search, multimodal-rag, notebooklm, flow, veo, ai-product-management, bfloat16, coral-edge-tpu, tensorflow, edge-ml]
 since: 1998
 confidence: 0.95
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 46
+last_confirmed: "2026-12-13"
+accessed_at: "2026-12-13"
+source_count: 47
 relationships:
   - type: published-by
     target: 2026-06-12-mcveety-hormati-google-cloud-open-knowledge-format
@@ -139,3 +139,7 @@ SORT file.name ASC
 ## Mentioned in December 2026 (added 2026-12-04)
 
 Gemini is one of the three assistants on McKinsey's 2026 banking consumer slide: 74% of consumers who use AI for banking reach it through ChatGPT, Claude or Gemini ([[2026-12-03-mckinsey-global-banking-annual-review-ai-disruption-dividend|McKinsey Live, Dec 2026]]).
+
+## The London AI Campus in Camden (added 2026-12-13)
+
+[[2026-08-24-ft-working-it-are-graduates-prepared-for-the-ai-era|FT Working It's film on graduates (Aug 2026)]] visits the **London AI Campus**, a pilot after-school programme in Somers Town that Google supports with Camden's local education authority, near its King's Cross office. It teaches AI literacy and prompt engineering to students from one of London's most deprived areas, with mentors from tech and large local employers. The campus director, Laura Flynn-Coley: *"It should never be determined by postcode."* A student at Neath College in the same film revises with Google's NotebookLM.
