@@ -1,0 +1,3406 @@
+{
+  "question": {
+    "original": "Onderzoek in de ai-wiki wat de huidige status en ontwikkelingen zijn rondom business management (operationele, commerciële, innovatie-, maatschappelijke/fiscale/juridische en supply-chainprocessen; thema's kwaliteit en risico, HRM, verandermanagement, projectmanagement) en wat de meest waarschijnlijke projecties/scenario's zijn. Aanvulling tijdens de run: doe ook onderzoek naar de prospects voor entry-level jobs binnen deze domeinen. Context: discussievraag week 5, waarom een bedrijfskundige financiële administratie en rekenkunde moet beheersen als AI het toch doet.",
+    "restated": "Hoe ver is AI ingebed in de functies waar bedrijfskundigen werken, hoe verandert het werk daar, welke projecties en scenario's zijn het meest waarschijnlijk, en wat betekent dat voor instapfuncties?",
+    "facets": [
+      "F1 Huidige status: adoptie en inzet van AI in bedrijfskundige functies (NL, EU, wereldwijd)",
+      "F2 Ontwikkelingen per domein (finance/administratie, commercie, operations/supply chain, HRM, kwaliteit en risico, verandering) en wat dat zegt over de waarde van domeinkennis",
+      "F3 Projecties en scenario's tot ~2032",
+      "F4 Perspectief voor entry-level banen in deze domeinen (mid-turn toegevoegd door de gebruiker)"
+    ],
+    "language": "nl"
+  },
+  "params": {
+    "seeds": 12,
+    "hops": 1,
+    "fusion": "rrf",
+    "graph_rank": "bfs",
+    "k_rrf": 60,
+    "graph_w": 0.5,
+    "alpha": 0.7,
+    "ppr_damping": 0.5,
+    "conf_floor": 0.6,
+    "today": "2026-12-13"
+  },
+  "graph_available": true,
+  "graph_warning": null,
+  "qmd_hit_count": 11,
+  "candidate_count": 97,
+  "notes": "One wiki-retrieve.mjs run (English phrasing of the question). The user added the entry-level facet mid-run; it was covered by one index.md gap-expansion round. USE set is 14 pages, above the usual 4-8, because the question has four broad facets and the entry-level facet arrived after retrieval. Large concept pages were read section by section (headings listed, relevant sections read).",
+  "candidates": [
+    {
+      "slug": "concepts/enterprise-ai-adoption",
+      "path": "wiki/concepts/enterprise-ai-adoption.md",
+      "type": "concept",
+      "title": "Enterprise AI Adoption",
+      "qmd_rank": 1,
+      "qmd_score": 1,
+      "graph": [
+        {
+          "from_seed": "concepts/micro-productivity-trap",
+          "edge_type": "caused",
+          "via": "shallow adoption produces task-level gains without firm-level value",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "qmd rank 1 (score 1.00)",
+        "graph: concepts/micro-productivity-trap <--caused<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.95,
+      "accessed_at": "2026-12-13",
+      "last_confirmed": "2026-12-13",
+      "days_since_access": 0,
+      "effective_confidence": 0.95,
+      "rrf_score": 0.016393,
+      "fused_score": 0.98,
+      "verdict": "ignore",
+      "reason": "35k-word hub that aggregates the adoption surveys; the figures are taken first-hand from W1, W2, W3",
+      "reason_class": "redundant",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy",
+      "path": "wiki/sources/2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy.md",
+      "type": "source",
+      "title": "Building an Always-On Strategy",
+      "qmd_rank": 2,
+      "qmd_score": 0.5,
+      "graph": [
+        {
+          "from_seed": "sources/2025-11-05-mckinsey-state-of-ai-2025",
+          "edge_type": "supports",
+          "via": "Shared topic: broad AI use without enterprise earnings. The 2025 survey: 88% regular AI use (79% for gen AI), about 6% high performers with 5% or more of EBIT from AI. Banholzer, citing McKinsey's 'annual survey' without naming it: 88% have deployed gen AI and about 94% do not expect real EBIT. The match is the wiki's reading.",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "qmd rank 2 (score 0.50)",
+        "graph: sources/2025-11-05-mckinsey-state-of-ai-2025 <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.016129,
+      "fused_score": 0.925,
+      "verdict": "ignore",
+      "reason": "strategy-process podcast; not about AI in business functions, jobs or entry level",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "concepts/micro-productivity-trap",
+      "path": "wiki/concepts/micro-productivity-trap.md",
+      "type": "concept",
+      "title": "Micro-Productivity Trap",
+      "qmd_rank": 5,
+      "qmd_score": 0.2,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "caused",
+          "via": "shallow adoption produces task-level gains without firm-level value",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "qmd rank 5 (score 0.20)",
+        "graph: concepts/enterprise-ai-adoption -->caused--> this (1 hop)"
+      ],
+      "stored_confidence": 0.95,
+      "accessed_at": "2026-12-13",
+      "last_confirmed": "2026-12-13",
+      "days_since_access": 0,
+      "effective_confidence": 0.95,
+      "rrf_score": 0.015385,
+      "fused_score": 0.92,
+      "verdict": "ignore",
+      "reason": "task- vs firm-level productivity gap is covered by W4 (RaboResearch Fig. 6) and W1 (EBIT)",
+      "reason_class": "redundant",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-01-21-deloitte-state-of-ai-in-the-enterprise-2026",
+      "path": "wiki/sources/2026-01-21-deloitte-state-of-ai-in-the-enterprise-2026.md",
+      "type": "source",
+      "title": "State of AI in the Enterprise: The untapped edge",
+      "qmd_rank": 3,
+      "qmd_score": 0.33,
+      "graph": [],
+      "retrieval_reasons": [
+        "qmd rank 3 (score 0.33)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.015873,
+      "fused_score": 0.91,
+      "verdict": "ignore",
+      "reason": "second executive adoption survey; W1 covers the facet with function-level detail",
+      "reason_class": "redundant",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-02-10-cbs-ict-gebruik-bij-bedrijven-2025",
+      "path": "wiki/sources/2026-02-10-cbs-ict-gebruik-bij-bedrijven-2025.md",
+      "type": "source",
+      "title": "ICT-gebruik bij bedrijven (Digitalisering en kenniseconomie 2025, hoofdstuk 3)",
+      "qmd_rank": 4,
+      "qmd_score": 0.25,
+      "graph": [],
+      "retrieval_reasons": [
+        "qmd rank 4 (score 0.25)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.015625,
+      "fused_score": 0.896,
+      "verdict": "use",
+      "reason": "F1: official Dutch firm adoption 2023-2025 by sector and size",
+      "reason_class": null,
+      "promoted": null,
+      "anchor": "W2"
+    },
+    {
+      "slug": "sources/2025-11-05-mckinsey-state-of-ai-2025",
+      "path": "wiki/sources/2025-11-05-mckinsey-state-of-ai-2025.md",
+      "type": "source",
+      "title": "The state of AI in 2025: Agents, innovation, and transformation",
+      "qmd_rank": 6,
+      "qmd_score": 0.17,
+      "graph": [
+        {
+          "from_seed": "sources/2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy",
+          "edge_type": "supports",
+          "via": "Shared topic: broad AI use without enterprise earnings. The 2025 survey: 88% regular AI use (79% for gen AI), about 6% high performers with 5% or more of EBIT from AI. Banholzer, citing McKinsey's 'annual survey' without naming it: 88% have deployed gen AI and about 94% do not expect real EBIT. The match is the wiki's reading.",
+          "hops": 1
+        },
+        {
+          "from_seed": "sources/2025-09-30-bcg-widening-ai-value-gap-2025",
+          "edge_type": "supports",
+          "via": "a thin top tier capturing AI value in 2025: BCG's 5% 'future-built' (capability assessment) and McKinsey's ~6% 'AI high performers' (5% or more of EBIT from AI); different thresholds",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "qmd rank 6 (score 0.17)",
+        "graph: sources/2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy -->supports--> this (1 hop)",
+        "graph: sources/2025-09-30-bcg-widening-ai-value-gap-2025 <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.015152,
+      "fused_score": 0.869,
+      "verdict": "use",
+      "reason": "F1: breadth vs depth (88% use, 7% fully scaled, 39% EBIT, ~6% high performers), agents per function",
+      "reason_class": null,
+      "promoted": null,
+      "anchor": "W1"
+    },
+    {
+      "slug": "sources/2025-12-02-bevilacqua-ai-strategic-leadership-skills-top-managers",
+      "path": "wiki/sources/2025-12-02-bevilacqua-ai-strategic-leadership-skills-top-managers.md",
+      "type": "source",
+      "title": "Strategic leadership at high altitude: Investigating how AI affects the required skills of top managers",
+      "qmd_rank": 7,
+      "qmd_score": 0.13,
+      "graph": [],
+      "retrieval_reasons": [
+        "qmd rank 7 (score 0.13)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.014925,
+      "fused_score": 0.856,
+      "verdict": "ignore",
+      "reason": "top-manager skills; its link to judgment erosion is summarised in W8",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2025-06-15-cimino-ai-adoption-sustainable-growth-smes",
+      "path": "wiki/sources/2025-06-15-cimino-ai-adoption-sustainable-growth-smes.md",
+      "type": "source",
+      "title": "Artificial Intelligence Adoption for Sustainable Growth in SMEs: An Extended Dynamic Capability Framework",
+      "qmd_rank": 8,
+      "qmd_score": 0.11,
+      "graph": [],
+      "retrieval_reasons": [
+        "qmd rank 8 (score 0.11)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.014706,
+      "fused_score": 0.843,
+      "verdict": "ignore",
+      "reason": "dynamic-capability framework for SME adoption; no status, projection or job data",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2025-09-30-bcg-widening-ai-value-gap-2025",
+      "path": "wiki/sources/2025-09-30-bcg-widening-ai-value-gap-2025.md",
+      "type": "source",
+      "title": "The Widening AI Value Gap: Build for the Future 2025",
+      "qmd_rank": 9,
+      "qmd_score": 0.1,
+      "graph": [
+        {
+          "from_seed": "sources/2025-11-05-mckinsey-state-of-ai-2025",
+          "edge_type": "supports",
+          "via": "a thin top tier capturing AI value in 2025: BCG's 5% 'future-built' (capability assessment) and McKinsey's ~6% 'AI high performers' (5% or more of EBIT from AI); different thresholds",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "qmd rank 9 (score 0.10)",
+        "graph: sources/2025-11-05-mckinsey-state-of-ai-2025 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.014493,
+      "fused_score": 0.831,
+      "verdict": "ignore",
+      "reason": "thin top tier (5% future-built) duplicates W1's ~6% high performers",
+      "reason_class": "redundant",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2025-11-18-ransbotham-kiron-mit-smr-bcg-emerging-agentic-enterprise",
+      "path": "wiki/sources/2025-11-18-ransbotham-kiron-mit-smr-bcg-emerging-agentic-enterprise.md",
+      "type": "source",
+      "title": "The Emerging Agentic Enterprise: How Leaders Must Navigate a New Age of AI",
+      "qmd_rank": 10,
+      "qmd_score": 0.09,
+      "graph": [],
+      "retrieval_reasons": [
+        "qmd rank 10 (score 0.09)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.014286,
+      "fused_score": 0.819,
+      "verdict": "ignore",
+      "reason": "agentic-enterprise survey; agent adoption covered by W1",
+      "reason_class": "redundant",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "threads/ai-maturity-measurement-comparison",
+      "path": "wiki/threads/ai-maturity-measurement-comparison.md",
+      "type": "thread",
+      "title": "Thread: How do different sources measure AI maturity, and where do they agree or diverge?",
+      "qmd_rank": 11,
+      "qmd_score": 0.08,
+      "graph": [],
+      "retrieval_reasons": [
+        "qmd rank 11 (score 0.08)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "status": "open",
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.014085,
+      "fused_score": 0.722,
+      "verdict": "ignore",
+      "reason": "methodological comparison of maturity instruments, not status by function",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "concepts/ai-sovereignty",
+      "path": "wiki/concepts/ai-sovereignty.md",
+      "type": "concept",
+      "title": "ai-sovereignty",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "supports",
+          "via": "the own-versus-rent decision is made per capability and shapes what an organisation can adopt, at what cost, and with what dependency",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.95,
+      "accessed_at": "2026-12-12",
+      "last_confirmed": "2026-12-12",
+      "days_since_access": 1,
+      "effective_confidence": 0.94,
+      "rrf_score": 0.007813,
+      "fused_score": 0.465,
+      "verdict": "ignore",
+      "reason": "geopolitics of AI supply",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "concepts/ai-in-health-care",
+      "path": "wiki/concepts/ai-in-health-care.md",
+      "type": "concept",
+      "title": "ai-in-health-care",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "instance-of",
+          "via": "the adoption pattern of the wider economy (broad use, thin scale) measured in one sector",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--instance-of<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.9,
+      "accessed_at": "2026-12-04",
+      "last_confirmed": "2026-12-04",
+      "days_since_access": 9,
+      "effective_confidence": 0.814,
+      "rrf_score": 0.008065,
+      "fused_score": 0.455,
+      "verdict": "ignore",
+      "reason": "health-care sector, not business-management functions",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "concepts/automation-vs-augmentation",
+      "path": "wiki/concepts/automation-vs-augmentation.md",
+      "type": "concept",
+      "title": "automation-vs-augmentation",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "supports",
+          "via": "per-task deployment lens used by Anand-Wu, MITTRI/Cisco, MIT CISR",
+          "hops": 1
+        },
+        {
+          "from_seed": "concepts/micro-productivity-trap",
+          "edge_type": "contradicts",
+          "via": "process lock-in = automation without redesign; reinvent-the-business resists this trap",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--supports<-- this (1 hop)",
+        "graph: concepts/micro-productivity-trap -->contradicts--> this (1 hop)"
+      ],
+      "stored_confidence": 0.95,
+      "accessed_at": "2026-12-12",
+      "last_confirmed": "2026-12-12",
+      "days_since_access": 1,
+      "effective_confidence": 0.94,
+      "rrf_score": 0.007576,
+      "fused_score": 0.451,
+      "verdict": "ignore",
+      "reason": "the evidence used (automation share predicts decline; deployment models) is carried by W11 and W10",
+      "reason_class": "redundant",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "concepts/dynamic-capabilities",
+      "path": "wiki/concepts/dynamic-capabilities.md",
+      "type": "concept",
+      "title": "dynamic-capabilities",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "supports",
+          "via": "AI adoption requires dynamic-capability microfoundations to scale",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.95,
+      "accessed_at": "2026-12-12",
+      "last_confirmed": "2026-12-12",
+      "days_since_access": 1,
+      "effective_confidence": 0.94,
+      "rrf_score": 0.007353,
+      "fused_score": 0.438,
+      "verdict": "ignore",
+      "reason": "theoretical lens, no status or job data",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "concepts/agentic-web",
+      "path": "wiki/concepts/agentic-web.md",
+      "type": "concept",
+      "title": "Agentic web",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "supports",
+          "via": "a case of adoption forced from outside: a firm's customers adopt AI assistants first, and the firm's discovery, marketing and revenue model have to follow whether or not it planned to adopt anything",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.75,
+      "accessed_at": "2026-12-04",
+      "last_confirmed": "2026-12-04",
+      "days_since_access": 9,
+      "effective_confidence": 0.679,
+      "rrf_score": 0.008197,
+      "fused_score": 0.436,
+      "verdict": "ignore",
+      "reason": "buyer discovery on the agentic web; also decayed (0.68)",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "concepts/ai-employment-effects",
+      "path": "wiki/concepts/ai-employment-effects.md",
+      "type": "concept",
+      "title": "ai-employment-effects",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "caused",
+          "via": null,
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption -->caused--> this (1 hop)"
+      ],
+      "stored_confidence": 0.95,
+      "accessed_at": "2026-12-13",
+      "last_confirmed": "2026-12-13",
+      "days_since_access": 0,
+      "effective_confidence": 0.95,
+      "rrf_score": 0.007246,
+      "fused_score": 0.433,
+      "verdict": "use",
+      "reason": "F3/F4: Canaries reading, entry-level two ways, alternative causes, Imas scenarios, Budget Lab tracker",
+      "reason_class": null,
+      "promoted": null,
+      "anchor": "W5"
+    },
+    {
+      "slug": "concepts/jagged-frontier",
+      "path": "wiki/concepts/jagged-frontier.md",
+      "type": "concept",
+      "title": "jagged-frontier",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "uses",
+          "via": "task-by-task capability awareness drives deployment choice",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption -->uses--> this (1 hop)"
+      ],
+      "stored_confidence": 0.95,
+      "accessed_at": "2026-12-13",
+      "last_confirmed": "2026-12-13",
+      "days_since_access": 0,
+      "effective_confidence": 0.95,
+      "rrf_score": 0.007143,
+      "fused_score": 0.427,
+      "verdict": "use",
+      "reason": "F2/discussion: outside-frontier performance drop and false confidence",
+      "reason_class": null,
+      "promoted": null,
+      "anchor": "W6"
+    },
+    {
+      "slug": "sources/2026-03-25-russell-bradley-mgi-race-takes-off-next-big-arenas",
+      "path": "wiki/sources/2026-03-25-russell-bradley-mgi-race-takes-off-next-big-arenas.md",
+      "type": "source",
+      "title": "The race takes off in the next big arenas of competition (MGI 2026 update)",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "supports",
+          "via": "MGI quantifies the firm-side scale of the AI deployment race: AI foundation cluster (semiconductors + cloud + AI software) added $11T market cap + $500B revenue since 2022; nine omniscalers spent $800B on R&D + capex in 2025 alone",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.007042,
+      "fused_score": 0.404,
+      "verdict": "ignore",
+      "reason": "competitive arenas by industry, not business functions or jobs",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "concepts/open-source-ai",
+      "path": "wiki/concepts/open-source-ai.md",
+      "type": "concept",
+      "title": "open-source-ai",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "supports",
+          "via": "the own-vs-rent flow (frontier APIs for experimentation, owned/open models for production at scale) is a driver of how enterprises adopt AI",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.95,
+      "accessed_at": "2026-12-12",
+      "last_confirmed": "2026-12-12",
+      "days_since_access": 1,
+      "effective_confidence": 0.94,
+      "rrf_score": 0.006757,
+      "fused_score": 0.402,
+      "verdict": "ignore",
+      "reason": "model licensing",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "concepts/ai-knowledge-hiding",
+      "path": "wiki/concepts/ai-knowledge-hiding.md",
+      "type": "concept",
+      "title": "ai-knowledge-hiding",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "instance-of",
+          "via": "a named human-factor failure mode of adoption — individually-discovered AI workflows stay private, so collective productivity gains never materialize even when individual adoption is high",
+          "hops": 1
+        },
+        {
+          "from_seed": "concepts/micro-productivity-trap",
+          "edge_type": "supports",
+          "via": "supplies the individual-level mechanism behind the trap: when efficiency gains are 'taxed' (saved time refilled with more work) and disclosure threatens standing, employees rationally hide their best workflows, so task-level gains never aggregate to firm-level value",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--instance-of<-- this (1 hop)",
+        "graph: concepts/micro-productivity-trap <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.85,
+      "accessed_at": "2026-11-07",
+      "last_confirmed": "2026-11-07",
+      "days_since_access": 36,
+      "effective_confidence": 0.57,
+      "rrf_score": 0.007937,
+      "fused_score": 0.401,
+      "verdict": "ignore",
+      "reason": "knowledge hiding in teams; decayed (0.57)",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "concepts/responsible-ai",
+      "path": "wiki/concepts/responsible-ai.md",
+      "type": "concept",
+      "title": "responsible-ai",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "part-of",
+          "via": "RAI is the governance overlay on adoption decisions",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--part-of<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.95,
+      "accessed_at": "2026-12-12",
+      "last_confirmed": "2026-12-12",
+      "days_since_access": 1,
+      "effective_confidence": 0.94,
+      "rrf_score": 0.006667,
+      "fused_score": 0.397,
+      "verdict": "ignore",
+      "reason": "governance concept; the governance points used come from W10 and W13",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "concepts/answer-engine-optimization",
+      "path": "wiki/concepts/answer-engine-optimization.md",
+      "type": "concept",
+      "title": "Answer engine optimization",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "supports",
+          "via": "a case of adoption forced from outside: a firm's buyers adopt answer engines first, and its marketing has to build new measurement and content routines in response",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.75,
+      "accessed_at": "2026-11-18",
+      "last_confirmed": "2026-11-04",
+      "days_since_access": 25,
+      "effective_confidence": 0.568,
+      "rrf_score": 0.007692,
+      "fused_score": 0.388,
+      "verdict": "ignore",
+      "reason": "marketing search tactics; decayed (0.57)",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "concepts/systems-thinking",
+      "path": "wiki/concepts/systems-thinking.md",
+      "type": "concept",
+      "title": "systems-thinking",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "supports",
+          "via": "workflow redesign in the micro-productivity-trap escape is systems-thinking applied to AI",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.95,
+      "accessed_at": "2026-12-12",
+      "last_confirmed": "2026-12-12",
+      "days_since_access": 1,
+      "effective_confidence": 0.94,
+      "rrf_score": 0.006494,
+      "fused_score": 0.387,
+      "verdict": "ignore",
+      "reason": "skill concept; WEF's analytical-and-systems-thinking finding is taken from W10",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "concepts/generative-ai",
+      "path": "wiki/concepts/generative-ai.md",
+      "type": "concept",
+      "title": "generative-ai",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "caused",
+          "via": "the 2024 jump from 55% → 78% adoption was driven by GenAI specifically",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--caused<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.95,
+      "accessed_at": "2026-11-27",
+      "last_confirmed": "2026-11-27",
+      "days_since_access": 16,
+      "effective_confidence": 0.795,
+      "rrf_score": 0.006849,
+      "fused_score": 0.384,
+      "verdict": "ignore",
+      "reason": "technology definition",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "concepts/strategic-foresight",
+      "path": "wiki/concepts/strategic-foresight.md",
+      "type": "concept",
+      "title": "strategic-foresight",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "supports",
+          "via": "informs deployment decisions under deep uncertainty",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.87,
+      "accessed_at": "2026-12-12",
+      "last_confirmed": "2026-12-12",
+      "days_since_access": 1,
+      "effective_confidence": 0.86,
+      "rrf_score": 0.006579,
+      "fused_score": 0.379,
+      "verdict": "ignore",
+      "reason": "foresight methods in general, not AI-and-business scenarios",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "concepts/document-intelligence",
+      "path": "wiki/concepts/document-intelligence.md",
+      "type": "concept",
+      "title": "document-intelligence",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "part-of",
+          "via": "document understanding is a load-bearing capability for enterprise AI on unstructured back/front-office data",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--part-of<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.72,
+      "accessed_at": "2026-11-22",
+      "last_confirmed": "2026-11-22",
+      "days_since_access": 21,
+      "effective_confidence": 0.57,
+      "rrf_score": 0.007463,
+      "fused_score": 0.377,
+      "verdict": "ignore",
+      "reason": "document AI tooling; decayed (0.57)",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "concepts/technology-adoption-theories",
+      "path": "wiki/concepts/technology-adoption-theories.md",
+      "type": "concept",
+      "title": "Technology adoption theories",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "supports",
+          "via": "supplies the explanatory models the adoption concept had lacked. The wiki described enterprise AI adoption through practitioner maturity frameworks and the dynamic-capabilities spine; these are the information-systems theories that predict whether a firm decides to adopt and whether its people use what was adopted",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.9,
+      "accessed_at": "2026-12-12",
+      "last_confirmed": "2026-12-12",
+      "days_since_access": 1,
+      "effective_confidence": 0.89,
+      "rrf_score": 0.00641,
+      "fused_score": 0.374,
+      "verdict": "ignore",
+      "reason": "adoption theory, no status data",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-04-24-hu-yc-how-to-build-a-company-with-ai-from-the-ground-up",
+      "path": "wiki/sources/2026-04-24-hu-yc-how-to-build-a-company-with-ai-from-the-ground-up.md",
+      "type": "source",
+      "title": "How To Build A Company With AI From The Ground Up",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "supports",
+          "via": "startups-as-AI-native-from-day-one thesis: large incumbents face a maintain-while-unwinding constraint that small companies don't; Mutiny cited as a skunk-works-team exception pattern",
+          "hops": 1
+        },
+        {
+          "from_seed": "concepts/micro-productivity-trap",
+          "edge_type": "supports",
+          "via": "open-loop vs closed-loop framing — control-systems vocabulary for the trap; orgs that run open-loop are 'inherently lossy'; closed-loop orgs continuously monitor + adjust; the framing is the trap-escape mechanism named in vendor-neutral terms",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--supports<-- this (1 hop)",
+        "graph: concepts/micro-productivity-trap <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.006329,
+      "fused_score": 0.363,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-04-25-masad-replit-ceo-only-two-jobs-left",
+      "path": "wiki/sources/2026-04-25-masad-replit-ceo-only-two-jobs-left.md",
+      "type": "source",
+      "title": "Replit's CEO On The Only Two Jobs Left In The Company Of The Future — Amjad Masad at YC Founder Firesides",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "supports",
+          "via": "vibe-coding-resident team as an internal-structure pattern: a generalist team with vague mission ('go around the company and make it better') deputising agents to solve concrete bottlenecks (support queue prioritisation, HR onboarding tooling)",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.00625,
+      "fused_score": 0.358,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-05-06-mit-ocw-future-of-mit-open-education",
+      "path": "wiki/sources/2026-05-06-mit-ocw-future-of-mit-open-education.md",
+      "type": "source",
+      "title": "The Future of MIT Open Education",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "supports",
+          "via": "MIT as institutional adopter — financial-sustainability constraint (subsidy dropping to $0 in 4 years) forces a hybrid free-and-paid model; phased platform consolidation (MIT Learn unifying OCW/MITx/Professional Ed by July 2026); AI translation/personalization as the new abstraction layer",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.006173,
+      "fused_score": 0.354,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-05-11-ognibeni-ai-agents-cool-demos-vs-real-revenue-china",
+      "path": "wiki/sources/2026-05-11-ognibeni-ai-agents-cool-demos-vs-real-revenue-china.md",
+      "type": "source",
+      "title": "AI Agents: Cool Demos vs Real Revenue — What Western E-Commerce Can Learn from China",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "supports",
+          "via": "explicitly cites the BCG / PwC / McKinsey 'every company does AI, very few see economic value' adoption gap — and locates the gap in (a) trust deficit, (b) demos-vs-scale-failure, (c) silo-vs-ecosystem mismatch, (d) cost-vs-growth framing",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.006098,
+      "fused_score": 0.35,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "concepts/founder-led-sales",
+      "path": "wiki/concepts/founder-led-sales.md",
+      "type": "concept",
+      "title": "founder-led-sales",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "supports",
+          "via": "founder-led-sales findings corroborate the demand-side adoption gap from the seller's chair — AI interest that doesn't convert (attention mistaken for traction; 'everyone wants AI but has no budget yet')",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.85,
+      "accessed_at": "2026-11-04",
+      "last_confirmed": "2026-09-28",
+      "days_since_access": 39,
+      "effective_confidence": 0.551,
+      "rrf_score": 0.006944,
+      "fused_score": 0.348,
+      "verdict": "ignore",
+      "reason": "start-up sales practice; decayed (0.55)",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-05-12-mgi-virtual-event-race-takes-off-next-big-arenas",
+      "path": "wiki/sources/2026-05-12-mgi-virtual-event-race-takes-off-next-big-arenas.md",
+      "type": "source",
+      "title": "The race takes off in the next big arenas of competition (MGI virtual event)",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "supports",
+          "via": "Q&A surfaces the 'omniscalers generate more cash each year than US banks lend in fresh loans to US businesses' framing — a more visceral firm-vs-banking-system scale anchor than the PDF's raw numbers",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.006024,
+      "fused_score": 0.345,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-05-14-price-dfi-retail-asia-reinventing-how-it-sells",
+      "path": "wiki/sources/2026-05-14-price-dfi-retail-asia-reinventing-how-it-sells.md",
+      "type": "source",
+      "title": "How One of Asia's Biggest Retailers Is Reinventing the Way It Sells",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "supports",
+          "via": "first wiki source naming a *named CEO-level public articulation of agentic-AI as a strategic threat to the customer relationship*, plus a three-axis framework for AI investment (personalization / cost management / running a better business) used at scale in a multi-brand multi-country retail incumbent",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.005882,
+      "fused_score": 0.337,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "syntheses/organizational-frameworks-for-ai-adoption",
+      "path": "wiki/syntheses/organizational-frameworks-for-ai-adoption.md",
+      "type": "synthesis",
+      "title": "organizational-frameworks-for-ai-adoption",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "instance-of",
+          "via": "synthesizes 6 frameworks describing different decision layers within enterprise AI adoption",
+          "hops": 1
+        },
+        {
+          "from_seed": "concepts/micro-productivity-trap",
+          "edge_type": "supports",
+          "via": "the layered framing makes the trap legible — most failures are layer mismatches",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--instance-of<-- this (1 hop)",
+        "graph: concepts/micro-productivity-trap <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.9,
+      "accessed_at": "2026-12-08",
+      "last_confirmed": "2026-11-07",
+      "days_since_access": 5,
+      "effective_confidence": 0.851,
+      "rrf_score": 0.005682,
+      "fused_score": 0.326,
+      "verdict": "ignore",
+      "reason": "adoption frameworks, not status or projections",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-05-24-erginbilgic-bloomberg-leaders-rolls-royce-turnaround-playbook",
+      "path": "wiki/sources/2026-05-24-erginbilgic-bloomberg-leaders-rolls-royce-turnaround-playbook.md",
+      "type": "source",
+      "title": "Rolls-Royce CEO Tufan Erginbilgiç Shares His Turnaround Playbook",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy",
+          "edge_type": "supports",
+          "via": "Shared topic: how Tufan Erginbilgiç ran strategy at Rolls-Royce. Erginbilgiç's own account: benchmarking data shown to the organisation and strategy conversations opened up before they close. Lacroix's retelling: 'open the Pandora's box before we close it', 15 strategic initiatives, underlying operating profit from £652 million (2022) to £3.5 billion (2025).",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.005618,
+      "fused_score": 0.322,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-05-13-jha-emergent-democratizing-app-building-with-claude",
+      "path": "wiki/sources/2026-05-13-jha-emergent-democratizing-app-building-with-claude.md",
+      "type": "source",
+      "title": "How Emergent is making app building more accessible with Claude",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "supports",
+          "via": "Counter-case to the slow-enterprise-adoption framing: Emergent reached *$100M ARR in 8 months* by serving non-enterprise (SMB + entrepreneur + domain-expert) users. CEO names the deliberate enterprise → consumer/SMB pivot after observing that *'adoption in enterprise is going to be slow'* — the wiki's clearest 2026 named instance of *adoption-velocity asymmetry favouring the long tail*.",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.7,
+      "accessed_at": "2026-05-20",
+      "last_confirmed": "2026-05-20",
+      "days_since_access": null,
+      "effective_confidence": 0.7,
+      "rrf_score": 0.005952,
+      "fused_score": 0.32,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "syntheses/ai-worker-maturity-levels",
+      "path": "wiki/syntheses/ai-worker-maturity-levels.md",
+      "type": "synthesis",
+      "title": "ai-worker-maturity-levels",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "supports",
+          "via": "the worker-level counterpart to the organizational maturity stack — org frameworks presume a workforce fluency distribution this model makes assessable",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.8,
+      "accessed_at": "2026-12-08",
+      "last_confirmed": "2026-08-31",
+      "days_since_access": 5,
+      "effective_confidence": 0.757,
+      "rrf_score": 0.005814,
+      "fused_score": 0.32,
+      "verdict": "ignore",
+      "reason": "individual AI-maturity levels",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-08-10-banholzer-laberge-mckinsey-how-to-maximize-competitive-advantage",
+      "path": "wiki/sources/2026-08-10-banholzer-laberge-mckinsey-how-to-maximize-competitive-advantage.md",
+      "type": "source",
+      "title": "How To Maximize Competitive Advantage",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy",
+          "edge_type": "depends-on",
+          "via": "Banholzer restates his own research on the same show four months later: about seven dimensions of advantage, outperformance with four or more, and a deficit in one costing almost as much as four strengths gain. An author restating his result, not independent support.",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy -->depends-on--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.005556,
+      "fused_score": 0.319,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-09-08-west-lacroix-zimmerman-mckinsey-why-strategy-needs-mobilization",
+      "path": "wiki/sources/2026-09-08-west-lacroix-zimmerman-mckinsey-why-strategy-needs-mobilization.md",
+      "type": "source",
+      "title": "Why Strategy Needs Mobilization, Especially in This Moment",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy",
+          "edge_type": "depends-on",
+          "via": "Lacroix restates material from the September episode: the power curve getting steeper, banking redrawn by new entrants, and budgets that move a few points a year against the larger shifts strategy needs. The same speaker and research programme, not independent support.",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy -->depends-on--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.005495,
+      "fused_score": 0.315,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-10-09-mollick-hbr-how-ai-is-changing-strategy-four-skills",
+      "path": "wiki/sources/2026-10-09-mollick-hbr-how-ai-is-changing-strategy-four-skills.md",
+      "type": "source",
+      "title": "How AI Is Changing Strategy—and 4 Skills Leaders Need Next",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy",
+          "edge_type": "supports",
+          "via": "Shared topic: executives questioning the business directly through AI instead of waiting for reports. Mollick: C-level leaders who 'diagnosed problems of plants that no one brought up to them'. Stumpner: an executive desk where a leader asks why EBITDA is behind budget and 'chat[s] with the data'.",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.005435,
+      "fused_score": 0.312,
+      "verdict": "ignore",
+      "reason": "strategy-making skills",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-10-30-houssard-kordestani-liu-lundberg-mckinsey-ma-ai-value-creation",
+      "path": "wiki/sources/2026-10-30-houssard-kordestani-liu-lundberg-mckinsey-ma-ai-value-creation.md",
+      "type": "source",
+      "title": "M&A in Q4: How AI Is Reshaping Value Creation",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy",
+          "edge_type": "supports",
+          "via": "Shared topic: AI that watches for acquisition targets continuously. Houssard et al.: always-on scanning of patents, web signals and transcripts for targets outside the usual sector. Stumpner: an M&A target that enters the strategic search scope is seen 'when it pops up', not at the next strategy review.",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.005376,
+      "fused_score": 0.308,
+      "verdict": "ignore",
+      "reason": "M&A value creation",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-11-27-mckinsey-strategy-room-ai-value-gap",
+      "path": "wiki/sources/2026-11-27-mckinsey-strategy-room-ai-value-gap.md",
+      "type": "source",
+      "title": "The AI Value Gap: Adoption Everywhere, Value Still Emerging",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy",
+          "edge_type": "supports",
+          "via": "Same show and host, two weeks apart. Shared topic: strategy and AI transformation run continuously rather than as periodic exercises. Pimenta da Gama: strategy needs 'a recurrent pulse on the market'. This episode: from calendar-based to trigger-based strategy, with resources reallocated as signals arrive. Same firm, so not independent.",
+          "hops": 1
+        },
+        {
+          "from_seed": "sources/2025-11-05-mckinsey-state-of-ai-2025",
+          "edge_type": "supports",
+          "via": "Shared topic: what the few companies with enterprise-level AI value do differently. The 2025 survey: high performers (5% or more of EBIT from AI) redesign workflows 2.8 times as often. Levin: of 65 practices, end-to-end workflow redesign correlates most with value leaders (EBIT up at least 10%).",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy -->supports--> this (1 hop)",
+        "graph: sources/2025-11-05-mckinsey-state-of-ai-2025 <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.005319,
+      "fused_score": 0.305,
+      "verdict": "ignore",
+      "reason": "inverted talent pyramid summarised in W5",
+      "reason_class": "redundant",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "syntheses/dynamic-capabilities-and-the-frontier-firm",
+      "path": "wiki/syntheses/dynamic-capabilities-and-the-frontier-firm.md",
+      "type": "synthesis",
+      "title": "dynamic-capabilities-and-the-frontier-firm",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/enterprise-ai-adoption",
+          "edge_type": "uses",
+          "via": "the Frontier Firm material it maps is recorded on the enterprise-ai-adoption concept page",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/enterprise-ai-adoption <--uses<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.7,
+      "accessed_at": "2026-12-08",
+      "last_confirmed": "2026-11-22",
+      "days_since_access": 5,
+      "effective_confidence": 0.662,
+      "rrf_score": 0.005747,
+      "fused_score": 0.303,
+      "verdict": "ignore",
+      "reason": "theory synthesis",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2025-05-06-ibm-ceo-study-2025",
+      "path": "wiki/sources/2025-05-06-ibm-ceo-study-2025.md",
+      "type": "source",
+      "title": "2025 CEO Study: 5 mindshifts to supercharge business growth",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-01-21-deloitte-state-of-ai-in-the-enterprise-2026",
+          "edge_type": "supports",
+          "via": "pilot-to-scale gap, counted differently: IBM counts AI initiatives (16% scaled enterprise-wide, CEO estimate); Deloitte counts respondents (25% moved 40% or more of experiments into production)",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-01-21-deloitte-state-of-ai-in-the-enterprise-2026 <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.005263,
+      "fused_score": 0.302,
+      "verdict": "ignore",
+      "reason": "CEO survey; adoption covered by W1",
+      "reason_class": "redundant",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-10-26-rendtorff-smith-chin-bcg-creating-ai-value-adoption",
+      "path": "wiki/sources/2026-10-26-rendtorff-smith-chin-bcg-creating-ai-value-adoption.md",
+      "type": "source",
+      "title": "Creating AI Value as Adoption Grows Rapidly",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-01-21-deloitte-state-of-ai-in-the-enterprise-2026",
+          "edge_type": "supports",
+          "via": "barriers below the surface of adoption: Deloitte's leaders name insufficient worker skills as the biggest barrier; the OECD names skills, data and managerial processes",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-01-21-deloitte-state-of-ai-in-the-enterprise-2026 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.005155,
+      "fused_score": 0.296,
+      "verdict": "ignore",
+      "reason": "OECD size-gap figures duplicate W3",
+      "reason_class": "redundant",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-09-24-kpmg-ai-pulse-q3-2026",
+      "path": "wiki/sources/2026-09-24-kpmg-ai-pulse-q3-2026.md",
+      "type": "source",
+      "title": "AI Quarterly Pulse Survey Q3 2026",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-01-21-deloitte-state-of-ai-in-the-enterprise-2026",
+          "edge_type": "contradicts",
+          "via": "state of agent governance: 21% of Deloitte's respondents report a mature model for governing autonomous agents (24 countries, Aug-Sep 2025); 73% of KPMG's US leaders are confident in their governance for AI risk at scale and 49% bar agent autonomy in defined high-risk cases (Jul-Aug 2026); different questions and dates",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-01-21-deloitte-state-of-ai-in-the-enterprise-2026 <--contradicts<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.005102,
+      "fused_score": 0.293,
+      "verdict": "ignore",
+      "reason": "its contradicts edge concerns Deloitte's agent figures, which this answer does not use; adoption covered by W1-W3",
+      "reason_class": "redundant",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "entities/Deloitte",
+      "path": "wiki/entities/Deloitte.md",
+      "type": "entity",
+      "title": "Deloitte",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-01-21-deloitte-state-of-ai-in-the-enterprise-2026",
+          "edge_type": "published-by",
+          "via": null,
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-01-21-deloitte-state-of-ai-in-the-enterprise-2026 -->published-by--> this (1 hop)"
+      ],
+      "stored_confidence": 0.8,
+      "accessed_at": "2026-12-12",
+      "last_confirmed": "2026-12-12",
+      "days_since_access": 1,
+      "effective_confidence": 0.798,
+      "rrf_score": 0.005208,
+      "fused_score": 0.292,
+      "verdict": "ignore",
+      "reason": "entity catalogue card (publisher); facets need claims and figures",
+      "reason_class": "wrong-granularity",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-11-24-price-mckinsey-talks-talent-employees-more-ready-for-ai",
+      "path": "wiki/sources/2026-11-24-price-mckinsey-talks-talent-employees-more-ready-for-ai.md",
+      "type": "source",
+      "title": "Why Employees Are More Ready for AI Than Their Companies",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-01-21-deloitte-state-of-ai-in-the-enterprise-2026",
+          "edge_type": "supports",
+          "via": "Shared topic: survey evidence that few organisations have taken AI from use to scale. Deloitte: 25% have moved 40% or more of their experiments into production; McKinsey: 27% of leaders say their organisation is ready for an agentic future.",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-01-21-deloitte-state-of-ai-in-the-enterprise-2026 <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.005051,
+      "fused_score": 0.29,
+      "verdict": "ignore",
+      "reason": "employee readiness; low fused score, no facet needs it",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-06-25-raboresearch-ai-it-zakelijke-dienstverlening",
+      "path": "wiki/sources/2026-06-25-raboresearch-ai-it-zakelijke-dienstverlening.md",
+      "type": "source",
+      "title": "Hoe AI de sectoren IT en zakelijke dienstverlening verandert",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-02-10-cbs-ict-gebruik-bij-bedrijven-2025",
+          "edge_type": "supports",
+          "via": "Dutch firm-level AI use from the CBS enterprise survey: this chapter gives the national total and the sector split (ICT 70%, specialist business services 55%); RaboResearch uses the same survey for AI use by business function in IT and business services, against the EU",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-02-10-cbs-ict-gebruik-bij-bedrijven-2025 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.005,
+      "fused_score": 0.287,
+      "verdict": "use",
+      "reason": "F1/F2: Dutch business-services automation potential by function (accounting 14% of tasks), task- vs firm-level productivity",
+      "reason_class": null,
+      "promoted": null,
+      "anchor": "W4"
+    },
+    {
+      "slug": "sources/2026-11-04-eurostat-use-of-ai-in-enterprises",
+      "path": "wiki/sources/2026-11-04-eurostat-use-of-ai-in-enterprises.md",
+      "type": "source",
+      "title": "Use of artificial intelligence in enterprises",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-02-10-cbs-ict-gebruik-bij-bedrijven-2025",
+          "edge_type": "supports",
+          "via": "the same harmonised EU enterprise survey: CBS's 33% (2025) and 23% (2024) match Eurostat's Netherlands figures of 33.21% and 23.06%, which Eurostat flags as a 2025 break in series",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-02-10-cbs-ict-gebruik-bij-bedrijven-2025 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.00495,
+      "fused_score": 0.284,
+      "verdict": "use",
+      "reason": "F1: EU baseline, NL position, use by business function, expertise barrier",
+      "reason_class": null,
+      "promoted": null,
+      "anchor": "W3"
+    },
+    {
+      "slug": "sources/2026-12-01-kendall-nunn-yale-budget-lab-rapid-adoption-of-ai-by-firms",
+      "path": "wiki/sources/2026-12-01-kendall-nunn-yale-budget-lab-rapid-adoption-of-ai-by-firms.md",
+      "type": "source",
+      "title": "The Rapid Adoption of AI by Firms",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-02-10-cbs-ict-gebruik-bij-bedrijven-2025",
+          "edge_type": "supports",
+          "via": "official firm surveys with the same industry and size ordering: information and communication highest (NL 70%, US Information 52.5%), and use rising with firm size (NL 25% at 10-20 persons to 73% at 500+; US 23-25% under 20 employees to 51.9% at 250+). Different questions and thresholds",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-02-10-cbs-ict-gebruik-bij-bedrijven-2025 <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004902,
+      "fused_score": 0.281,
+      "verdict": "ignore",
+      "reason": "JOLTS hiring finding summarised in W5 (§Budget Lab)",
+      "reason_class": "redundant",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2025-05-06-jassy-amazon-agility-ai-strategy-changing-role-of-managers",
+      "path": "wiki/sources/2025-05-06-jassy-amazon-agility-ai-strategy-changing-role-of-managers.md",
+      "type": "source",
+      "title": "Amazon CEO Andy Jassy on Agility, AI Strategy, and the Changing Role of Managers",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/micro-productivity-trap",
+          "edge_type": "supports",
+          "via": "target-firm CEO operator-of-trap-escape worked example — 15% IC-to-manager ratio target (already beaten in Q1), 1000+ no-bureaucracy emails received, 375 processes changed, 5-day RTO mandate",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/micro-productivity-trap <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004808,
+      "fused_score": 0.276,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "entities/McKinsey-&-Company",
+      "path": "wiki/entities/McKinsey & Company.md",
+      "type": "entity",
+      "title": "McKinsey & Company",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-11-05-mckinsey-state-of-ai-2025",
+          "edge_type": "published-by",
+          "via": null,
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-11-05-mckinsey-state-of-ai-2025 -->published-by--> this (1 hop)"
+      ],
+      "stored_confidence": 0.95,
+      "accessed_at": "2026-12-12",
+      "last_confirmed": "2026-12-12",
+      "days_since_access": 1,
+      "effective_confidence": 0.947,
+      "rrf_score": 0.00463,
+      "fused_score": 0.276,
+      "verdict": "ignore",
+      "reason": "entity catalogue card (publisher); facets need claims and figures",
+      "reason_class": "wrong-granularity",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "concepts/ai-coding-productivity-evidence",
+      "path": "wiki/concepts/ai-coding-productivity-evidence.md",
+      "type": "concept",
+      "title": "AI coding productivity — the evidence",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/micro-productivity-trap",
+          "edge_type": "supports",
+          "via": null,
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/micro-productivity-trap <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.9,
+      "accessed_at": "2026-12-04",
+      "last_confirmed": "2026-12-04",
+      "days_since_access": 9,
+      "effective_confidence": 0.814,
+      "rrf_score": 0.004854,
+      "fused_score": 0.274,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-04-14-thompson-the-daily-workers-letting-ai-do-their-jobs",
+      "path": "wiki/sources/2026-04-14-thompson-the-daily-workers-letting-ai-do-their-jobs.md",
+      "type": "source",
+      "title": "The Workers Letting A.I. Do Their Jobs",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/micro-productivity-trap",
+          "edge_type": "supports",
+          "via": "Direct empirical: 20x faster at two-person startups vs 10% faster at Google; lay-off-then-rehire-within-6-months anecdote; explicit 1980s productivity-paradox parallel for AI",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/micro-productivity-trap <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004762,
+      "fused_score": 0.273,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-05-06-bockeler-engineering-of-ai-agents-context-harnessing-autonomy",
+      "path": "wiki/sources/2026-05-06-bockeler-engineering-of-ai-agents-context-harnessing-autonomy.md",
+      "type": "source",
+      "title": "The Engineering of AI Agents: Context, Harnessing, and Autonomy",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/micro-productivity-trap",
+          "edge_type": "supports",
+          "via": "Goldilocks speed framing + Amazon-adding-senior-engineer-gateways reaction is the same diagnosis as Bain/OpenAI and Sternfels — speed pressure without supervision integrity erases productivity gains",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/micro-productivity-trap <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004717,
+      "fused_score": 0.27,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-05-07-singhal-stanford-cs153-product-management-in-ai-era",
+      "path": "wiki/sources/2026-05-07-singhal-stanford-cs153-product-management-in-ai-era.md",
+      "type": "source",
+      "title": "Stanford CS153 Frontier Systems | Nikhyl Singhal from Skip on Product Management in the AI Era",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "concepts/micro-productivity-trap",
+          "edge_type": "supports",
+          "via": "the bureaucrat/movement-of-information role *is* the trap; builders escape; the *theatrics of product management* (slide-decks, VP layers, IC4-experiments-not-in-the-room) as the trap-instantiation",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: concepts/micro-productivity-trap <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004673,
+      "fused_score": 0.268,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2025-08-21-mit-cisr-grow-enterprise-ai-maturity",
+      "path": "wiki/sources/2025-08-21-mit-cisr-grow-enterprise-ai-maturity.md",
+      "type": "source",
+      "title": "Grow Enterprise AI Maturity for Bottom-Line Impact",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-11-05-mckinsey-state-of-ai-2025",
+          "edge_type": "contradicts",
+          "via": "share at the top maturity stage in 2025: MIT CISR puts 18% in Stage 4 (N=152); McKinsey puts 7% of AI-using organisations at 'fully scaled' (n=1,993). The gap turns on instrument and sample",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-11-05-mckinsey-state-of-ai-2025 -->contradicts--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004587,
+      "fused_score": 0.263,
+      "verdict": "ignore",
+      "reason": "its contradicts edge with W1 (18% vs 7% top stage) is recorded on W1 itself and reflected in the answer",
+      "reason_class": "redundant",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2025-11-25-yee-mgi-agents-robots-and-us-skill-partnerships",
+      "path": "wiki/sources/2025-11-25-yee-mgi-agents-robots-and-us-skill-partnerships.md",
+      "type": "source",
+      "title": "Agents, robots, and us: Skill partnerships in the age of AI",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-11-05-mckinsey-state-of-ai-2025",
+          "edge_type": "supports",
+          "via": "MGI cites this survey (endnote 22) for 'nearly 90 percent … fewer than 40 percent report measurable gains' and, like the survey's high-performer analysis, locates the gap in task-level use rather than workflow redesign",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-11-05-mckinsey-state-of-ai-2025 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004545,
+      "fused_score": 0.261,
+      "verdict": "use",
+      "reason": "F3: 57% technical potential (not a forecast), archetypes, 72% shared skills",
+      "reason_class": null,
+      "promoted": null,
+      "anchor": "W7"
+    },
+    {
+      "slug": "sources/2026-01-19-pwc-global-ceo-survey-2026",
+      "path": "wiki/sources/2026-01-19-pwc-global-ceo-survey-2026.md",
+      "type": "source",
+      "title": "CEO confidence in revenue outlook hits five-year low - as AI becomes a defining divide between leaders and laggards: PwC 2026 Global CEO Survey",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-11-05-mckinsey-state-of-ai-2025",
+          "edge_type": "supports",
+          "via": "AI use outrunning financial return: 39% of McKinsey respondents report any EBIT impact; 56% of PwC's CEOs report no significant financial benefit to date",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-11-05-mckinsey-state-of-ai-2025 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004505,
+      "fused_score": 0.258,
+      "verdict": "ignore",
+      "reason": "56% no significant financial benefit is recorded on W1",
+      "reason_class": "redundant",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-04-28-ai-index-report-2025",
+      "path": "wiki/sources/2026-04-28-ai-index-report-2025.md",
+      "type": "source",
+      "title": "Artificial Intelligence Index Report 2025",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-11-05-mckinsey-state-of-ai-2025",
+          "edge_type": "supports",
+          "via": "same McKinsey survey series: both report 78% organisational AI use for 2024; this edition adds 88% for 2025 under a changed wording ('regular use' instead of 'adopted')",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-11-05-mckinsey-state-of-ai-2025 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004464,
+      "fused_score": 0.256,
+      "verdict": "ignore",
+      "reason": "reprints the McKinsey survey series (W1)",
+      "reason_class": "redundant",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-04-30-ai-index-report-2026",
+      "path": "wiki/sources/2026-04-30-ai-index-report-2026.md",
+      "type": "source",
+      "title": "Artificial Intelligence Index Report 2026",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-11-05-mckinsey-state-of-ai-2025",
+          "edge_type": "supports",
+          "via": "same data: the AI Index 2026's corporate-adoption section (PDF pp. 193-197) re-reports this survey's 88% and 79% and its scaling phases by company revenue",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-11-05-mckinsey-state-of-ai-2025 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004425,
+      "fused_score": 0.254,
+      "verdict": "ignore",
+      "reason": "reprints W1's 88%/79% and scaling phases",
+      "reason_class": "redundant",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-10-27-catlin-durth-hamalainen-montard-mckinsey-ceo-agenda-agentic-age",
+      "path": "wiki/sources/2026-10-27-catlin-durth-hamalainen-montard-mckinsey-ceo-agenda-agentic-age.md",
+      "type": "source",
+      "title": "The CEO's Agenda for Thriving in the Agentic Age",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-11-05-mckinsey-state-of-ai-2025",
+          "edge_type": "supports",
+          "via": "workflow redesign and growth objectives versus efficiency alone: the survey's high performers redesign workflows 2.8 times as often and set growth or innovation goals far more often; the panel says tool deployment yields about 20% and that productivity alone is 'where you lose'",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-11-05-mckinsey-state-of-ai-2025 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004386,
+      "fused_score": 0.251,
+      "verdict": "ignore",
+      "reason": "redesign-over-tool-deployment point covered by W1",
+      "reason_class": "redundant",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-07-08-de-smet-mckinsey-three-horizons-of-ai-transformation",
+      "path": "wiki/sources/2026-07-08-de-smet-mckinsey-three-horizons-of-ai-transformation.md",
+      "type": "source",
+      "title": "From adoption to impact: Three horizons of AI transformation",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-11-05-mckinsey-state-of-ai-2025",
+          "edge_type": "supports",
+          "via": "Shared topic: workflow redesign as what separates organizations that report AI value. Two McKinsey surveys with different samples; the State of AI 2025 survey on high performers, this one on readiness by horizon.",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-11-05-mckinsey-state-of-ai-2025 <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004348,
+      "fused_score": 0.249,
+      "verdict": "ignore",
+      "reason": "transformation horizons, not function status or jobs",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-11-16-pralong-mckinsey-strategy-room-gen-ai-outside-in-diligence",
+      "path": "wiki/sources/2026-11-16-pralong-mckinsey-strategy-room-gen-ai-outside-in-diligence.md",
+      "type": "source",
+      "title": "Using Generative AI To Conduct Outside-In Diligence",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-11-05-mckinsey-state-of-ai-2025",
+          "edge_type": "supports",
+          "via": "both give McKinsey figures on breadth against depth of adoption: the 2025 survey reports 88% regular AI use and 7% fully scaled; Covington cites 88% that have launched an AI or digital transformation effort and under 10% operating at scale, without naming his survey",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-11-05-mckinsey-state-of-ai-2025 <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.00431,
+      "fused_score": 0.247,
+      "verdict": "ignore",
+      "reason": "gen-AI use in M&A diligence",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-12-03-mckinsey-global-banking-annual-review-ai-disruption-dividend",
+      "path": "wiki/sources/2026-12-03-mckinsey-global-banking-annual-review-ai-disruption-dividend.md",
+      "type": "source",
+      "title": "The future of banking: Growth, risk, and the AI disruption dividend",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-11-05-mckinsey-state-of-ai-2025",
+          "edge_type": "supports",
+          "via": "Shared topic: agentic AI moving from pilots to production. The 2025 survey: 23% scaling an agentic system somewhere, no function above 10%. Sohoni: 'the key has turned in terms of moving from pilot to real agentic system builds'.",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-11-05-mckinsey-state-of-ai-2025 <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004274,
+      "fused_score": 0.245,
+      "verdict": "ignore",
+      "reason": "banking industry economics",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2025-11-24-sadun-wood-worklab-hard-to-become-ai-first-organization",
+      "path": "wiki/sources/2025-11-24-sadun-wood-worklab-hard-to-become-ai-first-organization.md",
+      "type": "source",
+      "title": "Harvard's Raffaella Sadun on why it's so hard to become an AI-first organization",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-12-02-bevilacqua-ai-strategic-leadership-skills-top-managers",
+          "edge_type": "supports",
+          "via": "middle managers as the hinge of AI change. Sadun makes coaching part of middle managers' role and evaluation; the paper finds middle managers proposing the most impactful AI initiatives, choosing their own training paths and carrying new hybrid roles, and extends upper echelons theory to include them",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-12-02-bevilacqua-ai-strategic-leadership-skills-top-managers -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004237,
+      "fused_score": 0.243,
+      "verdict": "ignore",
+      "reason": "becoming AI-first; organisational change in general",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-03-28-nguyen-ai-adoption-toe-dynamic-capabilities",
+      "path": "wiki/sources/2026-03-28-nguyen-ai-adoption-toe-dynamic-capabilities.md",
+      "type": "source",
+      "title": "The role of the level of artificial intelligence adoption on business model innovation, sustainable competitive advantage, and firm performance: Integrating the TOE framework and Dynamic Capabilities theory",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-12-02-bevilacqua-ai-strategic-leadership-skills-top-managers",
+          "edge_type": "supports",
+          "via": "top-management willingness as the first driver of AI adoption, measured and then explained. Nguyen et al.'s strongest antecedent of adoption level is top leadership support (β = 0.286), whose items are managers' willingness to risk AI adoption and their commitment to acquiring skills; Bevilacqua et al.'s first second-order theme, 'top managers' AI willingness', is the qualitative inside of that construct",
+          "hops": 1
+        },
+        {
+          "from_seed": "sources/2025-06-15-cimino-ai-adoption-sustainable-growth-smes",
+          "edge_type": "supports",
+          "via": "implementation depth, not readiness, is what reaches performance. Nguyen's level-of-adoption construct is close to Cimino's AI adoption intensity — 'AI technologies have significantly transformed our firm's business processes' against 'AI has substantially changed our business processes' — and in both models it is the adoption measure with a significant path to firm performance. The two place dynamic capabilities on opposite sides of adoption: Cimino as its cause, Nguyen as the mechanism that turns it into value",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-12-02-bevilacqua-ai-strategic-leadership-skills-top-managers -->supports--> this (1 hop)",
+        "graph: sources/2025-06-15-cimino-ai-adoption-sustainable-growth-smes <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004202,
+      "fused_score": 0.241,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-06-12-argenti-hbr-thrive-alongside-ai-mindset-not-skillset",
+      "path": "wiki/sources/2026-06-12-argenti-hbr-thrive-alongside-ai-mindset-not-skillset.md",
+      "type": "source",
+      "title": "To Thrive Alongside AI, Focus on Mindset—Not Skillset",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-12-02-bevilacqua-ai-strategic-leadership-skills-top-managers",
+          "edge_type": "supports",
+          "via": "mindset before skillset. Argenti argues the AI-era shift is a change of stance, not a list of new skills; the paper makes the AI open mindset the gateway skill without which the other three cannot develop",
+          "hops": 1
+        },
+        {
+          "from_seed": "sources/2025-06-15-cimino-ai-adoption-sustainable-growth-smes",
+          "edge_type": "contradicts",
+          "via": "whether mindset is the operative lever. Argenti's framing puts readiness and identity shift first — mindset, not skillset. This paper measures firm-level readiness directly as AIAR and finds it does not reach economic or collaborative performance at all; only intensity of actual implementation does. The authors' own conclusion is the rebuttal: fostering enthusiasm for AI is insufficient if not supported by resource allocation and strategic alignment. Note the two constructs are adjacent rather than identical — Argenti argues individual professional identity, Cimino measures organizational openness — and Argenti's other two ingredients (evals, data mastery) are implementation, not mindset",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-12-02-bevilacqua-ai-strategic-leadership-skills-top-managers -->supports--> this (1 hop)",
+        "graph: sources/2025-06-15-cimino-ai-adoption-sustainable-growth-smes -->contradicts--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004167,
+      "fused_score": 0.239,
+      "verdict": "ignore",
+      "reason": "individual mindset advice",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-06-18-dumra-mit-smr-dbs-everyone-an-innovator",
+      "path": "wiki/sources/2026-06-18-dumra-mit-smr-dbs-everyone-an-innovator.md",
+      "type": "source",
+      "title": "How DBS Bank Makes Everyone an Innovator (Leaders at All Levels, Ep. 9)",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-12-02-bevilacqua-ai-strategic-leadership-skills-top-managers",
+          "edge_type": "supports",
+          "via": "innovation from below that the top must legitimise. DBS turns company-wide innovation into KPIs and funding mechanisms; the paper's 'openness to bottom-up AI innovations' finds the most impactful AI ideas coming from middle managers and frontline teams and asks top managers to validate them even outside formal innovation channels",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-12-02-bevilacqua-ai-strategic-leadership-skills-top-managers -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004132,
+      "fused_score": 0.237,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-08-16-hill-bloomberg-leaders-ceo-skills-age-of-ai",
+      "path": "wiki/sources/2026-08-16-hill-bloomberg-leaders-ceo-skills-age-of-ai.md",
+      "type": "source",
+      "title": "The Leadership Skills for CEOs That Will Matter Most in the Age of AI",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-12-02-bevilacqua-ai-strategic-leadership-skills-top-managers",
+          "edge_type": "supports",
+          "via": "a stance toward uncertainty as the first AI-era leadership skill. Hill's wayfinding ('everything is a working hypothesis') and the paper's AI open mindset, defined as 'an epistemic stance that actively cultivates uncertainty as a structured resource for innovation', both put the leader's posture before any technical skill",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-12-02-bevilacqua-ai-strategic-leadership-skills-top-managers -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004098,
+      "fused_score": 0.235,
+      "verdict": "ignore",
+      "reason": "CEO skills",
+      "reason_class": "off-facet",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-11-03-goel-bcg-so-what-ai-quietly-taking-from-workforce",
+      "path": "wiki/sources/2026-11-03-goel-bcg-so-what-ai-quietly-taking-from-workforce.md",
+      "type": "source",
+      "title": "What Is AI Quietly Taking from Your Workforce?",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-12-02-bevilacqua-ai-strategic-leadership-skills-top-managers",
+          "edge_type": "supports",
+          "via": "the same two skills named as the human's job. Goel's leaders keep 'framing the problem and setting the context, and stress-testing the output'; the paper's 'filtering the AI outputs' is asking the right questions, explaining the business problem to the AI and critically evaluating what comes back. Goel adds that these are the skills most at risk of erosion",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-12-02-bevilacqua-ai-strategic-leadership-skills-top-managers -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004065,
+      "fused_score": 0.233,
+      "verdict": "ignore",
+      "reason": "distributed de-skilling figures summarised in W8",
+      "reason_class": "redundant",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2024-08-13-schwaeke-new-normal-ai-adoption-smes",
+      "path": "wiki/sources/2024-08-13-schwaeke-new-normal-ai-adoption-smes.md",
+      "type": "source",
+      "title": "The new normal: The status quo of AI adoption in SMEs",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-06-15-cimino-ai-adoption-sustainable-growth-smes",
+          "edge_type": "supports",
+          "via": "the same population — SMEs adopting AI — read through two different firm-level lenses. Schwaeke maps 106 studies onto Tornatzky & Fleischer's technology–organization–environment frame and finds resource scarcity among the three largest clusters; Cimino's structural model explains every one of its null results by the same limited financial and technical resources. The review names the barrier the regression keeps running into",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-06-15-cimino-ai-adoption-sustainable-growth-smes <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004032,
+      "fused_score": 0.231,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-04-28-anand-wu-genai-playbook",
+      "path": "wiki/sources/2026-04-28-anand-wu-genai-playbook.md",
+      "type": "source",
+      "title": "The Gen AI Playbook for Organizations",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-06-15-cimino-ai-adoption-sustainable-growth-smes",
+          "edge_type": "supports",
+          "via": "Anand and Wu's leakage points 2 (employee adoption) and 3 (resource redeployment) name the mechanism this paper's null results measure. AIAR captures a firm at leakage point 2 — trained and willing — and the insignificant AIAR paths to economic (β = 0.094) and collaborative (β = −0.108) performance are the value evaporating before it reaches the P&L",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-06-15-cimino-ai-adoption-sustainable-growth-smes -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004,
+      "fused_score": 0.229,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-04-28-warner-wager-dynamic-capabilities-digital-transformation",
+      "path": "wiki/sources/2026-04-28-warner-wager-dynamic-capabilities-digital-transformation.md",
+      "type": "source",
+      "title": "Building Dynamic Capabilities for Digital Transformation: An Ongoing Process of Strategic Renewal",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-06-15-cimino-ai-adoption-sustainable-growth-smes",
+          "edge_type": "supports",
+          "via": "the first quantitative test in this corpus of the spine W&W derived qualitatively. Same sense/seize/transform decomposition, inverted on every methodological axis — 210 surveyed Italian startups and PLS-SEM against seven German incumbent MNCs and 18 interpretive interviews. The sensing/seizing/transforming construct loads cleanly as a second-order factor (AVE 0.750), which is external support for the spine being a real construct and not an artefact of W&W's coding scheme",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-06-15-cimino-ai-adoption-sustainable-growth-smes -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.003968,
+      "fused_score": 0.228,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-08-01-bbc-ai-decoded-why-isnt-ai-working-for-your-company",
+      "path": "wiki/sources/2026-08-01-bbc-ai-decoded-why-isnt-ai-working-for-your-company.md",
+      "type": "source",
+      "title": "Why isn't AI working for your company? | BBC News",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-06-15-cimino-ai-adoption-sustainable-growth-smes",
+          "edge_type": "supports",
+          "via": "the same gap measured on two different instruments. Grant's index reports roughly 30% of enterprise AI in production versus pilot; this paper splits adoption into acceptance (AIAR) and implementation intensity (AIAI) and finds capabilities produce the former nearly twice as readily as the latter (β = 0.523 vs 0.279), while only the latter reaches economic performance",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-06-15-cimino-ai-adoption-sustainable-growth-smes -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.003906,
+      "fused_score": 0.224,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2025-07-25-albishri-breaking-barriers-genai-adoption",
+      "path": "wiki/sources/2025-07-25-albishri-breaking-barriers-genai-adoption.md",
+      "type": "source",
+      "title": "Breaking barriers: investigating generative AI adoption and organizational use",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-06-15-cimino-ai-adoption-sustainable-growth-smes",
+          "edge_type": "contradicts",
+          "via": "whether acceptance-side measures license organisational conclusions. This paper stops at continued-use intention and still advises firms to be first movers and draws 'valuable insights to organizations'; Cimino, measuring firm-level readiness and implementation separately, finds readiness does not reach economic or collaborative performance — only implementation does. Not a contradiction of the estimates, which measure different things, but of the inference from the one to the other",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-06-15-cimino-ai-adoption-sustainable-growth-smes <--contradicts<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.003876,
+      "fused_score": 0.222,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2025-05-06-accenture-front-runners-guide-scaling-ai",
+      "path": "wiki/sources/2025-05-06-accenture-front-runners-guide-scaling-ai.md",
+      "type": "source",
+      "title": "The front-runners' guide to scaling AI: Lessons from industry leaders",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-09-30-bcg-widening-ai-value-gap-2025",
+          "edge_type": "supports",
+          "via": "both score large firms on AI capabilities, cluster them, and find a small top group with higher shareholder returns: BCG 5% future-built (41 capabilities, n=1,250, 2025), Accenture 8% front-runners (10 capabilities, ~2,000 executives, fielded mid-2024)",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-09-30-bcg-widening-ai-value-gap-2025 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.003817,
+      "fused_score": 0.219,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-05-02-dutt-chatterji-ai-experimentation-to-transformation",
+      "path": "wiki/sources/2026-05-02-dutt-chatterji-ai-experimentation-to-transformation.md",
+      "type": "source",
+      "title": "How to Move from AI Experimentation to AI Transformation",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-09-30-bcg-widening-ai-value-gap-2025",
+          "edge_type": "supports",
+          "via": "value from reshaping a few core workflows end to end, not from pilots or isolated use cases spread across the firm (BCG pp. 4, 6; Dutt et al.'s micro-productivity trap and 'narrow possibilities strategically')",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-09-30-bcg-widening-ai-value-gap-2025 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.003788,
+      "fused_score": 0.217,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-08-25-lukic-goydan-bcg-so-what-ai-costs-a-fortune",
+      "path": "wiki/sources/2026-08-25-lukic-goydan-bcg-so-what-ai-costs-a-fortune.md",
+      "type": "source",
+      "title": "AI Costs a Fortune. Mismanaging AI Will Cost You More.",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-09-30-bcg-widening-ai-value-gap-2025",
+          "edge_type": "supports",
+          "via": "Lukic, a co-author of this report, cites its future-built outperformance in rounded form on the podcast (1.5-2x growth, 3-4x TSR, 1.5-2x EBIT; report: 1.7x revenue growth, 3.6x three-year TSR, 1.6x EBIT margin)",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-09-30-bcg-widening-ai-value-gap-2025 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.003759,
+      "fused_score": 0.216,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-10-20-beauchene-bcg-so-what-ai-strategy-more-than-rollout",
+      "path": "wiki/sources/2026-10-20-beauchene-bcg-so-what-ai-strategy-more-than-rollout.md",
+      "type": "source",
+      "title": "Your AI Strategy Must Be More than Just a Rollout",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-09-30-bcg-widening-ai-value-gap-2025",
+          "edge_type": "supports",
+          "via": "Beauchene, a co-author, describes the same contrast from BCG's separate AI at Work survey: firms that chose a few processes to transform got more impact than firms that treated AI as a tool rollout",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-09-30-bcg-widening-ai-value-gap-2025 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.003731,
+      "fused_score": 0.214,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "entities/Boston-Consulting-Group",
+      "path": "wiki/entities/Boston Consulting Group.md",
+      "type": "entity",
+      "title": "Boston Consulting Group",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-09-30-bcg-widening-ai-value-gap-2025",
+          "edge_type": "published-by",
+          "via": null,
+          "hops": 1
+        },
+        {
+          "from_seed": "sources/2025-11-18-ransbotham-kiron-mit-smr-bcg-emerging-agentic-enterprise",
+          "edge_type": "published-by",
+          "via": null,
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-09-30-bcg-widening-ai-value-gap-2025 -->published-by--> this (1 hop)",
+        "graph: sources/2025-11-18-ransbotham-kiron-mit-smr-bcg-emerging-agentic-enterprise -->published-by--> this (1 hop)"
+      ],
+      "stored_confidence": 0.85,
+      "accessed_at": "2026-11-07",
+      "last_confirmed": "2026-11-07",
+      "days_since_access": 36,
+      "effective_confidence": 0.77,
+      "rrf_score": 0.003846,
+      "fused_score": 0.213,
+      "verdict": "ignore",
+      "reason": "entity catalogue card (publisher); facets need claims and figures",
+      "reason_class": "wrong-granularity",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2025-10-14-cisco-ai-readiness-index-2025",
+      "path": "wiki/sources/2025-10-14-cisco-ai-readiness-index-2025.md",
+      "type": "source",
+      "title": "Cisco AI Readiness Index 2025: Realizing the Value of AI",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-09-30-bcg-widening-ai-value-gap-2025",
+          "edge_type": "supports",
+          "via": "both segment a small leading group and compare it on value: 13% Pacesetters (Cisco) and 5% future-built (BCG)",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-09-30-bcg-widening-ai-value-gap-2025 <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.003704,
+      "fused_score": 0.212,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-07-10-when-ai-becomes-common-organizational-capability-becomes-the-advantage-ep-16",
+      "path": "wiki/sources/2026-07-10-when-ai-becomes-common-organizational-capability-becomes-the-advantage-ep-16.md",
+      "type": "source",
+      "title": "When AI Becomes Common, Organizational Capability Becomes the Advantage | Ep. 16",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-06-15-cimino-ai-adoption-sustainable-growth-smes",
+          "edge_type": "supports",
+          "via": "the symposium's thesis is that once AI access is universal, organizational capability becomes the differentiator; this paper is that claim with coefficients on it. Dynamic capabilities predict technological (β = 0.447), collaborative (β = 0.615) and sustainable (β = 0.662) performance, and the AI-adoption paths mediate rather than replace them",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-06-15-cimino-ai-adoption-sustainable-growth-smes -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": 0.7,
+      "accessed_at": "2026-07-15",
+      "last_confirmed": "2026-07-15",
+      "days_since_access": null,
+      "effective_confidence": 0.7,
+      "rrf_score": 0.003937,
+      "fused_score": 0.211,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-09-30-bcg-applied-ai-index-2026",
+      "path": "wiki/sources/2026-09-30-bcg-applied-ai-index-2026.md",
+      "type": "source",
+      "title": "AI Is Starting to Pay Off. Almost 50% of Companies Now Generate Value with It. (BCG Applied AI Index 2026)",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-09-30-bcg-widening-ai-value-gap-2025",
+          "edge_type": "supports",
+          "via": "the next edition of the same BCG maturity series, by largely the same authors: future-built 5% to 7.5%, scaling 35% to 41%, agentic share of AI value 17% to 22%; the study was renamed (Build for the Future to Applied AI Index) and BCG does not say whether the two instruments are comparable",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-09-30-bcg-widening-ai-value-gap-2025 <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.003676,
+      "fused_score": 0.211,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "entities/MIT-Sloan-Management-Review",
+      "path": "wiki/entities/MIT Sloan Management Review.md",
+      "type": "entity",
+      "title": "MIT Sloan Management Review",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-11-18-ransbotham-kiron-mit-smr-bcg-emerging-agentic-enterprise",
+          "edge_type": "published-by",
+          "via": null,
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-11-18-ransbotham-kiron-mit-smr-bcg-emerging-agentic-enterprise -->published-by--> this (1 hop)"
+      ],
+      "stored_confidence": 0.88,
+      "accessed_at": "2026-11-26",
+      "last_confirmed": "2026-11-26",
+      "days_since_access": 17,
+      "effective_confidence": 0.84,
+      "rrf_score": 0.00365,
+      "fused_score": 0.208,
+      "verdict": "ignore",
+      "reason": "entity catalogue card (publisher); facets need claims and figures",
+      "reason_class": "wrong-granularity",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-05-07-ransbotham-augmented-learners",
+      "path": "wiki/sources/2026-05-07-ransbotham-augmented-learners.md",
+      "type": "source",
+      "title": "Learning to Manage Uncertainty, With AI",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-11-18-ransbotham-kiron-mit-smr-bcg-emerging-agentic-enterprise",
+          "edge_type": "supports",
+          "via": "consecutive editions of the same MIT SMR–BCG executive survey: the 2024 report's 70% AI adoption is the 2024 point of this report's 2017–2025 series (72% in 2025); this edition drops the Augmented Learners segmentation and segments by agentic-AI adoption instead",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-11-18-ransbotham-kiron-mit-smr-bcg-emerging-agentic-enterprise -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": 0.85,
+      "accessed_at": null,
+      "last_confirmed": "2026-05-07",
+      "days_since_access": null,
+      "effective_confidence": 0.85,
+      "rrf_score": 0.003597,
+      "fused_score": 0.206,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-05-07-kiron-schrage-compound-benefits",
+      "path": "wiki/sources/2026-05-07-kiron-schrage-compound-benefits.md",
+      "type": "source",
+      "title": "How to Reap Compound Benefits From Generative AI",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2025-11-18-ransbotham-kiron-mit-smr-bcg-emerging-agentic-enterprise",
+          "edge_type": "supports",
+          "via": "both describe AI whose value can compound or appreciate with use rather than depreciate like a tool, and both warn that conventional ROI measurement misses it",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2025-11-18-ransbotham-kiron-mit-smr-bcg-emerging-agentic-enterprise -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": 0.8,
+      "accessed_at": null,
+      "last_confirmed": "2026-05-07",
+      "days_since_access": null,
+      "effective_confidence": 0.8,
+      "rrf_score": 0.003623,
+      "fused_score": 0.203,
+      "verdict": "ignore",
+      "reason": "graph-only neighbour with low fused score; addresses none of F1-F4 more directly than a USE page",
+      "reason_class": "below-threshold",
+      "promoted": null,
+      "anchor": null
+    },
+    {
+      "slug": "sources/2026-12-09-uwv-impact-van-ai-op-beroepen",
+      "path": "wiki/sources/2026-12-09-uwv-impact-van-ai-op-beroepen.md",
+      "type": "source",
+      "title": "De impact van AI op beroepen: wat we nu weten",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "effective_confidence": null,
+      "fused_score": null,
+      "retrieval_reasons": [
+        "index.md fallback (Step 5): keyword scan of wiki/index.md and the concepts/ listing for entry-level, deskilling, finance, scenario terms"
+      ],
+      "verdict": "use",
+      "reason": "F2/F3/F4: Dutch WW, vacancy and employment data by occupation; starters; task shift",
+      "reason_class": null,
+      "promoted": "gap-expansion",
+      "anchor": "W9"
+    },
+    {
+      "slug": "sources/2026-12-01-wef-future-of-jobs-report-2027",
+      "path": "wiki/sources/2026-12-01-wef-future-of-jobs-report-2027.md",
+      "type": "source",
+      "title": "Future of Jobs Report 2027",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "effective_confidence": null,
+      "fused_score": null,
+      "retrieval_reasons": [
+        "index.md fallback (Step 5): keyword scan of wiki/index.md and the concepts/ listing for entry-level, deskilling, finance, scenario terms"
+      ],
+      "verdict": "use",
+      "reason": "F3/F2/F4: employer expectations to 2032, deployment models, new tasks, skill erosion, NL profile",
+      "reason_class": null,
+      "promoted": "gap-expansion",
+      "anchor": "W10"
+    },
+    {
+      "slug": "sources/2026-10-21-stanford-del-canaries-dashboard",
+      "path": "wiki/sources/2026-10-21-stanford-del-canaries-dashboard.md",
+      "type": "source",
+      "title": "Canaries Dashboard (The AI Economic Indicators)",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "effective_confidence": null,
+      "fused_score": null,
+      "retrieval_reasons": [
+        "index.md fallback (Step 5): keyword scan of wiki/index.md and the concepts/ listing for entry-level, deskilling, finance, scenario terms"
+      ],
+      "verdict": "use",
+      "reason": "F4: early-career payroll series by exposure through Sep 2026",
+      "reason_class": null,
+      "promoted": "gap-expansion",
+      "anchor": "W11"
+    },
+    {
+      "slug": "sources/2026-01-28-liu-wang-wijma-business-school-genai-entry-level-graduate-jobs",
+      "path": "wiki/sources/2026-01-28-liu-wang-wijma-business-school-genai-entry-level-graduate-jobs.md",
+      "type": "source",
+      "title": "What Can a Business School Do When Generative Artificial Intelligence Replaces Entry-Level Graduate Jobs?",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "effective_confidence": null,
+      "fused_score": null,
+      "retrieval_reasons": [
+        "index.md fallback (Step 5): keyword scan of wiki/index.md and the concepts/ listing for entry-level, deskilling, finance, scenario terms"
+      ],
+      "verdict": "use",
+      "reason": "F4/education: tacit curriculum and business-school blueprint (Hanze)",
+      "reason_class": null,
+      "promoted": "gap-expansion",
+      "anchor": "W12"
+    },
+    {
+      "slug": "sources/2026-09-01-cfa-institute-agentic-ai-finance-workflows-governance",
+      "path": "wiki/sources/2026-09-01-cfa-institute-agentic-ai-finance-workflows-governance.md",
+      "type": "source",
+      "title": "How Agentic AI Is Reshaping Finance Workflows, Processes, and Governance",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "effective_confidence": null,
+      "fused_score": null,
+      "retrieval_reasons": [
+        "index.md fallback (Step 5): keyword scan of wiki/index.md and the concepts/ listing for entry-level, deskilling, finance, scenario terms"
+      ],
+      "verdict": "use",
+      "reason": "F2: finance workflows, LLM bias mirroring investor bias, trust via evals",
+      "reason_class": null,
+      "promoted": "gap-expansion",
+      "anchor": "W13"
+    },
+    {
+      "slug": "sources/2026-08-03-mckinsey-agentic-ai-and-the-future-of-global-business-services",
+      "path": "wiki/sources/2026-08-03-mckinsey-agentic-ai-and-the-future-of-global-business-services.md",
+      "type": "source",
+      "title": "Agentic AI and the Future of Global Business Services",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "effective_confidence": null,
+      "fused_score": null,
+      "retrieval_reasons": [
+        "index.md fallback (Step 5): keyword scan of wiki/index.md and the concepts/ listing for entry-level, deskilling, finance, scenario terms"
+      ],
+      "verdict": "use",
+      "reason": "F2/F4: shared services 20-30% smaller, pyramid to diamond, continuous controls, entry-level training cycle",
+      "reason_class": null,
+      "promoted": "gap-expansion",
+      "anchor": "W14"
+    },
+    {
+      "slug": "concepts/ai-deskilling",
+      "path": "wiki/concepts/ai-deskilling.md",
+      "type": "concept",
+      "title": "ai-deskilling",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [],
+      "stored_confidence": 0.95,
+      "accessed_at": "2026-12-12",
+      "last_confirmed": "2026-12-12",
+      "effective_confidence": null,
+      "fused_score": null,
+      "retrieval_reasons": [
+        "index.md fallback (Step 5): keyword scan of wiki/index.md and the concepts/ listing for entry-level, deskilling, finance, scenario terms"
+      ],
+      "verdict": "use",
+      "reason": "F2/discussion: Bastani 17% exam loss, juniors and AI slop, judgment from execution",
+      "reason_class": null,
+      "promoted": "gap-expansion",
+      "anchor": "W8"
+    }
+  ],
+  "expansions": [
+    {
+      "trigger_facet": "F4 entry-level (added mid-turn by the user), F2 finance-specific evidence, F3 employer projections",
+      "method": "index.md",
+      "detail": "grep of wiki/index.md for scenario|deskill|accounting|financ|supply chain|canar|entry-level|junior|skill erosion|cognitive, plus ls of wiki/concepts and wiki/syntheses for entry|skill|employ|scenario",
+      "added": [
+        "sources/2026-12-09-uwv-impact-van-ai-op-beroepen",
+        "sources/2026-12-01-wef-future-of-jobs-report-2027",
+        "sources/2026-10-21-stanford-del-canaries-dashboard",
+        "sources/2026-01-28-liu-wang-wijma-business-school-genai-entry-level-graduate-jobs",
+        "sources/2026-09-01-cfa-institute-agentic-ai-finance-workflows-governance",
+        "sources/2026-08-03-mckinsey-agentic-ai-and-the-future-of-global-business-services",
+        "concepts/ai-deskilling"
+      ],
+      "considered_not_promoted": [
+        "sources/2026-04-28-brynjolfsson-canaries-coal-mine (its findings are carried by W5 and the newer W11 dashboard)",
+        "sources/2026-07-22-brown-wef-meet-the-leader-entry-level-jobs-in-an-ai-era (summarised in W5 §entry-level rung)",
+        "sources/2026-12-03-imas-deepmind-podcast-ai-jobs-future-of-economy (scenarios summarised in W5)",
+        "concepts/durable-skills (WEF and MGI skill findings taken first-hand from W10 and W7)",
+        "sources/2025-06-25-bastani-generative-ai-without-guardrails-can-harm-learning (result summarised in W8)"
+      ]
+    }
+  ],
+  "answer_map": [
+    {
+      "anchor": "W1",
+      "claim": "88% regular AI use in >=1 function; 7% of users fully scaled; 39% any EBIT impact; ~6% high performers redesign workflows 2.8x as often",
+      "pages": [
+        "sources/2025-11-05-mckinsey-state-of-ai-2025"
+      ],
+      "span": "## TL;DR; ## Key data"
+    },
+    {
+      "anchor": "W1",
+      "claim": "Agents: 23% scaling somewhere, <=10% in any single function",
+      "pages": [
+        "sources/2025-11-05-mckinsey-state-of-ai-2025"
+      ],
+      "span": "## TL;DR item 3"
+    },
+    {
+      "anchor": "W1",
+      "claim": "Other instruments give other top-stage shares (MIT CISR 18% vs 7%)",
+      "pages": [
+        "sources/2025-11-05-mckinsey-state-of-ai-2025"
+      ],
+      "span": "relationships: contradicts MIT CISR; ## How it connects"
+    },
+    {
+      "anchor": "W1",
+      "claim": "64% of AI users say AI improved innovation (self-report)",
+      "pages": [
+        "sources/2025-11-05-mckinsey-state-of-ai-2025"
+      ],
+      "span": "## Key data"
+    },
+    {
+      "anchor": "W2",
+      "claim": "33% of Dutch firms (10+) use AI in 2025, 23% in 2024, 14% in 2023; provisional, wider definition",
+      "pages": [
+        "sources/2026-02-10-cbs-ict-gebruik-bij-bedrijven-2025"
+      ],
+      "span": "## TL;DR; ## Scope and reliability"
+    },
+    {
+      "anchor": "W2",
+      "claim": "Financial services 59%, specialist business services 55%, 500+ firms 73%",
+      "pages": [
+        "sources/2026-02-10-cbs-ict-gebruik-bij-bedrijven-2025"
+      ],
+      "span": "## TL;DR items 3 and 6"
+    },
+    {
+      "anchor": "W3",
+      "claim": "EU 19.95%; NL 33.21%; use for marketing/sales 34.7% and administration/management 31.1%; expertise barrier 70.9%",
+      "pages": [
+        "sources/2026-11-04-eurostat-use-of-ai-in-enterprises"
+      ],
+      "span": "## TL;DR"
+    },
+    {
+      "anchor": "W4",
+      "claim": "64% of tasks in Dutch business services (partly) automatable; accounting/financial management 14% of tasks; logistics 2%",
+      "pages": [
+        "sources/2026-06-25-raboresearch-ai-it-zakelijke-dienstverlening"
+      ],
+      "span": "## Automation potential; ## Where the potential sits, by business function"
+    },
+    {
+      "anchor": "W4",
+      "claim": "Experiments +10% to >50%, firm-level studies near zero",
+      "pages": [
+        "sources/2026-06-25-raboresearch-ai-it-zakelijke-dienstverlening"
+      ],
+      "span": "## In het kort; ## The productivity-gain spread"
+    },
+    {
+      "anchor": "W5",
+      "claim": "Imas's three scenarios; 'not about likelihood but timing'",
+      "pages": [
+        "concepts/ai-employment-effects"
+      ],
+      "span": "## Three scenarios instead of a forecast"
+    },
+    {
+      "anchor": "W5",
+      "claim": "Budget Lab tracker: not consistent with large-scale disruption to date",
+      "pages": [
+        "concepts/ai-employment-effects"
+      ],
+      "span": "## The Budget Lab's tracker"
+    },
+    {
+      "anchor": "W5",
+      "claim": "Brynjolfsson: effect grew from 13% to 16-17%; pyramid to diamond",
+      "pages": [
+        "concepts/ai-employment-effects"
+      ],
+      "span": "## The entry-level rung, measured two ways"
+    },
+    {
+      "anchor": "W5",
+      "claim": "WEF-PwC: dire headlines not yet backed; 7x seniorized skills; 81% applied experience vs 34% degrees",
+      "pages": [
+        "concepts/ai-employment-effects"
+      ],
+      "span": "## The entry-level rung, measured two ways"
+    },
+    {
+      "anchor": "W5",
+      "claim": "Alternative causes: uncertainty/interest rates, remote work",
+      "pages": [
+        "concepts/ai-employment-effects"
+      ],
+      "span": "## Three candidate causes for the entry-level slowdown; ## The Budget Lab's tracker"
+    },
+    {
+      "anchor": "W6",
+      "claim": "Outside the frontier AI users 19 pp less likely correct, yet more confident/coherent",
+      "pages": [
+        "concepts/jagged-frontier"
+      ],
+      "span": "## Key claims (Empirical anchor; Subjective coherence)"
+    },
+    {
+      "anchor": "W7",
+      "claim": "57% of US work hours technically automatable, explicitly not a forecast; adoption takes decades",
+      "pages": [
+        "sources/2025-11-25-yee-mgi-agents-robots-and-us-skill-partnerships"
+      ],
+      "span": "## TL;DR"
+    },
+    {
+      "anchor": "W7",
+      "claim": "Accountants in agent-centric archetype (30% of workforce); 72% of skills shared",
+      "pages": [
+        "sources/2025-11-25-yee-mgi-agents-robots-and-us-skill-partnerships"
+      ],
+      "span": "## TL;DR (archetypes table; 72% finding)"
+    },
+    {
+      "anchor": "W8",
+      "claim": "Unrestricted GPT-4 practice: 17% lower exam score without AI; students did not notice",
+      "pages": [
+        "concepts/ai-deskilling"
+      ],
+      "span": "## Measured: an exam taken without the tool"
+    },
+    {
+      "anchor": "W8",
+      "claim": "Juniors poor at spotting AI slop without domain expertise; judgment comes from execution",
+      "pages": [
+        "concepts/ai-deskilling"
+      ],
+      "span": "## Juniors and seniors as one workforce; ## Cognitive surrender, and junior jobs that changed"
+    },
+    {
+      "anchor": "W9",
+      "claim": "Controllers and financial analysts clearly affected (WW ~240 / ~165, chart values)",
+      "pages": [
+        "sources/2026-12-09-uwv-impact-van-ai-op-beroepen"
+      ],
+      "span": "## Findings by occupation group"
+    },
+    {
+      "anchor": "W9",
+      "claim": "De Kunners: financial administration to control taken over by AI, mainly at large firms; accountants' signing/advice holds",
+      "pages": [
+        "sources/2026-12-09-uwv-impact-van-ai-op-beroepen"
+      ],
+      "span": "## Findings by occupation group"
+    },
+    {
+      "anchor": "W9",
+      "claim": "No visible effect for data entry, (financial) administrative, payroll: earlier digitalisation",
+      "pages": [
+        "sources/2026-12-09-uwv-impact-van-ai-op-beroepen"
+      ],
+      "span": "## TL;DR item 2; ## Findings by occupation group"
+    },
+    {
+      "anchor": "W9",
+      "claim": "Finance work moves to advice and interpretation; employers want AI use plus specialist knowledge",
+      "pages": [
+        "sources/2026-12-09-uwv-impact-van-ai-op-beroepen"
+      ],
+      "span": "## Shift of work, and productivity"
+    },
+    {
+      "anchor": "W9",
+      "claim": "Marketing WW more than doubled; junior media planners and marketers hit; customer contact clearly affected",
+      "pages": [
+        "sources/2026-12-09-uwv-impact-van-ai-op-beroepen"
+      ],
+      "span": "## Findings by occupation group"
+    },
+    {
+      "anchor": "W9",
+      "claim": "Transport planners WW +60%, mixed causes; AI accelerator not cause",
+      "pages": [
+        "sources/2026-12-09-uwv-impact-van-ai-op-beroepen"
+      ],
+      "span": "## Findings by occupation group; ## TL;DR item 2"
+    },
+    {
+      "anchor": "W9",
+      "claim": "Juristen WW +80% mixed; advocaten no visible effect",
+      "pages": [
+        "sources/2026-12-09-uwv-impact-van-ai-op-beroepen"
+      ],
+      "span": "## Findings by occupation group"
+    },
+    {
+      "anchor": "W9",
+      "claim": "No mass layoff wave; 'niet zozeer het verdwijnen van banen, maar het veranderen van beroepen'",
+      "pages": [
+        "sources/2026-12-09-uwv-impact-van-ai-op-beroepen"
+      ],
+      "span": "## TL;DR item 3; ## Shift of work"
+    },
+    {
+      "anchor": "W9",
+      "claim": "Starters: no unambiguous evidence in UWV data; trade bodies report junior roles disappearing; Cnossen caveat and study",
+      "pages": [
+        "sources/2026-12-09-uwv-impact-van-ai-op-beroepen"
+      ],
+      "span": "## Starters and young workers; ## Reception"
+    },
+    {
+      "anchor": "W10",
+      "claim": "AI 19M created / 18M displaced, net +0.4M; gross nearly doubled since 2025",
+      "pages": [
+        "sources/2026-12-01-wef-future-of-jobs-report-2027"
+      ],
+      "span": "## TL;DR item 2; ## 2. Jobs"
+    },
+    {
+      "anchor": "W10",
+      "claim": "Largest decliners include customer service, accountants and auditors, administrative assistants",
+      "pages": [
+        "sources/2026-12-01-wef-future-of-jobs-report-2027"
+      ],
+      "span": "## 2. Jobs"
+    },
+    {
+      "anchor": "W10",
+      "claim": "79% of roles mature AI by 2032: 40% augmentation, 38% automation; bookkeeping/payroll clerks at autonomous end",
+      "pages": [
+        "sources/2026-12-01-wef-future-of-jobs-report-2027"
+      ],
+      "span": "## 5. Workforce strategies and AI (Figure 5.11)"
+    },
+    {
+      "anchor": "W10",
+      "claim": "NL: 72% name AI; financial analysts -15%; administrative assistants -26%",
+      "pages": [
+        "sources/2026-12-01-wef-future-of-jobs-report-2027"
+      ],
+      "span": "## The Netherlands profile"
+    },
+    {
+      "anchor": "W10",
+      "claim": "40% of core skills change; AI literacy top; 7 of top 10 non-technical",
+      "pages": [
+        "sources/2026-12-01-wef-future-of-jobs-report-2027"
+      ],
+      "span": "## TL;DR item 4; ## 3. Skills"
+    },
+    {
+      "anchor": "W10",
+      "claim": "New task group Assure 28%; skill erosion observed 53% vs mitigated 29%",
+      "pages": [
+        "sources/2026-12-01-wef-future-of-jobs-report-2027"
+      ],
+      "span": "## 5. Workforce strategies and AI (new tasks; AI risks)"
+    },
+    {
+      "anchor": "W10",
+      "claim": "59% restructure jobs, 50% redeploy; only 26% see redesign as main productivity route",
+      "pages": [
+        "sources/2026-12-01-wef-future-of-jobs-report-2027"
+      ],
+      "span": "## 5. Workforce strategies and AI"
+    },
+    {
+      "anchor": "W10",
+      "claim": "Early-career talent pool 49%; degrees as skills signal 23% (45% in 2023)",
+      "pages": [
+        "sources/2026-12-01-wef-future-of-jobs-report-2027"
+      ],
+      "span": "## 5. Workforce strategies and AI (talent pools; skills assessment)"
+    },
+    {
+      "anchor": "W11",
+      "claim": "Ages 22-25 most-exposed quintile 87.7 vs 106.7-110.1; all-ages gap modest; customer service reps 80.8",
+      "pages": [
+        "sources/2026-10-21-stanford-del-canaries-dashboard"
+      ],
+      "span": "## TL;DR; ## Key data"
+    },
+    {
+      "anchor": "W11",
+      "claim": "Automation share predicts decline, augmentation no clear relationship; correlational, significant from 2024",
+      "pages": [
+        "sources/2026-10-21-stanford-del-canaries-dashboard"
+      ],
+      "span": "## TL;DR items 4 and 6"
+    },
+    {
+      "anchor": "W12",
+      "claim": "Tacit curriculum lost alongside openings",
+      "pages": [
+        "sources/2026-01-28-liu-wang-wijma-business-school-genai-entry-level-graduate-jobs"
+      ],
+      "span": "## TL;DR (The diagnosis)"
+    },
+    {
+      "anchor": "W12",
+      "claim": "Managing with AI module, process assessment, finance three-statement micro-pilot; untested proposals",
+      "pages": [
+        "sources/2026-01-28-liu-wang-wijma-business-school-genai-entry-level-graduate-jobs"
+      ],
+      "span": "## Curriculum; ## Assessment; ## What was ingested and source quality"
+    },
+    {
+      "anchor": "W13",
+      "claim": "AI platform above Excel and Bloomberg; skill files without programming",
+      "pages": [
+        "sources/2026-09-01-cfa-institute-agentic-ai-finance-workflows-governance"
+      ],
+      "span": "## TL;DR (interface inversion; access claim)"
+    },
+    {
+      "anchor": "W13",
+      "claim": "LLM biases mirror investor biases (loss aversion); delegation does not remove bias; trust via evals",
+      "pages": [
+        "sources/2026-09-01-cfa-institute-agentic-ai-finance-workflows-governance"
+      ],
+      "span": "## TL;DR (governance section)"
+    },
+    {
+      "anchor": "W14",
+      "claim": "GBS 20-30% smaller but more productive; pyramid to diamond; agent force",
+      "pages": [
+        "sources/2026-08-03-mckinsey-agentic-ai-and-the-future-of-global-business-services"
+      ],
+      "span": "## TL;DR items 2 and 5"
+    },
+    {
+      "anchor": "W14",
+      "claim": "Continuous controls/audits; expansion into strategic procurement, workforce planning, supply-chain planning",
+      "pages": [
+        "sources/2026-08-03-mckinsey-agentic-ai-and-the-future-of-global-business-services"
+      ],
+      "span": "## TL;DR item 3"
+    },
+    {
+      "anchor": "W14",
+      "claim": "Practitioner estimates without sample or method",
+      "pages": [
+        "sources/2026-08-03-mckinsey-agentic-ai-and-the-future-of-global-business-services"
+      ],
+      "span": "## Source quality note"
+    },
+    {
+      "anchor": "W14",
+      "claim": "Adoption failure from fear; people side as big or bigger",
+      "pages": [
+        "sources/2026-08-03-mckinsey-agentic-ai-and-the-future-of-global-business-services"
+      ],
+      "span": "## TL;DR item 7"
+    },
+    {
+      "anchor": "W14",
+      "claim": "Entry-level training cycle shortens; new training mechanisms needed",
+      "pages": [
+        "sources/2026-08-03-mckinsey-agentic-ai-and-the-future-of-global-business-services"
+      ],
+      "span": "## TL;DR item 6"
+    }
+  ],
+  "answer": "**Kort antwoord.** De wiki laat een duidelijk patroon zien. Bedrijven gebruiken AI breed, maar hebben het nog weinig diep ingebed. Het werk in bedrijfskundige functies verschuift van uitvoeren naar controleren, interpreteren en adviseren. De druk valt het eerst op uitvoerende instapfuncties in de domeinen waar bedrijfskundigen terechtkomen: finance en control, marketing, klantcontact en shared services. Voor de discussievraag is dat het sterkste argument. AI neemt vooral het routinematige verwerken en rekenen over, dus het werk dat overblijft vraagt dat je kunt beoordelen of de uitkomst klopt.\n\n### 1. Huidige status: breed gebruik, weinig diepte\n\n- **Nederland.** In 2025 gebruikte 33% van de bedrijven met 10 of meer werkzame personen AI, tegen 23% in 2024 en 14% in 2023. Het cijfer voor 2025 is voorlopig en de definitie is verruimd [W2]. In de financiële dienstverlening is dat 59%, in de specialistische zakelijke dienstverlening 55% en bij bedrijven met 500 of meer werkzame personen 73% [W2].\n- **EU.** Het EU-gemiddelde is 19,95%; Nederland zit met 33,21% ruim daarboven [W3]. Bedrijven die AI gebruiken, zetten het vooral in voor marketing en verkoop (34,7%) en voor bedrijfsadministratie en management (31,1%). Bedrijven die AI overwogen maar niet gebruiken, noemen gebrek aan expertise als grootste drempel (70,9%) [W3].\n- **Wereldwijd** (McKinsey, zelfrapportage door respondenten): 88% gebruikt AI in minstens één bedrijfsfunctie. Van de gebruikers is maar 7% *fully scaled*, 39% ziet enig effect op de EBIT, en de circa 6% *high performers* herontwerpen hun workflows 2,8 keer zo vaak als de rest [W1]. Agents staan aan het begin: 23% schaalt ergens een agentsysteem op, maar in geen enkele functie meer dan 10% [W1]. Andere meetinstrumenten geven voor de hoogste fase andere percentages. De cijfers hangen sterk af van definitie en steekproef [W1].\n- **Potentieel in de Nederlandse zakelijke dienstverlening.** Volgens RaboResearch is 64% van de taken (deels) automatiseerbaar. Het grootste deel daarvan zit in boekhouding en financieel beheer: 14% van alle taken [W4]. Experimenten laten productiviteitswinst zien van ongeveer 10% tot ruim 50%. Studies op bedrijfsniveau komen dicht bij nul uit [W4].\n\n### 2. Ontwikkelingen per domein\n\n- **Financiële administratie en control.** UWV ziet in de Nederlandse WW-cijfers controllers en financieel analisten duidelijk geraakt. De WW-index voor financieel analisten staat rond 240, die voor accountants en controllers rond 165, met het grootste deel bij controllers (grafiekwaarden, bij benadering) [W9]. Volgens De Kunners neemt AI het proces van financiële administratie tot control over, vooral bij grote bedrijven. Het tekenen en adviseren door accountants houdt stand [W9]. Bij data-entry, (financieel-)administratief werk en salarisadministratie ziet UWV *geen* zichtbaar effect: eerdere digitalisering had dat werk al grotendeels weggehaald [W9]. Het werk in finance verschuift naar advies en interpretatie [W9].\n- **Finance in de praktijk.** Bij beleggingsanalisten wordt het AI-platform de laag die boven Excel en de Bloomberg-terminal ligt. Workflows worden vastgelegd in *skill*-bestanden waarvoor geen programmeerkennis nodig is [W13]. Tegelijk spiegelen taalmodellen de bekende beleggersbiases, zoals verliesaversie. Delegeren aan AI haalt de bias dus niet weg. Vertrouwen moet worden opgebouwd met evaluaties over veel taken [W13].\n- **Shared services (finance, inkoop, HR).** McKinsey-partners verwachten dat GBS-organisaties 20 tot 30% kleiner worden, maar veel productiever. Ze beschrijven een verschuiving van piramide naar diamant: minder transactioneel werk, meer analyse en oordeel, en nieuwe mensen die de *agent force* aansturen [W14]. Interne controles en audits kunnen continu draaien in plaats van steekproefsgewijs. GBS schuift op naar strategische inkoop, strategische personeelsplanning en supply-chainplanning [W14]. Dit zijn schattingen van adviseurs, zonder steekproef of methode [W14].\n- **Commercie en klantcontact.** Klantcontactmedewerkers en reclame- en marketingspecialisten zijn in Nederland duidelijk geraakt. De WW bij marketing is sinds eind 2022 meer dan verdubbeld. De beroepsorganisatie noemt junior-mediaplanners en marketeers als eersten [W9].\n- **Supply chain.** Bij transportplanners steeg de WW met 60%, maar UWV wijst ook op consolidatie, dieselprijzen en stagnerende productiviteit. AI is daar *\"eerder een versneller dan een veroorzaker\"* [W9]. In de zakelijke dienstverlening zit maar 2% van de automatiseerbare taken in logistiek [W4].\n- **Juridisch.** Bij juristen (niet-advocaten) steeg de WW met 80%, met gemengde oorzaken. Bij advocaten ziet UWV geen zichtbaar effect [W9].\n- **Kwaliteit, risico en HRM.** Werkgevers beschrijven nieuwe AI-taken in vier groepen. 28% valt onder *Assure*: output controleren en corrigeren, AI-gebruik auditen en besturen [W10]. 53% van de werkgevers ziet het risico dat vaardigheden afkalven, maar maar 29% doet er iets aan [W10]. 59% wil banen herstructureren en 50% wil medewerkers van krimpende naar groeiende rollen verplaatsen. Slechts 26% ziet het herontwerpen van structuren en workflows als belangrijkste route naar productiviteit [W10].\n- **Verandermanagement.** In een McKinsey-voorbeeld mislukte een technisch sterke AI-toepassing voor klantorderbeheer op adoptie, omdat het salesteam bang was. De les van de partners: de mensenkant is even groot als de technologie, of groter [W14].\n- **Waar de wiki dun is.** Over projectmanagement, innovatieprocessen en fiscale processen als functie bevat de wiki geen specifiek onderzoek. Wat er over innovatie is, is zelfrapportage: 64% van de AI-gebruikers zegt dat AI de innovatie verbeterde [W1].\n\n### 3. Projecties en scenario's\n\n- **Wat werkgevers tot 2032 verwachten (WEF, *Future of Jobs Report 2027*).** Generatieve en agentic AI levert 19 miljoen banen op en verdringt er 18 miljoen: netto +0,4 miljoen. De bruto omvang is sinds 2025 bijna verdubbeld [W10]. Bij de grootste dalers staan klantenservicemedewerkers, accountants en auditors en administratief assistenten [W10]. Werkgevers verwachten in 2032 in 79% van de rollen volwassen AI-inzet: 40% als ondersteuning onder menselijk toezicht, 38% als autonomere automatisering. Groeiende rollen neigen naar ondersteuning, krimpende naar automatisering. Boekhoud-, administratie- en salarismedewerkers noemt het rapport als voorbeeld van de meest autonome kant [W10]. In Nederland noemt 72% van de werkgevers AI als transformerende trend (wereldwijd 60%). Zij verwachten financieel analisten −15% (wereldwijd 0%) en administratief assistenten −26% [W10]. 40% van de kernvaardigheden verandert. AI-geletterdheid staat bovenaan, maar zeven van de tien belangrijkste vaardigheden zijn niet-technisch [W10].\n- **Technisch potentieel is geen prognose.** McKinsey Global Institute rekent 57% van de Amerikaanse werkuren als technisch automatiseerbaar, maar noemt dat uitdrukkelijk geen voorspelling van banenverlies: adoptie duurt decennia [W7]. Accountants vallen in het archetype *agent-centric* (30% van de beroepsbevolking), waar het loonvoordeel onder druk staat [W7]. 72% van de huidige vaardigheden blijft nodig, maar wordt anders gebruikt [W7].\n- **Drie scenario's.** Econoom Alex Imas (Google DeepMind) onderscheidt een mild scenario (beroepen blijven, taken veranderen), een gematigd scenario (beroepen verdwijnen, nieuwe banen vragen veel meer opleiding) en een transformatief scenario (arbeid raakt los van productie). Zijn punt: *\"I don't think it's about likelihood. I think it's about timing.\"* [W5]\n- **Wat op korte termijn het meest waarschijnlijk is.** De gemeten cijfers passen bij het milde scenario, met scherpe randen. UWV ziet geen massale ontslaggolf, wel taakverschuiving binnen beroepen: *\"niet zozeer het verdwijnen van banen, maar het veranderen van beroepen\"* [W9]. De tracker van The Budget Lab at Yale ziet tot nu toe geen grootschalige verstoring [W5]. Tegelijk zijn de effecten geconcentreerd in blootgestelde beroepen en bij starters (zie 4). Voor uitvoerend administratief en financieel werk is het gematigde scenario niet uitgesloten: juist daar verwachten werkgevers de meest autonome inzet [W10].\n\n### 4. Perspectief voor entry-level banen\n\n- **VS, salarisadministratiedata.** Werknemers van 22 tot 25 jaar in het meest AI-blootgestelde vijfde van de beroepen staan op 87,7 (november 2022 = 100), tegen 106,7 tot 110,1 in de minst blootgestelde groepen. Over alle leeftijden is het verschil klein [W11]. Klantenservicemedewerkers van 22 tot 25 staan op 80,8 [W11]. Beroepen waarin AI vooral automatiseert, laten daling zien; bij beroepen waarin AI vooral ondersteunt, is er geen duidelijk verband. Het dashboard noemt dit correlatie, significant vanaf 2024 [W11]. Brynjolfsson ziet het effect groeien van 13% naar 16 à 17%: *\"the pyramid… is becoming more of a diamond, and that base isn't there any more\"* [W5].\n- **Tegengeluid.** Werkgeversonderzoek van WEF en PwC vindt de somberste krantenkoppen nog niet onderbouwd. Wel vragen werkgevers bij instap zeven keer zoveel *seniorized* vaardigheden, en 81% geeft voorrang aan praktijkervaring tegen 34% aan diploma's [W5]. Voor de instapdip zijn ook andere verklaringen: onzekerheid en rente, en minder leren op de werkvloer door thuiswerken [W5].\n- **Nederland.** UWV vindt in de eigen cijfers *\"geen eenduidig bewijs\"* dat jongeren harder geraakt worden. Beroepsorganisaties in finance (instapfuncties in control en analyse), marketing, creatieve beroepen en ICT melden wel dat juniorfuncties verdwijnen [W9]. RUG-onderzoeker Femke Cnossen wijst erop dat WW-cijfers jongeren die nog geen eerste baan hebben niet laten zien. Haar eigen onderzoek onder afgestudeerden vond geen grote effecten, behalve bij marketing, sales en bedrijfseconomie; NOS geeft geen bron voor dat onderzoek [W9].\n- **Werkgevers.** Starters zijn de talentgroep die werkgevers het vaakst belangrijker vinden worden (49%). Diploma's als bewijs van vaardigheden dalen naar 23% van de werkgevers (2023: 45%) [W10]. In shared services wordt de leertijd voor juniors korter en zijn nieuwe manieren van opleiden nodig [W14].\n- **Wat het onderwijs kan doen.** Liu, Wang en Wijma (Hanzehogeschool) zien naast minder vacatures een tweede verlies: het *tacit curriculum*, de micro-beslissingen zoals wanneer je een getal vertrouwt en hoe je met onduidelijkheid omgaat [W12]. Ze stellen een verplichte eerstejaarsmodule *Managing with AI* voor, toetsing van het proces (verificatielogs, een *error budget*) en in finance een pilot waarin studenten delen van een driestatenmodel automatiseren en daarna de scenario's verdedigen [W12]. Het zijn voorstellen die niet getest zijn [W12].\n\n### 5. Wat dit zegt over de discussievraag\n\n- **Je kunt niet controleren wat je niet begrijpt.** In een experiment met 758 BCG-consultants presteerden mensen met AI bij taken buiten wat AI goed kan 19 procentpunt slechter dan zonder AI, terwijl hun antwoorden overtuigender oogden [W6].\n- **Leren met AI als kruk.** Leerlingen die met een onbeperkte GPT-4 oefenden, scoorden 17% lager op een toets zonder AI en merkten zelf niet dat ze minder hadden geleerd [W8]. Juniors herkennen slechte AI-output minder goed, omdat ze de domeinkennis missen. Oordeel ontstaat door het werk zelf te doen [W8].\n- **De arbeidsmarkt vraagt de combinatie.** Werkgevers zoeken mensen die AI kunnen gebruiken én specialistische kennis hebben [W9]. Nieuw werk zit in controleren, corrigeren en auditen [W10]. AI-uitkomsten in finance dragen menselijke biases mee [W13].\n- **De paradox voor studenten.** De taken die AI overneemt, zoals boekhoudkundige verwerking en eerste analyses, zijn de taken waarop starters vroeger het vak leerden [W12, W14]. De bronnen samen wijzen erop dat wie alleen de routine beheerst met AI concurreert, en dat wie de logica begrijpt AI kan sturen en controleren [W9, W10].",
+  "generated_at": "2026-12-13T10:26:34.856469+00:00"
+}

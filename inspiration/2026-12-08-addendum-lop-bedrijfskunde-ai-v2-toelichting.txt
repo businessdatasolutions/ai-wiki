@@ -1,0 +1,95 @@
+Beste Morraya,
+
+Dank voor het conceptaddendum ‘AI en toekomstbestendig bedrijfskundig handelen’. Ik heb het naast onderzoek en praktijkverslagen over AI, werk en onderwijs gelegd. Mijn voorstellen heb ik direct in een herziene versie verwerkt. Die stuur ik mee als webpagina en als PDF. Hieronder staat wat er veranderd is en waarom.
+
+
+KORT ANTWOORD OP DE VIER VRAGEN
+
+1. Balans. De balans is goed. Onderzoek steunt de keuze om AI-geletterdheid te zien als toepassing van bredere vermogens, zonder aparte AI-leerlijn. Wel ontbrak het werken met AI zelf: een opdracht formuleren, werk delegeren, de uitkomst controleren en het gebruik verantwoorden. Ook ontbrak het niveau van de organisatie: wat AI betekent voor de structuur, de processen en het businessmodel.
+
+2. Bekwaamheden. De bekwaamheden zijn herkenbaar. Een deel beschrijft vooral een houding en is daardoor moeilijk te toetsen. Daarom noemt elke praktijkopgave nu een waarneembare indicator. In het studentprofiel ontbrak het toezicht op AI-agenten. In het docentprofiel ontbraken het innoveren met AI en het samen leren met studenten.
+
+3. Bijlage. De bijlage maakt het gesprek concreet. Vijf opgaven ontbraken: delegeren aan AI-agenten, van AI-pilot naar waarde, schaduw-AI, AI en het businessmodel, en leren met AI. Vijf opgaven heb ik aangescherpt.
+
+4. Aannames. De meeste aannames komen overeen met onderzoek en praktijk. De aanname over verdwijnende startfuncties was te stellig. Het bewijs is gemengd en de oorzaak is nog onzeker.
+
+
+WIJZIGINGEN PER ONDERDEEL
+
+In totaal zijn er 56 wijzigingen: 18 nieuw, 13 aangescherpt, 8 aangevuld met een bron of indicator, 3 tekstcorrecties en 14 taalkundige herschrijvingen.
+
+1. Aanleiding en positionering
+- De aanname over minder startfuncties geldt nu voor beroepen die sterk aan AI zijn blootgesteld.
+- Nieuwe alinea over het bewijs. In de VS daalde de werkgelegenheid van 22- tot 25-jarigen in die beroepen relatief met 13 %, later met 16 à 17 %. In Europa krompen technische instapfuncties met 3 %. Of AI de oorzaak is, staat nog ter discussie.
+- Nieuwe alinea over adoptie. In 2025 gebruikte een derde van de Nederlandse bedrijven met tien of meer werkzame personen AI. Bij de kleinste bedrijven was dat een kwart. Figuur 1 toont de cijfers van het CBS per bedrijfsgrootte.
+- Twee bronnen onderbouwen de keuze voor AI binnen het vak.
+- Nieuwe alinea over de organisatie zelf. AI verandert ook de structuur, de processen en het businessmodel. Warner en Wäger (2019) beschrijven de dynamic capabilities die daarvoor nodig zijn: ontwikkelingen signaleren, kansen benutten en de organisatie transformeren.
+
+2. Bekwaamheid van de bedrijfskundedocent
+- De tekst noemde vijf bekwaamheidsgebieden en beschreef er zes. Ik heb ‘zes’ geschreven. Je kunt ‘Betekenisvol toetsen’ ook onderbrengen bij ‘Didactische en pedagogische integratie’. Dan blijven het er vijf.
+- Tekstcorrectie: de kop ‘Betekenisvol toetst’ is nu ‘Betekenisvol toetsen’, en de zin eronder loopt weer.
+- Nieuw: de docent richt AI-hulpmiddelen zo in dat ze het leren steunen. Een voorbeeld is een AI-tutor die hints geeft en het antwoord achterhoudt.
+- Toetsing vraagt naast het product om procesbewijs, zoals de promptketen en een verificatielog.
+- Nieuw: de docent gebruikt AI zelf op de manier die studenten moeten leren.
+- Nieuw bij ‘Adaptief curriculum en toekomstgericht onderwijs’: de docent innoveert met AI. Een voorbeeld is een interactieve bedrijfssimulatie. Dat vraagt verbeeldingskracht (imaginative capabilities): als AI kan bouwen wat de docent bedenkt, is de verbeelding de grens. Professionalisering oefent daarom ook die verbeelding. De docent meet of de nieuwe vorm meer leereffect geeft.
+- Nieuw: docent en studenten leren en experimenteren samen. Een voorbeeld: studenten bouwen met AI een hulpmiddel voor een echt bedrijfsvraagstuk.
+- Van deze twee punten heb ik geen zevende bekwaamheidsgebied gemaakt. Ze passen bij een bestaand gebied en bij de alinea over de lerende professional. Zo blijft het aantal gebieden gelijk.
+- Professionalisering krijgt een tijdpad. In jaar 1 komen er richtlijnen, docentontwikkeling en een eerste module. In jaar 2 volgt in elk kerngebied een getoetste AI-activiteit.
+
+3. Bekwaamheid van de startbekwame bedrijfskundige
+- De openingszin spreekt nu van hogere eisen bij instapfuncties. Het woord ‘verdwijnende’ is weg.
+- Nieuwe bekwaamheid ‘Vernieuwt organisatie en businessmodel’. De student analyseert wat AI betekent voor structuur, processen en businessmodel, en stelt een volgende stap voor.
+- Nieuwe bekwaamheid ‘Werkt met AI en houdt toezicht’. De student formuleert de opdracht aan AI-hulpmiddelen en AI-agenten, delegeert afgebakend werk, en controleert en verantwoordt de uitkomst.
+- ‘Toont agency en stewardship’ is afgebakend tegenover ‘Handelt vanuit waarden’.
+- Nieuwe alinea over ervaring. Als instapfuncties krimpen, organiseert de opleiding zelf de ervaring die het eindniveau vraagt.
+
+4. Doorwerking naar onderwijs en toetsing
+- 4.1: het oefenen met én zonder AI heeft nu een onderbouwing. In een veldexperiment scoorden scholieren met onbeperkte AI 48 % hoger op oefenopgaven. Op een toets zonder AI scoorden ze 17 % lager, en ze merkten dat zelf niet. Een AI-tutor met hints gaf geen verlies. Figuur 2 toont dit.
+- 4.2, nieuw: toetsen met transparant AI-gebruik. De student verantwoordt het AI-gebruik en levert procesbewijs. Een toets zonder hulpmiddel laat zien of de student de kern zelf beheerst.
+- 4.3, nieuw: de eerste sport vervangen. Drie vormen nemen samen de leerfunctie van krimpende instapfuncties over. Het zijn sprints van 2 tot 4 weken en betaalde micro-residencies van 3 tot 6 maanden. De derde vorm is een instapfunctie die opleiding en werkgever samen ontwerpen. Figuur 3 toont dit.
+- 4.4, nieuw: innoveren met AI. Met AI is veel mogelijk om de leerbeleving van studenten te versterken. De paragraaf werkt twee voorbeelden uit en verwijst naar andere. Het eerste voorbeeld is een gespreksspel over veranderbereidheid met AI-persona’s. Het komt uit De Werkvloer, een spel dat ik zelf ontwikkel. Ik laat het je graag zien. Het tweede voorbeeld is een audittool die studenten bouwen voor de VSME, de vrijwillige duurzaamheidsstandaard voor het mkb.
+- 4.5, nieuw: welzijn en gelijke toegang. Elke student krijgt toegang tot dezelfde AI-hulpmiddelen, en ervaringsplekken zijn waar mogelijk betaald.
+- 4.6, aangescherpt: het principe dat de epistemische autoriteit bij de mens blijft, staat in de praktijk onder druk. Daarom is het ook een vaardigheid die studenten ontwerpen en oefenen.
+
+5. Voorbij AI
+- Tekstcorrectie: ‘quantumtechnologie’.
+- Nieuwe alinea over convergentie. De kansen en bedreigingen van AI zijn al enorm. Het gecombineerde effect van meerdere trends tegelijk is overweldigend. Amy Webb van Future Today Strategy Group noemt dit convergentie. Het gezamenlijke effect is groter dan de som van de delen, en vaak anders van aard. Een analyse van alleen AI mist het. Dat sluit aan op de tunnelvisie waar de paragraaf al voor waarschuwt.
+- Een noot zegt dat de bijlage deze paragraaf nog niet uitwerkt. Een praktijkopgave over een andere technologie lost dat op, of een opgave waarin studenten één convergentie analyseren.
+
+Bijlage
+- Elke praktijkopgave heeft in de kolom ‘Student: aantonen’ een regel ‘Waarneembaar’. Die regel zegt wat een beoordelaar ziet als de student de bekwaamheid laat zien.
+- Vijf opgaven zijn nieuw. Drie gaan over het werk met AI: ‘Delegeren aan en toezicht op AI-agenten’, ‘Van pilot naar waarde’ en ‘Schaduw-AI, beleid en vertrouwen’. Twee gaan over organisatie en onderwijs: ‘AI, organisatie en businessmodel’ en ‘Leren met AI’. ‘Leren met AI’ noemt als voorbeelden een simulatie en een hulpmiddel dat docent en studenten samen bouwen. Er is meer mogelijk. ‘Van pilot naar waarde’ vraagt een business case en maten voor het resultaat. De 9D-waarden van deze vijf rijen zijn een voorstel.
+- Vijf opgaven zijn aangescherpt: AI en informatiekwaliteit, Toetsing en bewijs, Verandering en onzekerheid, Employability en identiteit, en Lerende organisatie.
+- Vier opgaven kregen een indicator of bron erbij: Automatisering en werk, Management en macht, Zelfstandig denken en taal, en Ethiek en meervoudige waarde.
+- De leeswijzer legt de indicatoren en de 9D-voorstellen uit.
+
+Bronnen
+- De tekst verwijst nu volgens APA 7, met een verwijzing in de tekst en een bronnenlijst achteraan. De bronnen uit je concept staan apart, zoals jij ze noemde. Er zijn 34 bronnen bijgekomen.
+
+Taal
+- Ik heb 14 lange zinnen uit het concept herschreven in kortere zinnen. De inhoud bleef gelijk. Elke zin heeft nu hooguit 25 woorden en staat in de bedrijvende vorm.
+- Constructies als ‘niet alleen …, maar ook’ heb ik vervangen door een gewone opsomming, of door een eigen zin met de reden.
+- Paragraaf 1 en 2 hebben elk twee herschreven zinnen, paragraaf 3 heeft er één. Paragraaf 4 en 5 hebben er elk vier. In de bijlage gaat het om de herkomstregel.
+
+
+WAT IK NIET HEB KUNNEN TOETSEN
+
+- Of de wijzigingen passen bij het LOP 2024, het AI-GO-raamwerk, de afspraken van de LOOBK-werkgroep en de 9D-lens. Die documenten had ik niet.
+- De gegevens van de bronnen in je concept, zoals uitgever en vindplaats.
+- Liu, Wang en Wijma (2026) schreven een perspectiefartikel. Hun voorstellen zijn nog niet getest.
+- Het experiment van Bastani et al. (2025) ging over wiskunde op middelbare scholen in Turkije. Of het effect in het hbo even groot is, is niet onderzocht.
+- Over het leereffect van AI-simulaties in het hbo heb ik weinig onderzoek gevonden. Daarom vraagt paragraaf 4.4 om het leereffect te meten.
+- De vier businessmodellen van MIT CISR zijn een verwachting van de onderzoekers. Er zijn nog geen gegevens over.
+- Het begrip convergentie komt uit een trendrapport van Future Today Strategy Group. Zo’n rapport verkent de toekomst en meet geen effecten.
+- Een deel van de bronnen bestaat uit interviews en podcasts met bestuurders. Die laten verwachtingen zien, geen gemeten effecten.
+
+
+OVER DE BESTANDEN
+
+- De webpagina heeft bovenaan een knop ‘Markeer wijzigingen’. Daarmee zie je wat nieuw, aangescherpt of aangevuld is, en welke tekst verviel. Magenta is een inhoudelijke wijziging, grijs een taalkundige. Zo kun je de taalkundige wijzigingen apart beoordelen. Elk blokje in het overzicht bovenaan is één wijziging. Klik op een blokje om naar die plek te gaan. In de bijlage kun je filteren op soort wijziging.
+- In de PDF zijn alle wijzigingen al gemarkeerd, met dezelfde kleuren. Doorgehaalde tekst is verwijderd. De bijlage staat liggend.
+
+Ik bespreek de voorstellen graag met je, en met de werkgroep als je dat wilt.
+
+Met vriendelijke groet,
+
