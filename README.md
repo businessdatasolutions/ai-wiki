@@ -215,3 +215,10 @@ GitHub Pages deploys automatically from `main` via [`.github/workflows/deploy.ym
 ## Licence
 
 MIT — see [`package.json`](package.json). The wiki content and the `CLAUDE.md` schema are part of the repository and follow the same licence; the raw source material under `raw/` retains its original copyright and is included for personal scholarly use.
+
+## Related projects
+
+Checked on 2026-12-12 across all folders in `Projects` and `Documents/HAN`.
+
+- **Wiki family**: `Projects/wiki-template`, `Projects/cmr-wiki`, `Projects/finance-wiki`, `Projects/oe-wiki`, `Projects/wiki-tools`, `Projects/advisory-wiki`, `Projects/wiki-research-agent`
+  - `ai-wiki`, `cmr-wiki`, `finance-wiki` and `oe-wiki` share the Quartz design of `wiki-template`, each with its own copy of the scripts and skills. `wiki-tools` holds skills meant to be shared. `advisory-wiki` uses a different, claims-based schema without Quartz and links skills from `wiki-tools`. `wiki-research-agent` reads the `ai-wiki` checkout.
