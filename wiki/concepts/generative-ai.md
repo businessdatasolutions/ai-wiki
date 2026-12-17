@@ -3,9 +3,9 @@ type: concept
 aliases: ["GenAI", "generative AI", "generative artificial intelligence"]
 tags: [generative-ai, foundation-models, ai-adoption, ai-foundation, future-arenas]
 confidence: 0.95
-last_confirmed: "2026-11-27"
-accessed_at: "2026-11-27"
-source_count: 34
+last_confirmed: "2026-12-17"
+accessed_at: "2026-12-17"
+source_count: 35
 relationships:
   - type: uses
     target: foundation-models
@@ -262,3 +262,14 @@ In [[2026-11-19-wooldridge-stanford-hai-ai-goes-mainstream-ai100-seminar|Wooldri
 ## AI short dramas made at volume (added 2026-11-27)
 
 [[2026-11-23-afra-wang-odd-lots-town-of-vibecoders-chinese-economy|Afra Wang on Odd Lots (Nov 2026)]] describes what the guest calls China's *"industrial slop complex."* Local governments want to show Beijing they back a strategic industry, and they fund AI-generated video because it is the cheapest entry into AI. Cities with little tech history are the keenest. Her figures, given without a source: a projected 5 million AI short dramas next year, about 0.16% of AI content counted as hits, and roughly 90% of AI-content companies losing money. The hosts tie it to China's earlier cycles of state-led overcapacity.
+
+## The investment boom in a Dutch newspaper's charts (added 2026-12-17)
+
+[[2026-10-29-waterval-trouw-hoe-ai-alles-in-de-economie-verdringt|Trouw's data story on AI and the economy (Oct 2026)]] charts the investment figures under *Investment* above, and four effects beyond the labour market:
+
+- **Spending against earlier build-outs.** An estimated **3.63% of US GDP a year** for AI in 2025–2032, against 2.24% for railways (1870–1890), 1.13% for highways, 1.1% for telecom (1996–2003) and 0.5% for electrification (chart credited to economist Stijn Van Nieuwerburgh; the method behind the estimate is not given). Its private-investment chart uses Quid, the same data as the [[2026-04-30-ai-index-report-2026|AI Index 2026]] figures above, and ends near $280 billion for the US and $20 billion for Europe in 2025. [[2026-09-08-hatzius-gs-macro-impact-of-ai-gdp-productivity-jobs|Hatzius]] measures something else: AI investment's contribution to US GDP *growth* after imports, which he puts at about a tenth of a point.
+- **Where the spending lands.** Almost all US datacenters run TSMC chips made on ASML machines, and Dutch industrial output in August 2026 was 12% higher than a year earlier, more than in neighbouring countries (ABN AMRO's Albert Jan Swart).
+- **Equity concentration.** The S&P 500 rose about 13% in 2026 to early October; without the AI companies, less than half of that remained, against about +57% for an AI-winners index (Bloomberg and UBS data; values read from the chart). An analyst compares it to the dot-com bubble and names the trigger for a correction: consumers unwilling to pay for AI. [[2026-08-18-covello-gs-new-models-ai-investment-landscape|Covello]] asks the same question about enterprises.
+- **Prices and rates.** Datacenters compete with consumer electronics for memory chips: a PlayStation 5 Pro averaged €900.48 on 1 June and €1,572.39 on 15 October 2026 (Tweakers). Hyperscaler borrowing competes with government borrowing: US 10-year yields rose above 5%, and ING analysts attribute about 20% to the AI boom. The article's chart label and text disagree on whether that is 20% of the yield or of its rise.
+
+A newspaper's compilation of third-party charts, each with a named source; no new measurement beyond its commissioned Dutch starter-vacancy figures, which are on [[ai-employment-effects]]. Confidence unchanged at the cap.

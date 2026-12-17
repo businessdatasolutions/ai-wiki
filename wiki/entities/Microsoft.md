@@ -5,9 +5,9 @@ aliases: ["Microsoft", "Microsoft Corporation", "Microsoft Visual Studio", "Micr
 tags: [microsoft, azure, azure-devops, visual-studio-code, vs-code, github-parent, copilot, responsible-ai, azure-sre-agent, openai-partner, developer-tools, agentic-devops]
 website: "https://microsoft.com"
 confidence: 0.90
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 30
+last_confirmed: "2026-12-17"
+accessed_at: "2026-12-17"
+source_count: 32
 relationships:
   - type: employs
     target: GitHub
@@ -127,3 +127,8 @@ In [[2026-11-19-falkor-nvidia-omniverse-ai-agents-industrial-operations|Falkor's
 
 - Peli de Halleux presents GitHub Next's Agentic Workflows at GitHub Universe 2026 as an Agentic Engineer at GitHub Next, Microsoft ([[2026-11-23-de-halleux-github-universe-factory-mindset-agentic-workflows|the factory session]]).
 - Microsoft Research is the home of the Fork-and-Flush preprint (arXiv 2610.07447; work done during an internship), which forks a long-running research agent into fresh-context branches; read in [[2026-11-30-hugging-face-journal-club-idea-basins-agents|Hugging Face's journal club (Nov 2026)]].
+
+## Job cuts and datacenter borrowing in two newspapers (added 2026-12-17)
+
+- [[2026-12-16-mansoor-guardian-laid-off-in-the-ai-boom-still-betting-on-tech|The Guardian (Dec 2026)]] lists Microsoft among the tech companies that *"axe jobs and invest in AI"* in 2026. The article gives no Microsoft figures.
+- [[2026-10-29-waterval-trouw-hoe-ai-alles-in-de-economie-verdringt|Trouw (Oct 2026)]] names Microsoft with Meta as the firms taking on most of the debt for AI investment, which a Dutch analyst thinks they can easily repay, and with Meta and Amazon as hyperscalers whose borrowing pushes up US government interest rates.

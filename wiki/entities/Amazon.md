@@ -6,9 +6,9 @@ tags: [retail, cloud, ai-infrastructure, hyperscaler-parent, big-tech]
 ticker: "AMZN"
 website: "https://www.amazon.com"
 confidence: 0.83
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 12
+last_confirmed: "2026-12-17"
+accessed_at: "2026-12-17"
+source_count: 14
 ---
 
 # Amazon
@@ -85,3 +85,8 @@ SORT file.name ASC
 ## A non-voting stake in Anthropic (added 2026-11-16)
 
 In [[2026-10-28-damodaran-anthropic-ipo-valuation|Aswath Damodaran's reading of Anthropic's IPO prospectus (Oct 2026)]], Amazon and Alphabet will hold non-voting Class N shares in [[Anthropic]], with a share of profits and cash flows. The S-1 itself is not in the wiki.
+
+## Job cuts and datacenter borrowing in two newspapers (added 2026-12-17)
+
+- [[2026-12-16-mansoor-guardian-laid-off-in-the-ai-boom-still-betting-on-tech|The Guardian (Dec 2026)]] lists Amazon first among the tech companies that *"axe jobs and invest in AI"* in 2026. The article gives no Amazon figures.
+- [[2026-10-29-waterval-trouw-hoe-ai-alles-in-de-economie-verdringt|Trouw (Oct 2026)]] names Amazon with Microsoft and Meta as hyperscalers borrowing so much from investors for datacenters that the US government must offer higher interest to raise money.

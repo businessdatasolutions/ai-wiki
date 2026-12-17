@@ -3,9 +3,9 @@ type: concept
 aliases: ["dynamic capabilities", "dynamic-capabilities", "Teece dynamic capabilities", "sense seize transform"]
 tags: [dynamic-capabilities, teece, strategic-renewal, digital-transformation, microfoundations]
 confidence: 0.95
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 113
+last_confirmed: "2026-12-17"
+accessed_at: "2026-12-17"
+source_count: 114
 relationships:
   - type: supports
     target: enterprise-ai-adoption

@@ -10,6 +10,37 @@ Ordering flipped on 2026-05-12 (GH [#3](https://github.com/businessdatasolutions
 
 ---
 
+## [2026-12-17] ingest | The Guardian, "They were laid off in the AI boom. But they're still betting on tech" (Dec 2026), and Trouw, "Hoe AI alles in de economie verdringt" (Oct 2026) (2 sources, 6 charts transcribed)
+
+The user dropped two Chrome print-to-PDFs into `raw/articles/` and asked to ingest both. Neither was in the wiki.
+
+**Acquire.**
+- *Identity.* `They were laid off in the AI boom… _ The Guardian.pdf` (6 pages) is Sanya Mansoor's feature of 16 Dec 2026 in the Guardian's *Reworked* series, under a "Supported by theguardian.org" panel; it ends with a same-day correction note. `AI in economie.pdf` (20 pages) is Dirk Waterval's data story in *Trouw* of 29 Oct 2026. Its pages 1–4 are blank, where the scroll-driven opening graphic did not print. The headline, *"Hoe AI alles in de economie verdringt"*, comes from the title card on page 5; the PDF title and filename say only "AI in economie". The colophon is present, so the text is complete.
+- *No URLs.* Neither print shows the article's own address. Web search found neither; the Guardian content API refused its `test` key, the series RSS returned nothing, and trouw.nl refuses the search tool. Both source pages have no `url:`. The Guardian print's outbound links (Oracle, CNBC, the TechEquity survey, Business Insider) are listed in the raw notes.
+- *Copyright.* Both are copyrighted news, so per the NOS precedent the raw files are `-notes` files with short quotes (`fulltext_source: none`), and the PDFs were renamed to the slugs and stay local (gitignored). Trouw's six charts were read from the rendered pages at 3× (PyMuPDF): labelled values are taken as printed, the rest marked ≈. Their data is in the notes; the images (© Trouw) are not published.
+- *A discrepancy inside Trouw.* The text has ING estimating that the AI boom raised Treasury yields *"met wel 20 procent"*; the chart label says *"zo'n 20% van de rentestijging"*. The drawn band (≈1 point on ≈5.2%) fits the text. Recorded on the source page and in the notes.
+
+**Process.**
+- *Source pages.* [[2026-12-16-mansoor-guardian-laid-off-in-the-ai-boom-still-betting-on-tech]] and [[2026-10-29-waterval-trouw-hoe-ai-alles-in-de-economie-verdringt]]. Two sentences were corrected before commit: *"every interviewee"* keeps the door to tech open (true of the four laid-off workers profiled, not of the researchers), and a claim that survey respondents *"could name more than one cause"* (the article does not say).
+- *Tags.* Guardian: `digital-seizing/strategic-agility` (firms reallocating payroll to AI spending, seen from the side of those reallocated out). Trouw: none; it is macroeconomic, and `contextual/external-triggers` would be forced.
+- *Neighbour scan.* Path A (`strategic-agility`, 73 sources) and Path B (citers of [[ai-employment-effects]], 140, and [[ai-washing]], 8) filtered by topic, plus four qmd queries.
+
+| New source | Candidate | Edge | Turns on |
+| --- | --- | --- | --- |
+| Guardian | [[2026-06-22-bbc-what-if-were-wrong-about-ai-layoffs]] | `supports` 0.65 | AI washing: the market incentive vs laid-off workers' own attributions |
+| Guardian | [[2026-11-27-bloomberg-sap-plan-cut-10000-positions]] | `supports` 0.65 | software firms cutting thousands while spending on AI |
+| Guardian | [[2026-12-01-yale-budget-lab-ai-labor-market-tracker]], [[2026-12-01-kendall-nunn-yale-budget-lab-rapid-adoption-of-ai-by-firms]] | body link only | aggregate US data (CPS, JOLTS) on the same question; a different level of evidence |
+| Guardian | [[2026-06-03-falk-tsoukalas-the-ai-layoff-trap]] | none | a model of over-automation; the article does not touch demand |
+| Trouw | [[2026-04-30-ai-index-report-2026]] | `supports` 0.7 | the same Quid series: $109.1B (2024) and $285.9B (2025) match the chart's endpoints |
+| Trouw | [[2026-12-09-uwv-impact-van-ai-op-beroepen]] | `supports` 0.65 | Dutch starters; both quote Femke Cnossen |
+| Trouw | [[2026-09-08-hatzius-gs-macro-impact-of-ai-gdp-productivity-jobs]] | `supports` 0.6 | where AI equipment spending lands (US imports vs Dutch exports via ASML); the page notes that spending share and growth contribution are different measures |
+| Trouw | [[2026-08-18-covello-gs-new-models-ai-investment-landscape]] | `supports` 0.6 | whether end users pay for AI |
+| Trouw | [[2026-11-10-ai100-ai-goes-mainstream-2026]], [[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom]] | none | overlap incidental |
+
+- *Concepts* (one dated section each, `source_count` recounted, dates bumped): [[ai-employment-effects]] (140 → 142; Dutch starter vacancies by education level, the Guardian survey), [[ai-washing]] (8 → 9; *The laid-off workers' own attribution*, the first source to ask the people laid off; confidence held at 0.8), [[generative-ai]] (34 → 35; *The investment boom in a Dutch newspaper's charts*), [[dynamic-capabilities]] (113 → 114; linked via the tag, nothing else changed).
+- *Entities:* [[Amazon]] (12 → 14) and [[Microsoft]] (30 → 32), one dated section each. No new entity pages. Dangling and worth watching: Oracle, the company, now named in the body of six source pages but never an `author:`; Femke Cnossen, quoted on two (UWV via NOS, Trouw).
+- *Follow-up:* the two article URLs, to be added to both source pages when known.
+
 ## [2026-12-13] query | AI in business-management functions: status, developments, scenarios, and entry-level prospects (traceable-wiki-answer)
 
 Ran `/wqa` on a Dutch question for a first-year Bedrijfskunde lecture (week 5 discussion: why learn financial administration and arithmetic if AI does it). It asked for the current status, developments and most likely scenarios for AI across operations, commercial, innovation, legal/fiscal and supply-chain processes and the themes quality and risk, HRM, change and project management. Mid-run the user added entry-level job prospects in these domains. One `wiki-retrieve.mjs` run (English phrasing) gave 11 qmd hits and 90 candidates. The qmd stream leaned to enterprise-adoption surveys, so one index.md gap-expansion round promoted seven pages: [[2026-12-09-uwv-impact-van-ai-op-beroepen|UWV]], [[2026-12-01-wef-future-of-jobs-report-2027|WEF Future of Jobs 2027]], [[2026-10-21-stanford-del-canaries-dashboard|Canaries Dashboard]], [[2026-01-28-liu-wang-wijma-business-school-genai-entry-level-graduate-jobs|Liu, Wang & Wijma]], [[2026-09-01-cfa-institute-agentic-ai-finance-workflows-governance|CFA Institute]], [[2026-08-03-mckinsey-agentic-ai-and-the-future-of-global-business-services|McKinsey GBS]] and [[ai-deskilling]]. 14 pages were used and 83 ignored; above the usual 4–8 because of four broad facets, one added after retrieval. Hub concepts used: [[ai-employment-effects]], [[jagged-frontier]], [[ai-deskilling]].

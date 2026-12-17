@@ -3,9 +3,9 @@ type: concept
 aliases: ["AI washing", "AI-washing", "AI wash", "AI washing layoffs"]
 tags: [ai-washing, ai-employment-effects, labor-market, narrative, greenwashing, attribution, layoffs]
 confidence: 0.8
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 8
+last_confirmed: "2026-12-17"
+accessed_at: "2026-12-17"
+source_count: 9
 relationships:
   - type: part-of
     target: ai-employment-effects
@@ -113,4 +113,10 @@ The [[2026-11-10-ai100-ai-goes-mainstream-2026|AI100 2026 report]] uses the term
 ## Two guests on a WEF podcast call it out (added 2026-12-12)
 
 On the WEF's [[2026-12-09-gimbel-hart-wef-road-to-davos-future-of-jobs-2027|Road to Davos podcast about the Future of Jobs Report 2027 (Dec 2026)]], the host asks whether workers can trust employers who invest in AI and cut jobs. Coursera's CEO Greg Hart answers with the term: *"I think that there's a lot of sort of AI washing of job cuts that are actually being driven by other factors and that isn't necessarily that AI is itself delivering the productivity or efficiency. But it's a way to talk about job cuts."* [[Martha Gimbel]], executive director of [[The Budget Lab at Yale]], agrees: *"I just want to strongly associate myself with the AI washing comments. I think there has been a huge amount of this. It is not helpful on so many levels."* She places it in a wider loss of trust, where many people feel *"the compact between employer and employee has been broken"* and AI lands on top of that. Neither guest gives a figure or a named case. Like Edwards above, Gimbel is an economist who follows the data, speaking in an interview without measuring the share.
+
+## The laid-off workers' own attribution (added 2026-12-17)
+
+Every source above reads the cause from the employer's side: announcements, press counts, a register, advisers and economists. [[2026-12-16-mansoor-guardian-laid-off-in-the-ai-boom-still-betting-on-tech|The Guardian on laid-off US tech workers (Dec 2026)]] reports what the people laid off say. In a survey by TechEquity and What We Will of more than 300 current and laid-off tech workers from about 110 employers, *"almost half of laid-off workers surveyed blamed AI for losing their jobs, though even more pointed to company profits."* The article links CEO statements blaming AI to *"concerns about AI-washing, or using AI as an excuse for strategic cuts."* Its opening case shows both of Amin's kinds of cut from the SAP section in one firm. Oracle cited AI for at least some of its roughly 21,000 cuts in an annual regulatory filing, while laid-off health-division staff believed the cuts were *"largely to fund datacenters powering the AI buildout"* and that *"we were training our replacements."* Oracle did not respond to the Guardian. The survey is not nationally representative, its partner is an advocacy group, and the article does not say whether respondents could name more than one cause. It says how workers read their layoff, not how large the washing share is.
+
+Confidence unchanged at 0.8: a non-representative survey reported in a news feature.
 

@@ -3,8 +3,8 @@ type: concept
 aliases: ["AI employment effects", "AI labor effects", "AI job displacement", "AI labor market", "AI employment impact"]
 tags: [employment, labor-market, ai-displacement, automation, labor-economics, age-effects]
 confidence: 0.95
-last_confirmed: "2026-12-13"
-source_count: 140
+last_confirmed: "2026-12-17"
+source_count: 142
 relationships:
   - type: supports
     target: automation-vs-augmentation
@@ -12,7 +12,7 @@ relationships:
   - type: caused
     target: ai-deskilling
     via: "task-composition shift is one mechanism within broader employment effects"
-accessed_at: "2026-12-13"
+accessed_at: "2026-12-17"
 quality_score: 0.99
 quality_notes: ['1 near-empty section(s)']
 ---
@@ -910,3 +910,11 @@ Confidence unchanged at the cap. This is a government agency's own administrativ
 [[2026-08-24-ft-working-it-are-graduates-prepared-for-the-ai-era|FT Working It, "Are graduates prepared for the AI era?" (Aug 2026)]] shows one chart, from The National Centre for Social Research. Asked whether *"university education is not worth the amount of time and money it usually takes"*, UK respondents barely moved between 2005 and 2018. By 2025 agreement had risen from about 18% to 34% and disagreement had fallen from 46% to 22% (values read from the chart). The film links this to scarce graduate entry jobs, but the chart shows opinion, not employment, and does not separate AI from cost or other causes. FT employment columnist Sarah O'Connor still thinks university is worth it: *"what the labour market data is telling us"*, she says without naming a study, is that people with *"deep kind of domain expertise"* get the most out of AI tools.
 
 [[2026-12-11-bloomberg-randstad-van-t-noordende-ai-at-scale-2027|Randstad's chief executive on Bloomberg (Dec 2026)]] gives a recruiter's view of where the pressure falls. *"Everything with clerical, your call center, your customer service, design, marketing, those are the jobs most under pressure"*, while electricians, mechanics, mathematicians and statisticians are rising. He also sees tech hiring move out of the tech sector into banking, health care and consumer goods, as those firms implement AI *"at scale"*. His list overlaps the declining roles in the [[2026-12-01-wef-future-of-jobs-report-2027|Future of Jobs Report 2027]] and the occupations [[2026-12-09-uwv-impact-van-ai-op-beroepen|UWV]] sees in Dutch benefit claims, except clerical work, where UWV finds no visible effect. It comes from Randstad's own business, with no data shown.
+
+## Dutch starter vacancies by education level, and laid-off US tech workers (added 2026-12-17)
+
+[[2026-10-29-waterval-trouw-hoe-ai-alles-in-de-economie-verdringt|Trouw's data story on AI and the economy (Oct 2026)]] adds Dutch vacancy counts next to [[2026-12-09-uwv-impact-van-ai-op-beroepen|UWV's]] benefit claims above. Trouw commissioned them from Intelligence Group. Starter and junior vacancies rose over two years, from about 165,000 in Q4 2024 to 194,239 in Q3 2026, but more slowly than all vacancies (about 675,000 to 835,949), so the starter share fell from about 24% to 23.2% (the Q4 2024 values are read from the chart). The growth is concentrated in transport, security and defence, cleaning and construction. By education level, starter jobs at mbo or hbo level rose more than 5% and vacancies requiring a university degree fell 2.6%; the article does not give the period. It cites economist Femke Cnossen, who is also quoted on the UWV report, for an earlier finding that university graduates' job chances fell after ChatGPT arrived, with mbo and hbo less clear. Both she and Intelligence Group's Bart van der Geest say the AI effect cannot be separated from the cabinet's defence spending and new rules for flexible work. The article opens with the IMF's estimate that 40% of jobs will change or disappear, and answers: *"zover is het nu nog niet."* These are vacancy counts, not hires or employment.
+
+[[2026-12-16-mansoor-guardian-laid-off-in-the-ai-boom-still-betting-on-tech|The Guardian on laid-off US tech workers (Dec 2026)]] reports a survey by TechEquity and What We Will of more than 300 current and laid-off tech workers from about 110 employers, which the article calls not nationally representative. Unemployed respondents had been out of work for a median of five and a half months, and nearly three in 10 had searched for more than a year. The opening case is Oracle, which disclosed about 21,000 job cuts over a year and cited AI for some of them in its annual filing. Laid-off workers describe *"dead-end listings and silence from employers"* and distrust AI screening and AI interviews, the subject of *Entry level, AI on both sides of hiring* and *Older job seekers and algorithmic screening* above. Several are founding companies, partly because *"lots of companies are asking for experience as a founder"*; see *Business formation as the other side of the ledger* above. For 2026, [[2026-12-01-kendall-nunn-yale-budget-lab-rapid-adoption-of-ai-by-firms|Kendall and Nunn]] report US layoff rates in JOLTS as *"roughly stable"*: the article covers one sector's workers, the JOLTS series the whole private sector.
+
+Confidence unchanged at the cap: a newspaper's commissioned vacancy counts, and a non-representative worker survey with interviews.
