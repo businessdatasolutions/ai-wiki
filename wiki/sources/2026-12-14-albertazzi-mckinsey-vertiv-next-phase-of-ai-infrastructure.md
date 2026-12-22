@@ -76,7 +76,7 @@ A ten-minute interview on the [[McKinsey & Company]] channel, published 14 Decem
 
 ## What was actually ingested
 
-The whole video (10:12, `length_seconds: 612`) from the transcript panel, 77 auto-generated caption lines across four chapters. Only Albertazzi speaks; Sachdeva's questions are cut. ASR corrections in quotes and prose: *sidue* → CDU (coolant distribution unit); *unbidextrously* → ambidextrously; *advertive* → at Vertiv. *"What we do with purge right"* most likely refers to a Vertiv fluid-management business; it is left as the captions have it. **No stills**: an interview with no slide or chart cues.
+The whole video (10:12, `length_seconds: 612`) from the transcript panel, 77 auto-generated caption lines across four chapters. Only Albertazzi speaks; Sachdeva's questions are cut. ASR corrections in quotes and prose: *sidue* → CDU (coolant distribution unit); *unbidextrously* → ambidextrously; *advertive* → at Vertiv. *"What we do with purge right"* most likely refers to a Vertiv fluid-management business; it is left as the captions have it. **No stills**: a hand-checked pass at 3-second intervals (2026-12-22, no Gemini call) found only Albertazzi on camera, with the caption *"Giordano Albertazzi, CEO, Vertiv"*, and the four chapter cards. There are no slides or charts to publish.
 
 ## Linked entities and concepts
 

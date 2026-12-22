@@ -3,12 +3,13 @@ type: source
 kind: video
 title: "China's ‘AI wonderland’ has a hidden problem | BBC News"
 author: ["BBC News"]
-publisher: "BBC News — news report from Shenzhen by correspondent Laura Bicker, with an algorithm engineer, a former electronics-firm owner who now carries meals in an office tower, a labour agent and factory workers"
+publisher: "BBC News — news report from Shenzhen by correspondent Laura Bicker, with an AI engineer at the robotics firm DexForce, a former electronics-firm owner who now carries meals in an office tower, a labour agent and factory workers"
 url: "https://www.youtube.com/watch?v=leUgcN0Sl0Q"
 date_published: 2026-11-16
 date_ingested: 2026-12-22
-length: "~9:11 minutes (transcript ~71 lines)"
+length: "~9:11 minutes (transcript ~71 lines + 1 still)"
 raw: "../../raw/videos/chinas-ai-wonderland-has-a-hidden-problem-bbc-news.md"
+stills: "../../raw/videos/chinas-ai-wonderland-has-a-hidden-problem-bbc-news.stills.md"
 tags: [bbc, bbc-news, laura-bicker, china, shenzhen, xi-summit, ai-showcase, robotics, robot-simulation, drone-delivery, driverless-cars, workers-left-behind, gig-economy, flexible-employment, labour-market, property-crash, price-competition, manufacturing-relocation, income-decline, inequality, distribution-of-gains, news-report, news-politics]
 relationships:
   - type: supports
@@ -39,7 +40,7 @@ relationships:
 
 A 9-minute BBC News report from Shenzhen by **Laura Bicker**, published 16 November 2026, during a summit President Xi hosted in the city. The description names Trump and Putin among the guests; neither the film nor the description names the summit. The report has two halves, which it calls *"the two sides of modern China"* *(1:00)*:
 
-1. **The showcase.** Drones deliver food, cars drive themselves, and engineers program *"robot brains"* *(1:23)*. Beijing *"is betting that AI experts like Hang will drive the next chapter in this country's economy"* *(1:56)*; Hang is the robotics engineer the report profiles.
+1. **The showcase.** Drones deliver food, cars drive themselves, and engineers program *"robot brains"* *(1:23)*. Beijing *"is betting that AI experts like Huang will drive the next chapter in this country's economy"* *(1:56)*; Huang Shihua, an AI engineer at the robotics firm DexForce, is the engineer the report profiles.
 2. **The hidden problem.** Some of *"the workers who helped build the world's second largest economy are being left behind"* *(0:44)*. Incomes have fallen, secure jobs are harder to find, and 200 million people in China rely on some form of flexible work *(5:32)*.
 3. **The causes the report names are not AI.** A property crash that made households cautious, companies cutting prices and hiring fewer workers, and manufacturers moving production to cheaper labour *(6:01–6:19)*. AI enters as a fear about the future: *"the technology being built right here could add to these growing challenges"* *(7:57)*.
 4. **The distribution question.** The report's stated aim is *"to find out who benefits from this country's high-tech future"* *(1:00)*. A worker's answer: *"if the current trend continues, the government will become richer and richer, but the ordinary people will become poorer and poorer"* *(8:19)*.
@@ -48,17 +49,17 @@ A 9-minute BBC News report from Shenzhen by **Laura Bicker**, published 16 Novem
 
 ### The showcase
 
-An algorithm engineer, captioned as Hang Shiwa, works in an office full of robot limbs. His team runs simulations in which *"a robot performs a task 10 million times"*, and his job is to fix the errors that emerge *(2:10)*. He expects robots within a decade to take on *"dangerous or highly repetitive tasks"* *(2:38)*. His view of the city: *"Why did people go to America in the past? … Today, Shenzhen is the new America"* *(1:33)*.
+An algorithm engineer, captioned *"Huang Shihua, AI Engineer, DexForce"*, works in an office full of robot limbs. His team runs simulations in which *"a robot performs a task 10 million times"*, and his job is to fix the errors that emerge *(2:10)*. He expects robots within a decade to take on *"dangerous or highly repetitive tasks"* *(2:38)*. His view of the city: *"Why did people go to America in the past? … Today, Shenzhen is the new America"* *(1:33)*.
 
 The report orders coffee by drone in a park: it arrives in about 15 minutes, with a delivery fee of about 50p (75 cents) *(3:40)*. Visitors from abroad are impressed: *"I wish we had this back at home"* *(3:21)*; *"In Vietnam, we don't have such kind of delivery"* *(3:35)*.
 
 ### The other side
 
-*"Beneath the highrises, the final link in the delivery chain is still very much human"* *(4:29)*. **Miss Lou** (as captioned) used to run a small electronics firm. Now in her 50s, she and a team of *"Chinese aunties"* carry takeaway meals to desks in one of Shenzhen's largest office towers, so that delivery drivers do not lose time going up *(4:39–5:09)*. *"The market is bad now,"* with earnings at *"half or even one third of what they used to make"*; her own income has fallen from 300–400 yuan a day to 200–300 *(5:13–5:22)*.
+*"Beneath the highrises, the final link in the delivery chain is still very much human"* *(4:29)*. **Ms Lu** (as captioned) used to run a small electronics firm. Now in her 50s, she and a team of *"Chinese aunties"* carry takeaway meals to desks in one of Shenzhen's largest office towers, so that delivery drivers do not lose time going up *(4:39–5:09)*. *"The market is bad now,"* with earnings at *"half or even one third of what they used to make"*; her own income has fallen from 300–400 yuan a day to 200–300 *(5:13–5:22)*.
 
 She is one of *"the 200 million people across China now relying on some form of flexible work… For some, it offers freedom. For others, it's a fall back as secure jobs are harder to find"* *(5:32)*.
 
-In Shenzhen's industrial districts there are *"far fewer workers"* at lunch than before *(5:52)*. The narration says factory orders have declined and *"the impact of China's national strategic shift can be felt right here in Shenzhen"*. A labour agent captioned as Liha, who recruits for the remaining electronics firms, puts it as *"adjustment and transformation"* *(6:37–6:45)*. He gives a second reason for gig work: job seekers want *"to earn more and pay less tax"*, so they avoid full-time contracts *(6:55–7:02)*.
+In Shenzhen's industrial districts there are *"far fewer workers"* at lunch than before *(5:52)*. The narration says factory orders have declined and *"the impact of China's national strategic shift can be felt right here in Shenzhen"*. A labour agent, captioned *"Li Xiaohe, Job Agent"*, who recruits for the remaining electronics firms, puts it as *"adjustment and transformation"* *(6:37–6:45)*. He gives a second reason for gig work: job seekers want *"to earn more and pay less tax"*, so they avoid full-time contracts *(6:55–7:02)*. The hiring boards the camera passes at 6:35 show what is on offer. They advertise fixed-term factory work through agents: two months on one board, to 31 March on the other. Pay is 21–26 yuan an hour, and one board announces lower rates from 6 March (see [§Visual canon](#visual-canon)).
 
 Workers in the district, many of whom came from poorer provinces decades ago, describe the decline:
 
@@ -71,6 +72,27 @@ Workers in the district, many of whom came from poorer provinces decades ago, de
 The hidden problem is **distributional**: who gains from China's high-tech push, and who is left behind by the economy it is meant to replace. The report sets the AI showcase beside a labour-market slump. It does **not** show AI displacing anyone. The causes it names for the slump are the property crash, price competition, relocation of manufacturing and Covid. AI and robots appear as Beijing's chosen remedy and as the workers' fear of what comes next.
 
 This matters for how the source is used. It is evidence of the conditions into which China's AI push arrives (a weak job market, falling gig incomes, a very large flexible workforce) and of workers' fear. It is not evidence of AI-caused job loss in China.
+
+## Visual canon
+
+### 1 · Hiring boards in the industrial district
+
+![[assets/2026-11-16-bbc-news-chinas-ai-wonderland-hidden-problem/04-06m35-factory-job-board.webp|Factory hiring boards in Shenzhen]]
+
+*Still at [6:35](https://www.youtube.com/watch?v=leUgcN0Sl0Q&t=395s) from BBC News, "China's ‘AI wonderland’ has a hidden problem | BBC News".*
+
+Two agency boards. The reading and translation are this ingest's, not the BBC's.
+
+| | Left board | Right board |
+| --- | --- | --- |
+| Product | 路由器, routers | 电子烟, e-cigarettes |
+| Hiring | 200 general workers, men or women aged 16–43 | 200 general workers, men or women aged 18–42 |
+| Term | 2 months | to 31 March |
+| Pay day | the 28th | the 10th; wages also paid daily (工资日结) |
+| Hourly pay | net 26 yuan; 23 + 3 yuan for the first 100 hours, 23 yuan after | women 26, men 25; from 6 March net 22 for women, 21 for men |
+| Other | phones allowed; assembly and packing; housing, no meals | 100 yuan cash for former female employees who return |
+
+*Still vs. transcript:* the narration says orders and headcounts have fallen and that the agent recruits for electronics firms. The boards show the terms: short fixed-term contracts, hourly pay of 21–26 yuan, and a rate cut announced in advance. At ten hours a day that is 210–260 yuan (this page's arithmetic), within the 200–300 yuan a day Ms Lu says she earns now.
 
 ## How it connects
 
@@ -88,9 +110,9 @@ This matters for how the source is used. It is evidence of the conditions into w
 
 ## What was actually ingested
 
-The full auto-generated English track, 71 lines, from 0:01 to the sign-off at 9:07 of 9:11. Chinese speech is voiced over in English; quotes are that translation as spoken. Corrections in quotes: *"Since co"* → *Covid* (7:37), *"two to 300 y"* → 200–300 yuan (5:22), *"onethird"* → one third (5:13), and a comma added at 8:05. *"Vladmir"* is corrected in the description blockquote. The interviewees' names (Hang Shiwa, Miss Lou, Liha) are as the ASR heard them and are unverified; on-screen name captions, if any, were not checked. No W&W `dynamic_capabilities:` tag: the report is about workers and the national economy, not about any firm's capabilities.
+The full auto-generated English track, 71 lines, from 0:01 to the sign-off at 9:07 of 9:11. Chinese speech is voiced over in English; quotes are that translation as spoken. Corrections in quotes: *"Since co"* → *Covid* (7:37), *"two to 300 y"* → 200–300 yuan (5:22), *"onethird"* → one third (5:13), and a comma added at 8:05. *"Vladmir"* is corrected in the description blockquote. The interviewees' names are taken from the on-screen captions, checked against 1080p stills: Huang Shihua, *"AI Engineer, DexForce"* (the ASR heard *"Hang Shiwa"*); Ms Lu, *"Delivery Worker"* (*"Miss Lou"*); Li Xiaohe, *"Job Agent"* (*"Liha"*). The narration's *"AI experts like Hang"* (1:56) is quoted as *"like Huang"*. No W&W `dynamic_capabilities:` tag: the report is about workers and the national economy, not about any firm's capabilities.
 
-**Stills:** none. This is a news package of street footage and interviews, with no slides or charts. A targeted still search could confirm the interviewees' names from on-screen captions.
+**Stills: 1 published of 5 cut.** No Gemini credential was available, so they were picked by hand from a 2-second pass over the whole report (manifest beside the transcript). The report has no charts or slides. Four stills are name captions, cut only to check the names above. The published one shows the hiring boards, read and translated in this ingest.
 
 ## Linked entities and concepts
 

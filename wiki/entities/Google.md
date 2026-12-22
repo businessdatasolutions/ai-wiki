@@ -147,7 +147,7 @@ Gemini is one of the three assistants on McKinsey's 2026 banking consumer slide:
 
 [[2026-12-21-schlangen-kolan-google-cloud-ai-coding-2026-whats-next-2027|The Google Cloud Show (Dec 2026)]], a new series on the Google Cloud Tech channel hosted by Luke Schlangen and [[Smitha Kolan]], recaps Google's 2026 in AI coding:
 
-- **Gemini 4**: Argon (October), Carbon (10 November; long migrations and security audits), Hydrogen (fast everyday model) and Neon (18 November; default for paid plans). Sundar Pichai is quoted as saying Neon reached 100 trillion API tokens in its first two weeks.
+- **Gemini 4**: Argon (October), Carbon (10 November; long migrations and security audits), Hydrogen (fast everyday model) and Neon (18 November; default for paid plans). Sundar Pichai is quoted as saying Neon reached 100 trillion API tokens in its first two weeks; his post, on screen in the episode, says this was *"50% faster than any of our prior models"* and that Google AI Ultra paid subscriptions had more than doubled since Gemini 4 launched.
 - **Nano Banana 3** (preview; targeted edits, layers, editable SVG output), and the **Gemini agent** rolling out to businesses, with *minis*: team agents with their own identity and email address.
 - **[[Antigravity]]**'s first year, and **Firebase AI Logic** joining on-device Gemini Nano, Apple's Foundation Models and cloud Gemini in one SDK.
 - **Gemma 4** (26B) cited by a guest as an open model good enough to run on a laptop.

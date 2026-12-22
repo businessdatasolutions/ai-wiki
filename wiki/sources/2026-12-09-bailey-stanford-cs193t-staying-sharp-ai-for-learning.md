@@ -8,8 +8,9 @@ url: "https://www.youtube.com/watch?v=RMt6D0oxBDg"
 date_recorded: 2026-11-17
 date_published: 2026-12-09
 date_ingested: 2026-12-22
-length: "~1:00:17 (transcript 473 lines, human-curated captions; no chapters)"
+length: "~1:00:17 (transcript 473 lines + 7 stills, human-curated captions; no chapters)"
 raw: "../../raw/videos/staying-sharp-how-to-use-ai-for-learning-stanford-cs193t-lecture-8-with-cynthia-bailey.md"
+stills: "../../raw/videos/staying-sharp-how-to-use-ai-for-learning-stanford-cs193t-lecture-8-with-cynthia-bailey.stills.md"
 tags: [stanford-online, cs193t, thinking-with-ai, cynthia-bailey, ai-for-learning, learning-science, blooms-taxonomy, herbert-simon, transfer, productive-struggle, expectation-failure, personal-trainer-metaphor, course-design, assessment, ai-dependency-log, no-delegation-zones, novice-vs-expert, skill-atrophy, ai-disclosure, disclosure-norms, reciprocity, model-cards, system-prompts, higher-education]
 dynamic_capabilities:
   - digital-transforming/improving-digital-maturity
@@ -106,11 +107,123 @@ Her examples (34:28–37:48): *"Here's my draft … What are the weakest parts? 
 
 Her guideline: *"If transparency about your AI use would upset the people you interact with, it's probably not a good idea to use AI for that thing, whether you're disclosing or not"* (50:57). She discloses her one AI-generated slide image, made with [[Google]]'s Nano Banana 2.1.
 
-**What to disclose** (52:03–54:54), with replicability as the standard: the model and version; the nature of the use (copyediting, or the whole text, or the analysis and charts); ethical considerations, for example when an LLM judges sentiment in research data; an affirmation of the author's responsibility; and the steps taken to review the work. Her example statement, from a disclosure-guidance website she shows but does not name: *"During the preparation of this work, the authors used ChatGPT-4 CoPilot in order to copyedit the manuscript. After using these tools, the authors reviewed and edited the content as needed."*
+**What to disclose** (52:03–54:54), with replicability as the standard: the model and version; the nature of the use (copyediting, or the whole text, or the analysis and charts); ethical considerations, for example when an LLM judges sentiment in research data; an affirmation of the author's responsibility; and the steps taken to review the work. Her example statement, which the slide credits to *"Scandanavian [sic] University Press advice to authors"* (she shows the link but does not name it aloud): *"During the preparation of this work, the authors used ChatGPT-4 CoPilot in order to copyedit the manuscript. After using these tools, the authors reviewed and edited the content as needed. The authors take full responsibility for the content of the publication."*
 
 **Why it has to be a community norm** (55:03–56:57). Without forms, formats and expectations, *"doing it one-off yourself really calls more attention to you,"* which is *"inherently shaming and silencing."* Standard disclosure *"puts everyone on a level playing field."* Whatever one thinks of AI use, *"silence about AI use is never healthy"* (55:55). She extends this to journalism and to political ads that use generated images.
 
 **Reciprocity** (56:57–59:53). *"If faculty want students to cite AI use in their work, we should be willing to label use of AI in our course materials"* (57:19), even where the rules rationally differ for experts and learners. AI companies owe users more: [[Anthropic]] publishes its Claude system prompts and most vendors do not; **model cards**, proposed by Margaret Mitchell and Timnit Gebru when they worked on responsible AI at Google, would disclose training data, algorithm, copyright provenance, bias benchmarks across race, gender, culture and geography, and intended or prohibited uses.
+
+## Visual canon
+
+Seven slides, in lecture order, hand-picked (see *What was actually ingested*). Bailey reads most slide text aloud; these are the ones that carry something the narration does not.
+
+### 1 · Roles AI could play in learning
+
+![[assets/2026-12-09-bailey-stanford-cs193t-staying-sharp-ai-for-learning/01-05m32-roles-ai-could-play-and-guideline.webp|Bubble sketch of roles AI could play in learning, with the guideline]]
+
+*Still at [5:32](https://www.youtube.com/watch?v=RMt6D0oxBDg&t=332s) from Stanford Online, "Staying Sharp: How to Use AI for Learning | Stanford CS193T Lecture 8 with Cynthia Bailey".*
+
+*"Using AI for studying could mean a wide range of things, with varying degrees of positive and negative impact on learning."* The sketch: feedback generator, copy editor, reading summary generator, grader, practice question generator, accessibility aid, brainstormer, concept explainer, debate spar partner, search engine / identify sources.
+
+> **GUIDELINE:** To maximize learning, your use of AI should make you: spend *more* time, work *harder*, and struggle *more* than you would have otherwise.
+
+*Still vs. transcript:* the narration calls it *"this little brainstorm sketch"*; the roles and their arrangement are on screen only.
+
+### 2 · The gap, on Bloom's pyramid
+
+![[assets/2026-12-09-bailey-stanford-cs193t-staying-sharp-ai-for-learning/02-20m01-blooms-taxonomy-the-gap.webp|Bloom's taxonomy with brackets marking the gap in the exam example]]
+
+*Still at [20:01](https://www.youtube.com/watch?v=RMt6D0oxBDg&t=1201s) from Stanford Online, "Staying Sharp: How to Use AI for Learning | Stanford CS193T Lecture 8 with Cynthia Bailey".*
+
+- If the exam appears to only test whether you can **apply** the formulae that were taught, as a learner you might *very reasonably* expect that your approach of having Chat make practice exams that you then solve yourself did not shortchange your learning.
+- Meanwhile, the instructor for this class grumbles that "students these days" fall below expectations, blames AI.
+
+> **The Gap:** What's really going on in our example scenario is that neither side has strong awareness of what the assessment had *actually* been achieving in the past and why, and so there is no communication about that or fresh design to preserve it.
+
+Two brackets on the pyramid (Bloom's Taxonomy as revised in 2001, illustration by Tidema): the old exam preparation spans apply to create; preparing from AI-made practice exams spans understand to apply.
+
+*Still vs. transcript:* the narration makes the argument; the brackets put it in one picture.
+
+### 3 · Bridging the gap
+
+![[assets/2026-12-09-bailey-stanford-cs193t-staying-sharp-ai-for-learning/03-24m54-bridging-the-gap.webp|Two columns of what faculty and students need to do]]
+
+*Still at [24:54](https://www.youtube.com/watch?v=RMt6D0oxBDg&t=1494s) from Stanford Online, "Staying Sharp: How to Use AI for Learning | Stanford CS193T Lecture 8 with Cynthia Bailey".*
+
+| What faculty need to do | What students need to do |
+| --- | --- |
+| Reflect on what the "real" (unstated) contracts and norms of the past have been, and what purposes they served | Realize that artifacts you create were never the point (*"as a programming instructor, I do not need a 5,000th copy of the code for Breakout game"*) |
+| Cultivate increased awareness and intentionality about learning goals and how they connect to exercises and assessments | Build the skill of seeing beyond the surface of the instructions to the purposes behind it (even if your instructor is not very clear in communicating them) |
+| Clearly communicate that with learners: not just what to do but why, and which forms of "how" are likely to lead to the desired outcomes | Design your study practices, possibly including use of AI, around exercising the desired Bloom's taxonomy levels |
+| Be willing to adapt to new realities | Ask! It's ok to ask for the communication you need |
+| Build trust that you have learners' best interests in mind | |
+
+*Still vs. transcript:* she polls the students on the faculty column before revealing it; the slide is the full list.
+
+### 4 · Prompts that make you work harder
+
+![[assets/2026-12-09-bailey-stanford-cs193t-staying-sharp-ai-for-learning/04-37m08-prompts-that-make-you-work-harder.webp|Five example prompts that make the learner work harder]]
+
+*Still at [37:08](https://www.youtube.com/watch?v=RMt6D0oxBDg&t=2228s) from Stanford Online, "Staying Sharp: How to Use AI for Learning | Stanford CS193T Lecture 8 with Cynthia Bailey".*
+
+1. *"Here is my draft. What are the weakest parts? Do not suggest fixes, just tell me which parts need my attention next."*
+2. *"Interview me on this topic and push until you find the limits where I no longer know what I'm talking about."*
+3. *"Here is my draft, and the bibliography. Suggest at least 5 relevant sources that I overlooked."*
+4. *"I'm interviewing for a fellowship opportunity tomorrow. Here is my resume and a description of the opportunity. What are the 10 toughest questions I might get that challenge my work and qualifications? Make it a role-play, so when I answer to defend myself, you can further probe the issue."*
+5. *"Here is my draft. One guy on my committee is unreasonably strict and always finds things to criticize no matter how strong the work. Anticipate at least 10 pieces of negative feedback he might give if I turned this in as-is."*
+
+*Still vs. transcript:* the narration builds them one at a time; the slide has all five verbatim.
+
+### 5 · Novice delegation vs expert delegation
+
+![[assets/2026-12-09-bailey-stanford-cs193t-staying-sharp-ai-for-learning/05-47m32-novice-vs-expert-delegation.webp|Novice versus expert delegation with Claude Code]]
+
+*Still at [47:32](https://www.youtube.com/watch?v=RMt6D0oxBDg&t=2852s) from Stanford Online, "Staying Sharp: How to Use AI for Learning | Stanford CS193T Lecture 8 with Cynthia Bailey".*
+
+Example:
+
+- Across 30+ years of experience, I've written certain types of software code hundreds or thousands of times, and taught ~10,000 students how to do so.
+- A student at College X is just learning how to write that type of software code for the first time.
+- **Both of us use Claude Code to write that type of code 5 times this week, same task, same frequency.**
+
+> **Q:** Do those 5 instances have the same impact on the student that they have on me?
+
+Banner: *Responsible use of AI is a moving target as your experience level changes.*
+
+*Still vs. transcript:* the narration gives the case; the *30+ years* of experience is on screen only.
+
+### 6 · Revisiting the roles
+
+![[assets/2026-12-09-bailey-stanford-cs193t-staying-sharp-ai-for-learning/06-48m48-revisiting-the-roles.webp|The roles sketch with production roles added and a rating question]]
+
+*Still at [48:48](https://www.youtube.com/watch?v=RMt6D0oxBDg&t=2928s) from Stanford Online, "Staying Sharp: How to Use AI for Learning | Stanford CS193T Lecture 8 with Cynthia Bailey".*
+
+The roles sketch from slide 4, with three production roles added: *take an outline and generate writing*, *take an outline and generate slides*, *generate a first draft, to undergo human revision*.
+
+- On a scale from "always fine" to "never acceptable," where would you rate these?
+- Do your ratings differ for novices vs. experts?
+
+*Still vs. transcript:* she poses the question and gives no ratings of her own; the slide shows which roles are on the table.
+
+### 7 · Writing a disclosure statement
+
+![[assets/2026-12-09-bailey-stanford-cs193t-staying-sharp-ai-for-learning/07-52m03-writing-a-disclosure-statement.webp|How to write a disclosure statement, with an example and a nutrition label]]
+
+*Still at [52:03](https://www.youtube.com/watch?v=RMt6D0oxBDg&t=3123s) from Stanford Online, "Staying Sharp: How to Use AI for Learning | Stanford CS193T Lecture 8 with Cynthia Bailey".*
+
+Be specific:
+
+- Name the model and version.
+- Identify nature of the use and specific tasks.
+- Note any ethical considerations.
+- Affirm your responsibility as the author for all contents of the work, and explain steps you took to shoulder the responsibility (e.g., reviewing AI output).
+
+> **EXAMPLE:** "During the preparation of this work, the authors used ChatGPT-4 CoPilot in order to copyedit the manuscript. After using these tools, the authors reviewed and edited the content as needed. The authors take full responsibility for the content of the publication."
+> *Example from Scandanavian [sic] University Press advice to authors*
+
+Beside it, a U.S. nutrition facts label: disclosure as a label, not a scarlet letter.
+
+*Still vs. transcript:* the narration points to *"this website at this link"* without naming it; the slide credits Scandinavian University Press and gives the example's last sentence.
 
 ## Dynamic-capabilities reading
 
@@ -139,9 +252,9 @@ Her guideline: *"If transparency about your AI use would upset the people you in
 
 The whole lecture (1:00:17, `length_seconds: 3617`) from the transcript panel, 473 lines, which carries the human-written English CC track (punctuated, with *[INAUDIBLE]* markers for student contributions). The video has no chapters; section headings above follow the lecture's own order. No ASR corrections were needed beyond normal punctuation; quotes are verbatim.
 
-The lecture refers to earlier sessions without explaining them: an *"elephant goldfish kind of model"* of agent-written and agent-reviewed code, LLM-as-judge, and Anthropic's published system prompts. The disclosure-guidance website she recommends is shown on screen and not named.
+The lecture refers to earlier sessions without explaining them: an *"elephant goldfish kind of model"* of agent-written and agent-reviewed code, LLM-as-judge, and Anthropic's published system prompts. The disclosure-guidance website she recommends is not named aloud; the slide credits Scandinavian University Press (spelled *Scandanavian* on the slide).
 
-**Stills: optional; a targeted search would add a little.** The lecture is slide-led (*"this little brainstorm sketch of different possible roles"* at 1:33, *"on the next slide no-delegation zones"* at 42:33, *"this example we have here"* at 54:13, *"this website at this link"* at 54:30), but Bailey reads nearly all her slide text aloud, including Bloom's levels and the dependency-log questions. What only the screen has: the layout of the roles sketch, the rating scale for roles at 48:49, the students' poll answers at 26:19, and the name of the disclosure-guidance website at 54:30. A `search_stills.py` query for the disclosure example and its source would recover the one missing reference. No stills were extracted: the stills scripts need a Gemini credential, and none is configured on this machine (checked 2026-12-22).
+**Stills: 7 published, hand-picked.** No Gemini credential is configured on this machine, so the slides were found by hand: a 10-second grid over the whole lecture, read as contact sheets, with candidates cut from the 1080p stream. Bailey reads nearly all her slide text aloud, so only seven slides were cut, each carrying something the narration does not: the layout of the roles sketch and its later version with the rating question (48:48), the gap diagram, the full two-column *Bridging the gap* list, all five work-harder prompts on one screen, the novice-versus-expert slide with her *30+ years*, and the disclosure example with its source. The students' poll answers (26:19) were never on screen; she reads them from a tablet. The manifest is `raw/videos/staying-sharp-how-to-use-ai-for-learning-stanford-cs193t-lecture-8-with-cynthia-bailey.stills.md`.
 
 ## Linked entities and concepts
 

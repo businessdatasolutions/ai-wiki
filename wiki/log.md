@@ -10,6 +10,27 @@ Ordering flipped on 2026-05-12 (GH [#3](https://github.com/businessdatasolutions
 
 ---
 
+## [2026-12-22] ingest | Hand-picked stills for the 2026-12-22 batch: 40 published across 8 videos, with corrections from the screen (Stapleton, Liang, Bailey, Hoffman, Google Cloud, BBC, McKinsey FDE, Bloomberg Originals)
+
+**Trigger.** The user asked for the stills that the batch ingest had deferred ("use your own browser to get the stills"). The desktop app's browser pane was not available in this session, and there is no Gemini credential, so the stills were found by hand per CLAUDE.md §Video stills, *Without Gemini*: 360p contact sheets (10 s for slide talks, 2–3 s for edited video, 30 s for talking heads), 1 s probes where timing mattered, and cuts from the ≤1080p stream with ffmpeg. Every published still was checked against its pixels.
+
+**Per video (published / cut).** Stapleton 4/6 · Liang 15/20 · Bailey 7/7 · Hoffman 2/2 · Google Cloud 6/10 · BBC 1/5 · McKinsey FDE 0/3 · Bloomberg 5/21. No stills for Vertiv (3 s pass: one speaker and chapter cards) or the Mollick, Mastroianni and Ubl conversations (30 s grid: speakers only); their pages say so. Each video with cuts has a manifest at `raw/videos/<slug>.stills.md`; the webp files are in `wiki/assets/<page-slug>/`.
+
+**Corrections read from the screen.**
+- *Stapleton:* the hallucination rates garbled in the ASR are Neon 14.4%, Carbon 11.4%, Hydrogen 8.5% on AA-Omniscience, from Google's safety report; Citation Checker figures added.
+- *Liang:* co-author is Tylor Wu; the model's τ and θ notation added; long-run GDP is a ratio of levels. Math moved to `$$…$$`, since single-dollar math does not render.
+- *Bailey:* the disclosure example is credited on the slide to Scandinavian University Press's advice to authors.
+- *Google Cloud:* the show's own SWE-sweep table qualifies "the harness triples the model": Claude gains in its provider's harness (3.6 → 10.1), GPT-6.2 Sol loses (11.6 → 8.3). Pichai's post quoted exactly. Carried to [[agent-harness]] and [[Google]].
+- *BBC:* name captions fix three ASR names: Huang Shihua (AI engineer, DexForce), Ms Lu, Li Xiaohe (job agent). A factory hiring board shows fixed-term work at 21–26 yuan an hour, with rates cut from 6 March.
+- *McKinsey FDE:* the three speakers named from captions (Harrysson, Robson, Hürtgen) and every quote attributed by who is on screen. Carried to [[forward-deployed-engineering]], [[expert-generalist]] and [[McKinsey & Company]].
+- *Bloomberg:* the largest correction. Closing cards, on screen only and never read aloud, carry **the employee's statement** (he acknowledges taking a backup of IP he did not own, citing pressure to support his family) and **Anthropic's** (some requests violated its usage policy; safeguards strengthened; the kill-switch request re-run on Opus 5.5 was blocked and routed to a less capable model, which also refused). The page had said the film contained neither. The laptop was examined by co-founder Victor Grabow, not a forensic investigator. Reporters Jordan Robertson and Drake Bennett, co-founder Jens Brandt Nellegaard, and archive clips of Dario Amodei, Elon Musk and [[Sam Altman]] are named from captions. Claude's closing reply is quoted from the screen: a numbered refusal, not the two-line ASR version. Carried to [[Anthropic]], [[responsible-ai]] and [[agent-oversight-and-delegation]].
+
+**Privacy.** The Bloomberg film's subject is a private individual. Pages and manifests use his first name only. No frame showing his surname, profile, website or a dramatised figure of him was published. The cards that quote him give his full name, so they are transcribed, not published.
+
+**Pages touched.** 12 source pages (the 8 above plus Vertiv, Mollick, Mastroianni, Ubl); [[agent-harness]], [[forward-deployed-engineering]], [[expert-generalist]], [[responsible-ai]], [[agent-oversight-and-delegation]]; [[Google]], [[McKinsey & Company]], [[Anthropic]], [[Sam Altman]] (`source_count` 6 → 7); `index.md` bullets for 8 sources. `lint-source-count` and `lint-index-completeness` clean.
+
+**Schema.** CLAUDE.md §Video stills gains a note: for documentaries and news films, read the closing cards and the name captions. They are on screen only, and both changed this batch's pages.
+
 ## [2026-12-22] ingest | Anthropic's employment report and twelve videos: Mollick and Mastroianni (EconTalk), Liang (Stanford DEL), Bailey (Stanford CS193T), Stapleton, Ubl (Vercel), Google Cloud's year in AI coding, McKinsey on FDEs and Vertiv, Hoffman (a16z), Bloomberg Originals on Float, BBC News in Shenzhen (13 sources)
 
 **Trigger.** The user asked to ingest one PDF URL (assets.claude.com) and twelve YouTube URLs. Processed as a batch: four parallel drafting agents (EconTalk pair, research and learning, agentic development, enterprise) wrote to the scratchpad from neighbour lists the orchestrator had pulled from qmd beforehand, sequentially; one merge pass applied their proposals. The Anthropic report and the Bloomberg and BBC films were drafted in the main session.

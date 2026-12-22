@@ -7,9 +7,10 @@ publisher: "Andy Stapleton (YouTube channel) — presenter Andy Stapleton, who s
 url: "https://www.youtube.com/watch?v=86Aa8KxxnAY"
 date_published: 2026-12-21
 date_ingested: 2026-12-22
-length: "~9:13 minutes (transcript 71 ASR lines; 8 chapters)"
+length: "~9:13 minutes (transcript 71 ASR lines + 4 stills; 8 chapters)"
 raw: "../../raw/videos/researchers-are-using-gemini-for-wild-things-now-and-it-still-hallucinates.md"
-tags: [andy-stapleton, academia-insider, gemini-4, gemini-neon, gemini-carbon, gemini-hydrogen, antigravity, agent-skills, science-plugins, citation-checker, literature-review, deep-research, sub-agents, computational-experiments, neural-cellular-automata, scientific-visualisation, hallucination, abstention, effort-levels, human-in-the-loop, ai-in-research, creator-commercial-interest]
+stills: "../../raw/videos/researchers-are-using-gemini-for-wild-things-now-and-it-still-hallucinates.stills.md"
+tags: [andy-stapleton, academia-insider, aa-omniscience, swe-bench-verified, code-review, gemini-4, gemini-neon, gemini-carbon, gemini-hydrogen, antigravity, agent-skills, science-plugins, citation-checker, literature-review, deep-research, sub-agents, computational-experiments, neural-cellular-automata, scientific-visualisation, hallucination, abstention, effort-levels, human-in-the-loop, ai-in-research, creator-commercial-interest]
 relationships:
   - type: supports
     target: 2026-12-21-mollick-econtalk-bittersweet-lesson-of-ai
@@ -44,15 +45,82 @@ A nine-minute screen-recorded roundup on **Andy Stapleton**'s YouTube channel, p
 1. **Checking a paper's references.** Antigravity has a plugin section of *science skills*. Two that he recommends: a **scientific literature review** writer and **Citation Checker** (`/citation-checker`), which *"audits scientific bibliographies and fact checks attributed claims against cited papers"* (2:22). Google's announcement quotes a researcher who verified **69 references and 129 scientific claims "in minutes"**, a job *"that would have … taken me days manually"* (1:22–1:38). His advice: *"Use that right now for any papers you're thinking about publishing"* (2:31).
 2. **A 16-line deep research skill.** Published by Google on GitHub, it *"scopes out three to five angles to investigate and then has sub agents research them in parallel and comes back with verified sources"* (3:21–3:38).
 3. **Gemini doing the research.** Neon wrote code for computational experiments and *"check[ed] a simpler task before attempting a larger one"* (4:18): it reimplemented a growing neural cellular automata paper and trained it in about 23 minutes (the lizard grew from one cell and regrew after being cut), and wrote a reinforcement learning algorithm from scratch, checked it on pole balancing, then trained a four-legged robot. For communicating science: a 3D globe of 714 real subsea cables in which cutting one reroutes traffic, and an engine teardown built with *"Gemini 4 Neon with high effort"* in 2 hours 35 minutes for $56 (5:33–6:25).
-4. **Where it still fails.** A report he shows puts Neon's hallucination rate above Carbon's and well above the lightweight Hydrogen's, because *"Neon more often answers directly and less often chooses not to answer"* (6:57–7:19). In a patch-review test, a model *"accepted 10% of the wrong patches"* but also *"rejected 33% of the correct ones"* (8:07–8:24). He closes on Google's own caveat that human-agent collaboration and domain expertise are what make these tools safe.
+4. **Where it still fails.** A page he shows, citing Google's safety report, gives Neon a **14.4%** hallucination rate on the AA-Omniscience knowledge test (no internet, no lookups), against **11.4%** for the flagship Carbon and **8.5%** for the lightweight Hydrogen, because *"Neon more often answers directly and less often chooses not to answer"* (6:57–7:37). The patch-review figures come from a preregistered arXiv paper on AI code reviewers: **Gemini 4 Neon at high effort** accepted only 10% of wrong patches but rejected 33% of correct ones, and Claude Opus 5.5 at high effort accepted 41% of the wrong ones (8:01–8:24). He closes on Google's own caveat that human-agent collaboration and domain expertise are what make these tools safe. The screen settles the numbers the narration garbles; see [Visual canon](#visual-canon).
 
 ## The limitations, as stated
 
-This is the part of the video with the most wiki value, and the part least clear in the audio.
+This is the part of the video with the most wiki value. The audio garbles it; the screen does not, and the figures below are read from the stills (verified 2026-12-22).
 
-- **Hallucination rate.** As heard: *"Neon hallucinated at a rate of 14.4% higher than the carbon and uh much higher than the lightweight models hydrogen 8.5"* (7:03). The likeliest reading is that Neon's rate is 14.4%, Carbon's is lower, and Hydrogen's is 8.5%, but the ASR cannot settle whether 14.4% is Neon's rate or a gap. The report, whose source is not named (a person he calls *"Penchan"* is credited with the observation), says *"this rate is still low."* The explanation is the useful part: the stronger model declines to answer less often, so it hallucinates more.
-- **More effort is not automatically better.** *"Going with the assumption that a lot of people do which is more effort is better … and also if we say the leading model is better quite often we're sort of lulled … into this false sense of security"* (7:42–8:07). The patch-review figures come next, but he introduces them as *"a test of a different model"* and then names Neon. The description attributes them to the effort setting. Which model and which setting the 10% and 33% belong to is unclear.
+- **Hallucination rate.** As heard: *"Neon hallucinated at a rate of 14.4% higher than the carbon and uh much higher than the lightweight models hydrogen 8.5"* (7:03). On screen (7:37), a page headed "AI Lab" (the narration credits *"Penchan"*) reads: *"on the AA-Omniscience knowledge test, which runs with no internet and no lookups, Google's safety report measured Neon's hallucination rate at 14.4%, higher than the flagship Carbon (11.4%) and the lightweight Hydrogen (8.5%). The report says this rate is still low."* So 14.4% is Neon's own rate, not a gap, and Carbon's 11.4% is never said aloud. The original source is Google's safety report, read here second-hand. The explanation is the useful part: the stronger model declines to answer less often, so it hallucinates more.
+- **More effort is not automatically better.** *"Going with the assumption that a lot of people do which is more effort is better … and also if we say the leading model is better quite often we're sort of lulled … into this false sense of security"* (7:42–8:07). The screen shows where the numbers come from (8:01): *More Effort or a Different Model? How AI Code Reviewers Handle Plausible-but-Wrong Patches* (Shen, Zhang, Zhang and Wang, arXiv:2611.33639, v2 of 6 December 2026, preregistered). It ran 1,800 reviews of 90 agent-written Django patches from SWE-bench Verified (51 wrong, 39 correct) by 20 reviewer settings: 12 models from 6 families at up to 4 effort levels, in Claude Code and Cursor. *"Neither guess held in full."* Effort helped *"only up to a point"*: Claude Opus 5.5 at high effort still accepted 41% of the wrong patches, high was not shown better than medium, and max caught no more than high. *"Claude reviewers are lenient but precise; Gemini and GPT are strict but trigger-happy: Gemini 4 Neon at high effort accepted only 10% of the wrong patches but rejected 33% of the correct ones. No setting was a reliable gate."* The 10% and 33% therefore belong to one model at one setting, and the paper's point is a trade-off between families, not that more effort backfires.
+- **How well the Citation Checker itself does.** Not in the narration, but on screen twice. Google's announcement (1:13) gives Gemini 4 Carbon 74.1% precision and 90.8% recall for picking out the attributed claims, and 95.1% precision and 76.2% recall (86.0% accuracy) for judging whether the cited source supports each one. Google's guidance page (8:29) reports 90.2% precision and 70.1% recall with Gemini 4 Argon on 17 papers with 969 references, 74 of them problematic. Both are vendor figures on small samples; the recall figures mean roughly one problem in four or five goes unflagged.
 - **Google's caveat.** He reads Google's guidance for Citation Checker: *"verifying whether a nuanced claim is genuinely supported by a cited reference is often a fuzzy task that requires domain judgment"* (8:40–8:57). His own conclusion: *"we are in a stage right now where it's still agent and human collaboration that actually makes these really powerful"* (9:06). Earlier: *"in science and research, the hallucination stuff is so damaging if it gets into your published research"* (7:26).
+
+## Visual canon
+
+Four stills, hand-picked (see *What was actually ingested*). Each one carries numbers the narration skips or garbles.
+
+### 1 · Citation Checker, measured by Google
+
+![[assets/2026-12-21-stapleton-researchers-using-gemini-still-hallucinates/02-01m13-citation-checker-metrics-and-testimonial.webp|Google's Citation Checker post with Gemini 4 Carbon metrics and a researcher testimonial]]
+
+*Still at [1:13](https://www.youtube.com/watch?v=86Aa8KxxnAY&t=73s) from Andy Stapleton, "Researchers Are Using Gemini for Wild Things Now (And It Still Hallucinates)".*
+
+*"The claim entailment check is broken into two primitives:"*
+
+| Step | What it does | Gemini 4 Carbon |
+| --- | --- | --- |
+| Attributed Claim Identification | *"Distilling the verbatim claims into verifiable attributed claims with context"* | 74.1% precision, 90.8% recall, 89.1% groundedness in the citing paper |
+| Attributed Claim Verification | *"Determining whether each stated attributed claim is relevant or logically supported by the matched source material"* | 95.1% precision, 76.2% recall, 86.0% accuracy, *"reaching saturation with respect to inter-rater agreement"* |
+
+Below it, the testimonial he reads: Eva Akurut, PhD student at the African Center of Excellence in Bioinformatics and Data-Intensive Sciences, Makerere University, used it on a paper evaluating 39 clinical trials for neoantigen discovery in small cell lung cancer, *"to analyze and accurately verify 69 references and 129 scientific claims in my paper in minutes, an undertaking that would otherwise take days manually."*
+
+*Still vs. transcript:* the narration reads the testimonial only. The per-step precision and recall, the one measure of the tool's error rate on this page, are on screen only.
+
+### 2 · "What it still can't do well"
+
+![[assets/2026-12-21-stapleton-researchers-using-gemini-still-hallucinates/03-07m37-what-it-still-cant-do-well.webp|What it still can't do well, with Neon's hallucination rate on AA-Omniscience]]
+
+*Still at [7:37](https://www.youtube.com/watch?v=86Aa8KxxnAY&t=457s) from Andy Stapleton, "Researchers Are Using Gemini for Wild Things Now (And It Still Hallucinates)".*
+
+A page headed "AI Lab", section *What it still can't do well*:
+
+- *"Hallucination rate is a bit higher than the rest of the series: on the AA-Omniscience knowledge test, which runs with no internet and no lookups, Google's safety report measured Neon's hallucination rate at 14.4%, higher than the flagship Carbon (11.4%) and the lightweight Hydrogen (8.5%). The report says this rate is still low. It is higher than the other two models because Neon more often answers directly and less often chooses not to answer."*
+- *Character modeling looks cartoonish*: compared with the unreleased Claude Opus 5.6 in Blender (a Tutankhamun mask).
+- *Long tasks are expensive*: @ZryMiller's 2 hours 35 minutes at xhigh cost $56.55; Swarm uses up quota much faster than a single conversation.
+- *Antigravity reads less at once*: Neon's context in Antigravity is up to 512K tokens, while the API allows 1,048,576.
+
+*Still vs. transcript:* the narration garbles the rates into *"14.4% higher than the carbon"*. The screen shows that 14.4% is Neon's own rate, gives Carbon's 11.4%, which is never said aloud, and names the benchmark and Google's safety report as the source.
+
+### 3 · More effort or a different model?
+
+![[assets/2026-12-21-stapleton-researchers-using-gemini-still-hallucinates/04-08m01-more-effort-or-a-different-model-abstract.webp|arXiv abstract of More Effort or a Different Model, on AI code reviewers]]
+
+*Still at [8:01](https://www.youtube.com/watch?v=86Aa8KxxnAY&t=481s) from Andy Stapleton, "Researchers Are Using Gemini for Wild Things Now (And It Still Hallucinates)".*
+
+*More Effort or a Different Model? How AI Code Reviewers Handle Plausible-but-Wrong Patches*, Zax Shen, Hanling Zhang, Wenhui Zhang, Zixu Wang. arXiv:2611.33639 (cs.AI), v1 25 Nov 2026, v2 6 Dec 2026; 12 pages, 6 figures, preregistered; CC BY. From the abstract:
+
+| | |
+| --- | --- |
+| Design | 1,800 reviews of the same 90 agent-written Django patches from SWE-bench Verified by 20 reviewer settings: 12 models from 6 families at up to 4 effort levels, in Claude Code and Cursor |
+| Ground truth | Against the official fix and the strengthened SWE-ABS tests, 51 patches are wrong and 39 correct |
+| Effort | *"from low to high, every Claude model accepted fewer wrong patches, yet Claude Opus 5.5 at high effort still accepted 41% of them, high was not shown better than medium, and max caught no more than high"*; medium cost about 20% less than high, short of the preregistered 30% |
+| Families | *"Claude reviewers are lenient but precise; Gemini and GPT are strict but trigger-happy: Gemini 4 Neon at high effort accepted only 10% of the wrong patches but rejected 33% of the correct ones. No setting was a reliable gate."* |
+| Caveat | For 26 wrong patches the issue may not require what the failing test checks, and a little over half of the gains from effort and from stricter families lie there |
+
+*Still vs. transcript:* the narration names neither the paper nor its design and leaves unclear which model and setting the 10% and 33% belong to. The abstract ties them to Gemini 4 Neon at high effort and frames them as a trade-off between model families.
+
+### 4 · Google's guidance: human judgment, and a measured recall
+
+![[assets/2026-12-21-stapleton-researchers-using-gemini-still-hallucinates/06-08m29-citation-checker-guidance.webp|Citation Checker guidance on human-agent collaboration and performance metrics]]
+
+*Still at [8:29](https://www.youtube.com/watch?v=86Aa8KxxnAY&t=509s) from Andy Stapleton, "Researchers Are Using Gemini for Wild Things Now (And It Still Hallucinates)".*
+
+- The Citation Check Viewer *"highlights claims and references on the manuscript PDF and surfaces verbatim evidence to support the classification."* Reference existence is graded as a major or minor inconsistency; claims whose source is not open access or uploaded come back *'Inconclusive'*.
+- *"Human-agent collaboration is key to effective use of the audit. Verifying whether a nuanced claim is genuinely supported by a cited reference is often a fuzzy task that requires domain judgment. … Rather than replacing human judgment, our goal is to help researchers work alongside the agent …"*
+- **Performance metrics:** *"we sampled 17 papers (8 problematic flagged by GPTZero and 9 published ICLR 2026 controls) containing 969 total references (74 problematic + 895 valid). Using Gemini 4 Argon, our Citation Checker achieves 90.2% (± 0.7%) precision and 70.1% (± 1.8%) recall."*
+
+*Still vs. transcript:* the narration reads the human-judgment caveat. The evaluation set and the 70.1% recall, which means about three problematic references in ten go unflagged, are on screen only.
 
 ## How it connects
 
@@ -74,9 +142,9 @@ This is the part of the video with the most wiki value, and the part least clear
 
 The whole video (9:13, `length_seconds: 553`) from the auto-generated transcript, 71 lines in 8 chapters. The chapter at 2:37–3:18 is an advertisement for the presenter's course. The description names two of his sources, a Google DeepMind blog post on citation verification with Antigravity and the deep research skill in Google's `google-gemini/demolab` repository on GitHub; neither was fetched. The social-media posts he reads are not attributed.
 
-ASR corrections in quotes and prose: *anti-gravity* is Antigravity; *biographies* in *"audits scientific biographies"* is read as bibliographies (the description says bibliography); *neuroscellular automata* is neural cellular automata; *subc cable* is subsea cable; *tearown* is teardown; *swore spawning* is spawning. At 0:16 a user is quoted as having tried *"wave of astros and fables"* without success; this probably names other frontier models, but the words cannot be recovered and the phrase is not used.
+ASR corrections in quotes and prose: *anti-gravity* is Antigravity; *biographies* in *"audits scientific biographies"* is read as bibliographies (the description says bibliography); *neuroscellular automata* is neural cellular automata; *subc cable* is subsea cable; *tearown* is teardown; *swore spawning* is spawning. At 0:16 a user is quoted as having tried *"wave of astros and fables"* without success. The post on screen (0:11) is by Scott Armstrong, 16 November 2026: *"on my first ever Carbon prompt it solved a research problem we'd been throwing wave after wave of Astras and Fables at without success"*, so the garbled words are model names.
 
-**Stills: a targeted search would help; a full scan would not.** The video is a screen recording: tweets, Google's announcement, the GitHub skill, the globe and engine demos, and a results table (*"this person said,"* *"down here,"* *"this is what it looks like,"* *"this report says"*). Most of it the narration reads out. The exception is the limitations segment (6:46–8:24): the hallucination table and the patch-review figures are on screen, the narration garbles both, and only the pixels can say which number belongs to which model and setting. A `search_stills.py` query for that table and chart, with the report's source visible, is worth running before relying on the figures. No stills were extracted: the stills scripts need a Gemini credential, and none is configured on this machine (checked 2026-12-22).
+**Stills: 4 published of 6 cut, hand-picked.** No Gemini credential is configured on this machine, so the stills were found by hand: a 2-second pass over the whole video and a second one over the limitations segment, read as contact sheets, with candidates cut from the 1080p stream. The video is a screen recording, and most screens are read aloud; the four published stills are the ones whose numbers the narration skips or garbles. The posts, GitHub page and demo screens were left out. The manifest is `raw/videos/researchers-are-using-gemini-for-wild-things-now-and-it-still-hallucinates.stills.md`. The arXiv paper, Google's safety report and the Google DeepMind post were seen only as the video shows them, not fetched.
 
 ## Linked entities and concepts
 
@@ -90,4 +158,4 @@ ASR corrections in quotes and prose: *anti-gravity* is Antigravity; *biographies
 
 ## Scope and reliability
 
-A short creator video by someone with a commercial interest in the topic: Stapleton sells a course and community on AI for academics, advertises it in the middle of the video, and offers a free *"AI setup … (stops fake citations)"* in the description. The interest runs both ways: the enthusiasm (*"give it a go right now,"* *"Brilliant"*) promotes the tools, and the hallucination warnings promote a course sold as *"the antidote to AI slop."* Nearly every claim is second-hand: unattributed social posts, a Google testimonial, demos built by others, and a report whose source is not named. The video tests nothing itself. The 69-reference figure is a vendor testimonial with no error rate. The hallucination and patch-review numbers are the most useful content and the least reliable as heard; treat them as pointers to their source, not as data. Not tagged with `dynamic_capabilities:`: the video is about individual researchers' tools, not organisational capability.
+A short creator video by someone with a commercial interest in the topic: Stapleton sells a course and community on AI for academics, advertises it in the middle of the video, and offers a free *"AI setup … (stops fake citations)"* in the description. The interest runs both ways: the enthusiasm (*"give it a go right now,"* *"Brilliant"*) promotes the tools, and the hallucination warnings promote a course sold as *"the antidote to AI slop."* Nearly every claim is second-hand: unattributed social posts, a Google testimonial, demos built by others, and a report whose source is not named. The video tests nothing itself. The 69-reference figure is a vendor testimonial; the error rates Google gives for the tool (stills 1 and 4 below) come from its own small evaluations. The hallucination and patch-review numbers, garbled in the audio, are legible on screen; they are still second-hand, and the safety report and the arXiv paper are the sources to cite. Not tagged with `dynamic_capabilities:`: the video is about individual researchers' tools, not organisational capability.

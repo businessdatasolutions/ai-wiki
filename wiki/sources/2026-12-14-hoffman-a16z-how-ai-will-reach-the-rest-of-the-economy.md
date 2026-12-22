@@ -7,8 +7,9 @@ publisher: "a16z (The a16z Show, YouTube) — hosts Erik Torenberg (a16z) and Jo
 url: "https://www.youtube.com/watch?v=-UcrbIE1Mu0"
 date_published: 2026-12-14
 date_ingested: 2026-12-22
-length: "~59:49 minutes (transcript ~475 lines; 11 chapters)"
+length: "~59:49 minutes (transcript ~475 lines; 11 chapters + 2 stills)"
 raw: "../../raw/videos/reid-hoffman-on-how-ai-will-reach-the-rest-of-the-economy.md"
+stills: "../../raw/videos/reid-hoffman-on-how-ai-will-reach-the-rest-of-the-economy.stills.md"
 tags: [a16z, a16z-show, reid-hoffman, erik-torenberg, josh-elman, coding-agents, agentic-workflows, uneven-adoption, token-spend, transformation-not-replacement, ai-native-reinvention, manas-ai, drug-discovery, plumbing, experimentation-cost, founders, superagency, agency, universities, network-effects, durability, theory-of-capital, consumer-ai, ai-slop, public-distrust, data-centres, loss-aversion, dual-mandate, white-collar-bloodbath, cybersecurity, abliterated-models, open-weight-models, china, co-evolution, ai-companions, friendship, science-technology, vendor-adjacent]
 dynamic_capabilities:
   - strategic-renewal/business-model
@@ -109,6 +110,41 @@ On risk, *"most of those challenges are AI in the hands of humans"* *(50:05)*. A
 
 Hoffman does not think China *"increases existential risk"* *(51:07)*. The contest is over *"the influence on where goes global humanity between the American ecosystem and the Chinese ecosystem"* *(52:28–52:42)*. He calls himself *"a partisan for Western democracy,"* wants the US to partner with Europe and other democracies, and endorses a recent book's idea of **co-evolution** with China (the captions name *"Joshua Karamo"*, probably Joshua Cooper Ramo): *"it will involve a lot of competition … contestation,"* but *"as few wars as possible"* *(54:15–54:46)*.
 
+## Visual canon
+
+Both stills come from the cold open, a montage of headlines and charts that a16z's editors laid under Hoffman's *"cyber hurricane"* clip. Nobody in the conversation mentions them, so they are the channel's framing, not Hoffman's evidence.
+
+### 1 · Published vulnerabilities per year
+
+![[assets/2026-12-14-hoffman-a16z-how-ai-will-reach-the-rest-of-the-economy/01-00m06-published-vulnerabilities-cve-records-per-year.webp|Published vulnerabilities (CVE records) per year]]
+
+*Still at [0:06](https://www.youtube.com/watch?v=-UcrbIE1Mu0&t=6s) from a16z, "Reid Hoffman on How AI Will Reach the Rest of the Economy".*
+
+**Published vulnerabilities (CVE records) per year**. CVE Program · *2026 = January–September. Source: CVE.org.
+
+| Year | CVE records |
+| --- | ---: |
+| 2019 | 17,308 |
+| 2020 | 18,375 |
+| 2021 | 20,161 |
+| 2022 | 25,059 |
+| 2023 | 28,961 |
+| 2024 | 40,077 |
+| 2025 | 48,244 |
+| 2026 (Jan–Sep) | 72,812 |
+
+*Still vs. transcript:* the conversation gives no figures for the *"cyber security storm"* (TL;DR item 5). On the chart, nine months of 2026 already exceed all of 2025 by about half, after a 2019–2023 rise of about 4,000 a year. A count of published CVE records measures disclosures, not attacks, and the chart does not say how much of the rise comes from AI-assisted finding.
+
+### 2 · GDP, US vs China
+
+![[assets/2026-12-14-hoffman-a16z-how-ai-will-reach-the-rest-of-the-economy/02-00m16-gdp-us-vs-china.webp|GDP, US vs China]]
+
+*Still at [0:16](https://www.youtube.com/watch?v=-UcrbIE1Mu0&t=16s) from a16z, "Reid Hoffman on How AI Will Reach the Rest of the Economy".*
+
+**GDP, US vs China (US$ trillions)**, 2000–2025: US $30.8T, China $19.5T. Source: World Bank.
+
+*Still vs. transcript:* the China section has no numbers; the editors frame Hoffman's *"American ecosystem and the Chinese ecosystem"* contest with nominal GDP.
+
 ## Dynamic-capabilities reading
 
 - **`strategic-renewal/business-model`**: AI-native reinvention of a whole value chain (drug discovery) instead of a tool sold into the old one; the plumbing firm that wins on quote speed and pricing; new theories of durability when agents lower switching costs.
@@ -139,7 +175,7 @@ Hoffman does not think China *"increases existential risk"* *(51:07)*. The conte
 
 ## What was actually ingested
 
-The whole episode (59:49, `length_seconds: 3589`) from the transcript panel, 475 auto-generated caption lines across 11 chapters, with the hosts' questions. ASR corrections in quotes and prose: *obliterated* → abliterated (open-weight models with refusals removed; the same correction is recorded on the Chow page); *Manis AAI* / *manus* → Manas AI; *Sid Mukerjee* → Siddhartha Mukherjee; *Daario* / *DAR* → Dario Amodei; *Joshua Benjio* → Yoshua Bengio; *Tyler C* → Tyler Cowen; *Chad GBT* → ChatGPT; *Cloud* → Claude; *Reed* → Reid; *master the scale summit* → Masters of Scale summit. Not resolved, so not quoted as names: *"Joshua Karamo"* (probably Joshua Cooper Ramo), *"Hamilton College"*, *"Harwitz and Jason Academy"* (Torenberg's name for a16z's new university alternative), *"the recent pacing memos"*, and *"Dan"* at LinkedIn. **No stills**: a talking-head podcast.
+The whole episode (59:49, `length_seconds: 3589`) from the transcript panel, 475 auto-generated caption lines across 11 chapters, with the hosts' questions. ASR corrections in quotes and prose: *obliterated* → abliterated (open-weight models with refusals removed; the same correction is recorded on the Chow page); *Manis AAI* / *manus* → Manas AI; *Sid Mukerjee* → Siddhartha Mukherjee; *Daario* / *DAR* → Dario Amodei; *Joshua Benjio* → Yoshua Bengio; *Tyler C* → Tyler Cowen; *Chad GBT* → ChatGPT; *Cloud* → Claude; *Reed* → Reid; *master the scale summit* → Masters of Scale summit. Not resolved, so not quoted as names: *"Joshua Karamo"* (probably Joshua Cooper Ramo), *"Hamilton College"*, *"Harwitz and Jason Academy"* (Torenberg's name for a16z's new university alternative), *"the recent pacing memos"*, and *"Dan"* at LinkedIn. **Stills: 2 published of 2 cut.** No Gemini credential was available, so they were picked by hand: a 30-second grid over the whole episode showed only the three speakers after the cold open, and a 2-second pass and a 4-frames-a-second probe over the cold open found the two charts a16z's editors inserted there (see [§Visual canon](#visual-canon); manifest beside the transcript).
 
 ## Linked entities and concepts
 

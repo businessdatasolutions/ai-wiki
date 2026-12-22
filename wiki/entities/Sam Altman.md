@@ -6,9 +6,9 @@ tags: [sam-altman, openai-ceo, yc-ex-president, ai-washing, agi-bull, gpt-5]
 affiliation: "[[OpenAI]]"
 role: "CEO of OpenAI (since 2019); ex-President of [[Y Combinator]] (2014-2019); co-founder of Loopt"
 confidence: 0.85
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 6
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 7
 relationships:
   - type: part-of
     target: OpenAI
@@ -32,6 +32,7 @@ Surfaces in this wiki primarily for two framings:
 
 - [[2026-05-21-jones-stanford-gsb-ai-and-our-economic-future]] — cited as one of the *country-of-geniuses-in-a-data-center / FOOM-scenario* voices Jones's weak-links model is rebutting.
 - [[2026-05-22-everitt-jetbrains-deeplearningai-ai-dev-26-sf-shift-to-agentic-engineering]] — credited with the *AI washing* counter-framing on the *more code fewer people* mega-layoff narrative.
+- [[2026-12-14-bloomberg-originals-when-employees-turn-ai-against-the-company]] — an archive clip from the 16 May 2023 Senate hearing (C-SPAN), cut into Bloomberg's Float documentary next to Dario Amodei and Elon Musk: *"I expect there to be significant impact on jobs, but exactly what that impact looks like, it's very difficult to predict"* (11:35). Identified from the on-screen caption.
 
 ## Mentioned in
 
