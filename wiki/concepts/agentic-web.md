@@ -4,9 +4,9 @@ title: Agentic web
 aliases: ["agentic web", "agentic Internet", "agentic internet", "zero-click", "zero-click search", "Google Zero", "AI crawlers", "AI crawler traffic", "content licensing for AI", "pay-per-crawl", "agentic commerce", "machine payments", "x402", "agent identity", "Web Bot Auth"]
 tags: [agentic-web, aeo, answer-engines, agentic-internet, zero-click, google-zero, referral-traffic, ai-crawlers, training-crawlers, bot-traffic, content-licensing, pay-per-crawl, x402, web-bot-auth, agentic-commerce, open-web, publishers, search-to-answers, browser-agents, computer-use, agent-authentication]
 confidence: 0.75
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 16
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 17
 relationships:
   - type: depends-on
     target: ai-agents
@@ -123,6 +123,16 @@ Sections 7–9 describe the agentic web from the sides that want agents to get i
 
 The response from the agent side is to partner rather than fight. Meta, *"Turning away a personal agent means turning away the customer behind it,"* signed Walmart, Gap, Sephora and Best Buy; Shopify opened its storefronts to agents. Canal names the cost on both sides: fewer useful things agents can do, which bears on *"the perceived value of the Anthropics and the OpenAIs,"* and a more *"annoying"* web for people, with human-verification checks spreading even to grocery sites.
 
+### 11. The developer-platform side: rebuild for agents first (added 2026-12-22)
+
+[[2026-12-15-ubl-ai-native-dev-most-of-our-traffic-is-now-agents|Malte Ubl (CTO of Vercel, on AI Native Dev, Dec 2026)]] describes the shift from a site that can afford to rebuild itself. Most of vercel.com's traffic is now agents (*"not even close, predominantly agent traffic"*; no figure or definition given), because *"nobody reads docs anymore … we ask our agents questions."* He calls agents *"a P0 audience"* and draws three design consequences:
+
+- **Serve agents their format.** Converting HTML to markdown on the fly *"makes no sense if your 90 percentile user likes markdown better."* The same point as Cloudflare's `/crawl` endpoint (see *Bot share, crawl ratios, and two ways of being paid* below), made by a site owner rather than a CDN.
+- **Interfaces in agent order.** CLI and MCP server before the UI; all of them wrap one API. MCP's hard part is OAuth, so Vercel steers agents to the CLI, but chatgpt.com and claude.ai users cannot run one.
+- **Errors written for the model.** Vercel's *authentication required* pages now explain how to obtain an access token, because a person is redirected to a login and a machine needs a machine identity.
+
+His stated goal is to be the platform agents *"in the long term"* prefer, with agents voting with their feet. Klein (section 8) names Vercel among the firms accepting Browserbase's signed agent traffic, so the two positions in the debate below meet at the same company.
+
 ## Debates and supersession
 
 - **How much of the evidence is independent?** Three of the original five sources are vendors with a stake. Cloudflare sells the blocking, analytics and payment products, and HubSpot sells the marketing software for the new playbook. Cloudflare's network data is real measurement from an unusually large vantage point, but it is neither audited nor reproducible outside the company, and "traffic" is not defined. The two predictions (Ognibeni, DFI) are independent but are predictions. Four of the six sources are vendors once HubSpot's AEO session is counted. **Confidence is held at 0.75**, the ceiling the schema sets for vendor sources without independent replication. A third-party measurement of referral traffic, such as the Pew click-through study the Cloudflare deck cites as its anchor, is the ingest target that would move it. The October 2026 additions do not change this: Microsoft Advertising's survey and Human Security's traffic benchmarks (section 9) are also vendor figures without published method, and Human Security sells bot detection. [[2026-10-17-roth-verge-websites-closing-doors-to-ai-agents|The Verge (Oct 2026)]] is the first independent source, but it reports access refusals from company statements and user reports and measures no traffic, so it does not touch the referral claims that carry the cap.
@@ -134,6 +144,7 @@ The response from the agent side is to partner rather than fight. Meta, *"Turnin
 - **Who captures the relationship, from a business-model framework (added 2026-11-07).** [[2025-10-16-weill-cisr-business-models-ai-era|MIT CISR (Oct 2025)]] places capture with the firm that *represents* the customer: its Orchestrator model is paid a share of customer value. The framework assumes AI-mediated collaboration across firms and says nothing about the refusals in section 10. It is a prediction from four researchers, not a measurement. **Open.**
 - **Rails or browsers, restated (added 2026-10-30).** [[2026-10-25-tremante-cloudflare-connect-open-agentic-internet|Tremante (Cloudflare Connect, Oct 2026)]] and [[2026-10-28-hack-klein-browserbase-navigators-clickup-why-agents-keep-failing|Hack (ClickUp, on Navigators, Oct 2026)]] give the two positions in the same month: a crawl endpoint, index and payment on the site side, or a browser and credentials on the agent side. Each speaker's firm sells its route.
 - **Who captures the relationship, in banking (added 2026-12-04).** [[2026-12-03-mckinsey-global-banking-annual-review-ai-disruption-dividend|McKinsey's 2026 banking consumer survey]] gives a starting point in one industry. 74% of consumers who use AI for banking reach it through a general-purpose assistant, and 62% say they would rather get AI services from their primary bank. Stated preference and current route point in different directions. **Open.**
+- **Rails, browsers, or rebuild your own surfaces (added 2026-12-22).** [[2026-12-15-ubl-ai-native-dev-most-of-our-traffic-is-now-agents|Ubl (Vercel, Dec 2026)]] adds a third position: a site whose users are already mostly agents rebuilds its own docs, interfaces and error pages for them, without waiting for an industry rail and without asking agents to drive a browser. It is available only to sites that can afford it, which is Klein's point about the DMV and the barbershop. Ubl's firm sells the platform this argument favours, as Cloudflare's and Browserbase's do theirs. **Open.**
 
 ## Related concepts
 

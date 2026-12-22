@@ -3,9 +3,9 @@ type: concept
 title: AI-generated code quality and security
 aliases: ["AI-generated code quality", "AI code security", "slopsquatting", "package hallucination", "AI technical debt", "AI-introduced defects"]
 confidence: 0.95
-last_confirmed: "2026-12-12"
-source_count: 11
-accessed_at: "2026-12-12"
+last_confirmed: "2026-12-22"
+source_count: 13
+accessed_at: "2026-12-22"
 tags: [code-quality, security, owasp, slopsquatting, package-hallucination, technical-debt, code-smells, supply-chain, static-analysis, flat-scaling]
 relationships:
   - type: part-of
@@ -76,6 +76,7 @@ Every other measure in this corpus improves with model generation — SWE-bench 
 - **Model vintages are 2024–early 2025** across all three studies. The mechanisms should hold; the specific rates will have moved and nobody has re-measured. **Open.**
 - **Is the flat security curve a capability limit or an incentive one?** Veracode's data cannot tell whether models are unable to generate secure code or simply were never trained to put it first. [[2026-09-10-alim-pydata-ai-security-paradox-asymmetric-threats|Alim]] argues the latter, on incentive grounds: *"secure by generation does not scale financially, but remediations do pay forever."* That is a claim about vendor motives with no pricing evidence behind it. But it predicts something checkable: security would move only if a buyer paid for it at generation time. **Open.**
 - **No source here reports a human baseline.** 45% insecure and 22.7% unfixed are alarming, but the corpus contains no comparable measurement of human-authored code under the same instruments. **This is the single largest interpretive gap in the concept.**
+- **A first human baseline (added 2026-12-22).** The gap named above, no comparable measurement of human-authored code, now has one data point. [[2026-10-16-wilmers-anthropic-how-employment-is-changing-at-anthropic|Anthropic's within-person comparison]] finds no difference between agent and human code on deletion, revert and code-smell proxies. It does not measure security, it covers one firm's internal repositories with its own 2026 models, and the firm sells the agent. It does not contradict the security rates on this page, which use other instruments, but it weakens the reading that AI code is generally worse than what the same engineer would have written.
 
 ## Over-generation as a practitioner's tip, and the commit filter (added 2026-09-16)
 
@@ -125,3 +126,12 @@ The [[2026-11-10-ai100-ai-goes-mainstream-2026|AI100 2026 report]] states the co
 
 [[2026-12-10-neubig-cmu-11-768-agents-for-coding|Neubig (CMU 11-768, Dec 2026)]] explains code quality from the training side. Coding models are trained by reinforcement learning on whether tests pass, so the reward sees correctness and little else. Efficiency, for single-step code, was *"mostly not factored into training"*; NoFunEval, which also scores runtime, maintainability and security, is the exception he names. Asked why models write so many comments, he offers only hypotheses: training code has them, comments may buy thinking tokens, and providers now add a code-quality judgement to the reward. Someone in the room adds that readability judgements from human annotators feed reward models. The tests themselves are weak: loose tests pass wrong code, and tasks often leave out checks the tests make. On maintainability across many changes, he calls *"making a huge mess of the code base"* *"a big problem with some coding agents"*, the gap the SWE Milestone benchmark targets. The correct-is-not-good theme on this page has a training-time cause here: the signal rewards what the tests check.
 
+## A human baseline inside a frontier lab (added 2026-12-22)
+
+[[2026-10-16-wilmers-anthropic-how-employment-is-changing-at-anthropic|The Anthropic Institute's report on Anthropic (Oct 2026)]] compares code written by a coding agent with code written directly by the same engineer, in the same month and directory. On six proxies (lines deleted within 90 days, deletions by bug fixes, explicit reverts, new lint suppressions, new TODO/FIXME/HACK notes, new flaky-test markers) the difference is not significant; every interval includes zero. The authors add that *"AI errors may be harder to identify than human ones."* The proxies catch defects that someone noticed and removed, not security flaws nobody flagged.
+
+## Slop defined, and the reviewer turned around (added 2026-12-22)
+
+The No AI Slop Manifesto, written by speakers at a November 2026 AI engineering conference and discussed by its editor Philip Kiely on [[2026-12-21-schlangen-kolan-google-cloud-ai-coding-2026-whats-next-2027|The Google Cloud Show (Dec 2026)]], gives the corpus a definition: *"Slop is when we put less effort into making something than we ask the reader to spend understanding it. And using AI isn't slop on its own."* It names a cost this page has only implied: low-effort output moves its cost to the reviewer, the problem [[2026-06-08-vincent-coderabbit-fixing-ai-slop-managing-agents-like-mit-interns|Vincent]] answered by rejecting about 94% of incoming pull requests.
+
+Kiely also reports the direction of review reversing. In 2025 people combed model output for subtle bugs; *"now the models are being used to comb through the entire history of human-written software"* for security flaws in operating systems and networking code. It is an anecdote without figures, and it concerns finding flaws, not generating secure code, so it leaves the flat security curve above untouched. It does bear on the human-baseline gap: the code models are now auditing is human-written.

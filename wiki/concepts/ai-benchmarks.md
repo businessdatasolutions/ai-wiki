@@ -3,9 +3,9 @@ type: concept
 aliases: ["AI benchmark", "AI benchmarks", "AI evaluation", "AI evals"]
 tags: [ai-benchmarks, ai-evaluation, foundation-models, capability-reliability-gap, scar-fragmentation]
 confidence: 0.95
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 48
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 49
 relationships:
   - type: depends-on
     target: reward-hacking

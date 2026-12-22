@@ -128,6 +128,7 @@ The transcript carries a YC promotional throughline; the substantive technical c
 - [[concepts/vibe-coding]] — Tan addresses critiques explicitly (~12:00–13:30); *"yes LLMs are verbose, yes there are hallucinations, but the real measure is does it work, do customers pay; LOC is a garbage metric but nothing in the harness or the model tells it to write as many lines as possible."*
 - [[concepts/llm-wiki]] — Tan's direct citation that GBrain started from *"a knowledge wiki as well"* and extended into vector search, RRF fusion, typed knowledge graph, and an epistemology layer is the wiki's first founder-CEO confirmation of the pattern's extensibility.
 - [[concepts/ai-employment-effects]] — Hu's Anthropic-deployment-chart closing argument (50% in CS, *"giant white space"* in back-office, finance, data, academics, cybersec, customer service) names which professions are next in the agentic-disruption queue; pairs with [[2026-03-07-vitucci-onshore-next-industry-ai-will-disrupt|Vitucci/Onshore]]'s accounting-specific deep-dive.
+- [[forward-deployed-engineering]] — concept page (created 2026-12-22) on the forward-deployed engineer role, which this source discusses.
 
 ## Source quality
 

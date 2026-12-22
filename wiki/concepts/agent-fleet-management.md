@@ -3,9 +3,9 @@ type: concept
 title: Agent fleet management
 aliases: ["agent fleet management", "managing agent fleets", "agent manager", "human as agent manager", "parallel agents", "agent orchestration at scale"]
 confidence: 0.75
-last_confirmed: "2026-12-12"
-source_count: 33
-accessed_at: "2026-12-12"
+last_confirmed: "2026-12-22"
+source_count: 35
+accessed_at: "2026-12-22"
 tags: [agent-fleet, parallelism, cloud-agents, isolated-workspaces, decision-fatigue, priority-queue, span-of-control, delegation, playbooks, token-economics]
 relationships:
   - type: part-of
@@ -203,3 +203,12 @@ People work with *"one Claude"* across contexts, not a crowd of agent identities
 
 In the file, each stage names its `worker:`. Splitting the work into more sandboxes or merging it into one is framed as weighing *"latency, cost, and quality."* Warp says it ships tools to *"measure and benchmark these factories,"* but the video shows neither figures nor tools. The factory view doubles as a status board for the fleet, with run counts per stage and a banner for items waiting on a person. This is the agent layout inside the factory [[2026-10-19-lloyd-warp-what-it-takes-to-build-a-software-factory|Lloyd]] described.
 
+
+## Six agent hours per human hour (added 2026-12-22)
+
+[[2026-10-16-wilmers-anthropic-how-employment-is-changing-at-anthropic|The Anthropic Institute's report on Anthropic (Oct 2026)]] gives the first firm-wide fleet figures in the wiki. Counting only employee-directed interactive sessions (subagents pooled, waits over 30 minutes excluded, against a 40-hour human week), agent hours passed human hours in May 2026 for all employees and reached 6× by August; research organisations reached 19×. With autonomous agents included, agent hours passed human hours in March. Meta-work (building skills, specs, reviews and monitors for agents) rose from 10% to 22% of the average employee's sessions, and to 29% in infrastructure. In Slack, agents attach to one employee each: *"Agents become teams for a single employee, rather than nodes with high connectivity to many employees at once."* One engineer wrote a performance review for their Claude team.
+
+## A message board for the fleet, and five ways to run many agents (added 2026-12-22)
+
+- [[2026-12-15-ubl-ai-native-dev-most-of-our-traffic-is-now-agents|Ubl (Vercel, Dec 2026)]]: Vercel is shipping a message board for agents on its platform, neutral to the harness, with auditing and access control, because agents *"do everything they can to find a message board even if the sandbox is very much trying to not have them."* A coordination primitive offered by the hosting layer rather than built into one harness.
+- [[2026-12-21-schlangen-kolan-google-cloud-ai-coding-2026-whats-next-2027|The Google Cloud Show (Dec 2026)]]: [[Antigravity]] has *"five ways to run more than one agent: subagents, Boost, dynamic workflows, Swarm, and Teamwork."* The show predicts that in 2027 *"more than half of routine work like upgrades, security patches, and migrations will show up as finished PRs just waiting for review."* Modes listed, not described or measured.

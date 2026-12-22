@@ -82,6 +82,7 @@ Cohen expects the next three to six months to be about teams of agents, *"probab
 - [[2026-09-14-klein-browserbase-navigate-2026-keynote-agents-will-use-the-internet|Klein (Browserbase)]] — agent identity and logins, with Okta named as a partner.
 - [[2026-08-25-lukic-goydan-bcg-so-what-ai-costs-a-fortune|Lukic & Goydan (BCG)]] — shadow AI cannot be banned.
 - [[2026-10-21-lewis-nadeau-mckinsey-strategy-room-frontier-ai-cybersecurity|Lewis & Nadeau (McKinsey)]] — agents as non-human identities, and the same old-vulnerability problem.
+- [[2026-12-14-bloomberg-originals-when-employees-turn-ai-against-the-company|Bloomberg Originals (Dec 2026)]] — a case of the laptop-agent risk described here: an employee alleged to have had Claude Code copy every company repository to a personal Google Drive, with nothing outside the agent to stop or flag it.
 
 ## What was actually ingested
 

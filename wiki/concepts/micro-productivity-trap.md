@@ -3,8 +3,8 @@ type: concept
 aliases: ["micro-productivity trap", "micro-productivity-trap", "offering lock-in", "process lock-in"]
 tags: [micro-productivity-trap, AI-transformation, EBITDA, process-redesign, workflow-redesign, enterprise-ai, organizational-change-vs-tech-implementation]
 confidence: 0.95
-last_confirmed: "2026-12-13"
-source_count: 112
+last_confirmed: "2026-12-22"
+source_count: 115
 relationships:
   - type: instance-of
     target: enterprise-ai-adoption
@@ -12,7 +12,7 @@ relationships:
   - type: contradicts
     target: automation-vs-augmentation
     via: "process lock-in = automation without redesign; reinvent-the-business resists this trap"
-accessed_at: "2026-12-13"
+accessed_at: "2026-12-22"
 quality_score: 0.99
 quality_notes: ['1 near-empty section(s)']
 ---
@@ -538,3 +538,10 @@ The conclusion as UWV relays it: *"de productiviteitswinst steeds verder afneemt
 ## Platform plus AI, not recruiter plus AI (added 2026-12-13)
 
 [[2026-12-11-bloomberg-randstad-van-t-noordende-ai-at-scale-2027|Randstad's chief executive on Bloomberg (Dec 2026)]] describes his firm's way out of the trap. Randstad runs a platform where clients and talent meet, with AI agents that validate, interview and onboard candidates: *"platform plus AI versus recruiter plus AI"*. *"Just putting AI in the hands of the professionals that you have today is not going to cut it. You really need to change your model end to end."* Clients who do that *"are reaping the benefits versus just saying to everybody, well, use AI and be more productive. That's not typically how things work."* The claim is his, about his own model and unnamed clients; the interview shows no results.
+## Individual gains, a lower frontier (added 2026-12-22)
+
+[[2026-12-15-liang-stanford-del-ai-and-the-production-of-ideas|Liang at the Stanford Digital Economy Lab (Dec 2026)]] gives the trap a formal version for research, and a harsher one. The sources above say task-level gains fail to add up; her model says they can add up to less. Researchers choose how much to rely on AI, which makes each idea cheaper and better on average but more correlated with everyone else's. When only a community's best ideas count and idea quality is Gaussian, she states that access to AI lowers the expected frontier to a fixed fraction of its no-AI level in large communities, and leaves every researcher worse off. The cause is an externality: each researcher relies on AI as far as it pays privately and ignores what the correlation does to the field. With a power-law tail, the sign turns on an index that weighs the extra ideas against the lost independence. Her one-line takeaway is this page's thesis applied to science: *"we need as a community to go beyond individual level measures of AI's impact on science."* It is a theory result, and whether AI actually correlates ideas is, she says, not yet measured. See [[ai-in-research]].
+
+## Token spend up, bottom line flat, and the expert who went back to his IDE (added 2026-12-22)
+
+[[2026-10-24-mckinsey-what-is-a-forward-deployed-engineer|McKinsey's Explainer on forward-deployed engineers (Oct 2026)]] states the trap twice. As a cost: implementing AI *"for the sake of AI … will cost money. You will see token spend going up, but you won't see any bottom line impact."* As a mechanism: *"the leap from individual impact to team to full organization is just not automatically happening,"* because *"just because I can do one part of the problem faster, it doesn't mean that we've figured out how to run meetings more effectively."* It adds a case this page lacked: a senior developer whose first agentic attempt failed *"fired up the IDE"* and fixed the code by hand, and might not try again. The speaker's lesson is that expertise can make the change harder. [[2026-12-14-hoffman-a16z-how-ai-will-reach-the-rest-of-the-economy|Hoffman (a16z, Dec 2026)]] describes the economy-wide version: agent workflows outside tech are *"more individual than team."* Both are anecdotes, and the McKinsey source sells the remedy.

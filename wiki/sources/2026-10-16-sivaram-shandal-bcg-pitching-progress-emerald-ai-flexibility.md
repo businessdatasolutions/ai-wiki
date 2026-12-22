@@ -98,6 +98,7 @@ The full episode (28:30, `length_seconds: 1710`), from the creator-uploaded capt
 - [[NVIDIA]] — partner and investor; Aurora and NVIDIA Mission Control. Updated in this ingest.
 - [[concepts/foundation-models|foundation-models]] — updated in this ingest.
 - [[concepts/dynamic-capabilities|dynamic-capabilities]] — the one cell tagged above.
+- [[ai-infrastructure]] — concept page (created 2026-12-22) collecting the corpus's data-centre, power and capex claims, this source's among them.
 
 **Dangling** (single-source mention, deferred): Varun Sivaram; Emerald AI; Vinay Shandal; Stevan Jovanovic; PJM; EPRI.
 

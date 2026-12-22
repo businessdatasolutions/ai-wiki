@@ -3,9 +3,9 @@ type: concept
 aliases: ["software 3.0", "Software 3.0", "software-3.0", "LLM as computer", "LLMs as a new computer", "context window as program", "prompting as programming"]
 tags: [software-3.0, software-2.0, software-1.0, llm-paradigm, prompting, context-window, ai-engineering, karpathy]
 confidence: 0.88
-last_confirmed: "2026-09-19"
-accessed_at: "2026-11-18"
-source_count: 14
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 15
 relationships:
   - type: instance-of
     target: generative-ai
@@ -99,6 +99,7 @@ Both framings agree on the same architecture from two vantages: Karpathy describ
 - **Inspect every glue-code app for whether it's spurious in Software 3.0.** Karpathy's Menu Gen experience is a template: a working v1.0/2.0 app may be doing scaffolding work the model could now do natively.
 - **The unit of work shifts**. Time spent perfecting Python orchestrators may be better spent perfecting the prompt + context that asks the model to do the orchestration itself.
 - **Agent-native infrastructure becomes a precondition.** If your tooling, docs, and infrastructure are still written for humans, you're paying a translation tax on every Software 3.0 program. Karpathy's pet peeve: *"Why are people still telling me what to do? I don't want to do anything. What is the thing I should copy-paste to my agent?"*
+- **Agent-native infrastructure, from the platform Karpathy complained about (added 2026-12-22).** Karpathy's example of human-first infrastructure was deploying Menu Gen on Vercel. Vercel's CTO, [[2026-12-15-ubl-ai-native-dev-most-of-our-traffic-is-now-agents|Malte Ubl]], now reviews features CLI and MCP first (*"show me the CLI, show me the MCP, because that is what matters"*), treats the UI as a window onto what agents are doing, and writes instructions for the model into error pages. He adds a library pattern for code an agent can edit: shadcn's *"managed vendored software"* (copy the component into your code, upgrade it through a CLI) is *"how to work in an AI world because you want to be able to see the source code … and you're able to change it."*
 
 ### For founders
 

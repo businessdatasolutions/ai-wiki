@@ -3,9 +3,9 @@ type: concept
 aliases: ["agentic engineering", "Agentic Engineering", "agentic-engineering", "agent engineering"]
 tags: [agentic-engineering, vibe-coding, software-3.0, ai-agents, agent-harness, software-engineering, hiring, karpathy, codex-case-study]
 confidence: 0.95
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 97
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 99
 relationships:
   - type: depends-on
     target: agent-harness
@@ -401,3 +401,8 @@ Both are consultants' observations; neither gives a count.
 
 [[2026-12-08-steinberger-stanford-gsb-personal-ai-agents|Steinberger at AI@GSB (Nov 2026)]] describes how he works now. Since January the field has *"moved one way up, like the third generation of how you use agents. Now you give agents high-level goals and let them orchestrate."* His routine for a backlog of ideas: talk them through with an agent, let it ask everything it needs, then *"I'm going to bed now. You work until the morning."* A question tool that *"blocks everything"* stops that, so OpenAI built *"an async question tool so it can keep working instead of just stopping the world."* At OpenAI, he says, *"coding is more or less done"*, while deciding what to build still takes people who care. Much of the remaining craft is pushing models past their defaults: they *"assume that you wrote the other stuff"* and fit new code around it, so he tells them *"This is all slop. This is all yours. Clean this up."* [[2026-09-02-github-podcast-demystifying-ai-terms-loop-engineering-squads-harness|The GitHub Podcast]] credits him with *"stop prompting your agents, design loops"*; he does not use that phrase in this talk.
 
+## Judgment as the job, tasks handed off, and trying instead of deliberating (added 2026-12-22)
+
+- **Judgment becomes the main job.** [[2026-12-21-schlangen-kolan-google-cloud-ai-coding-2026-whats-next-2027|The Google Cloud Show (Dec 2026)]] makes it a prediction for 2027: *"As agents write more of the code, our value shifts to deciding what's worth building, what good looks like, and what's ready to merge. So that means the code gets cheaper to write, but knowing what to build doesn't."* It comes from the No AI Slop Manifesto's line *"there will always be alpha in reviewing something."* [[2026-10-16-wilmers-anthropic-how-employment-is-changing-at-anthropic|Anthropic's hiring data]] shows the same shift already happening in one firm: interviewers comment more on autonomy and judgment, less on domain expertise.
+- **From chatting to handing off.** The same show: *"In 2027, we will stop chatting with agents step by step and start handing off entire tasks,"* run overnight or in the cloud. [[Antigravity]] already offers five ways to run several agents (subagents, Boost, dynamic workflows, Swarm, Teamwork). A vendor's forecast about its own product.
+- **Try it rather than decide in your head.** [[2026-12-15-ubl-ai-native-dev-most-of-our-traffic-is-now-agents|Ubl (Vercel, on AI Native Dev, Dec 2026)]]: people should *"stop relying on their head too much and always come to decisions with having tried it,"* because the hesitation *"comes from a world of pre-abundance in what you can try."* And to managers who drifted from code: they *"probably kept exactly the right skills that are now the most important ones"* for directing agents, the [[agent-fleet-management]] claim from a platform CTO.

@@ -5,9 +5,9 @@ aliases: ["OpenAI"]
 tags: [openai, ai-lab, foundation-models, chatgpt, gpt-4, gpt-5, codex, agentic-engineering, sora, custom-gpts, public-benefit-corporation, nonprofit-foundation]
 since: 2015
 confidence: 0.95
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 75
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 77
 relationships:
   - type: published-by
     target: 2025-10-05-patwardhan-et-al-openai-gdpval

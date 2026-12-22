@@ -4,9 +4,9 @@ kind: organization
 aliases: ["AI Native Dev", "AI Native DevCon"]
 tags: [ai-native-dev, ai-native-devcon, conference, harness-engineering, team-design]
 confidence: 0.75
-last_confirmed: "2026-07-09"
-accessed_at: "2026-07-09"
-source_count: 2
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 3
 relationships:
   - type: authored-by
     target: 2026-06-19-lopopolo-ai-native-devcon-harness-engineering
@@ -31,6 +31,12 @@ The wiki holds two sources from the June 2026 edition, spanning two distinct alt
 
 Together these give the wiki its first two-source view of a single AI-engineering conference across both the *how agents execute* and *how humans reorganize around them* layers — a useful structural pairing distinct from [[DeepLearningAI]]'s AI Dev 26 (educator/keynote-plus-practitioner-track altitude) or [[Y Combinator]]'s Startup School (founder/accelerator altitude).
 
+## The podcast, and who runs it (added 2026-12-22)
+
+The channel also carries **The AI Native Dev**, a weekly podcast *"for developers and engineering leads at the cutting edge of AI and agentic coding,"* hosted by **Guy Podjarny** and **Simon Maple** and *"brought to you by Tessl, the package manager for Skills and Context"* (producer Tom Dowler). Tessl also hosts monthly meetups at its London office. The episode's ad gives the conference's run: a sold-out first London edition in June 2026, a second New York edition in November 2026, and London again on 7–9 June 2027. Source: the intro and outro of [[2026-12-15-ubl-ai-native-dev-most-of-our-traffic-is-now-agents|the Malte Ubl episode]] (ASR; "AI Devcon" in the transcript is read as AI Native DevCon).
+
+So the channel is a vendor-run outlet. Read its talks and interviews as practitioner content selected and framed by a company that sells tooling for agent context.
+
 ## Mentioned in
 
 ```dataview
@@ -43,4 +49,4 @@ SORT file.name ASC
 ## Open questions
 
 - **Conference scale and curation** — the wiki has no first-party data on AI Native DevCon's size, format, or how speakers are selected; useful context for calibrating how representative its two ingested talks are of the broader event.
-- **Organizer identity** — not yet established in the wiki (unclear whether AI Native Dev is an independent media outlet, a vendor-run event, or community-organized).
+- **Organizer identity** — *answered 2026-12-22:* the channel, podcast and conference are run by Tessl; see *The podcast, and who runs it* above.

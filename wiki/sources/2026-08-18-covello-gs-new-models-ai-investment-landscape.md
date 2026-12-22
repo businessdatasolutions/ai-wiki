@@ -98,6 +98,7 @@ The interview has a single organising question and everything else hangs off it.
 - Entities: [[Goldman Sachs]] (publisher and employer of both speakers).
 - Concepts: [[micro-productivity-trap]], [[enterprise-ai-adoption]], [[agent-harness]], [[open-source-ai]], [[ai-sovereignty]], [[small-language-models]], [[warner-wager-process-model]].
 - **Dangling** (single-source mention, deferred): **Jim Covello** (also named on the companion source, but as a cited colleague rather than an author — promotes on a third citation), **Sharmin Mossavar-Rahmani**, **Geoffrey Hinton** (quoted), **Investment Strategy Group**, **Global Equity Research**.
+- [[ai-infrastructure]] — concept page (created 2026-12-22) collecting the corpus's data-centre, power and capex claims, this source's among them.
 
 ## Source quality
 

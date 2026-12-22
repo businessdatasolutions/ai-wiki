@@ -3,9 +3,9 @@ type: concept
 aliases: ["AI agent", "AI agents", "agentic AI", "autonomous agents", "agent", "agents"]
 tags: [ai-agents, agentic-ai, generative-ai, automation, ai-deployment]
 confidence: 0.95
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 99
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 100
 relationships:
   - type: instance-of
     target: generative-ai

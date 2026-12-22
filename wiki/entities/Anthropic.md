@@ -5,9 +5,9 @@ aliases: ["Anthropic", "Anthropic PBC", "Claude"]
 tags: [anthropic, ai-lab, foundation-models, claude, public-benefit-corporation, long-term-benefit-trust]
 since: 2021
 confidence: 0.95
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 108
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 112
 ---
 
 # Anthropic
@@ -178,3 +178,10 @@ The paper keeps rubrics away from the editor but does not discuss that the edito
 On [[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Odd Lots (Dec 2026)]] Ezra Klein calls Anthropic an AI-safety company *"in the state of Greek tragedy"*: oriented to preventing a danger, and *"relentlessly bringing into existence the thing they most fear"* by racing toward recursive self-improvement. He reports that AI-safety people have soured on it since the summer. Opinion, not reporting.
 
 Claude is one of the three assistants on McKinsey's 2026 banking consumer slide: 74% of consumers who use AI for banking reach it through ChatGPT, Claude or Gemini ([[2026-12-03-mckinsey-global-banking-annual-review-ai-disruption-dividend|McKinsey Live, Dec 2026]]).
+## Studied from inside (added 2026-12-22)
+
+[[2026-10-16-wilmers-anthropic-how-employment-is-changing-at-anthropic|How Employment is Changing at Anthropic]] (The Anthropic Institute, October 2026) is the wiki's first first-party source on Anthropic as an employer, built on internal hiring, telemetry, output, survey, calendar and Slack data. Junior share of technical hires 27% → 9%; agent hours 6× human hours by August 2026; commits per engineer 5.1×; meta-work 10% → 22% of sessions; meetings +20%; hiring managers weighting autonomy and judgment over domain expertise. The company has tripled in size in a year and, by the report's account, *"has also not ceded executive control to its models."* This partly answers the open question above about the lack of a primary source on Anthropic itself.
+
+## Named in an alleged insider theft (added 2026-12-22)
+
+[[2026-12-14-bloomberg-originals-when-employees-turn-ai-against-the-company|Bloomberg Originals (Dec 2026)]] reports that an engineer at the Danish startup Float is alleged to have used [[Claude Code]] to copy the company's intellectual property to his personal Google Drive. The film states that Anthropic, whose servers received every prompt, did not alert Float, and reports no comment from Anthropic. The same batch holds [[2026-10-16-wilmers-anthropic-how-employment-is-changing-at-anthropic|Anthropic's report on its own use]], where agent-heavy work comes with monitors and reviews that Float's single engineer lacked.

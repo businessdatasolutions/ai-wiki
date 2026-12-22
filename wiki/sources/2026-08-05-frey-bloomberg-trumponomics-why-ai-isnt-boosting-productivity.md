@@ -73,6 +73,7 @@ The full auto-generated (ASR) English caption track (662 segments, consistent wi
 - [[concepts/ai-benchmarks|ai-benchmarks]] — the AlphaGo reversal as a case where superhuman benchmark performance did not survive a distribution shift.
 - [[concepts/open-source-ai|open-source-ai]] — open weights as the sovereignty route for countries behind the frontier, and export controls as the cause of China's open-weight position.
 - [[concepts/enterprise-ai-adoption|enterprise-ai-adoption]] — the adoption-rate-versus-adoption-quality distinction.
+- [[concepts/ai-in-research|ai-in-research]] — inventive output up, breakthrough innovation down: the long trend that page sets against AI's individual gains (linked 2026-12-22).
 - [[concepts/ai-employment-effects|ai-employment-effects]] — the business-dynamism and firm-entry side of the AI economy.
 - [[concepts/strategic-foresight|strategic-foresight]] — the exploration-versus-scaling institutional cycle, and the separate-condenser framing of where the next discontinuity would have to come from.
 - [[concepts/dynamic-capabilities|dynamic-capabilities]] — the two cells tagged above.

@@ -3,8 +3,8 @@ type: concept
 aliases: ["durable skills", "future-ready skills", "21st century skills", "21st-century skills", "transferable skills", "human skills"]
 tags: [durable-skills, 21st-century-skills, future-ready-skills, ai-deskilling, scalable-assessment, psychometrics, ai-evaluation, hiring-criteria, leadership-skills]
 confidence: 0.95
-last_confirmed: "2026-12-13"
-source_count: 97
+last_confirmed: "2026-12-22"
+source_count: 103
 relationships:
   - type: contradicts
     target: ai-deskilling
@@ -15,7 +15,7 @@ relationships:
   - type: depends-on
     target: ai-benchmarks
     via: "measurement methodology — Vantage and similar protocols define new benchmark types for human skills (not model capability)"
-accessed_at: "2026-12-13"
+accessed_at: "2026-12-22"
 quality_score: 1
 ---
 
@@ -465,3 +465,22 @@ Two pieces of personal advice close the film. Wavetable's founder: *"lean into t
 [[2026-08-24-ft-working-it-are-graduates-prepared-for-the-ai-era|FT Working It's film on graduates (Aug 2026)]] gives two definitions from people who teach or hire the young. Nicholas Wong of Camden Learning, at Google's London AI Campus: *"AI literacy is about learning to live in an increasingly AI-impacted world"*, *"much broader than AI is just a force for good"*. Sarah O'Connor (FT) names the one skill she is *"pretty sure we're all going to need"*: *"this ability to continue to learn and to be willing to go through the uncomfortable process of not knowing stuff and figuring it out."* PwC's Carly Pike sees entrants who are digitally proficient but have had *"disruption to some of the more traditional skills"*.
 
 [[2026-12-11-bloomberg-randstad-van-t-noordende-ai-at-scale-2027|Randstad's chief executive on Bloomberg (Dec 2026)]] puts the human part of work in the office. *"AI can do the task, and you can do that at home"*; moving an organisation forward is *"about collaboration. It's about communication. It's about empathy. It's about presentation."* He calls the WEF's figure of 64 in 100 workers needing training by 2032 too low: *"100% of workers need training by tomorrow."* Both sources name skills; neither measures them.
+
+## What hiring managers started writing down (added 2026-12-22)
+
+[[2026-10-16-wilmers-anthropic-how-employment-is-changing-at-anthropic|The Anthropic Institute's report on Anthropic (Oct 2026)]] codes the interview score cards of thousands of [[Anthropic]] hires since 2024. Comments on a candidate's creative use of AI tools roughly tripled for technical roles (from about 5% of assessments) and quadrupled for non-technical roles (from about 7%). For technical candidates the largest increases were in comments on **autonomy and judgment**, while domain expertise shrank as a share of the assessment. For non-technical candidates, customer and mission orientation rose and execution skills fell. A manager: *"I expect models to continue to be jagged, so for my team I want them to be fungible across domains."* It is the first source in the wiki that measures the shift toward durable skills in hiring decisions rather than asking executives about it.
+
+## Research taste, and ideas a model would rule out (added 2026-12-22)
+
+- [[2026-12-21-mollick-econtalk-bittersweet-lesson-of-ai|Mollick on EconTalk (Dec 2026)]]: *"Thank goodness the AI's research taste is bad,"* because his remaining edge is *"an intuition for interesting problems"*, checking results quickly and explaining them; *"those … may not be durable skills."* He does not count asking good questions as safe: fed his book, Opus 5.5 found a contradiction between chapters 2 and 8 that *"no one has ever spotted."*
+- [[2026-12-14-mastroianni-econtalk-desire-ai-future-of-work|Mastroianni on EconTalk (Dec 2026)]]: science needs *"crazy ideas, out of distribution ideas, things that will be trained out of any AI"*; a GPT trained in 1904 would have said humans cannot fly. What stays human is *"these poorly defined problems."* The host, Russ Roberts, adds trade-offs that AI cannot settle and the value of in-person experience.
+
+Both put the human edge in choosing and imagining problems. They differ on how long it lasts.
+
+## Choosing which skills to keep (added 2026-12-22)
+
+[[2026-12-09-bailey-stanford-cs193t-staying-sharp-ai-for-learning|Bailey (Stanford CS193T, December 2026)]] makes durability a personal choice: talk to people whose careers you want, keep the skills they still rely on, and let others go. An engineer may let AI make slide decks; someone heading into design should make their own every day. Her evidence that the human part still matters comes from interviews with AI superusers in software engineering: where agents write and review all the code, some engineers are still *"many times faster, more effective, more high-quality output than others."*
+
+## Orchestrating agents, and asking what's wrong (added 2026-12-22)
+
+[[2026-12-14-hoffman-a16z-how-ai-will-reach-the-rest-of-the-economy|Hoffman on the a16z Show (Dec 2026)]] on what computer-science students should learn: not a language, which is *"no longer the skill. The skill is thinking about it, orchestrating multiple agents, evaluating the inputs, managing that team … seeing what needs to be refactored … seeing if it's good enough."* The human contribution is *"what goes by taste, which is a weird name: judgment, metacognition."* For founders, the habit to keep is asking *"what's wrong with my idea,"* now of a model as well as of people. For schools, homework *"should expect the maximal and good use of AI,"* with some AI-free sessions, on the calculator precedent. [[2026-10-24-mckinsey-what-is-a-forward-deployed-engineer|McKinsey's FDE Explainer (Oct 2026)]] puts *"the ability to learn really quickly"* first among the skills of its embedded engineers.

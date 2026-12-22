@@ -3,9 +3,9 @@ type: concept
 aliases: ["expert generalist", "Expert Generalist", "expert generalists", "generalist-specialist blend"]
 tags: [expert-generalist, generalist-vs-specialist, t-shaped, fundamentals-over-tools, patterns, mechanical-sympathy, durable-skills, distributed-systems-fundamentals, hiring, llms-and-skills]
 confidence: 0.95
-last_confirmed: "2026-12-13"
-accessed_at: "2026-12-13"
-source_count: 19
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 20
 relationships:
   - type: supports
     target: durable-skills
@@ -133,3 +133,6 @@ The film's own close: *"high-tech companies are going to need deep domain specia
 ## Broader experts, in a recruiter's forecast (added 2026-12-13)
 
 [[2026-12-11-bloomberg-randstad-van-t-noordende-ai-at-scale-2027|Randstad's chief executive on Bloomberg (Dec 2026)]] expects AI to *"flatten organizations and make roles of individual professionals broader"*. His example: *"if you are a commercial person, you don't need a legal person anymore to evaluate a contract or to draft the contract."* *"The expert role is still important, but broader experts who actually know how to … put things into action is becoming much more important."* Bloomberg's card condenses it as *"Specialists going broader"*. It is a forecast from the head of a recruiting firm, with no data shown.
+## The forward-deployed engineer (added 2026-12-22)
+
+[[2026-10-24-mckinsey-what-is-a-forward-deployed-engineer|McKinsey's Explainer (Oct 2026)]] describes the FDE in this page's terms: *"a pretty generalist toolkit,"* *"a multisport athlete … or someone who's bilingual or trilingual,"* technical enough to understand the system yet able to extract *"how decisions are being made"* and *"the informal connections."* One of the three speakers puts *"the ability to learn really quickly"* above everything else. [[2026-06-17-ng-langchain-interrupt-future-of-ai-agents|Ng]] lists the same mix for people who build agent workflows: business understanding, customer-facing skill, evals and change management. A role defined by spanning specialties is the expert generalist as a job title; see [[forward-deployed-engineering]].

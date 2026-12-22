@@ -6,9 +6,9 @@ tags: [tilde-thurium, google-cloud, google-cloud-tech, ai-builder-essentials, de
 affiliation: "Google Cloud (Developer Relations)"
 role: "Developer advocate at Google Cloud; recurring presenter on the AI Builder Essentials series"
 confidence: 0.75
-last_confirmed: "2026-09-15"
-accessed_at: "2026-09-15"
-source_count: 4
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 5
 relationships:
   - type: part-of
     target: Google
@@ -28,11 +28,13 @@ Thurium's value to this wiki is that she appears at the **definitional** layer t
 
 Read together, the two sources are one argument: the July video draws the boundary, the August one populates it with the ways the loop inside it breaks. Both are vendor explainers with **no evidence of any kind** — cite Thurium for definitions and vocabulary, never for magnitudes.
 
+**As an interviewer (added 2026-12-22).** On [[2026-12-21-schlangen-kolan-google-cloud-ai-coding-2026-whats-next-2027|The Google Cloud Show (Dec 2026)]] she interviews Philip Kiely, editor of the No AI Slop Manifesto, and reads out the manifesto line the hosts take as their second prediction: *"There will always be alpha in reviewing something."* (The transcript has no speaker labels; the attribution follows the flow of the conversation.) The role is the same as in the explainers: she asks for the working definition and the practical guardrail. She also appears, interviewing Ryan Lopopolo, in [[2026-09-14-google-cloud-agent-factory-agent-harnesses-explained|The Agent Factory (Sep 2026)]].
+
 **Promotion note.** Promoted 2026-09-01 on her second appearance. She does not appear in `author:` frontmatter on either source (video sources take the *channel* as author per the schema's video convention, so the automated dangling-author check cannot see presenters), which makes this a judgement call rather than a lint result — justified by her being a **named, recurring presenter carrying quotable definitional content** in both.
 
 ## Appears in this wiki via
 
-- [[2026-07-16-baugues-thurium-google-cloud-what-is-an-agentic-harness]] · [[2026-08-25-thurium-wang-google-cloud-four-ways-loop-engineering-fails]] · [[2026-09-03-thurium-wang-google-cloud-graph-engineering-101]]
+- [[2026-07-16-baugues-thurium-google-cloud-what-is-an-agentic-harness]] · [[2026-08-25-thurium-wang-google-cloud-four-ways-loop-engineering-fails]] · [[2026-09-03-thurium-wang-google-cloud-graph-engineering-101]] · [[2026-09-14-google-cloud-agent-factory-agent-harnesses-explained]] · [[2026-12-21-schlangen-kolan-google-cloud-ai-coding-2026-whats-next-2027]]
 
 ## Mentioned in
 

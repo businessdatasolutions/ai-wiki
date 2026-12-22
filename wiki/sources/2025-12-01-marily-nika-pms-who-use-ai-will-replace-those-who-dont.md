@@ -83,7 +83,7 @@ This is consistent with the wiki's existing [[2026-05-07-chatterjee-anatomy-of-a
 
 ### Step 3 — Interactive prototype via v0
 
-Tools mentioned: **v0** (Vercel), **Lovable**, **Google AI Studio prototyping**. Marily uses v0. Prompt: `Create the UI of a smart fridge given this PRD as an input` + paste of the entire PRD.
+Tools mentioned: **v0** ([[Vercel]]), **Lovable**, **Google AI Studio prototyping**. Marily uses v0. Prompt: `Create the UI of a smart fridge given this PRD as an input` + paste of the entire PRD.
 
 Output (live demo): an "Open Fridge" dashboard in dark mode with:
 
@@ -177,7 +177,7 @@ This is the wiki's first source naming **prompt-rewriting-by-LLM as a recovery l
   - [[OpenAI]] — Sora is the cameo demo; ChatGPT is the host of Marily's custom GPT. Add this source to OpenAI's inbound set.
   - **AI Product Academy** — single-source mention; defer.
   - **Maven** — single-source mention; defer.
-  - **Vercel** (publisher of v0) — implicit, not named in the transcript; defer.
+  - **Vercel** (publisher of v0) — implicit, not named in the transcript; promoted 2026-12-22 as [[Vercel]].
 - **Products**:
   - **Perplexity** — search/reasoning tool; *Discussions and Opinions* filter is the load-bearing capability used here.
   - **ChatGPT** + **custom GPTs** — Marily's "AI Product GPT" is the named instance.

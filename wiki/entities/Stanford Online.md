@@ -6,9 +6,9 @@ tags: [stanford, education-channel, mooc, academic-lecture, online-education]
 parent: "Stanford University"
 website: "https://online.stanford.edu"
 confidence: 0.85
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 8
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 9
 ---
 
 # Stanford Online
@@ -86,3 +86,6 @@ SORT file.name ASC
 ## CS329Z Engineering AI Agents (added 2026-12-04)
 
 - [[2026-11-13-ryan-stanford-cs329z-dspy-vs-langgraph|Ryan, DSPy vs. LangGraph (CS329Z lecture 5, recorded 7 Oct 2026, published 13 Nov)]]. A practical lecture in Stanford's graduate course on engineering AI agents, taught by Diyi Yang, Michael Ryan and John Yang: live coding in DSPy and LangGraph, four open-source harnesses compared, Temporal for durable execution, and best practices for evals. The first CS329Z lecture in the wiki; CS329A, Self-Improving AI Agents, is a different course.
+## CS193T: Thinking with AI (added 2026-12-22)
+
+Another course tradition: a course on using AI well, for students of any discipline. [[2026-12-09-bailey-stanford-cs193t-staying-sharp-ai-for-learning|Lecture 8, Staying Sharp]] (recorded 17 November 2026, published 9 December) by **Cynthia Bailey**, Senior Lecturer in Computer Science, covers using AI for learning without replacing it: Bloom's taxonomy, productive struggle, an AI dependency log, no-delegation zones and disclosure norms. The three-week gap between recording and release is short for this channel.

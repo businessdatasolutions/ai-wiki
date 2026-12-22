@@ -141,6 +141,7 @@ The full ~60:38 transcript was read end-to-end. ~42 minutes of prepared talk + ~
 - [[concepts/automation-vs-augmentation]] — adds the **jobs-as-bundles-of-tasks** decomposition that lets the wiki distinguish *automation* (task-level substitution) from *augmentation* (role-level scope expansion via task-level substitution making the worker more valuable on the remaining tasks).
 - [[concepts/strategic-foresight]] — adds Jones's **multiple-internets framing** for AI ("how many internets is AI worth? Multiple internets") and the **asymmetric-timeline** observation (productivity benefits decades, catastrophic risks months-to-years).
 - [[concepts/dynamic-capabilities]] — adds the *weak-links* model as a theoretical lens on why dynamic-capabilities work is structurally hard: the un-automated tasks bottleneck the whole chain, so partial automation does not raise overall throughput unless paired with automation of the weak-link tasks too.
+- [[concepts/ai-in-research]] — the weak-link view of research: choosing questions and theories, not computation, is the bottleneck (linked 2026-12-22).
 
 ## Source quality
 

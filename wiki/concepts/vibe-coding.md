@@ -3,9 +3,9 @@ type: concept
 aliases: ["vibe coding", "Vibe coding", "vibe-coding", "vibe-code", "v-coding"]
 tags: [vibe-coding, agentic-engineering, software-3.0, ai-agents, accessibility, hobbyist-coding, karpathy, pm-tooling, prototype-as-influence-tool, december-2025-phase-change, replit, ai-native-builders, post-prompting]
 confidence: 0.95
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 40
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 44
 relationships:
   - type: instance-of
     target: software-3.0
@@ -212,3 +212,12 @@ The head of finance, hired about four months earlier, pushed to *"do it all thro
 
 Mayhew does not claim it went cleanly (*"people like making bad SQL"*), and Metaview *"built guard rails and systems so that engineers can monitor."* [[Claire Vo]] describes the engineers' new job as designing *"a system by which anybody can be successful in this codebase."* Compare Remote's Labs scaffold in [[2026-10-29-van-der-voort-bnr-remote-builds-everything-with-ai|Van der Voort]], where all internal apps share one database.
 
+## A host's vocabulary app, and code behind every research task (added 2026-12-22)
+
+[[2026-12-21-mollick-econtalk-bittersweet-lesson-of-ai|Mollick on EconTalk (Dec 2026)]]: the host, Russ Roberts, is not a programmer. He told Claude he could not remember the Hebrew words in the book he was reading and got a vocabulary app that he changes by asking: a speed slider, sentences read in phrases with the English, new words previewed before each sentence. *"I built so many … apps that changed my life."* Mollick says the research he delegates is *"all vibe coding"* underneath (code to download data, run analyses and render images), and that companies tell him *"one coder is doing the work that 300 people were doing before and they don't know what to do about that."* Both are floor-raising cases in [[2026-04-29-andrej-karpathy-from-vibe-coding-to-agentic-engineering|Karpathy's]] sense. Neither discusses quality or maintenance.
+
+## A platform sold for the internal apps, and the manifesto's line 20 (added 2026-12-22)
+
+- **The ownership problem as a market.** [[2026-12-15-ubl-ai-native-dev-most-of-our-traffic-is-now-agents|Ubl (Vercel, Dec 2026)]] gives a third answer to Skidmore's *"thousand versions"* problem above, after Remote's shared database: sell the governance. An enterprise platform head who wanted nothing two years ago told him this spring: *"I have 100 people wanting to deploy an app on my platform. I can only do 10 a year,"* each on a Kubernetes cluster costing *"$500 a week to operate that app that has 0.3 users."* Vercel added *"a governance layer on top"* and calls it its fastest-growing new revenue stream. A vendor's anecdote and claim, without figures.
+- **Unreviewed is not the same as slop.** The No AI Slop Manifesto's line 20, read by its editor Philip Kiely on [[2026-12-21-schlangen-kolan-google-cloud-ai-coding-2026-whats-next-2027|The Google Cloud Show (Dec 2026)]]: *"unreviewed output isn't always bad. One-shot prompts and vibe coding are high leverage tools."* It is YK Sugi's two-regime split above, from a manifesto whose subject is slop, and it scales review to *"the importance of the thing being reviewed."*
+- **A prediction to check in December 2027.** The same show: *"2027 will be the year where more code is shipped by non-developers than developers."*

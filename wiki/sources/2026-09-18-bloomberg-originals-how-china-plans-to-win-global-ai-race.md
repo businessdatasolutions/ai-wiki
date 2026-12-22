@@ -104,6 +104,7 @@ Both governments reject slowing down: President Trump dismisses AI-risk fears as
 - [[2026-08-18-covello-gs-new-models-ai-investment-landscape|Covello]] predicts a split in which frontier models handle high-consequence queries and open models the rest. *"You don't need God to write your emails"* is that split stated as a slogan, and Polsia is a firm acting on it.
 - [[2026-05-11-ognibeni-ai-agents-cool-demos-vs-real-revenue-china|Ognibeni]] and the film end on the same judgment: diffusion across industry, not the frontier, may be the better measure of national AI success.
 - [[2026-09-18-reuters-on-assignment-inside-chinas-ai-race|Reuters' On Assignment]], published the same day, reaches the same conclusion from correspondents in China and adds what this film lacks: how Chinese models are tested before release.
+- [[2026-11-16-bbc-news-chinas-ai-wonderland-hidden-problem|BBC News from Shenzhen (Nov 2026)]] reports from the street the shift this film charts, from property to high tech as the growth engine: households cautious after the property crash, factories relocating, and workers afraid the new industries will not need them.
 
 ## What was actually ingested
 
@@ -116,9 +117,9 @@ The creator-uploaded English caption track, 99 segments across nine chapters, co
 
 ## Linked entities and concepts
 
-- Entities: [[Anthropic]], [[OpenAI]]
+- Entities: [[Anthropic]], [[OpenAI]], [[Bloomberg Podcasts|Bloomberg Originals]] (channel; an alias of the Bloomberg Podcasts entity since 2026-12-22, when [[2026-12-14-bloomberg-originals-when-employees-turn-ai-against-the-company|a second Bloomberg Originals film]] was ingested)
 - Concepts: [[open-source-ai]], [[foundation-models]], [[ai-sovereignty]]
-- **Dangling** (single-source mention, deferred): Bloomberg Originals, Moonshot AI, Polsia.
+- **Dangling** (single-source mention, deferred): Moonshot AI, Polsia.
 
 ## Scope and reliability
 

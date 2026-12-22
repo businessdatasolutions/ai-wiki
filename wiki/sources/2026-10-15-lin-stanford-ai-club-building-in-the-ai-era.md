@@ -118,6 +118,7 @@ The full talk and Q&A (56:49, `length_seconds: 3409`), from auto-generated capti
 - [[Amazon]] — the Walmart prediction and the category-by-category discipline. Updated in this ingest.
 - [[concepts/technology-adoption-theories|technology-adoption-theories]], [[concepts/ai-sovereignty|ai-sovereignty]], [[concepts/durable-skills|durable-skills]] — updated in this ingest.
 - [[concepts/dynamic-capabilities|dynamic-capabilities]] — the two cells tagged above.
+- [[ai-infrastructure]] — concept page (created 2026-12-22) collecting the corpus's data-centre, power and capex claims, this source's among them.
 
 **Dangling** (single-source mention, deferred): Alfred Lin; Tony Xu; OpenEvidence; Zappos.
 

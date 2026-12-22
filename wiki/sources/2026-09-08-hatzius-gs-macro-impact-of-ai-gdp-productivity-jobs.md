@@ -91,6 +91,7 @@ This is the corpus's **first macroeconomic-aggregate treatment of AI from a sell
 - Entities: [[Goldman Sachs]] (publisher and employer of both speakers).
 - Concepts: [[ai-employment-effects]], [[automation-vs-augmentation]], [[enterprise-ai-adoption]], [[micro-productivity-trap]], [[warner-wager-process-model]].
 - **Dangling** (single-source mention, deferred): **Jan Hatzius**, **Sharmin Mossavar-Rahmani**, **Jim Covello** (named here, guest of the companion source — promotes to an entity if a third source cites him), **David Autor** (cited for the 1940 statistic), **Investment Strategy Group**, **Global Investment Research**.
+- [[ai-infrastructure]] — concept page (created 2026-12-22) collecting the corpus's data-centre, power and capex claims, this source's among them.
 
 ## Source quality
 

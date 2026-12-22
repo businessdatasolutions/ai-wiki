@@ -69,7 +69,7 @@ Browser use improves with coding because *"the substructure of manipulating a br
 
 ### Overrated and underrated
 
-- **Overrated: bespoke retrieval.** *"The RAG industrial complex … has been pretty much eradicated."* Better is good data in one place plus tools such as SQL or vector queries, with the agent deciding what to retrieve at runtime. He calls himself *"very bitter-lesson-pilled."*
+- **Overrated: bespoke retrieval.** *"The RAG industrial complex … has been pretty much eradicated."* Better is good data in one place plus tools such as SQL or vector queries, with the agent deciding what to retrieve at runtime. He calls himself *"very bitter-lesson-pilled"* (see [[bitter-lesson]]).
 - **Overrated: new interfaces.** He is *"net very bullish on chat"*, because *"people systematically overrate what they think their contribution to work will be."* Rather than build a dashboard for a person to read, the agent should read it and recommend.
 - **Almost there: voice.** It sounds right, but the voice model calling a smarter model mid-conversation breaks the flow.
 - **Underrated: mechanistic interpretability.** LLMs *"form a world model"* that can be influenced causally, with uses in alignment and in detecting planted behaviour in open-weight models.

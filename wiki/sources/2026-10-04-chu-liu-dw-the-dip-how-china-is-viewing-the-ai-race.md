@@ -81,6 +81,7 @@ Asked what is in it for Chinese firms, Chu says China *"missed the boat"* on ear
 - **Entities:** [[DW News]] (channel; entity page created with this ingest, its second source as author).
 - **Concepts:** [[open-source-ai]] (open weights as a geopolitical distribution strategy), [[ai-sovereignty]] (strategic autonomy for middle powers; national AI platforms built with a foreign partner).
 - **Dangling** (single-source mention, deferred): Kassandra Sundt, Claire Chu, Zongyuan Zoe Liu, Janes, Council on Foreign Relations, 01.AI, World AI Cooperation Organization.
+- [[ai-infrastructure]] — concept page (created 2026-12-22) collecting the corpus's data-centre, power and capex claims, this source's among them.
 
 ## Debates and supersession
 

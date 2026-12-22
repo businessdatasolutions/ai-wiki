@@ -203,6 +203,7 @@ The full talk and Q&A (33:33, `length_seconds: 2013`) from the transcript panel,
 - [[OpenAI]], [[Anthropic]], [[Google]], [[Microsoft]] — in the crawl-to-referral table. [[OpenAI]] is also the partner in the domain-signal trial.
 - [[concepts/agentic-web|agentic-web]], [[concepts/answer-engine-optimization|answer-engine-optimization]] — updated in this ingest.
 - [[concepts/dynamic-capabilities|dynamic-capabilities]] — the three cells tagged above.
+- [[agent-experience]] — markdown served to signed bots; agent optimisation as the new SEO (concept page created 2026-12-22).
 
 **Dangling** (single-source mention, deferred): Michael Tremante, Nieman Lab, Coinbase, People Inc., Perplexity.
 

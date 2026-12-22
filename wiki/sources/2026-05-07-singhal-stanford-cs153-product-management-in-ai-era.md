@@ -277,6 +277,7 @@ None substantive. Singhal's framing is operator-prescriptive and largely converg
 - *Career-as-chapters / 15-18-jobs-in-50-years* — Singhal's framing. Single-source.
 - *Brand-at-all-time-low / modernity-of-toolchain-as-hiring-signal* — Singhal's hiring-criteria-shift claim. Promotion candidate on second-source mention.
 - *Iteration-speed-as-moat* — convergent with Hu 2026's startup-edge claim. Two-source threshold met (Hu + Singhal); promotion candidate.
+- [[forward-deployed-engineering]] — concept page (created 2026-12-22) on the forward-deployed engineer role, which this source discusses.
 
 ## Open questions raised by this source
 

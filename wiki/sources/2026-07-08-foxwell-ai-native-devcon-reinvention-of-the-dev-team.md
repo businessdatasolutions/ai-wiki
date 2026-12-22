@@ -60,6 +60,7 @@ This is the wiki's most direct **team-and-org-design companion** to its existing
 - [[concepts/dynamic-capabilities|dynamic-capabilities]] — team-ratio experimentation and role redesign as `digital-transforming/redesigning-internal-structures` instances.
 - [[concepts/agentic-engineering|agentic-engineering]] — the org-design consequences of the practices that concept already documents at the individual-practitioner level.
 - **Dangling** (single-source mention, deferred): **Hannah Foxwell**, **Luke Marsden**, **Andrew Ng** [note: already a wiki entity via [[Andrew Ng]] — the Davos/2-PM-to-1-developer claim is a *new* attributed claim on the existing entity page, not a promotion trigger], **Sophie Weston**, **Joseph Russia** (ASR-uncertain attribution — see Source quality), **AI Native Dev** (channel — see entity promotion below).
+- [[forward-deployed-engineering]] — concept page (created 2026-12-22) on the forward-deployed engineer role, which this source discusses.
 
 ## Source quality
 

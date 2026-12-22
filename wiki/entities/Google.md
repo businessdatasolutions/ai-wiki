@@ -5,9 +5,9 @@ aliases: ["Google", "Google LLC", "Alphabet (operating subsidiary)", "Google for
 tags: [google, big-tech, hyperscaler, ai-lab, foundation-models, gemini, google-cloud, google-research, google-brain, gemini-api, file-search, multimodal-rag, notebooklm, flow, veo, ai-product-management, bfloat16, coral-edge-tpu, tensorflow, edge-ml]
 since: 1998
 confidence: 0.95
-last_confirmed: "2026-12-13"
-accessed_at: "2026-12-13"
-source_count: 47
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 52
 relationships:
   - type: published-by
     target: 2026-06-12-mcveety-hormati-google-cloud-open-knowledge-format
@@ -143,3 +143,17 @@ Gemini is one of the three assistants on McKinsey's 2026 banking consumer slide:
 ## The London AI Campus in Camden (added 2026-12-13)
 
 [[2026-08-24-ft-working-it-are-graduates-prepared-for-the-ai-era|FT Working It's film on graduates (Aug 2026)]] visits the **London AI Campus**, a pilot after-school programme in Somers Town that Google supports with Camden's local education authority, near its King's Cross office. It teaches AI literacy and prompt engineering to students from one of London's most deprived areas, with mentors from tech and large local employers. The campus director, Laura Flynn-Coley: *"It should never be determined by postcode."* A student at Neath College in the same film revises with Google's NotebookLM.
+## The year in AI coding, by Google Cloud (added 2026-12-22)
+
+[[2026-12-21-schlangen-kolan-google-cloud-ai-coding-2026-whats-next-2027|The Google Cloud Show (Dec 2026)]], a new series on the Google Cloud Tech channel hosted by Luke Schlangen and [[Smitha Kolan]], recaps Google's 2026 in AI coding:
+
+- **Gemini 4**: Argon (October), Carbon (10 November; long migrations and security audits), Hydrogen (fast everyday model) and Neon (18 November; default for paid plans). Sundar Pichai is quoted as saying Neon reached 100 trillion API tokens in its first two weeks.
+- **Nano Banana 3** (preview; targeted edits, layers, editable SVG output), and the **Gemini agent** rolling out to businesses, with *minis*: team agents with their own identity and email address.
+- **[[Antigravity]]**'s first year, and **Firebase AI Logic** joining on-device Gemini Nano, Apple's Foundation Models and cloud Gemini in one SDK.
+- **Gemma 4** (26B) cited by a guest as an open model good enough to run on a laptop.
+
+All launch figures are Google's own.
+
+## Research tools on Gemini 4 (added 2026-12-22)
+
+- [[2026-12-21-stapleton-researchers-using-gemini-still-hallucinates|Stapleton (December 2026)]]: researchers using Gemini 4 Neon, Carbon and Hydrogen through [[Antigravity]]'s science plugins, including a citation checker described in a Google DeepMind post, and a 16-line deep research skill Google published on GitHub that runs parallel sub-agents. A report he reads puts Neon's hallucination rate above the lighter models', because it declines to answer less often.

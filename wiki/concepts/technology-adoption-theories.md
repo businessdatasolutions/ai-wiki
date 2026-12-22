@@ -4,9 +4,9 @@ title: Technology adoption theories
 aliases: ["technology adoption theories", "adoption theories", "classical adoption theories", "TAM", "Technology Acceptance Model", "UTAUT", "UTAUT2", "Unified Theory of Acceptance and Use of Technology", "diffusion of innovations", "Diffusion of Innovation", "DOI theory", "Rogers' diffusion of innovations", "TOE framework", "technology-organization-environment", "technology–organization–environment framework"]
 tags: [adoption-theory, tam, utaut, diffusion-of-innovations, rogers, toe-framework, tornatzky-fleischer, information-systems-research, firm-level, individual-level, ai-adoption]
 confidence: 0.90
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 20
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 22
 relationships:
   - type: supports
     target: enterprise-ai-adoption
@@ -137,3 +137,7 @@ Two sources on reorganizing around a general-purpose technology:
 
 The Census [[Business Trends and Outlook Survey]], as analysed by [[2026-12-01-kendall-nunn-yale-budget-lab-rapid-adoption-of-ai-by-firms|Kendall and Nunn (Dec 2026)]], shows two TOE contexts in one series. **Organisational: size.** In 2026Q3, 51.9% of firms with 250 or more employees used AI in the last two weeks, against 25.2% with 1–4 employees and 23.3% with 5–9. Under the old wording the smallest firms reported more use than every class but 250+ in most quarters, the U-shape the [[2026-04-03-allen-fed-feds-note-monitoring-ai-adoption-us-economy|FEDS Note]] saw moderating. **Environmental: industry.** Adoption runs from 9.5% in agriculture to 52.5% in Information; the authors name usefulness plus *"liability and insurance concerns, consumer reaction, the difficulty of change management, and cost."* Firms also try and drop: 10.2% of adopters expect to stop within six months (Bonney et al. 2026, cited in the article), which the authors read as firms *"learning as they do so about how useful (or not) it is."* That is the firm-level version of the trialability question above. And the extensive margin depends on the instrument: 25.5% of firms here, against the 68.6% the [[2026-07-01-stanford-del-adoption-monitor|Adoption Monitor]] reports from an executive survey.
 
+## An expert who reverted, a sceptic who taught his team, and a tool that gets ignored (added 2026-12-22)
+
+- [[2026-10-24-mckinsey-what-is-a-forward-deployed-engineer|McKinsey's Explainer on forward-deployed engineers (Oct 2026)]] gives two anecdotes that fit the *Pioneers* findings above. A senior developer tried agents once, saw them fail and went back to his IDE; *"the next time … he might not even try."* That is expertise as a barrier, in line with Lenk's finding that long-tenured staff respond less. A client who said *"I don't like AI"* became, after 90 minutes of teaching on a live problem, his firm's public example of adoption and asked for his whole team to be trained: an opinion leader made, not found.
+- [[2026-12-14-hoffman-a16z-how-ai-will-reach-the-rest-of-the-economy|Hoffman on the a16z Show (Dec 2026)]] names three mechanisms without naming theories. Low **observability** of existing use: people *"don't realize they're using AI when they use Google search … Siri."* **Loss aversion** as the frame for US distrust: people worried about their current position weigh *"maybe take my job away next year"* above *"maybe we'll cure cancer at some point."* And the **incumbent who ignores the tool** (*"well I do it this way and I ignore your tool and then nothing happens"*), which leads him to build AI-native firms rather than sell to incumbents. The second is a claim about public attitudes, not employee use, and the core constructs of the four models on this page do not include it.

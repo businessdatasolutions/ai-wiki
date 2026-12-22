@@ -108,6 +108,7 @@ This report's reshape-not-replace thesis is a *descriptive* claim about what fir
 - **Promoted to entities this ingest** (second-source rule — all also author [[2026-05-06-kropp-bcg-hbr-dont-treat-ai-agents-like-employees|the BCG agents-as-employees piece]]): [[Matthew Kropp]], [[Julie Bedard]], [[Megan Hsu]]. ([[Lisa Krayer]] already an entity.)
 - **Dangling** (single-source authors, deferred): Greg Emerson (lead author, BCG MD), Viacheslav Romanov, Luis Sanchez Boedo, Diya Mohnot.
 - Concepts: [[ai-employment-effects]], [[automation-vs-augmentation]], [[durable-skills]], [[micro-productivity-trap]], [[enterprise-ai-adoption]].
+- [[forward-deployed-engineering]] — concept page (created 2026-12-22) on the forward-deployed engineer role, which this source discusses.
 
 ## Relationships
 

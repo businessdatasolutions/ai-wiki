@@ -3,9 +3,9 @@ type: concept
 aliases: ["small language model", "small language models", "SLM", "SLMs", "SLM-first", "heterogeneous agentic systems"]
 tags: [small-language-models, slm, agentic-ai, ai-agents, inference-economics, edge-deployment, quantization, model-specialization, fine-tuning, open-weight-models, tool-calling, function-calling, heterogeneous-agents]
 confidence: 0.8
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 25
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 26
 relationships:
   - type: instance-of
     target: foundation-models
@@ -177,3 +177,13 @@ The [[2026-11-10-ai100-ai-goes-mainstream-2026|AI100 2026 report]] backs the sma
 - Key Takeaway 1 expects the next phase to use *"potentially smaller models with less frequent rebuilding"*.
 
 Panel member Sara Hooker's essay *On the Slow Death of Scaling* is cited for the argument. [[2026-11-19-wooldridge-stanford-hai-ai-goes-mainstream-ai100-seminar|Wooldridge's seminar]] puts it on one slide: *"Smarter algorithms and smaller models rebuilt less often."*
+## On-device and cloud in one SDK, and routing inside a coding harness (added 2026-12-22)
+
+[[2026-12-21-schlangen-kolan-google-cloud-ai-coding-2026-whats-next-2027|The Google Cloud Show (Dec 2026)]] gives a platform vendor's version of the routing argument on this page:
+
+- **Hybrid apps.** Gemini Nano on Android (ML Kit GenAI APIs) and Apple's Foundation Models on iOS are now reachable, with cloud Gemini, through one Firebase AI Logic SDK. Local models take features that need no network, cost nothing per call and stay private; cloud models take heavy reasoning, large files, broad world knowledge and media generation.
+- **A prediction for 2027.** *"On-device and small models will handle the simple, frequent stuff like sorting, routing, and yes-or-no checks. But the big models will get called into action when you need real reasoning. Which means faster apps, more privacy, and a smaller bill."*
+- **Routing inside the harness.** Antigravity's orchestrator can *"route dynamically mid-task using Neon to plan and Hydrogen to execute"*, a frontier model for planning and a faster one for execution.
+- **Small enough for a laptop.** Philip Kiely: Gemma 4, at 26 billion parameters, would have made him *"one of the most productive developers on planet Earth"* in 2018, *"and that's a model that I can run on my laptop."*
+
+Vendor claims, without measurements of cost or quality.

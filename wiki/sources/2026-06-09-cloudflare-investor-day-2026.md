@@ -187,6 +187,7 @@ The entire deck, 193 slides, as extracted slide text. Seven slides carrying data
 - Entities: [[Cloudflare]], [[Anthropic]] (code execution with MCP; Mythos, via Project Glasswing)
 - Concepts: [[agentic-web]], [[agent-harness]], [[agentic-pull-requests]], [[ai-coding-productivity-evidence]], [[attack-surface-management]], [[enterprise-ai-adoption]], [[ai-employment-effects]]
 - **Dangling** (single-source mention, deferred): Matthew Prince, Rita Kozlov, Sam Rhea, Stephanie Cohen, Mark Anderson, Thomas Seifert, Phil Winslow.
+- [[ai-infrastructure]] — concept page (created 2026-12-22) collecting the corpus's data-centre, power and capex claims, this source's among them.
 
 ## Scope and reliability
 

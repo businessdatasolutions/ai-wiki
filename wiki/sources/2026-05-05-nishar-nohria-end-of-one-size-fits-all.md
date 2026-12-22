@@ -131,7 +131,7 @@ Direct support relationships:
 
 **Entities (this wiki):** [[Deep Nishar]] *(new)*, [[Nitin Nohria]] *(new)*, [[Harvard Business Review]] (publisher), [[Anthropic]] (Nishar investment), Harvard Business School *(dangling — Nohria's institutional home)*. **Dangling** (single-source mentions, deferred): Salesforce / Salesforce Headless 360, SAP, Workday, Epic, Cursor, Replit Agent, OpenAI Codex, Adobe.
 
-**Concepts:** [[enterprise-ai-adoption]] (firm-boundary lens enrichment — heavy), [[micro-productivity-trap]] (data-architecture-as-foundation reinforcement), [[generative-ai]] ($37B / 40% AI code / vibe coding), [[automation-vs-augmentation]] (Buy Outcomes as the most automative model), [[foundation-models]] (substrate for the Build model).
+**Concepts:** [[forward-deployed-engineering]] (concept page created 2026-12-22; the *Collaborate* model is the provider-FDE route), [[enterprise-ai-adoption]] (firm-boundary lens enrichment — heavy), [[micro-productivity-trap]] (data-architecture-as-foundation reinforcement), [[generative-ai]] ($37B / 40% AI code / vibe coding), [[automation-vs-augmentation]] (Buy Outcomes as the most automative model), [[foundation-models]] (substrate for the Build model).
 
 **Threads/syntheses:** [[syntheses/organizational-frameworks-for-ai-adoption|organizational-frameworks-for-ai-adoption]] (this article is a 7th framework at a new firm-boundary layer; flagged as an open question in the synthesis's "post-closure" set).
 

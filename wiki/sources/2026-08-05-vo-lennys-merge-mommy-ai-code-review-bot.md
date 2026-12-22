@@ -33,7 +33,7 @@ relationships:
 
 ## TL;DR
 
-**[[Claire Vo]]** built **Merge Mommy**, a pull-request review agent, to solve the bottleneck that appears once AI writes most of the code: **review capacity, not authoring capacity, becomes the constraint.** The build is the point — one **Codex** session, one prompt plus "a few steering turns," on **Vercel Eve**, which she calls *"the simplest framework I've found for deploying AI agents in Slack and GitHub."* Chrome browser automation handled the Slack-bot and GitHub-app configuration. She argues the result is SOC 2-compatible because *"the process is auditable, queryable, and in your risk policy"* — the audit trail is a byproduct of the agent writing down its score.
+**[[Claire Vo]]** built **Merge Mommy**, a pull-request review agent, to solve the bottleneck that appears once AI writes most of the code: **review capacity, not authoring capacity, becomes the constraint.** The build is the point — one **Codex** session, one prompt plus "a few steering turns," on **[[Vercel]] Eve**, which she calls *"the simplest framework I've found for deploying AI agents in Slack and GitHub."* Chrome browser automation handled the Slack-bot and GitHub-app configuration. She argues the result is SOC 2-compatible because *"the process is auditable, queryable, and in your risk policy"* — the audit trail is a byproduct of the agent writing down its score.
 
 **The loop, in four steps:**
 

@@ -123,6 +123,7 @@ The cost-time gap is ~**94×** in money and **~458×** in time — a substantial
 - [[automation-vs-augmentation]] — differentiated-search vs. independent-search is a fine-grained augmentation pattern; the novelty/value trade-off is a per-dimension measurement
 - [[jagged-frontier]] — the HC/HAI novelty-vs-value split is one face of jaggedness: HAI sits in proximal/incremental search space while HC explores distant/outlier space
 - [[generative-ai]] — field cost/time data on GPT-4 in creative idea generation
+- [[ai-in-research]] — the field-evidence anchor on novelty: higher quality, lower novelty, fewer extreme outliers (linked 2026-12-22)
 - [[ai-employment-effects]] — implications for crowdsourcing labor markets (Freelancer.com-style platforms)
 - [[2026-04-28-dellacqua-jagged-technological-frontier]] — same publication (Org Sci) and shared author ([[Karim Lakhani]]); also field-experimental GPT-4 evidence; consulting tasks rather than ideation crowdsourcing
 - [[2026-04-28-anand-wu-genai-playbook]] — locates ideation in the "creative catalyst zone" of their 2×2 (low-cost-of-error / tacit knowledge); this paper provides empirical content for that zone

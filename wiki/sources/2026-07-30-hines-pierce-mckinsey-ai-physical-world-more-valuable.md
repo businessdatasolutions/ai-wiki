@@ -75,6 +75,7 @@ The full auto-generated (ASR) English caption track (613 segments, consistent wi
 - [[concepts/enterprise-ai-adoption|enterprise-ai-adoption]] — the top-down/bottom-up plus middle-governance-team rollout model, and champions embedded in business teams.
 - [[concepts/strategic-foresight|strategic-foresight]] — the stewardship doctrine and the navigate-toward-a-ten-year-position posture as an explicit method for leading through volatility.
 - [[concepts/dynamic-capabilities|dynamic-capabilities]] — the three cells tagged above.
+- [[ai-infrastructure]] — concept page (created 2026-12-22) collecting the corpus's data-centre, power and capex claims, this source's among them.
 
 **Dangling** (single-source mention, deferred per [author-entity promotion](../../CLAUDE.md#author-entity-promotion)): Laura Hines-Pierce, Hines, Eric Kutcher.
 

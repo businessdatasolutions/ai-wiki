@@ -79,7 +79,7 @@ Klein says Browserbase is a customer of all three.
 
 The last product section is the one that connects to [[agentic-web]].
 
-- **Bad bots vs good agents.** *"For the longest time, there were bad bots and the web now can't differentiate between bad bots and good agents"* [13:18]. **Web Bot Auth** *"allows us as Browserbase to sign our agents, say where they're coming from,"* and Vercel, reCAPTCHA and Cloudflare *"are working with us to help identify and accept our traffic from our verified agents"* [13:41]. He describes it as *"an identification card for your agent"*, issued by Browserbase, which then lobbies more sites to accept it [14:00].
+- **Bad bots vs good agents.** *"For the longest time, there were bad bots and the web now can't differentiate between bad bots and good agents"* [13:18]. **Web Bot Auth** *"allows us as Browserbase to sign our agents, say where they're coming from,"* and [[Vercel]], reCAPTCHA and Cloudflare *"are working with us to help identify and accept our traffic from our verified agents"* [13:41]. He describes it as *"an identification card for your agent"*, issued by Browserbase, which then lobbies more sites to accept it [14:00].
 - **Logins.** *"Most systems on the internet actually live behind authentication"* [14:29]. An agent acting for a person needs passwords, sessions, 2FA and one-time codes, cookies and location. Browserbase partners with **Okta, Clerk and 1Password** because *"we're only one side of the equation"* [14:59].
 - **Agentic Identity Suite**, in early access: managed secrets, an email inbox per agent, stored cookies and managed authentication, so that customers *"don't have to think about identity and authentication ever again"* [15:20].
 

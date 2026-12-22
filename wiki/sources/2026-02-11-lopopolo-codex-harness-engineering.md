@@ -163,6 +163,7 @@ The post is honest about three open questions:
 - **Organization**: [[OpenAI]] — already has an entity page. Add this source to its inbound-link set.
 - **Products / projects mentioned**: **Codex**, **Codex CLI** (using GPT-5), **Aardvark** (an agent that also operates on the codebase, not detailed here). All product names; not promoted on a single mention.
 - **Concepts touched**:
+- [[agent-experience]] — the repository made legible to the agent (concept page created 2026-12-22).
   - [[agent-harness]] — the worked example. Major concept-page extension warranted.
   - [[agentic-engineering]] — the named practitioner discipline. Lopopolo is the wiki's first vendor case study; concept page extension warranted.
   - [[ai-agents]] — Codex as the agent.

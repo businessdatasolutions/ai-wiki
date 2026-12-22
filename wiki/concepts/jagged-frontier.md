@@ -3,9 +3,9 @@ type: concept
 aliases: ["jagged frontier", "jagged-frontier", "jagged technological frontier", "AI capability frontier", "jagged intelligence", "jagged skills", "jagged-intelligence", "animals vs ghosts", "ghosts not animals"]
 tags: [jagged-frontier, jagged-intelligence, AI-capabilities, knowledge-work, productivity, automation, augmentation, verifiability, animals-vs-ghosts]
 confidence: 0.95
-last_confirmed: "2026-12-13"
-accessed_at: "2026-12-13"
-source_count: 31
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 33
 relationships:
   - type: supports
     target: automation-vs-augmentation
@@ -170,6 +170,7 @@ SORT file.name ASC
 ## Debates and supersession
 
 - **Is the jaggedness fixable or structural?** Three causal accounts disagree on permanence. [[Andrej Karpathy]]: jaggedness tracks *verifiability + what labs choose to reward* — implying it shifts as labs build more RL environments (contingent, movable). [[2026-06-25-guilbeault-stanford-gsb-what-ai-cant-do-and-why|Guilbeault]]: the rough side reflects a *structural* mismatch between optimization-over-clean-data and the human capacity for conceptual leaps / meaning-from-disorder (a deeper, possibly permanent floor). These aren't mutually exclusive — verifiability may set the *near-term* shape, cognition the *asymptote* — but they predict different long-run trajectories.
+- **A third answer: structural but irrelevant (added 2026-12-22).** [[2026-12-21-mollick-econtalk-bittersweet-lesson-of-ai|Mollick (EconTalk, Dec 2026)]] expects the jaggedness to persist but to stop mattering once both sides of each jag pass human level. [[2026-03-11-allen-mcdonald-how-well-can-ai-do-strategy-simulation-benchmark|Allen & McDonald]] show a region where the notch deepened between model generations, the case in which jaggedness still matters to users.
 - **Parity-on-bounded-tasks vs. ceiling-on-open-tasks.** [[2024-12-01-csaszar-ketkar-kim-ai-strategic-decision-making|Csaszar, Ketkar & Kim]] find LLMs reach *parity* with entrepreneurs/investors on realistic strategy tasks — evidence the frontier is *less* jagged on high-judgment work than feared. [[2026-06-25-guilbeault-stanford-gsb-what-ai-cant-do-and-why|Guilbeault]] argues the optimization approach has a *ceiling* on open-ended insight/social-learning. The tension resolves on **task scope**: bounded, well-structured judgment (where Csaszar measures) vs. open-ended leap-requiring tasks (where Guilbeault locates the limit) may simply be different regions of the same frontier.
 - **The frontier moves.** Any specific jaggedness claim risks being superseded by the next model generation; longitudinal measurement (see Open questions) is the standing caveat on every task-level finding here.
 - **Is abstract reasoning past the jag?** [[2026-12-10-lawrence-cambridge-next-chapter-of-ai-2027|Lawrence (Dec 2026)]] says *"almost any abstract deductive thinking process"* can now be done by a machine. The AI100 section above quotes the report's conclusion that *"current AI systems remain jagged"*: *"on one prompt they perform at expert level, on the next they exhibit factual errors, bias, or lack of commonsense reasoning."* [[2026-10-28-williams-harvard-first-proof-ai-math|Williams]] reports correct proofs with failing citations. Lawrence's is an unmeasured year-end view. Both can hold if "can be done" means what the best attempts reach rather than what is reliable on every prompt; the sources do not settle which he means.
@@ -237,3 +238,12 @@ On [[2026-12-03-ezra-klein-odd-lots-bottlenecks-ai-boom|Odd Lots (Dec 2026)]] th
 ## Centaur and cyborg in a university induction course (added 2026-12-13)
 
 [[2026-08-24-ft-working-it-are-graduates-prepared-for-the-ai-era|FT Working It's film on graduates (Aug 2026)]] shows the course behind the University of Southampton's compulsory AI training for undergraduates: *"The Cyborg Challenge: An Introduction to AI and Responsible Academic Use"*, seven modules over 100 minutes. Its last module, *"Human, Centaur or Cyborg?"*, sorts each student into four types: *Human (Just Me)*, *Human (Collaborative)*, *Centaur* and *Cyborg*. The centaur result on screen reads *"You decide when to work independently, when to use AI, and when to seek input from other people"*, and warns that this *"relies on making good decisions about when each approach is appropriate"*. The two AI types carry the names [[2026-04-28-dellacqua-jagged-technological-frontier|Dell'Acqua et al.]] gave to two working patterns they observed among consultants; the course screen does not cite the paper. Here the typology is a self-assessment for students, where the paper's coding described how experienced professionals worked.
+## A hiring rule built on jaggedness (added 2026-12-22)
+
+A hiring manager quoted in [[2026-10-16-wilmers-anthropic-how-employment-is-changing-at-anthropic|The Anthropic Institute's report on Anthropic (Oct 2026)]]: *"I expect models to continue to be jagged, so for my team I want them to be fungible across domains."* If the frontier keeps moving unevenly, the manager hires people who can move with it, not specialists in whatever the model cannot yet do.
+
+## Persistent but irrelevant, and jaggedness without words (added 2026-12-22)
+
+[[2026-12-21-mollick-econtalk-bittersweet-lesson-of-ai|Mollick on EconTalk (Dec 2026)]], one of the term's authors, separates two claims: *"there's a difference between won't be jagged anymore and the jaggedness won't matter to you."* He expects AI to stay jagged. But if a model is superhuman on both sides of a jag, *"who cares that it's a worse writer when it's still better than any human writer?"* He says mathematics improved because of *"very particular decisions that the AI companies made"*, which fits the labs-care account above.
+
+He adds two points. **Undiscovered jaggedness**: weaknesses such as research taste are hard to name because *"we have language for human descriptions of these things"*, not for a model's. **Humans are jagged too**: in his first consultant study AI *"was often used to fill in the blanks where people were worse."* Both are his statements; the first is not measured anywhere in the corpus.

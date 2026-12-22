@@ -4,9 +4,9 @@ kind: venue
 aliases: ["BBC", "BBC Global", "BBC News", "British Broadcasting Corporation", "New Normal with Katty Kay", "AI Decoded"]
 tags: [bbc, bbc-global, bbc-news, new-normal, ai-decoded, journalism, broadcast-news, katty-kay, christian-fraser]
 confidence: 0.85
-last_confirmed: "2026-08-12"
-accessed_at: "2026-08-12"
-source_count: 3
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 4
 relationships:
   - type: published-by
     target: 2026-08-01-bbc-ai-decoded-why-isnt-ai-working-for-your-company
@@ -17,6 +17,9 @@ relationships:
   - type: published-by
     target: 2026-06-22-bbc-what-if-were-wrong-about-ai-layoffs
     via: "Katty Kay interviews labor economist Kathryn Anne Edwards on AI washing — companies attributing already-planned layoffs to AI for shareholder-narrative reasons (22 June 2026)"
+  - type: published-by
+    target: 2026-11-16-bbc-news-chinas-ai-wonderland-hidden-problem
+    via: "Laura Bicker reports from Shenzhen on the AI showcase and the workers left behind by China's slump (16 November 2026, BBC News)"
 ---
 
 # BBC
@@ -38,10 +41,16 @@ The *AI Decoded* episode moves the BBC's coverage from the labour question to th
 
 Note the format difference for source-quality purposes: two of the three *AI Decoded* guests sell the remedy under discussion, which the *New Normal* single-academic-guest format avoids.
 
+The fourth source is the first straight **news report**, on the **BBC News** channel, and it moves the coverage from Western firms to China:
+
+- [[2026-11-16-bbc-news-chinas-ai-wonderland-hidden-problem|"China's 'AI wonderland' has a hidden problem"]] (Nov 2026) — correspondent **Laura Bicker** in Shenzhen during a summit hosted by Xi. It sets the AI showcase (drone delivery, driverless cars, robot engineers) beside workers left behind by a slump that the report attributes to the property crash, price competition and relocating factories, with AI as the feared next pressure. Its one aggregate figure is 200 million people in China in flexible work.
+
+Like the *New Normal* episodes, it bears on [[ai-employment-effects]], but as a report from the street rather than an expert interview, and it makes no claim that AI has caused the job losses it shows.
+
 ## Linked entities and concepts
 
 - [[ai-employment-effects]] — both *New Normal* sources' primary concept
 - [[ai-washing]] — anchored by the June episode
 - [[micro-productivity-trap]] and [[enterprise-ai-adoption]] — anchored by the August *AI Decoded* episode
-- **Dangling** (single-source mentions, deferred): **Katty Kay** (host of both *New Normal* episodes — now a 2nd-appearance mention; promote on a 3rd *New Normal* source), Kathryn Anne Edwards, Christian Fraser, Dr Stephanie Hare, Peter Grant, James Kuht.
+- **Dangling** (single-source mentions, deferred): **Katty Kay** (host of both *New Normal* episodes — now a 2nd-appearance mention; promote on a 3rd *New Normal* source), Kathryn Anne Edwards, Christian Fraser, Dr Stephanie Hare, Peter Grant, James Kuht, Laura Bicker.
 - [[Gerry Tsoukalas]] and [[Brett Hemenway Falk]] were promoted to entity pages 2026-07-21, once [[2026-06-03-falk-tsoukalas-the-ai-layoff-trap|their underlying paper]] gave them a second source.

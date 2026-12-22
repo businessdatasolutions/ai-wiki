@@ -3,9 +3,9 @@ type: concept
 title: AI coding productivity — the evidence
 aliases: ["AI coding productivity", "AI developer productivity", "developer productivity evidence", "productivity paradox in coding", "throughput vs stability"]
 confidence: 0.90
-last_confirmed: "2026-12-04"
-source_count: 18
-accessed_at: "2026-12-04"
+last_confirmed: "2026-12-22"
+source_count: 19
+accessed_at: "2026-12-22"
 tags: [rct, productivity, metr, copilot, dora, throughput, delivery-stability, perception-gap, heterogeneity, seniority, measurement]
 relationships:
   - type: part-of
@@ -94,7 +94,7 @@ The defensible reading of the whole corpus: **AI coding tools reliably increase 
 - **No study measures net value.** Every design here scores volume (tasks, time, throughput). **Nobody has measured AI-assisted development against a value or defect-adjusted outcome.** This is the largest gap in the concept.
 - **Everything is pre-agentic.** METR measures IDE assistance; Cui et al. measure Copilot. **No RCT in the corpus measures cloud agent fleets**, which is what the 2026 practitioner material is about.
 - **The ~100% claim (2026-10-04).** [[2026-09-30-singh-botha-bloomberg-flow-engineering-ai-hardware-design|Singh (Flow Engineering), September 2026]]: *"nearly a 100% of code in Silicon Valley is written by AI,"* with design cycles *"from two weeks to two hours."* Stated without a source, by a founder selling the hardware version of that shift, in a fundraising interview. It belongs with the practitioner self-reports on this page, not with the measured studies, and like them it says nothing about value or defects.
-
+- **The first agentic measurement, with selection (added 2026-12-22).** The *"everything is pre-agentic"* and *"no study measures net value"* gaps above are narrowed, not closed, by [[2026-10-16-wilmers-anthropic-how-employment-is-changing-at-anthropic|Anthropic's internal event study]]: agentic tools in 2026 and defect proxies, but self-selected adoption and an outcome that is still volume. Its 5× commits sit against [[2025-07-10-becker-metr-early-2025-ai-experienced-developer-productivity|METR's]] 19% slowdown. The settings differ on almost every axis (agents against IDE assistants, 2026 against early 2025, volume against time, a frontier lab against open-source maintainers), so it does not test the gradient reading above.
 
 ## A maximal practitioner self-report, and why it belongs here anyway (added 2026-09-09)
 
@@ -149,3 +149,9 @@ Both describe low effective use despite access, which limits how far the product
 ## A rewrite in five to six months, against two years (added 2026-12-04)
 
 [[2026-11-25-lesse-pragmatic-engineer-how-anthropic-builds-software|Lesse (Nov 2026)]] puts Anthropic's Python-to-Rust rewrite of its API layer at five to six months with a small core team. She says it is the kind of project *"we would have in the past said… is like a two-year effort"*. Managed Agents, including a full rebuild after its beta, also took five to six months. Both counterfactuals are estimates. The episode does not give team size beyond *"a few people"* plus the owning teams, and it does not count defects. A costed self-report, like the rebuilds already on this page.
+
+## A within-person design on agents, with a defect check (added 2026-12-22)
+
+[[2026-10-16-wilmers-anthropic-how-employment-is-changing-at-anthropic|The Anthropic Institute's report on Anthropic (Oct 2026)]] follows 192 engineers who adopted coding agents and 74 who did not, with person and calendar-month fixed effects. Treatment starts in the first month with at least five agentic sessions. Code added rises by about 1 to 1.9 log points in the months after adoption. In the same person, month and directory, agent-written code does not differ from the person's own on lines deleted within 90 days, deletions by bug fixes, reverts, lint suppressions, TODO/FIXME notes or flaky-test markers. Indexed output per engineer reached 5.1× its December 2025 level by spring 2026, with gains also in legal (3.1× contracts), sales (1.7× deals) and accounts payable (1.4× invoices).
+
+Three limits keep it out of the RCT table above. Adoption is chosen, and adopters of fully autonomous agents were already on a rising trend before they adopted. The outcome is code volume, which the report itself separates from *"business impact."* And the firm measures its own product on its own engineers with its newest models. It is still the first source in the corpus to put **agentic** tools, a within-person comparison and a defect measure in one design.

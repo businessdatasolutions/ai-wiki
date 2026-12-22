@@ -106,7 +106,7 @@ The deliverable shifts from *"install script that handles every platform"* to *"
 
 ## Menu Gen vs raw prompts (worked example #2 — the load-bearing one)
 
-Karpathy v-coded **Menu Gen**: photo of restaurant menu → OCR titles → image-gen for each item → overlay onto the menu. Wrapped in Vercel infra; pretty good app. *"Then I saw the Software 3.0 version of this which blew my mind."*
+Karpathy v-coded **Menu Gen**: photo of restaurant menu → OCR titles → image-gen for each item → overlay onto the menu. Wrapped in [[Vercel]] infra; pretty good app. *"Then I saw the Software 3.0 version of this which blew my mind."*
 
 The Software 3.0 version: just give **Gemini** the photo and prompt *"use Nanobanana to overlay items onto the menu."* Nanobanana **returns an image that is exactly the photo** — same composition, same lighting, same layout — but with the menu items rendered into the pixels.
 
@@ -319,6 +319,7 @@ The most surprising convergence: **[[2026-05-07-chatterjee-anatomy-of-agent-harn
 - *OpenClaude* — agentic coding tool (the one whose install instructions are "copy-paste to your agent").
 - *micro-GPT* — Karpathy's simplified-LLM-training project.
 - *Menu Gen* — Karpathy's worked-example app.
+- [[agent-experience]] — the agent-native infrastructure pet peeve, as a design practice (concept page created 2026-12-22).
 
 ## Source-quality flag
 

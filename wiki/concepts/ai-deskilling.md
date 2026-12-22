@@ -3,9 +3,9 @@ type: concept
 aliases: ["AI deskilling", "ai-deskilling", "task composition shift", "deskilling"]
 tags: [deskilling, task-composition, ai-employment-effects, occupations]
 confidence: 0.95
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-13"
-source_count: 53
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 55
 relationships:
   - type: instance-of
     target: ai-employment-effects
@@ -251,6 +251,7 @@ Added 2026-09-15 — the page had accumulated five sections of tension without e
 - **Apprenticeship: broken or kept?** (added 2026-12-04) [[2026-06-16-mollick-simon-sinek-ai-skills-experience-edge|Mollick]] says the apprenticeship model *"just broke"*, because juniors and managers delegate to AI instead of to each other. Goldman's CIO and HR head say theirs is *"still very much in play"*, with juniors learning by supervising agents ([[2026-12-02-argenti-arthur-goldman-sachs-exchanges-ai-workplace|Goldman Sachs Exchanges, Dec 2026]]). One is a general claim, the other a firm describing itself without data.
 - **A learning-loss result cited second-hand (added 2026-12-04).** [[2026-11-24-nyt-dealbook-future-of-work-and-purpose|Ng on the DealBook panel]] cites an unnamed Penn study in which students who used AI chatbots did better on homework and 17% worse on the final exam. Checked the same day against the paper, now in the wiki as [[2025-06-25-bastani-generative-ai-without-guardrails-can-harm-learning|Bastani et al. (2025)]]. The 17% is the arm with an unrestricted GPT-4. A second GPT-4 tutor that gave hints instead of answers showed no significant loss. The practice was in class, not homework, and the exam came at the end of the same session, not a final exam.
 - **Outages versus a closed-book exam (added 2026-12-04).** Two experiments ask whether a gain made with AI remains once the AI is gone, and they report opposite outcomes. [[2026-04-28-brynjolfsson-li-raymond-generative-ai-at-work|Brynjolfsson, Li & Raymond]]: customer-support agents with months of AI suggestions stayed more efficient during software outages. [[2025-06-25-bastani-generative-ai-without-guardrails-can-harm-learning|Bastani et al.]]: students who practised for 90 minutes with an unrestricted GPT-4 did worse on an exam without it. The settings differ in who learns, for how long, and in what the AI did: suggested replies to agents, or worked answers to students. **Open.**
+- **Expert atrophy, reported again (added 2026-12-22).** [[2026-12-09-bailey-stanford-cs193t-staying-sharp-ai-for-learning|Bailey]] relays industry engineers who forgot routine coding after a year of AI use. Like the Autor et al. result Karunakaran summarises, it points to retention loss that is larger for novices but present in experts; unlike that result, it is anecdote. The *"Nobody has measured retention"* bullet stands.
 
 ## A retention test reported second-hand, and "judgment comes from execution" (added 2026-10-08)
 
@@ -336,3 +337,15 @@ The guardrails removed the harm without producing a gain. The study measures a s
 
 Asked whether leaders will lean too hard on AI decision tools, a guest on [[2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy|Inside the Strategy Room (Dec 2026)]], not named at the handover, says AI does not replace the critical decisions and can *"open up decision points that you wouldn't be having without it."* Not seeing a signal is *"also… an implicit decision."* So *"the human loop will still be needed… you're still getting those decision reps, if you will. They're just different reps."* Another voice adds: *"more reps even potentially."* The claim is about senior decision makers, not juniors forming skills, and the episode does not test it. On the same show [[2026-11-08-covington-slaney-mckinsey-strategy-room-agentic-transformation|Covington]] named the opposite risk, cognitive surrender (above), and [[2025-06-25-bastani-generative-ai-without-guardrails-can-harm-learning|Bastani et al.]] measured a practice gain that disappeared once the tool was taken away. Whether "different reps" keep the judgment the episode wants to protect is open.
 
+## Removed from the work that built the skill (added 2026-12-22)
+
+[[2026-10-16-wilmers-anthropic-how-employment-is-changing-at-anthropic|The Anthropic Institute's report on Anthropic (Oct 2026)]], on [[Anthropic]]'s own staff: employees *"are continually automating their own tasks away. In some roles, they are increasingly removed from the object-level work that originally built their skills."* Junior technical hiring fell at the same time (27% to 9% of hires), so the firm both hires fewer people who would learn by doing and moves incumbents away from the doing. The report names the problem; it does not measure skill.
+
+## Same use, different risk, and a log to track it (added 2026-12-22)
+
+[[2026-12-09-bailey-stanford-cs193t-staying-sharp-ai-for-learning|Bailey (Stanford CS193T, December 2026)]], a computing-education researcher, gives learners a method, not a measurement.
+
+- **Risk scales with inexperience.** She and a first-time learner each log five uses of Claude Code in a week for the same kind of code; she has written it hundreds of times and taught it to more than 10,000 students. *"Responsible use of AI is a moving target that changes as your experience level changes."* This fits the junior-versus-senior retention result Karunakaran reports (above).
+- **Experts forget too.** Friends and former students in industry, *"after a whole year of using AI to code,"* found they had *"kind of forgot how to do that."* Second-hand, but it describes atrophy in people who had the skill, which this page mostly infers.
+- **The hidden work in old assessments.** Writing your own practice exam forced analysis, evaluation and creation. Asking AI for practice exams with solutions keeps a student at Bloom's *understand* and *apply* levels while looking like responsible use. It is the access-versus-acquisition problem (above) in a classroom: the output looks like mastery, and the learner may believe it is.
+- **Countermeasures for one person:** an **AI dependency log**, reviewed for skills that may be atrophying, skills not developing and Bloom's levels not reached; **no-delegation zones** chosen from career goals, an individual version of Goel's AI-free zones; and the rule that AI use should make a learner work harder and struggle more. Together they are one learner-side answer to the MIT OCW panel's unanswered *"how much AI is enough?"* (above).

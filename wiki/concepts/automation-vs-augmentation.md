@@ -3,9 +3,9 @@ type: concept
 aliases: ["automation vs augmentation", "automation-vs-augmentation", "automate vs augment", "AI substitution vs complementarity", "AI labor substitution", "AI labor complementarity"]
 tags: [automation, augmentation, generative-ai, ai-deployment, ai-task-design, capability-reliability-gap]
 confidence: 0.95
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 114
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 119
 relationships:
   - type: supports
     target: ai-employment-effects
@@ -617,3 +617,10 @@ For this page, the difference between automating the task (supplying the answer)
 
 [[2026-12-10-lawrence-cambridge-next-chapter-of-ai-2027|Neil Lawrence (Cambridge, Dec 2026)]] frames augmentation as a question of control: *"The real power of this technology is when it becomes back within our individual control, so that we think of a computer as… we might think of a pen and paper,"* for a nurse, teacher, taxi driver or plumber. *"The promise with this wave of technology is that finally, the computer can understand us,"* so people can start *"bending the computer more to our will."* His example is lawyers using AI to find where computer systems fail, for clients such as the subpostmasters in the Horizon case. He names two obstacles. The powerful companies deploy centrally *"because that's how you make money,"* and there are security reasons to keep the strongest versions out of *"the wrong hands."* The axis here is who controls the tool, not whether it replaces the task.
 
+## Implementation automated, strategy and people kept (added 2026-12-22)
+
+[[2026-10-16-wilmers-anthropic-how-employment-is-changing-at-anthropic|The Anthropic Institute's report on Anthropic (Oct 2026)]]: at [[Anthropic]], *"both technical and non-technical roles have seen implementation parts of their job automated (writing code, identifying bugs, logging progress, drafting emails),"* while sales calls, interviews and cross-functional alignment remain human. A non-technical employee: *"that 20% that was strategic becomes 90% of the job."* The report frames the firm's choice as moving people to new tasks rather than replacing them, citing Acemoglu and Restrepo's *Automation and New Tasks* for the mechanism.
+
+## The human as the AI's mouse (added 2026-12-22)
+
+[[2026-12-21-mollick-econtalk-bittersweet-lesson-of-ai|Mollick on EconTalk (Dec 2026)]]: Claude wrote a song's lyrics and its music video. Mollick's only job was pasting the lyrics into Suno, which had no API: *"my job was moving a mouse around for the AI … on its instructions, which is … sort of the nightmare scenario for what work looks like."* His answer is design: *"how do we shape organizations so that AI is … reinforcing what humans can do well and not replacing it."* Those choices, he says, are being made now, including when to *"shame people for using AI"* and when to be *"proud to use AI"*, and people who sit the period out leave them to others.

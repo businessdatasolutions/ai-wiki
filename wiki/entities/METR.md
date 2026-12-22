@@ -4,9 +4,9 @@ kind: organization
 aliases: ["METR", "Model Evaluation and Threat Research"]
 tags: [metr, ai-evaluation, ai-benchmarks, ai-safety, reward-hacking, rct, developer-productivity, task-horizons, re-bench, hcast]
 confidence: 0.8
-last_confirmed: "2026-12-04"
-accessed_at: "2026-12-04"
-source_count: 9
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 10
 relationships:
   - type: employs
     target: Elizabeth-Barnes
@@ -74,3 +74,6 @@ The [[2026-11-10-ai100-ai-goes-mainstream-2026|AI100 2026 report]] reproduces ME
 ## The time-horizon chart in a lecture (added 2026-12-04)
 
 A Stanford lecture ([[2026-11-13-ryan-stanford-cs329z-dspy-vs-langgraph|CS329Z, Oct 2026]]) uses METR's time-horizon chart (Time Horizon 1.1, 50% success) to argue that long-running agents need durable infrastructure; the slide plots Claude Opus 4.6 just under 16 hours and "Claude Mythos Preview (early)" above it, in the band METR marks as unreliable.
+## A yardstick that ran out (added 2026-12-22)
+
+[[2026-12-21-mollick-econtalk-bittersweet-lesson-of-ai|Mollick on EconTalk (Dec 2026)]] uses METR's measure as his yardstick: GPT-4 could do about four minutes of complex human work at 50% success when his previous book came out, and 17 hours when he handed in his new draft in April 2026, *"and then we lost track like the benchmark no longer works."* This matches the unmeasured later models on [[2026-10-24-skidmore-cloudflare-connect-build-not-buy|Skidmore's slide]].

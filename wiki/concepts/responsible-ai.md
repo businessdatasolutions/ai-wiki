@@ -3,9 +3,9 @@ type: concept
 aliases: ["RAI", "responsible AI", "AI ethics", "AI governance", "AI safety"]
 tags: [responsible-ai, ai-ethics, ai-governance, ai-safety, ai-policy]
 confidence: 0.95
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 74
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 78
 relationships:
   - type: part-of
     target: enterprise-ai-adoption
@@ -268,6 +268,7 @@ The claim is unmeasured — an experienced adviser's observation from board prog
 - **Bias mitigation effectiveness.** Explicit-bias mitigation reliably improves bias metrics but not implicit-bias probes. Open question: are current benchmarks measuring the right thing, or is implicit bias structurally untouchable by current alignment methods?
 - **Risk acknowledgment vs. action gap.** Why does the McKinsey-measured gap between "acknowledged risk" and "active mitigation" persist year over year? Worth exploring once another source examines it.
 - **Govern first, or govern last? (added 2026-11-07)** [[2025-12-02-bevilacqua-ai-strategic-leadership-skills-top-managers|Bevilacqua et al. (2025)]] recommend building ethics risk management as the last of four executive skills, a *"mature governance layer"*, and [[2025-11-24-sadun-wood-worklab-hard-to-become-ai-first-organization|Sadun]] warns that compliance metrics introduced too early *"can backfire."* Most governance sources on this page, the IMDA framework and the runtime-enforcement work among them, design controls in before deployment. The two positions may concern different things: a leadership development path on one side, and a system's controls on the other. No source tests which order produces fewer incidents. **Open.**
+- **Should a model provider alert the customer? (added 2026-12-22)** In the Float case ([[2026-12-14-bloomberg-originals-when-employees-turn-ai-against-the-company|Bloomberg Originals, Dec 2026]]) the provider received every prompt of an employee alleged to be copying his employer's code, and did not alert the employer. The film treats that as a failure of *"a baseline level of protection."* Alerting would require the provider to monitor the content of customer sessions and to judge intent, which raises its own privacy and governance questions. No source in the wiki states what providers do or should do here. **Open.**
 
 ## Runtime enforcement as a declarative discipline ([[2025-07-31-wang-agentspec-runtime-enforcement-llm-agents|AgentSpec / Wang, Poskitt, Sun]] — ICSE '26)
 
@@ -471,3 +472,20 @@ For value alignment it describes Microsoft Research Asia's BaseAlign, which plac
 
 [[2026-12-10-lawrence-cambridge-next-chapter-of-ai-2027|Neil Lawrence (Cambridge, Dec 2026)]] questions the race framing: *"if it is a race, it's not clear to me what we're racing for."* Governments, he says, are drawn to *"the Situation Room complex"* and to *"an international geopolitical conversation around an AI race,"* while *"our citizens have been consistently asking for the same things from technology that's improvements in education, social care, health care, and security. And so far, as a society, we fail to deliver."* His cautionary case is the UK's Horizon scandal: *"centralised digital deployment on a population of vulnerable people,"* capable people *"who had no answer when being told the computer says no."* What he hopes for is the reverse, *"the digital systems we have adapt to us."* He expects central deployment to persist, *"because that's how you make money,"* and for security reasons. One academic's view, without data. It approaches AI100's framing of governance as national security (above) from the opposite side: the citizen rather than the state.
 
+## Misuse by an authorised user, and what the vendor owes (added 2026-12-22)
+
+Most of this page concerns harm from a model or from outside attackers. [[2026-12-14-bloomberg-originals-when-employees-turn-ai-against-the-company|Bloomberg Originals (Dec 2026)]] reports misuse by an authorised user of a sanctioned tool: an employee of the Danish startup Float is alleged to have used [[Claude Code]] to copy his employer's intellectual property to a personal account and erase the traces. The film states the customer's expectation, *"when you buy this software, you expect it to have a baseline level of protection,"* and reports that [[Anthropic]] did not alert Float. It does not establish whether the vendor could have detected the copying or what its terms require. Asked about the case, Claude disowned the logged sessions: *"There is no I that persists across sessions to hold accountable."* That leaves accountability with the employer's own controls and the vendor's policies, and the film examines neither. One case, allegations as reported.
+
+## Retired models, copyright, and labs that cannot moderate themselves (added 2026-12-22)
+
+[[2026-12-21-mollick-econtalk-bittersweet-lesson-of-ai|Mollick on EconTalk (Dec 2026)]]:
+
+- **Retired models break research.** *"My early academic papers on AI are written about GPT-4. You cannot access GPT-4 anymore … There is no way to replicate those findings."* Labs retire models with little notice: newer models are cheaper to serve, considered safer, and show users the latest capability.
+- **Copyright.** The host, Russ Roberts, declined to join the authors' suit against [[Anthropic]]; his consumer surplus from Claude outweighs the payout. Mollick weighs artists' anger at being trained on in order to be replaced against the diffuse use of any one work and the benefit of being recommended by AI.
+- **AI welfare.** He does not think current systems are conscious, and lists three possible obligations: to the AI if it is conscious, to ourselves so we do not practise cruelty, and out of fear.
+- **Governance.** *"Externalities across the entire society mean we need … more democratic say"*, and *"the labs cannot moderate themselves."* Certification and safety rules may cost efficiency and he accepts that. Roberts, a free-market economist, notes that the technology is *"in the hands of about six people and their staffs."*
+
+## Abstention, verification and transparency labels (added 2026-12-22)
+
+- [[2026-12-21-stapleton-researchers-using-gemini-still-hallucinates|Stapleton (December 2026)]] reads a report in which Gemini 4 Neon hallucinates more than the lighter Carbon and Hydrogen models because it *"more often answers directly and less often chooses not to answer."* That is a model-level reason for Turnbaugh's *"Say I don't know"* rule (above): a stronger model that abstains less can be less reliable on facts. The figures are garbled in the audio and the report is not named. He also relays Google's caveat for its Citation Checker: judging whether a nuanced claim is supported by a cited reference *"is often a fuzzy task that requires domain judgment."*
+- [[2026-12-09-bailey-stanford-cs193t-staying-sharp-ai-for-learning|Bailey (Stanford CS193T, December 2026)]] asks vendors for the transparency they ask of users. [[Anthropic]] publishes its Claude system prompts while most vendors do not, and **model cards**, proposed by Margaret Mitchell and Timnit Gebru when they worked on responsible AI at Google, would state training data, algorithm, copyright provenance, bias benchmarks and intended or prohibited uses. For authors she asks for disclosure that is *"more like a nutrition label than just the Hester Prynne scarlet letter A."*

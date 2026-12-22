@@ -235,7 +235,9 @@ Additional named co-authors on the 2026 edition (single-source mentions, deferre
 - [[enterprise-ai-adoption]] — 88% organizational adoption; AI agent deployment in single digits per function; §4.3: 79% regular GenAI use, "fully scaled" 3–10% by revenue band, no maturity figure
 - [[ai-employment-effects]] — 14–26% productivity gains; software dev 22–25 -20% from 2024
 - [[jagged-frontier]] — IMO gold + analog clock 50.1%; OSWorld leap; AI Index now uses the term
+- [[ai-in-research]] — chapter 5 on AI in science: ChemBench, astrophysics replication, small domain models (linked 2026-12-22)
 - [[2026-04-28-dellacqua-jagged-technological-frontier]] — original empirical anchor for the jagged-frontier concept
 - [[2026-04-28-brynjolfsson-canaries-coal-mine]] — adjacent labor-market evidence (ADP payroll); the 2026 AI Index extends the same finding via a different data path
 - [[2026-04-28-anthropic-economic-index-q4-2025]] — Anthropic's parallel measurement initiative
 - [[ai-in-health-care]] — concept page (created 2026-11-07) that sets this source beside the hospital and health-system surveys.
+- [[ai-infrastructure]] — concept page (created 2026-12-22) collecting the corpus's data-centre, power and capex claims, this source's among them.

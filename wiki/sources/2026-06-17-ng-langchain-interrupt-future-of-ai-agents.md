@@ -92,6 +92,7 @@ A **~32-minute fireside chat** at **Interrupt '26**, [[LangChain]]'s agent confe
 - Concepts this source informs: [[enterprise-ai-adoption]] (bottom-up vs top-down; the loan example; ROI; data rearchitecture), [[agentic-engineering]] (coding-agent rotation; building blocks), [[automation-vs-augmentation]] (the product-management/everything bottleneck; generalist multi-role teams), [[durable-skills]] (domain judgement + scoping as the scarce input), [[warner-wager-process-model]] / [[dynamic-capabilities]] (the enterprise-transformation reading).
 - Entities (already in wiki): [[Andrew Ng]], [[Harrison Chase]], [[LangChain]], [[DeepLearningAI]].
 - **Dangling** (single-source mentions, deferred per the second-source promotion rule): **Chris Tann** (AI Aspire co-founder; first appearance), **Rohit Prasad** (Context Hub; first appearance), **AI Aspire** / **AI Fund** (Ng's firms; concept-mentions), **Context Hub** / **CodeDream.ai** / **LearnDream.ai** / **LangSmith** (products named once — promote on a second source).
+- [[forward-deployed-engineering]] — concept page (created 2026-12-22) on the forward-deployed engineer role, which this source discusses.
 
 ## Source-to-source relationships
 

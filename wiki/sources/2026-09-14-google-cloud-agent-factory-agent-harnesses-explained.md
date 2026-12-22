@@ -131,7 +131,7 @@ That last point is the strategically interesting one. A hyperscaler shipping its
 
 - Concepts: [[agent-harness]], [[agentic-engineering]], [[graph-engineering]], [[ai-agents]], [[agent-fleet-management]], [[agent-oversight-and-delegation]], [[small-language-models]], [[agent-development-lifecycle]]
 - Entities: [[Ryan Lopopolo]], [[Tilde Thurium]], [[Smitha Kolan]], [[Google]], [[Antigravity]], [[Agent Development Kit]], [[OpenAI]], [[Claude Code]], [[Cursor]]
-- **Dangling** (single-source mention, deferred): Luke, Billy, *The Agent Factory*, Antigravity Boost, Google Skills, Gemini 3.8 Flash
+- **Dangling** (single-source mention, deferred): Luke (probably Luke Schlangen, named in full as co-host of [[2026-12-21-schlangen-kolan-google-cloud-ai-coding-2026-whats-next-2027|The Google Cloud Show]] in December 2026), Billy, *The Agent Factory*, Antigravity Boost, Google Skills, Gemini 3.8 Flash
 - *Promoted 2026-09-16:* **Smitha** — named in full as [[Smitha Kolan]] by [[2026-07-06-google-cloud-agent-factory-intent-driven-development|the July Agent Factory episode]], her third appearance in the corpus.
 
 ## Scope and reliability

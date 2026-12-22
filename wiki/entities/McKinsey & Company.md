@@ -4,9 +4,9 @@ kind: organization
 aliases: ["McKinsey", "McKinsey & Company", "McKinsey and Company", "QuantumBlack"]
 tags: [mckinsey, mgi, mckinsey-talks-operations, mckinsey-talks-talent, global-business-services, built-environment, management-consulting, quantumblack, ai-research, tech-ai-transformation, agent-augmented-workforce, outcome-underwriting, post-controversy-governance, future-arenas, omniscalers, skill-change-index, workforce-skills, corporate-venture-building]
 confidence: 0.95
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 37
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 39
 relationships:
   - type: employs
     target: Roberta-Fusaro
@@ -85,6 +85,9 @@ Global management consulting firm; runs **QuantumBlack** as its AI arm and **[[M
 - [[Lucia Rahilly]] — named in the stock sign-off outro on [[2026-06-18-ramaswamy-mckinsey-every-company-software-company|the Ramaswamy episode]], [[2026-07-01-bello-mckinsey-podcast-serial-builder-advantage|the Bello episode]], and [[2026-07-09-catlin-mckinsey-podcast-real-ai-advantage|the Catlin episode]] — three mentions, still sign-off-only every time. **Promoted to an entity page on this ingest** per the MGI-precedent 3rd-mention threshold, rather than deferring indefinitely; her actual role (fixed co-host vs. rotating interviewer) remains an open question on her page.
 - [[Matt Banholzer]] — senior partner, Chicago; global leader of the strategic growth and innovation practice; Inside the Strategy Room guest (Aug and Dec 2026)
 - [[Sebastien Lacroix|Sébastien Lacroix]] — senior partner, Paris; global co-leader of the strategy and corporate finance practice; Inside the Strategy Room guest (Sep and Dec 2026)
+- **Martin Harrysson** — on the [[2026-06-24-mckinsey-ai-supercharging-software-development|June 2026 software-development panel]] and the [[2026-10-24-mckinsey-what-is-a-forward-deployed-engineer|October 2026 FDE Explainer]]. Never in `author:` (the channel is); promotion deferred.
+- **Holger Hürtgen**, **Nick Robson** — FDE Explainer (Oct 2026). First wiki mention; deferred.
+- **Pankaj Sachdeva** — senior partner; interviewer on the Vertiv episode (Dec 2026). First wiki mention; deferred.
 
 ## MGI directors and partners
 
@@ -146,3 +149,7 @@ SORT file.name ASC
 ## Always-on strategy on Inside the Strategy Room (added 2026-12-12)
 
 - [[2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy]]: [[Sebastien Lacroix|Sébastien Lacroix]], [[Matt Banholzer]] and Peter Stumpner (Dangling) on moving strategy from a planning calendar to agreed triggers, live signals and continuous reallocation; McKinsey's *Rewired* 1:3:5 effort rule, the executive desk, and an FP&A case. Both Lacroix and Banholzer get entity pages on this ingest.
+## Forward-deployed engineers and AI infrastructure (added 2026-12-22)
+
+- [[2026-10-24-mckinsey-what-is-a-forward-deployed-engineer|What is a Forward-Deployed Engineer? (McKinsey Explainer, Oct 2026)]]: Holger Hürtgen, Martin Harrysson and Nick Robson on the FDE role, which McKinsey sells through QuantumBlack. The three disagree on whether an FDE differs from a consultant; one calls the term *"a bit of a buzzword"*; one reports *"the longest wait list I've ever seen"* for QuantumBlack engineers. No outcome figures. See [[forward-deployed-engineering]].
+- [[2026-12-14-albertazzi-mckinsey-vertiv-next-phase-of-ai-infrastructure|Vertiv CEO: The Next Phase of AI Infrastructure (Dec 2026)]]: senior partner Pankaj Sachdeva interviews Giordano Albertazzi, CEO of the data-centre equipment maker Vertiv; the questions are cut. Time to token, liquid cooling as one link in a thermal chain, and power, permitting and labour as pacing items rather than ceilings. Here McKinsey is host, not claim-maker. See [[ai-infrastructure]].

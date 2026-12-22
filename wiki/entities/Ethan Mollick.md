@@ -4,9 +4,9 @@ kind: person
 aliases: ["Ethan Mollick"]
 tags: [mollick, wharton, AI-research, knowledge-work]
 confidence: 0.8
-last_confirmed: "2026-10-11"
-accessed_at: "2026-10-11"
-source_count: 4
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 5
 ---
 
 # Ethan Mollick
@@ -35,3 +35,9 @@ The corpus now holds Mollick at both altitudes: the peer-reviewed experiment and
 ## On HBR IdeaCast: strategy, not productivity (added 2026-10-11)
 
 In [[2026-10-09-mollick-hbr-how-ai-is-changing-strategy-four-skills|HBR IdeaCast (October 2026)]], introduced as *"author of Co-Existence"*, Mollick moves from individual use to organisational design: productivity gains *"get eaten up by the organization"* unless KPIs change; the **leadership, lab and crowd** model; delegating to agents as a *"conjurer"*; *twilight* rather than dark software factories; and four capabilities for leaders (deep knowledge, wide knowledge, taste, agency). His claim that less-experienced BCG consultants were worse at using AI sits awkwardly beside his own jagged-frontier paper's larger gains for lower performers; the source page records the tension.
+
+## On EconTalk: the bitter lesson applied to his own field (added 2026-12-22)
+
+On [[2026-12-21-mollick-econtalk-bittersweet-lesson-of-ai|EconTalk (Hoover Institution, Dec 2026)]], interviewed by Russ Roberts about *Coexistence: The Next Phase of AI* (published October 2026), Mollick turns the [[bitter-lesson]] on himself: as an organizational theorist he expected agent swarms to need management theory, and they organized themselves. He repeats the HBR points (management as *"the meta skill"*, the Anthropic managers-as-coders study) and describes his writing practice: he drafts his own text because AI anchors his ideas, then uses AI to fact-check, which found errors in the academic papers he cited. He separates *"won't be jagged anymore"* from *"the jaggedness won't matter to you"* ([[jagged-frontier]]).
+
+The description and the host give the title as *Coexistence*, one word; earlier pages on this wiki write *Co-Existence*.

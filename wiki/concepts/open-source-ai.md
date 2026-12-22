@@ -3,9 +3,9 @@ type: concept
 aliases: ["open source AI", "open-source AI", "open-weight models", "open weights", "open models", "own vs rent AI"]
 tags: [open-source-ai, open-weight-models, own-vs-rent, ai-sovereignty, concentration-of-power, china-open-models, safety-through-transparency, hugging-face]
 confidence: 0.95
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 37
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 40
 relationships:
   - type: supports
     target: ai-sovereignty
@@ -177,6 +177,7 @@ He also names a motive that has no open-weights component at all: **cultural aut
 - **"Workloads move to open/owned" ≠ "frontier labs decline."** Delangue explicitly hedges that OpenAI/Anthropic can remain "the most valuable companies" on frontier reasoning even if most workloads run on open/owned models. The claim is about *where workloads run*, not frontier-lab viability — keep the two distinct.
 
 - **A cyber datapoint on open versus closed (added 2026-10-03).** [[2026-09-30-chow-metalware-ai-firmware-vulnerability-research|Chow (Metalware), September 2026]] relays an Anthropic report that Mythos-level capabilities are now *"available for download, open source, for all of our adversaries to use."* The report (Anthropic, 29 September 2026; read on the web, not ingested) concerns **GLM-5.3**, an *open-weight* model from Zhipu AI, so Chow's *open source* is the middle tier in this page's terms. It puts the model about four months behind the US frontier on NIST CAISI's cyber benchmarks, reports exploit-benchmark results close to Mythos Preview's (12% against 14% on ExploitBench), and finds its safeguards bypassed in 64–100% of tests. For the *open-vs-closed as a safety question* bullet above, it supplies dates: a lab withheld a model on cyber grounds in spring, and an open-weight model with similar measured results followed within about five months, by the withholding lab's own account. Delangue's side can read that as gating failing to hold; the closed-labs side as gating buying months. Ingest the report before other pages cite its figures.
+- **An investor's forecast: a "cyber hurricane" (added 2026-12-22).** [[2026-12-14-hoffman-a16z-how-ai-will-reach-the-rest-of-the-economy|Hoffman (a16z, Dec 2026)]]: *"because of the abliterated open-weight models, we have a cyber security storm that is going to be a cyber hurricane over the next year plus."* He had hoped defences would grow ahead of offence; they have, *"but not fast enough."* *Abliterated* means open weights with refusal behaviour removed, the kind of safeguard bypass [[2026-09-30-chow-metalware-ai-firmware-vulnerability-research|Chow]] reports for GLM-5.3. Hoffman does not argue against open models as such; he places most AI risk in *"AI in the hands of humans."* A forecast, without figures.
 
 - **Does a compact signed by the leading labs check concentration or reflect it? (open, 2026-10-03)** [[2026-09-30-michael-miller-department-of-war-ai-adoption|Michael]] presents the White House superintelligence compact as a guard against *"regulatory capture by one or two companies"* and as support for open source. [[2026-07-29-ng-washington-post-china-open-source-ai-competitiveness|Ng]] and [[2026-07-10-hugging-face-ceo-companies-done-renting-their-ai|Delangue]] place the capture risk in the influence of a few leading firms, and by Michael's account those firms signed the compact. The wiki holds only his description; the compact's text would show what it commits anyone to.
 
@@ -330,3 +331,7 @@ The open-model plateau recorded above ([[2026-03-11-allen-mcdonald-how-well-can-
 
 **The cost table behind Figure 1 (added 2026-12-12).** In the [[2026-07-01-niklaus-hugging-face-dont-train-the-model-evolve-the-harness|post's data]], the tuned DeepSeek V4 Pro costs an estimated $77 for 100 tasks at 5.0% all-pass. Sonnet 4.6 costs $547 (5.4%), Opus 4.7 and Opus 4.6 $912 each (7.1% and 4.2%), and Fable 5 $1,823 (13.3%). DeepSeek V4 Flash with the mid-run harness reaches 2.0% for $25. Every model is priced on one token trace. The closed models' all-pass figures come from Gabe Pereyra's post, not from runs on the same 100 tasks. The post also shows the inference router as a variable. Nemotron first scored about 1 in 100 because the adapter did not retry a server error on the first turn; a one-line fix made the measurement fair.
 
+## Open weights as what makes a system reviewable, and open source when agents choose (added 2026-12-22)
+
+- **Reviewability.** Philip Kiely on [[2026-12-21-schlangen-kolan-google-cloud-ai-coding-2026-whats-next-2027|The Google Cloud Show (Dec 2026)]] names Gemma, Nemotron, GLM and Kimi as letting developers *"own their infrastructure, own their intelligence"* and customise for law, medicine or finance. His added reason: with the weights, review moves *"from one-off task basis to a more holistic and statistical picture of a system,"* down to activations and hidden states. Gemma 4, at 26 billion parameters, *"I can run on my laptop."* An argument from inspection, not from cost or sovereignty; no example of such a review is given.
+- **The business model, for open-source agent software.** [[2026-12-15-ubl-ai-native-dev-most-of-our-traffic-is-now-agents|Ubl (Vercel, Dec 2026)]], about frameworks rather than weights, gives three generations of open-source business: support (Red Hat), open core with AGPL (MongoDB), and permissive licensing to grow the market, where *"the 10% is bigger than the 100%."* He says it has to be rethought because *"decision-making is kind of switching from the human to the … agent,"* and *"the need for framework certainly does reduce."* The seller's-side problem this page records for open models, seen from open-source tooling.

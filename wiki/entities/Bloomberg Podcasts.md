@@ -1,12 +1,12 @@
 ---
 type: entity
 kind: venue
-aliases: ["Bloomberg Podcasts", "Bloomberg", "Trumponomics", "Bloomberg Leaders", "Bloomberg Audio Studios", "Bloomberg Tech", "Odd Lots", "Bloomberg Television"]
+aliases: ["Bloomberg Podcasts", "Bloomberg", "Trumponomics", "Bloomberg Leaders", "Bloomberg Audio Studios", "Bloomberg Tech", "Odd Lots", "Bloomberg Television", "Bloomberg Originals"]
 tags: [bloomberg, bloomberg-podcasts, trumponomics, bloomberg-leaders, business-journalism, economics-podcast, financial-media]
 confidence: 0.75
-last_confirmed: "2026-12-13"
-accessed_at: "2026-12-13"
-source_count: 11
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 13
 relationships:
   - type: published-by
     target: 2026-08-05-frey-bloomberg-trumponomics-why-ai-isnt-boosting-productivity
@@ -26,6 +26,12 @@ relationships:
   - type: published-by
     target: 2026-12-11-bloomberg-randstad-van-t-noordende-ai-at-scale-2027
     via: "Bloomberg Television interview from The Pulse with Francine Lacqua: Randstad CEO Sander van 't Noordende on AI at scale in 2027, jobs under pressure, flexible talent and training (11 December 2026)"
+  - type: published-by
+    target: 2026-09-18-bloomberg-originals-how-china-plans-to-win-global-ai-race
+    via: "Bloomberg Originals documentary on Chinese open-weight models gaining on US rivals (18 September 2026)"
+  - type: published-by
+    target: 2026-12-14-bloomberg-originals-when-employees-turn-ai-against-the-company
+    via: "Bloomberg Originals documentary on an alleged insider theft carried out with Claude Code at a Danish startup (14 December 2026)"
 ---
 
 # Bloomberg Podcasts
@@ -35,6 +41,8 @@ The podcast arm of **Bloomberg**'s business and financial news operation, publis
 - ***Trumponomics*** — a weekly economics show hosted by **Stephanie Flanders**, Bloomberg's editorial head of government and economics, examining the economic policies of the second Trump administration and their global consequences.
 - ***Leaders with Francine Lacqua*** (also carried as *Bloomberg Leaders*) — long-form interviews with chief executives about how they run their companies, hosted by Bloomberg Television anchor **Francine Lacqua**. Two episodes are in the corpus, and they pair usefully as **practice and theory**: [[2026-05-24-erginbilgic-bloomberg-leaders-rolls-royce-turnaround-playbook|Erginbilgiç]] is a CEO recounting a transformation he executed; [[2026-08-16-hill-bloomberg-leaders-ceo-skills-age-of-ai|Hill]] is the researcher naming the constructs underneath it. The August 2026 Hill episode inverts the series' usual format on purpose — Lacqua says she is turning the season's question around by asking a career-long student of leadership what actually makes a great boss.
 - ***Odd Lots*** — Bloomberg's markets-and-economics interview show, hosted by **Joe Weisenthal** and **Tracy Alloway** (Monday and Thursday episodes, also on video). First in the corpus with [[2026-11-20-saedi-odd-lots-chinese-open-weight-models|Daniel Saedi (Minerva) on Chinese open-weight models]], November 2026.
+- ***Leaders with Francine Lacqua*** (also carried as *Bloomberg Leaders*) — long-form interviews with chief executives about how they run their companies, hosted by Bloomberg Television anchor **Francine Lacqua**. Two episodes are in the corpus, and they pair usefully as **practice and theory**: [[2026-05-24-erginbilgic-bloomberg-leaders-rolls-royce-turnaround-playbook|Erginbiç]] is a CEO recounting a transformation he executed; [[2026-08-16-hill-bloomberg-leaders-ceo-skills-age-of-ai|Hill]] is the researcher naming the constructs underneath it. The August 2026 Hill episode inverts the series' usual format on purpose — Lacqua says she is turning the season's question around by asking a career-long student of leadership what actually makes a great boss.
+- ***Bloomberg Originals*** — Bloomberg's short-documentary channel: produced films of 12–14 minutes, built from reporting, interviews and, in one case, chat logs. Two are in the corpus (alias added 2026-12-22, on the second).
 
 Promoted to a wiki entity page on 12 August 2026 under the [second-source promotion rule](../../CLAUDE.md#author-entity-promotion), on the addition of the Frey interview alongside the earlier [[Tufan Erginbilgic|Erginbilgiç]] episode.
 
@@ -58,6 +66,8 @@ Bloomberg's interview formats are host-led and generally give the guest room to 
 - [[2026-10-16-fowler-ludlow-bloomberg-tech-dorm-room-fund-ai-gold-rush|Fowler / Bloomberg Tech, October 2026]] — Dorm Room Fund on student founders in the AI boom, and Cursor's CEO as a former student investor.
 - [[2026-11-20-saedi-odd-lots-chinese-open-weight-models|Saedi / Odd Lots, November 2026]] — Minerva's co-founder on mixing frontier and Chinese open-weight models: cost per completed task, a fine-tuned Qwen, fine-tunes that do not carry over, abliterated models, and a GPU per knowledge worker.
 - [[2026-11-23-afra-wang-odd-lots-town-of-vibecoders-chinese-economy|Afra Wang / Odd Lots, November 2026]] — a journalist's reporting on AI inside China: a vibe-coding town outside Hangzhou, a pyramid-shaped AI education industry, AI short dramas backed by local governments, and a low-trust mood since Covid.
+- [[2026-09-18-bloomberg-originals-how-china-plans-to-win-global-ai-race|How China Plans to Win the Global AI Race / Bloomberg Originals, September 2026]] — Chinese open-weight models gaining on US rivals: OpenRouter usage data, a cost test, a switching case and OpenAI's price response.
+- [[2026-12-14-bloomberg-originals-when-employees-turn-ai-against-the-company|When Employees Turn AI Against the Company / Bloomberg Originals, December 2026]] — a mini-documentary, built from chat logs, on an employee at a Danish startup alleged to have used Claude Code to copy the company's IP, and on the vendor not alerting the company.
 
 ## Bloomberg Television and a third Odd Lots episode (added 2026-12-04)
 

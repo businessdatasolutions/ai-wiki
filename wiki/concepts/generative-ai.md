@@ -3,9 +3,9 @@ type: concept
 aliases: ["GenAI", "generative AI", "generative artificial intelligence"]
 tags: [generative-ai, foundation-models, ai-adoption, ai-foundation, future-arenas]
 confidence: 0.95
-last_confirmed: "2026-12-17"
-accessed_at: "2026-12-17"
-source_count: 35
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 36
 relationships:
   - type: uses
     target: foundation-models
@@ -273,3 +273,6 @@ In [[2026-11-19-wooldridge-stanford-hai-ai-goes-mainstream-ai100-seminar|Wooldri
 - **Prices and rates.** Datacenters compete with consumer electronics for memory chips: a PlayStation 5 Pro averaged €900.48 on 1 June and €1,572.39 on 15 October 2026 (Tweakers). Hyperscaler borrowing competes with government borrowing: US 10-year yields rose above 5%, and ING analysts attribute about 20% to the AI boom. The article's chart label and text disagree on whether that is 20% of the yield or of its rise.
 
 A newspaper's compilation of third-party charts, each with a named source; no new measurement beyond its commissioned Dutch starter-vacancy figures, which are on [[ai-employment-effects]]. Confidence unchanged at the cap.
+## Sameness where the best idea counts (added 2026-12-22)
+
+The *sea of sameness* section above describes a market. [[2026-12-15-liang-stanford-del-ai-and-the-production-of-ideas|Liang (Dec 2026)]] models the same effect in research, where value comes from the best output, not the median. Everyone uses the same tools, *"which were by the way trained on the same internet,"* so relying on them makes ideas more alike even as it makes them better on average. With Gaussian idea quality, doubling the number of ideas moves the best one from about √(log n) to √(log 2n), a gain that vanishes in a large community, while correlation cuts the frontier in proportion. With heavy tails, quantity has a multiplicative effect and AI can come out ahead. Her levers match the marketing prescription: AI that correlates its outputs less, and rewards for novelty. The empirical anchor in the wiki is [[2026-04-29-boussioux-crowdless-future|Boussioux et al.]]: GPT-4-assisted solutions were higher in quality but lower in novelty than a human crowd's, with fewer extreme outliers.

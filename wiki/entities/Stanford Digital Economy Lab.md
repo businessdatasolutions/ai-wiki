@@ -7,9 +7,9 @@ parent: "Stanford University"
 director: "[[Erik Brynjolfsson]]"
 website: "https://digitaleconomy.stanford.edu"
 confidence: 0.95
-last_confirmed: "2026-11-16"
-accessed_at: "2026-11-16"
-source_count: 10
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 11
 relationships:
   - type: employs
     target: Erik-Brynjolfsson
@@ -65,3 +65,7 @@ The lab publishes four public dashboards under the name *The AI Economic Indicat
 ## AI-maturity and health-care sources (added 2026-11-07)
 
 - [[2026-10-01-yotzov-barrero-bloom-nber-w34836-firm-data-on-ai]] — the October 2026 revision of the executive survey behind the Adoption Monitor's firm chart (co-author Nicholas Bloom, Stanford): 78% across seven countries, with US non-response recoded.
+
+## Seminar recordings (added 2026-12-22)
+
+The lab runs a lunch seminar series, hosted by [[Erik Brynjolfsson]], and posts the talks to its YouTube channel. First in the wiki: [[2026-12-15-liang-stanford-del-ai-and-the-production-of-ideas|Annie Liang, AI and the Production of Ideas]] (14 December 2026, the last seminar of the fall series), a theory paper on whether AI that makes researchers more productive but their ideas more alike raises or lowers a community's best ideas.

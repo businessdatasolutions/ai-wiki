@@ -189,7 +189,7 @@ The **agentic-search-vs-RAG cutover** is the wiki's first substantive vendor-dis
 **Concept candidates surfaced**:
 
 - *Context Rot* — Chroma's named phenomenon with empirical 45-page substantiation. Likely promotion-candidate on second-source mention.
-- *Embrace the bitter lesson for context engineering* — Huber's framing. Single-source.
+- *Embrace the bitter lesson for context engineering* — Huber's framing. Promoted on 2026-12-22 to the concept page [[bitter-lesson]], which collects it with Yegge, Hack and Mollick.
 - *File systems are bad databases* — Huber's structural critique. Single-source.
 - *Search-specialised LM vs gigabrain LM* — Huber's named cost/speed/quality tradeoff. Single-source.
 - *Memory ≈ context compaction ≈ distillation* — Huber's structural collapse. Single-source.

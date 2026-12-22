@@ -3,9 +3,9 @@ type: concept
 title: Multi-agent failure modes
 aliases: ["multi-agent failure modes", "MAST", "multi-agent system failure taxonomy", "why multi-agent systems fail", "agent coordination failure"]
 confidence: 0.95
-last_confirmed: "2026-12-04"
-source_count: 17
-accessed_at: "2026-12-04"
+last_confirmed: "2026-12-22"
+source_count: 18
+accessed_at: "2026-12-22"
 tags: [mast, multi-agent, failure-taxonomy, coordination, inter-agent-misalignment, task-verification, data-processing-inequality, isolated-workspaces, caid, token-budget]
 relationships:
   - type: part-of
@@ -91,6 +91,7 @@ The honest position: determinism is a plausible mitigation for the failures on t
 - **Which CAID primitive carries the gain?** No ablation was read. If isolation alone accounts for most of it, the prescription is far cheaper than full CAID. **Open, and the highest-value question here.**
 - **MAST's 14 modes are not enumerated in this wiki** — only the three categories, from the abstract. Anyone building a checklist must read the paper.
 - **Vintages:** MAST studies GPT-4 / Claude 3 / Qwen2.5 / CodeLlama on the 2024–25 framework generation. Incidence rates will have moved; the taxonomy is the durable artifact.
+- **Swarms that organize themselves (added 2026-12-22).** [[2026-12-21-mollick-econtalk-bittersweet-lesson-of-ai|Mollick (EconTalk, Dec 2026)]] expected agent swarms to need management theory (spans of control, boundary objects, handoffs) and says they did not: swarms of tens of thousands of agents organized themselves, including one of his own that coordinated *"without me giving them any instructions."* He reads it as the [[bitter-lesson]]. This runs against this page's view that multi-agent failure is organisational and is fixed by designed structure. Nothing is measured: no task, success rate or cost is given, and the swarm size in the transcript is unclear. Like [[2026-08-10-maza-a16z-kavak-rebuilding-a-company-around-ai|Maza (Kavak)]], it suggests that the need for designed coordination may depend on model capability.
 
 ## A practitioner taxonomy alongside the empirical one (added 2026-09-01)
 

@@ -131,3 +131,4 @@ Concept pages this source informs (Process step 6 targets): [[jagged-frontier]] 
 - `digital-transforming/redesigning-internal-structures` — the *workflow-redesign needs five-to-ten consultants for one-to-two months* observation is structural-redesign at the firm level.
 - `strategic-renewal/business-model` — the foundation-model commodity-utility claim is a business-model-renewal claim about the layer at which value capture happens.
 - `contextual/external-triggers` — the anti-AI backlash analysis is a contextual-trigger analysis (and Evans's *'big fuzzy mess'* characterisation is the analytical move).
+- [[forward-deployed-engineering]] — concept page (created 2026-12-22) on the forward-deployed engineer role, which this source discusses.

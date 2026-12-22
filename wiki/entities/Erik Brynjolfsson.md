@@ -7,9 +7,9 @@ affiliation: "[[Stanford Digital Economy Lab]] / [[Stanford HAI]] / NBER"
 role: "Director, Stanford Digital Economy Lab; AI Index Steering Committee member"
 contact: "erikb@stanford.edu"
 confidence: 0.95
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 18
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 19
 relationships:
   - type: part-of
     target: Stanford-Digital-Economy-Lab
@@ -81,6 +81,9 @@ The Canaries page carries an undated quote from him: *"We are now transitioning 
 ### At Stanford HAI's Confronting Our AI Future (added 2026-11-16)
 
 On a [[2026-11-04-stanford-hai-confronting-our-ai-future-business-of-ai|28 October 2026 panel]] he repeats the student's *"is my generation doomed?"* question and the *"amplifying intention"* reframe from his August McKinsey interview, and summarises the Canaries findings without figures. New here: data from Workhelix, a company he co-founded, showing 2–3% of employees in a typical firm getting two to five times the productivity while the typical user gets 1–2% of the possible benefit; a Digital Economy Lab task taxonomy built from AI-conducted worker interviews; and US business formation at *"about twice the rate"* of 2019. In August he said there are *"fewer startups overall in the United States"*; neither statement names its series. He closes by pointing to his paper *The Turing Trap* on the concentration of AI's gains.
+### Seminar host: correlation as a design choice (added 2026-12-22)
+
+At the lab's seminar with [[2026-12-15-liang-stanford-del-ai-and-the-production-of-ideas|Annie Liang]] (December 2026), Brynjolfsson reads her model's two assumptions, what AI does to the variance of ideas and how researchers are rewarded, as design parameters to steer. He adds two limits: AI could raise diversity by bringing in "lost Einsteins" who were never taking shots on goal, and in assembly-line or call-center work, where output depends on the worst case, lower variance is the goal (the setting of his own customer-support study). His closing: *"not that this is a prediction of something that's actually going to happen, but these are some design choices that we have."* The transcript does not label speakers; the attribution rests on his role as host and his references to his own earlier remarks.
 
 ## Notable affiliations
 

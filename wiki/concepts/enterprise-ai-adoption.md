@@ -3,9 +3,9 @@ type: concept
 aliases: ["AI adoption", "enterprise AI use", "business AI adoption", "organizational AI adoption", "AI maturity"]
 tags: [ai-adoption, enterprise-ai, ai-strategy, ai-maturity, ai-foundation, omniscalers, future-arenas]
 confidence: 0.95
-last_confirmed: "2026-12-13"
-accessed_at: "2026-12-13"
-source_count: 228
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 230
 relationships:
   - type: uses
     target: automation-vs-augmentation
@@ -1204,3 +1204,7 @@ On [[2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-stra
 ## 2027 as the year AI operates at scale, in a recruiter's view (added 2026-12-13)
 
 [[2026-12-11-bloomberg-randstad-van-t-noordende-ai-at-scale-2027|Randstad's chief executive on Bloomberg (Dec 2026)]] says companies have moved from asking how to develop AI use cases to asking what scale means for roles, processes and workers: *"2027 is really going to be a big year … for changes in the workplace because AI will start operating at scale."* He reads it in Randstad's hiring data: non-tech firms in banking, health care and consumer goods now hire technology staff *"to start implementing AI in their businesses at scale"*, and AI skill needs move *"faster than your classic annual hiring plan"*, which raises demand for flexible staff. Bloomberg's card adds *"86% of employers growing tech teams"*, credited only to *"Randstad findings"*.
+## Embedded engineers, and agent use that stays individual (added 2026-12-22)
+
+- [[2026-10-24-mckinsey-what-is-a-forward-deployed-engineer|McKinsey's Explainer on forward-deployed engineers (Oct 2026)]]: three years ago clients installed an enterprise-wide AI platform and found they *"weren't getting value out of it"* and that *"people weren't using it."* Without tailoring a model to the problem, *"you will see token spend going up, but you won't see any bottom line impact."* What drives adoption, by the speakers' account, is to *"rewire a full domain end to end"* with engineers embedded beside the people who do the work. McKinsey sells this service, and there are no outcome figures. See [[forward-deployed-engineering]].
+- [[2026-12-14-hoffman-a16z-how-ai-will-reach-the-rest-of-the-economy|Hoffman on the a16z Show (Dec 2026)]]: agent workflows outside tech companies are *"really small and fragmented and … more individual than team."* Erik Torenberg puts the average company at about 0.1% token spend and Stripe at about 1%, against frontier labs where token spend exceeds labour spend (his recollection; the denominator is not stated). Hoffman expects token spend to grow in every industry, *"differentially."* His example is a plumbing business that quotes in an hour instead of four or five days and may charge 10% more for the certainty. Where incumbents are handed a tool, *"I ignore your tool and then nothing happens,"* so he builds AI-native companies instead.

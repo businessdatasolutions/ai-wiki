@@ -6,8 +6,8 @@ derived_from: [is-rag-dead]
 opened: 2026-04-09
 closed: 2026-05-12
 confidence: 0.90
-last_confirmed: "2026-05-29"
-accessed_at: "2026-09-05"
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
 source_count: 8
 relationships:
   - type: supports
@@ -89,7 +89,7 @@ The wiki's [[concepts/llm-wiki|llm-wiki]] concept page is the load-bearing ancho
 Huber's prediction: **context engineering itself will be folded back into the models.** *"Chroma just released a model trained to edit its own context."* Karpathy-compatible (Software 3.0: programs migrate into model weights over time). Convergence direction:
 
 - Today (mid-2026): hand-crafted retrieval pipelines + hand-engineered chunking + hand-tuned re-ranking.
-- Soon: models that **manage their own context window** — self-editing context; specialised retrieval sub-models (Chroma Context One pattern); the *bitter lesson* applied to context as it has been applied to features.
+- Soon: models that **manage their own context window** — self-editing context; specialised retrieval sub-models (Chroma Context One pattern); the *bitter lesson* applied to context as it has been applied to features (see [[bitter-lesson]]).
 
 ## Sources consulted
 

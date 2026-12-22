@@ -89,6 +89,7 @@ Asked what people should do: *"Don't participate in their apocalyptic… This is
 - **Entities:** [[Anthropic]], [[OpenAI]], [[Google]] (named as likely survivors or casualties of frontier consolidation).
 - **Concepts:** [[responsible-ai]], [[foundation-models]], [[ai-employment-effects]].
 - **Dangling** (single-source mention, deferred): Kara Swisher, Adrienne LaFrance, The Atlantic (as author; the wiki's earlier Atlantic video is attributed to its interviewer), Scott Galloway (mentioned in three sources, never as author).
+- [[ai-infrastructure]] — concept page (created 2026-12-22) collecting the corpus's data-centre, power and capex claims, this source's among them.
 
 ## Source quality
 

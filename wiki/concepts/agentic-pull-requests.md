@@ -3,9 +3,9 @@ type: concept
 title: Agentic pull requests
 aliases: ["agentic pull requests", "agentic PRs", "agent-authored PRs", "Agentic-PR", "auto-merge", "AI code review"]
 confidence: 0.95
-last_confirmed: "2026-12-12"
-source_count: 23
-accessed_at: "2026-12-12"
+last_confirmed: "2026-12-22"
+source_count: 24
+accessed_at: "2026-12-22"
 tags: [agentic-pr, aidev, auto-merge, code-review, rejection-rate, risk-scoring, msr-2026, merge-queue, review-bottleneck, technical-debt]
 relationships:
   - type: part-of
@@ -155,3 +155,6 @@ The example on screen is his own merged PR, 24 files and 11,150 lines. Upstream,
 
 [[2026-12-08-steinberger-stanford-gsb-personal-ai-agents|Steinberger at AI@GSB (Nov 2026)]] gives two views of agent PRs, one inside a lab and one in open source. At [[OpenAI]], where *"I don't think anybody at the company is still writing code manually,"* every PR first needed a human stamp. As everyone produced and reviewed many more PRs, swamped teams began to *"stamp every PR that directionally looks good"*. Once even the most security-minded staff saw that, the compromise became about 30% merged automatically and the rest reviewed by people, *"maybe even with a focus point of, like, what to review most."* He says quality went up and names no measure. Open source he calls *"mayhem"*: contribution rested on trust that a contributor had spent real time, and *"that contract is completely nixed"* now that an agent can open PRs to fifty projects unread. Maintainers see cases where *"there's like 100 PRs and maybe two are worth your time."* Some projects stop taking contributions or reject AI; he expects the latter to *"be steamrolled"*, though *"it's still acceptable to request that people understand what they ship."*
 
+## A forecast: most routine changes arrive as finished pull requests (added 2026-12-22)
+
+[[2026-12-21-schlangen-kolan-google-cloud-ai-coding-2026-whats-next-2027|The Google Cloud Show (Dec 2026)]] predicts that in 2027 *"more than half of routine work like upgrades, security patches, and migrations will show up as finished PRs just waiting for review,"* with the tests already run and the results attached. The same episode sets the review rule it expects: match review effort to what is at stake and judge by outcome (*"review based on outcome rather than based on process"*, Philip Kiely). A forecast from a vendor, to be checked against the measured rejection rates above; the hosts say they will grade themselves in December 2027.

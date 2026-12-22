@@ -121,6 +121,7 @@ Mhangami's framing of why this matters is the transferable part: *"when we think
 - Entities: [[GitHub]], [[LangChain]], [[Harrison Chase]], [[Addy Osmani]], [[Hugging Face]], [[Peter Steinberger]], [[OpenAI]], [[Anthropic]], [[Microsoft]]
 - Concepts: [[concepts/agent-harness|agent-harness]], [[concepts/agentic-engineering|agentic-engineering]], [[concepts/agent-fleet-management|agent-fleet-management]], [[concepts/open-source-ai|open-source-ai]], [[concepts/ai-agents|ai-agents]]
 - **Dangling** (single-source mention, deferred): Cassidy Williams, Marlene Mhangami, Gwyneth Peña-Siguenza, The GitHub Podcast, Vivek Trivedy (named in body but not yet an entity), Astro, RAE API, Tao
+- [[forward-deployed-engineering]] — concept page (created 2026-12-22) on the forward-deployed engineer role, which this source discusses.
 
 ## Scope and reliability
 

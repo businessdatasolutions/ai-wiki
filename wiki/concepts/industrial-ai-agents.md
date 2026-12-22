@@ -3,8 +3,8 @@ type: concept
 aliases: ["industrial AI agents", "industrial agentic AI", "OT AI agents", "manufacturing AI agents"]
 tags: [industrial-ai-agents, ai-agents, ot-it-convergence, manufacturing, ontology, semantic-data-layer, knowledge-graph, unified-namespace, mqtt, scada, mes, cmms, qms, erp]
 confidence: 0.75
-last_confirmed: "2026-12-12"
-source_count: 11
+last_confirmed: "2026-12-22"
+source_count: 12
 relationships:
   - type: instance-of
     target: ai-agents
@@ -12,7 +12,7 @@ relationships:
   - type: depends-on
     target: agent-harness
     via: "the runtime layer is still required; industrial-AI agents add a semantic-data-layer dependency on top"
-accessed_at: "2026-12-12"
+accessed_at: "2026-12-22"
 quality_score: 1
 ---
 
@@ -188,3 +188,4 @@ The source also restates the first property of the working definition from the a
 
 [[2026-11-30-gu-cnbc-tech-download-xpeng-ev-makers-become-ai-companies|Brian Gu of Xpeng (CNBC, Nov 2026)]] separates three kinds of factory robot. A humanoid doing heavy lifting *"is not efficient"*: there is no need for *"a slim nice body… with very expensive dexter hand."* For factories Xpeng would design something shorter and bulkier, with simple strong hands and perhaps *"a very simple lower cost… wheelbase."* But it does not want to build *"a robotic arm either,"* because arms from ABB (the captions say "AB") and others already do one task routinely. The aim is something *"more common purpose. So it can replace a job here, it can be put another job there."* [[2026-10-20-gao-huang-sequoia-training-data-mecka-robot-data-factory|Gao]] (above) expects robots to enter *"constrained"* industrial work first; Gu aims at general purpose. Gu also sorts Chinese humanoid makers by capability (motion control, the brain, dexterous hands) and claims Xpeng is *"the only company that actually does all three in one stack."* These are plans and claims, with no deployment figures.
 
+[[2026-11-16-bbc-news-chinas-ai-wonderland-hidden-problem|BBC News from Shenzhen (Nov 2026)]] shows the same work from the engineering side. An algorithm engineer's team runs each robot task *"10 million times"* in simulation and fixes the errors that emerge, and he expects robots within a decade to take on *"dangerous or highly repetitive tasks."* In the same report, factory workers fear that such machines will add to job losses that other pressures have already caused.

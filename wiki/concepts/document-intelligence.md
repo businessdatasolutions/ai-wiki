@@ -3,9 +3,9 @@ type: concept
 aliases: ["document intelligence", "document AI", "intelligent document processing", "IDP", "agentic document extraction", "document understanding", "machine document understanding"]
 tags: [document-intelligence, document-ai, agentic-document-extraction, ocr, visual-grounding, verifiable-rag, unstructured-data, idp, enterprise-ai]
 confidence: 0.72
-last_confirmed: "2026-11-22"
-accessed_at: "2026-11-22"
-source_count: 8
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 9
 relationships:
   - type: part-of
     target: enterprise-ai-adoption
@@ -53,6 +53,9 @@ Document intelligence as covered above extracts structure *out of* human-formatt
 ## A shared platform as the way to scale (added 2026-11-22)
 
 [[2026-11-19-george-hrncirik-ignite-becoming-a-frontier-firm|Cory Hrncirik (Microsoft finance) at Ignite 2026]] describes document intelligence as reusable infrastructure rather than a product. Microsoft's finance function promised its CFO six gen AI projects in spring 2023. It found the same work in all six, built *"a document intelligence platform"*, and delivered 16 projects by the end of year one, because *"a translation or an extraction or a summarization skill is basically universal across any document type."* He gives no accuracy figures. The session's quote-to-cash slide lists case categorization and summarization, invoice error detection and *"60% contracts with errors flagged within first 10 days."* This is a vendor's account of its own back office, so the page's confidence stays at the vendor tier.
+## Checking claims against the cited source (added 2026-12-22)
+
+The sources above ground each extracted value in the document it came from. [[2026-12-21-stapleton-researchers-using-gemini-still-hallucinates|Stapleton (December 2026)]] shows the same idea run in the other direction: Google's Citation Checker, a plugin for [[Antigravity]], reads a manuscript's references and tests whether each attributed claim is supported by the paper it cites. Google quotes a researcher who checked 69 references and 129 claims in minutes, but warns that the judgment is *"often a fuzzy task that requires domain judgment,"* which keeps a reviewer in the loop. [[2026-12-21-mollick-econtalk-bittersweet-lesson-of-ai|Mollick on EconTalk (December 2026)]] reports the same use from his own work: fact-checking his book, the models found errors in the academic sources he cited.
 
 ## Debates and supersession
 

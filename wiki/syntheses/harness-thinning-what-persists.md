@@ -6,8 +6,8 @@ derived_from: [harness-thinning-what-persists]
 opened: 2026-07-15
 closed: 2026-07-15
 confidence: 0.82
-last_confirmed: "2026-07-15"
-accessed_at: "2026-09-05"
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
 source_count: 9
 relationships:
   - type: instance-of
@@ -97,6 +97,7 @@ This synthesis's central claim (layer-specific thinning) is therefore an **infer
 ## Open questions
 
 - **Is the identity/trust-infrastructure layer durably thick, or is it on the same thinning trajectory with a longer time constant?** All three new sources are from July 2026 — a single month's snapshot. If governance/access-control logic follows the same subtraction principle over a longer horizon (e.g., as models become verifiably trustworthy enough that today's audit/approval infrastructure becomes redundant), this synthesis's "what hardens" claim would need revision. Worth re-testing against a 2027 source.
+  - *December 2026 data points (added 2026-12-22).* From a hosting platform rather than a model vendor, [[2026-12-15-ubl-ai-native-dev-most-of-our-traffic-is-now-agents|Ubl (Vercel)]] describes the trust layer still thickening: the harness kept out of the sandbox for security, a durable harness adapter, a harness-neutral message board with auditing and access control, machine identities for agents, and a governance layer for internal apps. [[2026-12-21-schlangen-kolan-google-cloud-ai-coding-2026-whats-next-2027|Google Cloud's year-end show]] states the thinning half in one line: *"a better harness doesn't mean a bigger one. Often, it's the simpler one that just gives the agent the right context and a way to check its work."* Both are vendors describing what they sell.
 - **Do meta-harnesses themselves eventually thin?** If the mechanism is general (harness components encode assumptions about model limitations, and those assumptions expire), meta-harness strategy-selection logic (best-of-N search, adversarial pairs) is itself a scaffold compensating for models that can't yet reliably choose their own strategy. A future source describing models that self-select coordination strategy without an external meta-harness would extend the subtraction principle one level further up.
 - **Does the layer-specific-thinning claim generalize outside vendor accounts?** All three new sources are vendors (or vendor-adjacent: NVIDIA/LangChain, Anthropic, AWS) describing their own product architecture. An independent enterprise operator's account (analogous to [[2026-06-18-dumra-mit-smr-dbs-everyone-an-innovator|DBS Bank]] in the organizational-frameworks cluster) of which harness layers they've actually removed vs. hardened over a multi-quarter deployment would be stronger evidence than three vendors describing what they're building to sell.
 - **Quantify the thinning rate.** No source measures *how much* business-logic harness content is removed per model generation, or *how fast* identity/trust infrastructure investment grows. Both are currently qualitative ("teams delete restrictive parts," "we are creating an HR system... for AI") rather than measured.

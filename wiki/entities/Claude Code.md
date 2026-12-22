@@ -5,9 +5,9 @@ aliases: ["Claude Code", "Claude Cowork", "Claude Co-work"]
 tags: [claude-code, anthropic, coding-agent, agent-harness, agentic-engineering, cli, routines, goal-loop, hooks, subagents, agents-md, auto-mode, permission-classifier, dynamic-workflows, claude-cowork, vertex-ai]
 affiliation: "Anthropic"
 confidence: 0.9
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 33
+last_confirmed: "2026-12-22"
+accessed_at: "2026-12-22"
+source_count: 36
 relationships:
   - type: part-of
     target: Anthropic
@@ -102,3 +102,6 @@ In [[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|the Harness² paper
 
 - In [[2026-11-13-ryan-stanford-cs329z-dspy-vs-langgraph|Ryan's CS329Z lecture]] (Nov 2026), Claude Code is one of three harnesses on a Terminal-Bench 2 chart. It is the best harness on Claude Fable 5 (75.6%) but not on Opus 4.8, Sonnet 4.6 or Haiku 4.5. It also serves as the example of passing a failed tool call back to the model.
 - Levin (McKinsey) names *"chat and Claude Code"* rolled out to thousands of employees as the horizontal deployment where token costs worry companies, because most have *"no recipe to harvest the productivity"* ([[2026-11-27-mckinsey-strategy-room-ai-value-gap|Inside the Strategy Room, Nov 2026]]).
+## Used in an alleged exfiltration, and its session files as evidence (added 2026-12-22)
+
+[[2026-12-14-bloomberg-originals-when-employees-turn-ai-against-the-company|Bloomberg Originals (Dec 2026)]]: Float, a Danish energy-tech startup, gave one engineer Claude Code to build its grid software, a job that *"before AI might have taken a team of engineers."* Bloomberg reports that he is alleged to have used it to sync all of Float's repositories to his personal Google Drive and to build a script that erased the evidence. The laptop he returned was nearly empty, but a hidden Claude Code folder survived, and Claude reconstructed from it a manifest of everything copied. The product's local session state was both the means and the evidence.

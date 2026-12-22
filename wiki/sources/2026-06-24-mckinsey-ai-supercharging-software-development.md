@@ -53,7 +53,7 @@ This is a compact, direct-hit source for three existing concept clusters:
 - [[durable-skills]] — where human judgment remains load-bearing.
 - [[responsible-ai]] — AI-code security/verbosity claim; the earlier-review prescription.
 - [[McKinsey & Company]] — publishing entity; sixth formal inbound McKinsey source, first from this specific SWE-focused panel format.
-- **Dangling** (single-source mention, deferred per [Author-entity promotion](../../CLAUDE.md#author-entity-promotion)): **Janaki Palaniappan**, **Martin Harrysson**, **Matt Linderman** — all named on this source only; promote on a second-source mention.
+- **Dangling** (single-source mention, deferred per [Author-entity promotion](../../CLAUDE.md#author-entity-promotion)): **Janaki Palaniappan**, **Martin Harrysson**, **Matt Linderman** — Palaniappan and Linderman named on this source only; Harrysson also appears in [[2026-10-24-mckinsey-what-is-a-forward-deployed-engineer|the October 2026 FDE Explainer]] (never as `author:`; promotion deferred).
 
 ## Source quality
 
