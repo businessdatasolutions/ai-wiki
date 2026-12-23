@@ -336,6 +336,59 @@ The user asked to ingest UWV's press release *UWV: Effecten van AI nu al zichtba
 - `lint-source-count` 291/291 (recounted: ai-employment-effects 134, automation-vs-augmentation 112, micro-productivity-trap 109, durable-skills 93, ai-washing 7, warner-wager-process-model 34).
 - `lint-index-completeness` 469 sources; `lint-dangling-authors` 0; quality scores unchanged (0.99–1.00).
 
+## [2026-12-08] query | Draft addendum "AI en toekomstbestendig bedrijfskundig handelen" to the LOP Bedrijfskunde (Nov 2026): balance, competences, practice tasks and assumptions checked against the wiki (traceable-wiki-answer)
+
+*Written on 2026-12-17 from the trace. The query ran on 2026-12-08 and was not logged then. The entry is placed at its own date.*
+
+Ran `/wqa` on four Dutch questions about the November 2026 draft of an addendum on AI to the national Bedrijfskunde programme profile (LOP 2024). The draft came as a PDF attachment and is not stored in the wiki. The questions:
+1. Is the balance between AI literacy and broader, durable capabilities right?
+2. Are the competences of the lecturer and the starting graduate sharp enough for a national profile?
+3. Does the appendix of practice tasks make teaching, assessment and staff development concrete, and what is missing?
+4. Do the addendum's assumptions match what happens in practice?
+
+Four `wiki-retrieve.mjs` runs (one Dutch main query, three English facet queries) gave 168 unique candidates, 28 of them qmd hits. 12 pages were used and 156 ignored. That is above the usual 4–8 because the question had four independent parts. Gap expansion added nothing: a grep for AI-geletterdheid, npuls, opleidingsprofiel, hbo and business school found no page that was not already covered. Pages used:
+- Concepts: [[durable-skills]], [[ai-deskilling]], [[ai-employment-effects]], [[agent-oversight-and-delegation]], [[enterprise-ai-adoption]] and [[expert-generalist]] (reached through the graph only).
+- Sources: [[2026-01-28-liu-wang-wijma-business-school-genai-entry-level-graduate-jobs|Liu, Wang & Wijma]], [[2025-06-25-bastani-generative-ai-without-guardrails-can-harm-learning|Bastani et al.]], [[2025-07-07-tambe-reskilling-workforce-for-ai-domain-expertise-algorithmic-literacy|Tambe]], [[2026-05-07-globerson-et-al-scalable-measurement-durable-skills|Globerson et al.]], [[2025-08-05-weidmann-xu-deming-measuring-leadership-skills-ai-agents|Weidmann, Xu & Deming]] and [[2026-03-11-allen-mcdonald-how-well-can-ai-do-strategy-simulation-benchmark|Allen & McDonald]].
+
+**Finding.** The addendum's direction matches the wiki:
+- durable capabilities first;
+- AI embedded in the discipline, with no separate AI track;
+- practice both with and without AI;
+- assessment of the process as well as the product.
+
+The wiki supports five changes:
+1. Add delegating work to AI agents, and overseeing them, to the graduate profile and the appendix.
+2. Add a practice task on getting from an AI pilot to value in an organisation.
+3. Say how the programme replaces what graduates used to learn in entry-level jobs that are shrinking.
+4. Give observable indicators for each competence.
+5. Word the assumption about entry-level jobs more cautiously. The evidence is mixed and the cause is disputed.
+
+**Gap found.** The wiki has nothing on:
+- the LOP Bedrijfskunde (2024);
+- npuls's AI-GO framework;
+- the LOOBK working-group synthesis;
+- the 9D lens.
+
+It could therefore not check whether the wording fits the conventions and level of a national profile. It has almost nothing on the addendum's §5 (AR/VR/XR, quantum computing, the singularity).
+
+**Follow-up the same evening.** The answer became a revised version (v2) of the addendum, with every change marked, plus an explanatory note for its author. The 56 changes:
+- 18 new;
+- 13 sharpened;
+- 8 with an added source or indicator;
+- 3 text corrections;
+- 14 rewritten sentences.
+
+v2 also adds 34 APA 7 references. It cites three works that the wiki holds but the trace does not list:
+- Warner & Wäger on dynamic capabilities ([[warner-wager-process-model]]);
+- [[2025-10-16-weill-cisr-business-models-ai-era|MIT CISR's business models for the AI era]];
+- [[2026-04-28-ftsg-convergence-outlook-2026|FTSG's idea of convergence]].
+
+**Files.**
+- Trace: `inspiration/2026-12-08-addendum-lop-bedrijfskunde-ai-query-trace.{md,json}`.
+- v2 and its note: `inspiration/2026-12-08-addendum-lop-bedrijfskunde-ai-v2.pdf` and `…-v2-toelichting.txt`. The HTML version is gitignored.
+
+All of these were committed in 56bff28 on 2026-12-17. All six concept pages used carry an `accessed_at` of 2026-12-08 or later, so nothing needed a bump.
+
 ## [2026-12-04] ingest | Bastani et al., "Generative AI without guardrails can harm learning" (PNAS, 2025): the "Penn study" behind Andrew Ng's 17% learning loss (1 source)
 
 The user asked to ingest the Bastani paper, the study [[Andrew Ng]] cites without naming it on [[2026-11-24-nyt-dealbook-future-of-work-and-purpose|the DealBook panel]].
