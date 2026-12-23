@@ -10,6 +10,17 @@ Ordering flipped on 2026-05-12 (GH [#3](https://github.com/businessdatasolutions
 
 ---
 
+## [2026-12-23] ingest | Two more stills for "Why is AI moving so fast?": the doubling walk at Step 6 and Step 30 (Claude channel, Dec 2026)
+
+Review of [[2026-12-22-gridley-claude-why-is-ai-moving-so-fast]] found that its stills missed the point of the step example. The page published only *"1 meter each step"* (30 ordinary steps, 2:54), and the manifest had set aside the Step 30 frame because the narration already says *"to the moon and back"*. The point is the comparison, which the narration never draws. Two stills were added, cut from the 1080p stream with no download: a 2 fps pass over 2:54–3:08, then 10 fps passes over each moment.
+
+- **05 · 2:58 · Each step is twice as long as the one before** (frame at 2:58.3, badge Step 6). Same 0–30 m axis as still 4. Footprints at about 0, 1, 3, 7 and 15 m, then at 30: five doubling steps (31 m) cover the ordinary walk, and the sixth (32 m) is longer than all of it.
+- **06 · 3:06 · Step 30** (frame at 3:06.5). Arrows from Earth to the Moon and back, plus a third, shorter arrow setting out again. The drawing shows more than one round trip, as the page's own check gives (about 1.4). It is not to scale: the third arrow ends about halfway where the arithmetic says about four-fifths.
+
+The former still 05 (3:36, *"Expect AI to get better / Keep experimenting"*) is renumbered 07 (`git mv` on the webp; raw PNG renamed locally). Pages touched: the source page (`length:` now `+ 7 stills`; TL;DR item 3; the moon row of the numbers table; Visual canon intro, still 4's note, new stills 5 and 6; "What was ingested"), the manifest (`stills_count: 7`, `revised:`, a revision note, entries 05–07), and the `index.md` bullet. No concept or entity changes: no claim on [[ai-benchmarks]], [[Anthropic]] or [[METR]] depends on the stills.
+
+**Lesson.** When an explainer builds a comparison across consecutive graphics, publish both sides, even if the narration says the conclusion. The selection rule *"drop anything the narration already says"* applies to each frame separately. It fails when the frame's value lies in its relation to the one before it.
+
 ## [2026-12-23] query | What the wiki's sources say about AI for news organisations (traceable-wiki-answer)
 
 Ran `/wqa` on a Dutch question: what do the wiki's sources say about the meaning of AI for news organisations? One `wiki-retrieve.mjs` run on the verbatim Dutch phrasing gave 10 qmd hits and 78 candidates, none of them about news: the Dutch wording matched Dutch-language monitors on healthcare and hospitals. All 78 were ignored, and one gap-expansion round (grep of `index.md` and `wiki/**` for journalism, newsroom, publisher, misinformation and copyright terms) supplied the whole USE set of eight pages: [[agentic-web]], [[2026-07-01-cloudflare-content-independence-day-one-year-on-agentic-internet|Cloudflare's Content Independence Day report]], [[2026-10-25-tremante-cloudflare-connect-open-agentic-internet|Tremante]], [[2026-10-17-roth-verge-websites-closing-doors-to-ai-agents|The Verge]], [[2026-03-01-humlum-vestergaard-still-waters-rapid-currents-nber-w33777|Humlum & Vestergaard]], [[2026-12-09-uwv-impact-van-ai-op-beroepen|UWV]], [[2026-11-10-ai100-ai-goes-mainstream-2026|AI100]] and [[responsible-ai]]. 88 pages ignored (76 ledger, 12 grep hits).

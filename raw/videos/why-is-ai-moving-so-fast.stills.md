@@ -3,18 +3,21 @@ video_id: a3H2yuIFMCg
 url: https://www.youtube.com/watch?v=a3H2yuIFMCg
 transcript: raw/videos/why-is-ai-moving-so-fast.md
 stills_dir: raw/images/why-is-ai-moving-so-fast
-stills_count: 5
+stills_count: 7
 extractor:
   method: hand-picked (no Gemini call)
   reason: extract_stills.py returned HTTP 402 from Gemini (prepayment credits depleted), so the Find step was done by hand
-  sampling: 121 frames from a 360p copy, one every 2 s, read as 6x5 contact sheets; plus ffmpeg scene detection (threshold 0.2, 14 cuts) because this is an edited explainer with short graphics
+  sampling: 121 frames from a 360p copy, one every 2 s, read as 6x5 contact sheets; plus ffmpeg scene detection (threshold 0.2, 14 cuts) because this is an edited explainer with short graphics. Second pass (stills 05 and 06) 2:54-3:08 at 2 fps, then 2:57.9-2:58.6 and 3:06.0-3:06.9 at 10 fps, all from the 1080p stream
   frames: yt-dlp stream URL (<=1080p) seeked with ffmpeg, no download of the full-resolution video
 acquired: '2026-12-23'
+revised: '2026-12-23'
 ---
 
 # Stills manifest (hand-picked)
 
 The video is a 4-minute studio explainer with animated graphics between shots of the presenter. Each candidate was chosen from the contact sheets and then read at 1920x1080. Animated graphics were cut at their last complete state.
+
+**Revision (2026-12-23).** Review found that the first selection published only the ordinary walk (04) and so missed the point of the sequence: the comparison with the doubling walk on the same axis. Stills 05 (2:58, Step 6) and 06 (3:06, Step 30) were added, and the former 05 (3:36) was renumbered 07. The doubling sequence runs from 2:55 to 3:06.9, about half a second per step.
 
 ## 01 · 0:10 · Nine headlines of new AI abilities
 - File: `01-00m10-nine-headlines-of-new-ai-abilities.png` · [0:10](https://www.youtube.com/watch?v=a3H2yuIFMCg&t=10s)
@@ -40,12 +43,16 @@ The video is a 4-minute studio explainer with animated graphics between shots of
 - File: `04-02m54-one-meter-each-step.png` · [2:54](https://www.youtube.com/watch?v=a3H2yuIFMCg&t=174s)
 - "1 meter each step": footprints on an axis from 0 to "30 meters", ending at a building; badge "Step 30". The narration says "30 steps... down the street" but never gives the step length. **Published.**
 
-## – · 3:06 · Step 30, to the moon and back
-- File: not kept (cut at 3:06.5 for checking)
-- "Each step is twice as long as the one before" (previous graphics, steps 3 to 28), ending with arrows from Earth to the Moon and back, badge "Step 30". **Not published**: the narration says "You've gone to the moon and back".
+## 05 · 2:58 · Each step is twice as long as the one before
+- File: `05-02m58-each-step-twice-as-long-as-the-one-before.png` · [2:58](https://www.youtube.com/watch?v=a3H2yuIFMCg&t=178s) (frame at 2:58.3)
+- "Each step is twice as long as the one before", on the same 0 to "30 meters" axis as 04. Footprints at about 0, 1, 3, 7 and 15 m, then at the 30-metre mark (measured against the axis ticks: 39 px per metre at 1080p); the arc of the next step leaves the right edge. Badge "Step 6". The badge turns from "Step 5" to "Step 6" at about 2:58.3, when the walker lands at 30 m; from 2:58.5 the axis starts to zoom out. **Published**: the narration never shows the two walks side by side. Five doubling steps (1 + 2 + 4 + 8 + 16 = 31 m) cover the 30 m of the ordinary walk. (Added in the revision; the first pass had not listed it as a candidate.)
 
-## 05 · 3:36 · Two things to keep in mind
-- File: `05-03m36-expect-ai-to-get-better-keep-experimenting.png` · [3:36](https://www.youtube.com/watch?v=a3H2yuIFMCg&t=216s)
+## 06 · 3:06 · Step 30, to the moon and back
+- File: `06-03m06-step-30-to-the-moon-and-back.png` · [3:06](https://www.youtube.com/watch?v=a3H2yuIFMCg&t=186s) (frame at 3:06.5)
+- Steps 7 to 29 (2:58.5 to 3:05.5) zoom out from the street to the curve of the Earth and into space. Final state: Earth left, Moon right; an arrow from Earth to the Moon, one from the Moon back to Earth, and a third, shorter arrow leaving Earth again and ending about halfway (48% of the Earth-Moon distance in the drawing). Badge "Step 30". From 3:06.7 the cut to the presenter shows at the bottom edge. **Published** (first marked not published because the narration says "You've gone to the moon and back"): the drawing shows more than one round trip, as the arithmetic gives (2^30 - 1 m ≈ 1.07 million km, about 1.4 round trips), and with 04 and 05 it carries the comparison.
+
+## 07 · 3:36 · Two things to keep in mind
+- File: `07-03m36-expect-ai-to-get-better-keep-experimenting.png` · [3:36](https://www.youtube.com/watch?v=a3H2yuIFMCg&t=216s) (renumbered from 05 in the revision)
 - Bullets beside the presenter: "Expect AI to get better" and "Keep experimenting". The narration gives the longer forms ("if AI couldn't do something the last time you tried, don't assume it still can't"; "keeping an experimental mindset"). **Published**: the video's own condensed wording.
 
 ## Dropped at the contact-sheet stage

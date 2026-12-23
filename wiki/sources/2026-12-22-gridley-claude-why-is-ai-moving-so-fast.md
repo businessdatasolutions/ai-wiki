@@ -7,7 +7,7 @@ publisher: "Claude (Anthropic's YouTube channel); presenter Hilary Gridley, Educ
 url: "https://www.youtube.com/watch?v=a3H2yuIFMCg"
 date_published: 2026-12-22
 date_ingested: 2026-12-23
-length: "~4:02 minutes (transcript ~35 lines + 5 stills; human-written English captions, no chapters)"
+length: "~4:02 minutes (transcript ~35 lines + 7 stills; human-written English captions, no chapters)"
 raw: "../../raw/videos/why-is-ai-moving-so-fast.md"
 stills: "../../raw/videos/why-is-ai-moving-so-fast.stills.md"
 tags: [claude, anthropic, claude-academy, hilary-gridley, ai-progress, explainer, task-reliability, compounding-error, multi-step-tasks, time-horizon, task-length, exponential-growth, linear-thinking, ai-literacy, experimentation]
@@ -46,7 +46,7 @@ A four-minute studio explainer on the **Claude** channel, published 22 December 
 
 1. **Tasks are chains.** *"Almost any useful task is like a chain... the whole task is only successful if every link successfully holds."* A 100-link task at 95% per link *"would almost never finish"*; at 99.9% per link it finishes *"nine times out of 10."* So a small gain in per-step reliability can make a task that never worked suddenly work. The worked example is a team searching for a battery material, a loop of *"read the research, pick a material, run a simulation, check the result"* run *"thousands of times"*: the chain breaks with the first AI and again with a better model, and with the next model *"the whole chain holds."*
 2. **The steps keep getting bigger.** *"One way outside researchers track that"* is to give AI systems software tasks of different lengths and find *"the longest tasks the AI gets right about as often as it gets wrong."* For Claude that edge was about **4 minutes in early 2024, about an hour a year later, and nearly 5 hours by late 2025**: *"The first step added less than an hour. The second added nearly four hours."*
-3. **Linear intuition.** Thirty one-metre steps take you down the street; thirty steps that each double take you *"to the moon and back. I checked that three times, because I didn't believe it either."*
+3. **Linear intuition.** Thirty one-metre steps take you down the street; thirty steps that each double take you *"to the moon and back. I checked that three times, because I didn't believe it either."* The graphics draw both walks on the same 30-metre axis: the doubling walker reaches the end of the ordinary walk with its fifth step (stills 4 to 6 in the [visual canon](#visual-canon)).
 4. **Advice.** *"If AI couldn't do something the last time you tried, don't assume it still can't."* And because AI *"will continue to change,"* *"adaptability and comfort with change are important... I recommend keeping an experimental mindset."* The on-screen card condenses this to *"Expect AI to get better"* and *"Keep experimenting."*
 
 ## The numbers, checked
@@ -57,7 +57,7 @@ The video gives figures without sources. The wiki's own checks:
 | --- | --- | --- |
 | 100 links at 95% each: the AI *"would almost never finish"* | 0.95¹⁰⁰ | **0.6%**, about 6 in 1,000. Holds. |
 | 100 links at 99.9% each: *"nine times out of 10"* | 0.999¹⁰⁰ | **90.5%**. Holds. |
-| 30 doubling steps take you *"to the moon and back"* | The still at 2:54 sets the first step at 1 metre. 2³⁰ − 1 m ≈ **1.07 million km**; Earth–Moon round trip ≈ 768,800 km (2 × 384,400). | Holds, with room to spare: about 1.4 round trips. |
+| 30 doubling steps take you *"to the moon and back"* | The still at 2:54 sets the first step at 1 metre. 2³⁰ − 1 m ≈ **1.07 million km**; Earth–Moon round trip ≈ 768,800 km (2 × 384,400). | Holds, with room to spare: about 1.4 round trips. The Step 30 still (3:06) draws it that way: after the round trip a third arrow sets out from Earth again. |
 | The edge for Claude: ~4 min (early 2024), ~1 h (a year later), nearly 5 h (late 2025) | Not checkable from the video. The researchers, the task set, the success threshold and the Claude models are not named; the chart (2:34) has no source line. | The measure described, the task length at which the model succeeds about half the time, is the 50% time horizon that [[METR]] publishes. That the figures are METR's is the wiki's inference, not the video's statement. |
 
 The chain graphics illustrate rather than compute: the drawn chains have about 49 links, not 100 (see the [manifest](../../raw/videos/why-is-ai-moving-so-fast.stills.md)).
@@ -66,7 +66,7 @@ The chain graphics illustrate rather than compute: the drawn chains have about 4
 
 ## Visual canon
 
-Five stills, hand-picked from 2-second contact sheets because the Gemini scan could not run, then read at 1080p. Title cards, the presenter's name caption and the end card are in the [manifest](../../raw/videos/why-is-ai-moving-so-fast.stills.md), with three candidates that were checked and not published.
+Seven stills, hand-picked from 2-second contact sheets because the Gemini scan could not run, then read at 1080p. Stills 5 and 6 were added on 2026-12-23 after review. The first selection kept only the ordinary walk (still 4), which missed the comparison the sequence is built on. Both were cut from a 10-frames-per-second pass over 2:58 and 3:06. Title cards, the presenter's name caption and the end card are in the [manifest](../../raw/videos/why-is-ai-moving-so-fast.stills.md), with two candidates that were checked and not published.
 
 ### 1 · Nine headlines of new AI abilities
 
@@ -121,11 +121,31 @@ In order of appearance (three are partly covered in this frame; their text was r
 
 **1 meter each step**: footprints from 0 to **30 meters**, ending at a building. Badge: Step 30.
 
-*Still vs. transcript:* the narration never gives the step length; the still does, which is what makes the moon claim checkable (see the table above). The doubling sequence that follows ends with arrows from Earth to the Moon and back at Step 30.
+*Still vs. transcript:* the narration never gives the step length; the still does, which is what makes the moon claim checkable (see the table above). This is the first half of a comparison: the next two stills put the doubling walk on the same axis.
 
-### 5 · Two things to keep in mind
+### 5 · Each step is twice as long as the one before
 
-![[assets/2026-12-22-gridley-claude-why-is-ai-moving-so-fast/05-03m36-expect-ai-to-get-better-keep-experimenting.webp|Two bullets beside the presenter, expect AI to get better and keep experimenting]]
+![[assets/2026-12-22-gridley-claude-why-is-ai-moving-so-fast/05-02m58-each-step-twice-as-long-as-the-one-before.webp|The doubling walk on the same axis, already at the thirty-meter mark]]
+
+*Still at [2:58](https://www.youtube.com/watch?v=a3H2yuIFMCg&t=178s) from Claude, "Why is AI moving so fast?".*
+
+**Each step is twice as long as the one before.** The same axis as still 4, from 0 to **30 meters**. The footprints sit at about 0, 1, 3, 7 and 15 metres, then at the 30-metre mark. The arc of the next step runs off the right edge. Badge: Step 6.
+
+*Still vs. transcript:* the narration goes straight from *"30 steps... down the street"* to *"where are you after 30 of those steps?"*. The graphic shows what lies between. On the same axis, the doubling walker covers the ordinary walk's 30 metres in five steps (1 + 2 + 4 + 8 + 16 = 31 m), and its sixth step (32 m) is longer than the whole ordinary walk. It is the narration's later line in one frame: *"The first few steps feel slow. And then suddenly, you've made a lot of progress."*
+
+### 6 · Step 30: to the Moon and back
+
+![[assets/2026-12-22-gridley-claude-why-is-ai-moving-so-fast/06-03m06-step-30-to-the-moon-and-back.webp|Arrows from Earth to the Moon and back, and a third arrow setting out again]]
+
+*Still at [3:06](https://www.youtube.com/watch?v=a3H2yuIFMCg&t=186s) from Claude, "Why is AI moving so fast?".*
+
+Earth on the left, the Moon on the right. One arrow runs from Earth to the Moon and one from the Moon back to Earth. A third, shorter arrow leaves Earth again and ends about halfway. Badge: Step 30. Between the previous still and this one (Steps 7 to 29, 2:58 to 3:06), the picture zooms out from the street to the curve of the Earth and then into space.
+
+*Still vs. transcript:* the narration says *"You've gone to the moon and back."* The drawing shows a little more: the third arrow starts a second trip, which is what the arithmetic gives (about 1.4 round trips; see the table above). It is not to scale: the third arrow reaches about halfway to the Moon, where the arithmetic puts the walker about four-fifths of the way. With stills 4 and 5 it shows the contrast the narration only states: 30 ordinary steps reach the end of the street, and 30 doubling steps reach the Moon and back.
+
+### 7 · Two things to keep in mind
+
+![[assets/2026-12-22-gridley-claude-why-is-ai-moving-so-fast/07-03m36-expect-ai-to-get-better-keep-experimenting.webp|Two bullets beside the presenter, expect AI to get better and keep experimenting]]
 
 *Still at [3:36](https://www.youtube.com/watch?v=a3H2yuIFMCg&t=216s) from Claude, "Why is AI moving so fast?".*
 
@@ -157,4 +177,4 @@ No `dynamic_capabilities:` tag: the video explains the pace of AI capability for
 
 ## What was ingested
 
-The full transcript (4:02, 35 lines) and the channel description, plus 121 frames sampled every 2 seconds and 14 scene cuts, of which five stills are published above. Not read: the Claude Academy course the description links to.
+The full transcript (4:02, 35 lines) and the channel description, plus 121 frames sampled every 2 seconds and 14 scene cuts, of which seven stills are published above. Stills 5 and 6 come from a second pass at 10 frames per second over 2:58 and 3:06. Not read: the Claude Academy course the description links to.
