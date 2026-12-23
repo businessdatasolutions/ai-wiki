@@ -10,6 +10,17 @@ Ordering flipped on 2026-05-12 (GH [#3](https://github.com/businessdatasolutions
 
 ---
 
+## [2026-12-23] refactor | Danske Bank case corrected against the transcript: one hackathon solution in production, not three (AWS re:Invent 2025, SNR307)
+
+The user reported an error on [[2025-12-02-allen-brozovich-davis-aws-reinvent-advanced-team-structures]]: it said "three of three finalists reached production". In the transcript (55:54–56:05) Richard Davis says Danske guaranteed *"a path into production for the winner"*, that *"the top three solutions [are] all getting ready for production"*, and that only *"the winner called CheckMate is in production"*. Re-reading the whole Danske segment (47:57–57:00) found two more errors of the same kind:
+
+- **Agents in production.** The page and [[enterprise-ai-adoption]] said a business-analysis agent, a QA agent and Cloud Buddy were all in production. Davis: *"we've actually put one into production already"*; the BA and QA agents are things Danske is *"looking at"*, and Cloud Buddy *"sits in production today"* (51:42–52:40).
+- **The closing quote.** *"Momentum being a profession"* was quoted as speech; it is an ASR error. A frame from a 35-second segment (55:15–55:50, downloaded because seeking the stream returned 403) shows the slide **"Momentum beats perfection"**. The London edition's Brooklyn Solutions testimony closes on the same phrase; a neutral cross-link to [[2026-05-21-allen-aws-london-exec-forum-agentic-team-structures]] was added.
+
+Corrected on the source page (TL;DR item 3, the Davis section, plus a dated **Correction** note) and in the Danske paragraph of [[enterprise-ai-adoption]] (with an inline correction note). The other figures in the segment were checked and hold: 850 applications in 18 months, change lead time down about 50%, 35% of developer time on coding, the "5%", 10 Big Wins. Checked and already correct: the index bullet and [[organizational-frameworks-for-ai-adoption]], which name only Cloud Buddy and CheckMate as production agents. No confidence or `source_count` changes: the corrections narrow what Danske reports, and no page's standing rests on the number of agents.
+
+**Lesson.** At ingest the page turned "getting ready for production" into "reached production", and "starting to build" into "in production". A plan is not an outcome. When a source says how far something has got, quote its words, not a summary of them.
+
 ## [2026-12-23] ingest | Two more stills for "Why is AI moving so fast?": the doubling walk at Step 6 and Step 30 (Claude channel, Dec 2026)
 
 Review of [[2026-12-22-gridley-claude-why-is-ai-moving-so-fast]] found that its stills missed the point of the step example. The page published only *"1 meter each step"* (30 ordinary steps, 2:54), and the manifest had set aside the Step 30 frame because the narration already says *"to the moon and back"*. The point is the comparison, which the narration never draws. Two stills were added, cut from the 1080p stream with no download: a 2 fps pass over 2:54–3:08, then 10 fps passes over each moment.
