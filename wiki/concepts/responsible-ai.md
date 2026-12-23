@@ -4,7 +4,7 @@ aliases: ["RAI", "responsible AI", "AI ethics", "AI governance", "AI safety"]
 tags: [responsible-ai, ai-ethics, ai-governance, ai-safety, ai-policy]
 confidence: 0.95
 last_confirmed: "2026-12-22"
-accessed_at: "2026-12-22"
+accessed_at: "2026-12-23"
 source_count: 78
 relationships:
   - type: part-of

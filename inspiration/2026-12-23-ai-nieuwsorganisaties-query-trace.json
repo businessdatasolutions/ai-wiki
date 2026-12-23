@@ -1,0 +1,2865 @@
+{
+  "question": {
+    "original": "Onderzoek wat de bronnen in de wiki zeggen over de betekenis van AI voor nieuwsorganisaties.",
+    "restated": "Wat zeggen de bronnen in de wiki over hoe AI het verdienmodel, het werk en de informatieomgeving van nieuwsorganisaties raakt, en wat ontbreekt?",
+    "facets": [
+      "F1 Verdienmodel en distributie: zoekverkeer, AI-crawlers, licenties en betaalmodellen voor uitgevers",
+      "F2 Journalisten als beroep: arbeidsmarkteffecten op journalistiek werk",
+      "F3 Informatie-ecosysteem: synthetische media, desinformatie, vertrouwen en de strijd om trainingsdata",
+      "F4 Lacunes: wat de wiki niet zegt over AI in nieuwsorganisaties (redactiegebruik, Nederlandse media)"
+    ],
+    "language": "nl"
+  },
+  "params": {
+    "seeds": 12,
+    "hops": 1,
+    "fusion": "rrf",
+    "graph_rank": "bfs",
+    "k_rrf": 60,
+    "graph_w": 0.5,
+    "alpha": 0.7,
+    "ppr_damping": 0.5,
+    "conf_floor": 0.6,
+    "today": "2026-12-23"
+  },
+  "graph_available": true,
+  "graph_warning": null,
+  "qmd_hit_count": 10,
+  "candidate_count": 78,
+  "notes": [
+    "Retrieval ran on the verbatim Dutch question as the /wqa command specified. None of the 10 qmd hits or 68 graph neighbours is about news organisations; the Dutch phrasing matched Dutch-language monitors (healthcare, hospitals) instead. The previous trace (2026-12-13) retrieved with an English query to match the corpus, which would likely have done better here.",
+    "Because the ledger answered no facet, the whole USE set comes from the single Step 5 expansion. Two pages (W5, W6) were in the ledger as graph neighbours and were promoted; six were not in the ledger at all.",
+    "The retrieve script bumped accessed_at on entities/McKinsey & Company and entities/Y Combinator (its qmd-returned set). Both were IGNORED as off-facet; the bump is a side effect of the script, not a reinforcement this answer relied on.",
+    "Step 8 bumps concepts/agentic-web and concepts/responsible-ai (gap-expansion concepts); the other six USE pages are sources and carry no accessed_at."
+  ],
+  "candidates": [
+    {
+      "slug": "sources/2026-03-09-rivm-monitor-digitale-zorg-2025",
+      "path": "wiki/sources/2026-03-09-rivm-monitor-digitale-zorg-2025.md",
+      "type": "source",
+      "title": "Monitor Digitale Zorg 2025: Stand van zaken van de digitale zorg in Nederland",
+      "qmd_rank": 1,
+      "qmd_score": 1,
+      "graph": [
+        {
+          "from_seed": "sources/2026-03-16-mxi-ai-monitor-ziekenhuizen-2026",
+          "edge_type": "supports",
+          "via": "AI uptake in Dutch health care, measured on different units: 53% of doctors and 41% of nurses use at least one AI application (RIVM, individuals), against 90% of hospitals using generative AI (M&I, organisations); RIVM cites the 2025 AI Monitor as consistent with its finding",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "qmd rank 1 (score 1.00)",
+        "graph: sources/2026-03-16-mxi-ai-monitor-ziekenhuizen-2026 <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.016393,
+      "fused_score": 0.94,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "off-facet",
+      "reason": "Dutch monitor of digital care (healthcare); matched on Dutch 'monitor'/'organisaties' vocabulary, nothing on news"
+    },
+    {
+      "slug": "sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero",
+      "path": "wiki/sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero.md",
+      "type": "source",
+      "title": "Ondanks 80 miljoen omzet gooit Hans Scheffer zijn bedrijf volledig om met AI: 'Elke kantoorbaan voor een scherm verdwijnt'",
+      "qmd_rank": 2,
+      "qmd_score": 0.33,
+      "graph": [],
+      "retrieval_reasons": [
+        "qmd rank 2 (score 0.33)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.016129,
+      "fused_score": 0.925,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "off-facet",
+      "reason": "Dutch print company rebuilt around AI; a business-media interview, not about news organisations"
+    },
+    {
+      "slug": "sources/2026-03-16-mxi-ai-monitor-ziekenhuizen-2026",
+      "path": "wiki/sources/2026-03-16-mxi-ai-monitor-ziekenhuizen-2026.md",
+      "type": "source",
+      "title": "AI Monitor Ziekenhuizen 2026: Wat is de stand van zaken van AI bij Nederlandse ziekenhuizen?",
+      "qmd_rank": 3,
+      "qmd_score": 0.25,
+      "graph": [
+        {
+          "from_seed": "sources/2026-03-09-rivm-monitor-digitale-zorg-2025",
+          "edge_type": "supports",
+          "via": "AI uptake in Dutch health care, measured on different units: 53% of doctors and 41% of nurses use at least one AI application (RIVM, individuals), against 90% of hospitals using generative AI (M&I, organisations); RIVM cites the 2025 AI Monitor as consistent with its finding",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "qmd rank 3 (score 0.25)",
+        "graph: sources/2026-03-09-rivm-monitor-digitale-zorg-2025 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.015873,
+      "fused_score": 0.91,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "off-facet",
+      "reason": "AI monitor of Dutch hospitals; healthcare, not news"
+    },
+    {
+      "slug": "entities/McKinsey-&-Company",
+      "path": "wiki/entities/McKinsey & Company.md",
+      "type": "entity",
+      "title": "McKinsey & Company",
+      "qmd_rank": 6,
+      "qmd_score": 0.13,
+      "graph": [],
+      "retrieval_reasons": [
+        "qmd rank 6 (score 0.13)"
+      ],
+      "stored_confidence": 0.95,
+      "accessed_at": "2026-12-22",
+      "last_confirmed": "2026-12-22",
+      "days_since_access": 1,
+      "effective_confidence": 0.947,
+      "rrf_score": 0.015152,
+      "fused_score": 0.905,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "off-facet",
+      "reason": "consultancy catalogue card; no facet is about McKinsey"
+    },
+    {
+      "slug": "sources/2026-08-19-rohrer-goto-modern-enterprise-architecture-architecting-for-outcomes",
+      "path": "wiki/sources/2026-08-19-rohrer-goto-modern-enterprise-architecture-architecting-for-outcomes.md",
+      "type": "source",
+      "title": "Modern Enterprise Architecture: Architecting for Outcomes • Simon Rohrer • GOTO 2025",
+      "qmd_rank": 4,
+      "qmd_score": 0.17,
+      "graph": [],
+      "retrieval_reasons": [
+        "qmd rank 4 (score 0.17)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.015625,
+      "fused_score": 0.896,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "off-facet",
+      "reason": "enterprise architecture talk; no news or publishing content"
+    },
+    {
+      "slug": "sources/2026-12-01-wef-future-of-jobs-report-2027",
+      "path": "wiki/sources/2026-12-01-wef-future-of-jobs-report-2027.md",
+      "type": "source",
+      "title": "Future of Jobs Report 2027",
+      "qmd_rank": 5,
+      "qmd_score": 0.14,
+      "graph": [],
+      "retrieval_reasons": [
+        "qmd rank 5 (score 0.14)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.015385,
+      "fused_score": 0.882,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "off-facet",
+      "reason": "broad global labour outlook; no journalism-specific finding on the wiki page (W5/W6 carry the occupation evidence)"
+    },
+    {
+      "slug": "sources/2026-09-30-michael-miller-department-of-war-ai-adoption",
+      "path": "wiki/sources/2026-09-30-michael-miller-department-of-war-ai-adoption.md",
+      "type": "source",
+      "title": "Department of War AI Adoption, a Superintelligence Compact Against Regulatory Capture, and Procurement Reform for Startups (Emil Michael with Jason Miller)",
+      "qmd_rank": 7,
+      "qmd_score": 0.11,
+      "graph": [],
+      "retrieval_reasons": [
+        "qmd rank 7 (score 0.11)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.014925,
+      "fused_score": 0.856,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "off-facet",
+      "reason": "AI adoption in US defence; off-topic"
+    },
+    {
+      "slug": "entities/Y-Combinator",
+      "path": "wiki/entities/Y Combinator.md",
+      "type": "entity",
+      "title": "Y Combinator",
+      "qmd_rank": 9,
+      "qmd_score": 0.09,
+      "graph": [],
+      "retrieval_reasons": [
+        "qmd rank 9 (score 0.09)"
+      ],
+      "stored_confidence": 0.95,
+      "accessed_at": "2026-12-12",
+      "last_confirmed": "2026-12-12",
+      "days_since_access": 11,
+      "effective_confidence": 0.922,
+      "rrf_score": 0.014493,
+      "fused_score": 0.856,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "off-facet",
+      "reason": "accelerator catalogue card; off-topic"
+    },
+    {
+      "slug": "sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler",
+      "path": "wiki/sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler.md",
+      "type": "source",
+      "title": "Architecting AI-Native Organizations: How to Redesign Work at Scale — Joe Beutler",
+      "qmd_rank": 8,
+      "qmd_score": 0.1,
+      "graph": [],
+      "retrieval_reasons": [
+        "qmd rank 8 (score 0.10)"
+      ],
+      "stored_confidence": 0.75,
+      "accessed_at": null,
+      "last_confirmed": "2026-06-06",
+      "days_since_access": null,
+      "effective_confidence": 0.75,
+      "rrf_score": 0.014706,
+      "fused_score": 0.807,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "off-facet",
+      "reason": "AI-native organisation design in general; nothing on newsrooms"
+    },
+    {
+      "slug": "sources/2026-05-07-kiron-schrage-compound-benefits",
+      "path": "wiki/sources/2026-05-07-kiron-schrage-compound-benefits.md",
+      "type": "source",
+      "title": "How to Reap Compound Benefits From Generative AI",
+      "qmd_rank": 10,
+      "qmd_score": 0.08,
+      "graph": [],
+      "retrieval_reasons": [
+        "qmd rank 10 (score 0.08)"
+      ],
+      "stored_confidence": 0.8,
+      "accessed_at": null,
+      "last_confirmed": "2026-05-07",
+      "days_since_access": null,
+      "effective_confidence": 0.8,
+      "rrf_score": 0.014286,
+      "fused_score": 0.802,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "off-facet",
+      "reason": "MIT SMR on compounding AI benefits in firms; nothing on news"
+    },
+    {
+      "slug": "sources/2026-09-08-hatzius-gs-macro-impact-of-ai-gdp-productivity-jobs",
+      "path": "wiki/sources/2026-09-08-hatzius-gs-macro-impact-of-ai-gdp-productivity-jobs.md",
+      "type": "source",
+      "title": "How AI is Affecting GDP Growth, Productivity, and Jobs",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-03-09-rivm-monitor-digitale-zorg-2025",
+          "edge_type": "supports",
+          "via": "an adoption figure that moves with the question: Dutch doctors' AI use went from 13% (2024) to 53% (2025) after answer options were added or reworded, and RIVM says the years cannot be compared well; Hatzius describes the US Census firm figure doubling after its wording changed",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-03-09-rivm-monitor-digitale-zorg-2025 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.008197,
+      "fused_score": 0.47,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-03-09-rivm-monitor-digitale-zorg-2025; fused 0.47; about hatzius gs macro impact of ai gdp productivity jobs"
+    },
+    {
+      "slug": "sources/2025-11-25-yee-mgi-agents-robots-and-us-skill-partnerships",
+      "path": "wiki/sources/2025-11-25-yee-mgi-agents-robots-and-us-skill-partnerships.md",
+      "type": "source",
+      "title": "Agents, robots, and us: Skill partnerships in the age of AI",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero",
+          "edge_type": "supports",
+          "via": "**Founder-CEO qualitative confirmation of MGI's quantitative *every-office-job-behind-screen-is-automatable* finding.** [[2025-11-25-yee-mgi-agents-robots-and-us-skill-partnerships|Yee et al. / MGI]] (November 2025): the **Skill Change Index** decomposes 57% US technical-automation-potential as **44% via agents (nonphysical office work) + 13% via robots (physical work)**; the agent-centric quadrant (30% of US occupations, $70k median wage — accountants, software developers, lawyers) is *where the knowledge-work wage premium is at risk*. Scheffer (May 2026, Dutch SME-founder-CEO vantage) names exactly the same observation in qualitative practitioner-altitude language: *'Elke kantoorbaan voor een scherm gaat verdwijnen ... Veel mensen onderschatten hoe snel dat gaat ... Heel veel banen die wij kennen, gaan gewoon echt verdwijnen.'* HelloPrint's **customer-service 100→18 worked example** (an entire department shrunk to 18% of its peak headcount, with AI delivering *'beter dan het niveau waarop mensen het kunnen doen'* — better than the level at which humans can do it) is a single-firm empirical anchor that lands inside MGI's *people-agent* + *agent-centric* archetypes. The wiki's first MGI-cross-reference at the **MKB-SME-founder-CEO vantage** — the same finding MGI quantifies across ~6,800 skills × ~1,800 occupations, Scheffer experiences inside a single €80M Dutch print platform.",
+          "hops": 1
+        },
+        {
+          "from_seed": "sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler",
+          "edge_type": "supports",
+          "via": "workflow-not-task as the unit of value capture; Beutler's team agents fill MGI's middle layer between workforce tools and top-down initiatives",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero -->supports--> this (1 hop)",
+        "graph: sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.008065,
+      "fused_score": 0.462,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero; fused 0.46; about yee mgi agents robots and us skill partnerships"
+    },
+    {
+      "slug": "sources/2026-04-24-hu-yc-how-to-build-a-company-with-ai-from-the-ground-up",
+      "path": "wiki/sources/2026-04-24-hu-yc-how-to-build-a-company-with-ai-from-the-ground-up.md",
+      "type": "source",
+      "title": "How To Build A Company With AI From The Ground Up",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero",
+          "edge_type": "supports",
+          "via": "**Day-zero rebuild thesis at SME-founder-CEO altitude — paired with Hu's YC-partner-prescriptive altitude.** [[2026-04-24-hu-yc-how-to-build-a-company-with-ai-from-the-ground-up|Hu / YC Startup School]] (April 2026): the *AI-as-operating-system* + *closed-loop-vs-open-loop company* + *AI-founder-type* prescriptive framework; *'still builds, still coaches, leads by example.'* Scheffer (May 2026, ~1 month later) is the *Dutch-SME-founder-CEO operationalisation*: *'Ik heb mezelf de vraag gesteld: wat nou als ik mijn huidige bedrijf op dag één opnieuw zou moeten bouwen, wat zou ik dan doen?'* (*'I asked myself: what if I had to rebuild my current company on day one, what would I do then?'*) — Hu's prescription executed as a literal thought experiment. Scheffer's *'Dat is juist relevant voor mkb'ers ... Als je een kleiner bedrijf hebt, is het veel makkelijker om dat te doen'* (*'this is particularly relevant for SMEs ... if you have a smaller company it's much easier to do this'*) is the **SME-altitude inversion of Hu's prescription**: Hu argues this from inside the YC-startup-batch context, Scheffer argues from inside an established €80M Dutch SME that the rebuild is *easier* at SME scale than at Fortune-500 scale.",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.007937,
+      "fused_score": 0.455,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero; fused 0.46; about hu yc how to build a company with ai from the ground up"
+    },
+    {
+      "slug": "sources/2026-04-28-warner-wager-dynamic-capabilities-digital-transformation",
+      "path": "wiki/sources/2026-04-28-warner-wager-dynamic-capabilities-digital-transformation.md",
+      "type": "source",
+      "title": "Building Dynamic Capabilities for Digital Transformation: An Ongoing Process of Strategic Renewal",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero",
+          "edge_type": "supports",
+          "via": "**Wiki's most-comprehensive single-source W&W operationalisation at SME-founder-CEO altitude.** [[2026-04-28-warner-wager-dynamic-capabilities-digital-transformation|Warner & Wäger]] derives the 9-cell process model from 27 interviews on digital transformation. Scheffer (May 2026) maps onto **9 of the 12 process-model cells** in a single ~7-minute article — among the broadest cell coverage in the wiki — and the mapping is unusually clean: `digital-sensing/digital-mindset-crafting` (the technology-leading mindset shift, the fifty-year company vision); `digital-sensing/digital-scenario-planning` (the *day-zero rebuild* thought experiment as scenario); `digital-seizing/balancing-digital-portfolios` (*'door bijvoorbeeld afscheid te nemen van bepaalde omzetgroepen ... wel een fundamentele keuze om op de lange termijn te kunnen winnen'* — the conscious revenue sacrifice for long-term winning is a textbook *balancing internal and external options + pacing strategic responses* execution); `digital-seizing/strategic-agility` (deliberately slowing growth to enable transformation); `digital-transforming/redesigning-internal-structures` (the AI-brein dissolving marketing/IT/operations/finance departments — *'Aparte afdelingen voor marketing, IT, operatie en finance, elk met eigen systemen en verantwoordingslagen, verliezen hun functie'*); `digital-transforming/improving-digital-maturity` (the *Chief AI Officer or CTO is the missing role in MKB management teams* observation); `strategic-renewal/business-model` (fundamental rebuild not optimisation); `strategic-renewal/organizational-culture` (the *topsportteam* framing — *'Net als in een topsportteam is niet iedereen geschikt voor die dynamiek'*); `contextual/external-triggers` (AI as the external disruptive technology). The wiki's **first Dutch-MKB-vantage clean execution of the full W&W process model** — a useful empirical complement to W&W's original Swiss/German European-corporate sample.",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.007813,
+      "fused_score": 0.448,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero; fused 0.45; about warner wager dynamic capabilities digital transformation"
+    },
+    {
+      "slug": "sources/2026-05-24-erginbilgic-bloomberg-leaders-rolls-royce-turnaround-playbook",
+      "path": "wiki/sources/2026-05-24-erginbilgic-bloomberg-leaders-rolls-royce-turnaround-playbook.md",
+      "type": "source",
+      "title": "Rolls-Royce CEO Tufan Erginbilgiç Shares His Turnaround Playbook",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero",
+          "edge_type": "supports",
+          "via": "**Paired turnaround-playbook anchors at radically different scales — Rolls-Royce ~£80B at FTSE-CEO altitude + HelloPrint ~€80M at Dutch-SME-founder-CEO altitude — three days apart, same playbook.** Erginbilgiç (24 May 2026): the Rolls-Royce turnaround playbook — *transform-from-strength normative argument* + *the burning platform* + *'we're going to be the best in the world'* + *not-everyone-fits topsport-team culture*. Scheffer (27 May 2026, three days later, ~1000× smaller revenue): *the exact same playbook compressed to MKB scale*. (1) **Burning-platform / day-zero framing**: Erginbilgiç's *'we are confronting reality and rewriting our story'* ↔ Scheffer's *'wat nou als ik mijn huidige bedrijf op dag één opnieuw zou moeten bouwen, wat zou ik dan doen?'* — both reject continuity-optimisation as the operating frame. (2) **Conscious short-term sacrifice for long-term winning**: Erginbilgiç's portfolio-discipline / pricing-power moves vs Scheffer's *'door bijvoorbeeld afscheid te nemen van bepaalde omzetgroepen ... wel een fundamentele keuze om op de lange termijn te kunnen winnen.'* (3) **Topsport-team not-everyone-fits culture**: Erginbilgiç on culture as the load-bearing transformation lever ↔ Scheffer's *'Net als in een topsportteam is niet iedereen geschikt voor die dynamiek. Dat is volgens hem geen waardeoordeel, maar een gevolg van duidelijke keuzes maken.'* (4) **Fifty-year horizon framing**: Erginbilgiç's *transform-from-strength-while-the-business-is-winning* ↔ Scheffer's *'Wij willen een bedrijf bouwen waar mensen over vijftig jaar nog werken en waar mensen over vijftig jaar ook nog over praten als een voorbeeld van hoe het ook kan.'* Same playbook, two scales, three calendar days apart — Erginbilgiç at the **multi-decade-listed-FTSE-CEO altitude**, Scheffer at the **Dutch-founder-owner-€80M-SME altitude**.",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.007692,
+      "fused_score": 0.441,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero; fused 0.44; about erginbilgic bloomberg leaders rolls royce turnaround playbook"
+    },
+    {
+      "slug": "sources/2026-05-27-koomen-yc-lightcone-inside-yc-ai-playbook",
+      "path": "wiki/sources/2026-05-27-koomen-yc-lightcone-inside-yc-ai-playbook.md",
+      "type": "source",
+      "title": "Inside YC's AI Playbook",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero",
+          "edge_type": "supports",
+          "via": "**Same-day-different-continent convergent declarations of *AI-as-building-layer-not-feature*.** Both sources published 27 May 2026. [[2026-05-27-koomen-yc-lightcone-inside-yc-ai-playbook|Koomen / YC Lightcone]]: *'Part of the key thing is not to just use AI as a copilot ... it's the building layer for everything.'* Scheffer (same day, Dutch-SME vantage): *'Waar vroeger de mensen eerst kwamen en technologie ondersteunend was, draait dat nu om. Technologie wordt leidend, en daaromheen zit een veel kleinere groep mensen die die technologie aanstuurt.'* (*'Where people used to come first and technology was supporting, that is now reversed. Technology becomes leading, and around it sits a much smaller group of people who direct that technology.'*) Both anchor on the **technology-leading / people-directing reversal** as the structural claim. Koomen's *one-database-to-rule-them-all + 350-tool-shared-registry + dream-cycle* primitive set is YC's operationalisation; Scheffer's *AI-brein as foundation* + *dissolved marketing/IT/operations/finance departments* + *Chief AI Officer as missing MKB role* is the parallel HelloPrint operationalisation. **Two-source converging declaration on the same calendar day — one from YC-internal-infrastructure vantage at 350-tool scale, one from a Dutch €80M-revenue SME — both arguing AI is the foundation, not a feature.**",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.007576,
+      "fused_score": 0.434,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero; fused 0.43; about koomen yc lightcone inside yc ai playbook"
+    },
+    {
+      "slug": "sources/2026-05-28-giles-wp-intelligence-new-human-machine-workforce-agentic-ai-jobs",
+      "path": "wiki/sources/2026-05-28-giles-wp-intelligence-new-human-machine-workforce-agentic-ai-jobs.md",
+      "type": "source",
+      "title": "The new human-machine workforce: How agentic AI will transform jobs",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero",
+          "edge_type": "supports",
+          "via": "Convergent on the **HR-redeployment-as-augmentation** worked-example pattern at SME altitude. Scheffer (HelloPrint Dutch SME) cut customer-service from ~100 to 18 with AI delivering quality *'beter dan het niveau waarop mensen het kunnen doen'*; Russell (HubSpot CPO, US, ~9,000-employee scale) redeployed 10 HR staff from interview-scheduling to employee-satisfaction and individual-development work. Different scales (Dutch €80M SME vs US-mid-cap), different geographies, same operational pattern: agents take the rules-based work, humans take the judgment-bearing redeployment. Convergent with [[2026-05-21-allen-aws-london-exec-forum-agentic-team-structures|Allen / AWS]]'s *humans on judgment work, agents on execution work* line.",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.007463,
+      "fused_score": 0.428,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero; fused 0.43; about giles wp intelligence new human machine workforce agentic ai jobs"
+    },
+    {
+      "slug": "sources/2026-06-03-warren-yc-how-to-build-an-ai-native-services-company",
+      "path": "wiki/sources/2026-06-03-warren-yc-how-to-build-an-ai-native-services-company.md",
+      "type": "source",
+      "title": "How to Build an AI-Native Services Company",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero",
+          "edge_type": "supports",
+          "via": "Convergent on the *built-from-scratch / day-zero rebuild* thesis at two scales. Scheffer (HelloPrint Dutch SME, May 2026, €80M revenue) executes the day-zero rebuild *inside an established firm* with the customer-service-100-to-18 worked example; Warren (June 2026, YC altitude) describes the day-zero rebuild *as a new-firm playbook* — *'companies … rebuilt from scratch with AI doing most of the work'*. Scheffer is the in-place rebuild at SME scale; Warren is the greenfield rebuild at startup scale. The two together name the same phenomenon at two boundary conditions. Both also reject the *AI-bolted-on-feature* alternative path.",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.007353,
+      "fused_score": 0.422,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-05-27-scheffer-de-ondernemer-helloprint-ai-rebuild-from-day-zero; fused 0.42; about warren yc how to build an ai native services company"
+    },
+    {
+      "slug": "sources/2025-12-11-deloitte-2026-global-health-care-outlook",
+      "path": "wiki/sources/2025-12-11-deloitte-2026-global-health-care-outlook.md",
+      "type": "source",
+      "title": "2026 Global Health Care Outlook",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-03-16-mxi-ai-monitor-ziekenhuizen-2026",
+          "edge_type": "supports",
+          "via": "breadth vs depth in hospitals: Deloitte finds ~30% of large health systems run gen AI at scale in select areas and 2% enterprise-wide (six countries incl. the Netherlands); M&I/Partners finds 90% GenAI use and 8% 'large scale' among 52 Dutch hospitals",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-03-16-mxi-ai-monitor-ziekenhuizen-2026 <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.007246,
+      "fused_score": 0.416,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-03-16-mxi-ai-monitor-ziekenhuizen-2026; fused 0.42; about deloitte 2026 global health care outlook"
+    },
+    {
+      "slug": "sources/2025-05-05-poon-jamia-health-system-ai-adoption",
+      "path": "wiki/sources/2025-05-05-poon-jamia-health-system-ai-adoption.md",
+      "type": "source",
+      "title": "Adoption of artificial intelligence in healthcare: survey of health system priorities, successes, and challenges",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-03-16-mxi-ai-monitor-ziekenhuizen-2026",
+          "edge_type": "supports",
+          "via": "the gap between starting and full use, per use case: speech-driven reporting started in 69% of Dutch hospitals with 21% of intended clinicians active (M&I); Poon et al. measure any versus full deployment per use case in 43 US health systems",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-03-16-mxi-ai-monitor-ziekenhuizen-2026 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.007143,
+      "fused_score": 0.41,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-03-16-mxi-ai-monitor-ziekenhuizen-2026; fused 0.41; about poon jamia health system ai adoption"
+    },
+    {
+      "slug": "sources/2025-07-15-european-commission-ai-deployment-healthcare-final-report",
+      "path": "wiki/sources/2025-07-15-european-commission-ai-deployment-healthcare-final-report.md",
+      "type": "source",
+      "title": "Study on the deployment of AI in healthcare: Final report",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-03-16-mxi-ai-monitor-ziekenhuizen-2026",
+          "edge_type": "supports",
+          "via": "hospital AI deployment measured by survey in Europe; the EC study warns that surveys may overstate deployment, and M&I is a self-assessment by hospital IT and AI leads",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-03-16-mxi-ai-monitor-ziekenhuizen-2026 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.007042,
+      "fused_score": 0.404,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-03-16-mxi-ai-monitor-ziekenhuizen-2026; fused 0.40; about european commission ai deployment healthcare final report"
+    },
+    {
+      "slug": "sources/2026-04-09-dinakaran-yc-luminai-automating-americas-biggest-hospitals",
+      "path": "wiki/sources/2026-04-09-dinakaran-yc-luminai-automating-americas-biggest-hospitals.md",
+      "type": "source",
+      "title": "This Startup Is Automating America's Biggest Hospitals",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-03-16-mxi-ai-monitor-ziekenhuizen-2026",
+          "edge_type": "supports",
+          "via": "hospital administration as the main site of AI: administration and billing is the most common AI process in Dutch hospitals (80%, +32 points); Luminai builds agents for US hospital back-office work",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-03-16-mxi-ai-monitor-ziekenhuizen-2026 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.006944,
+      "fused_score": 0.398,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-03-16-mxi-ai-monitor-ziekenhuizen-2026; fused 0.40; about dinakaran yc luminai automating americas biggest hospitals"
+    },
+    {
+      "slug": "sources/2026-04-28-mit-sloan-ai-maturity",
+      "path": "wiki/sources/2026-04-28-mit-sloan-ai-maturity.md",
+      "type": "source",
+      "title": "How to boost your organization's AI maturity level",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-03-16-mxi-ai-monitor-ziekenhuizen-2026",
+          "edge_type": "supports",
+          "via": "most AI work sits before scale: in Dutch hospitals 8% report AI 'op grote schaal' and the average hospital has 1 of 18 applications in scaling; MIT CISR's Stage 2 (pilots) to Stage 3 (scaled) step across enterprises",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-03-16-mxi-ai-monitor-ziekenhuizen-2026 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.006849,
+      "fused_score": 0.393,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-03-16-mxi-ai-monitor-ziekenhuizen-2026; fused 0.39; about mit sloan ai maturity"
+    },
+    {
+      "slug": "sources/2025-07-02-joshi-venkatraman-fowler-expert-generalists",
+      "path": "wiki/sources/2025-07-02-joshi-venkatraman-fowler-expert-generalists.md",
+      "type": "source",
+      "title": "Expert Generalists",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-08-19-rohrer-goto-modern-enterprise-architecture-architecting-for-outcomes",
+          "edge_type": "supports",
+          "via": "both are Thoughtworks-adjacent arguments that the specialist-per-layer org is the thing producing the coordination burden, and both prescribe breadth over depth at the team boundary. Rohrer's *'full-stack team, full-burrito, t-shaped people, you build it you run it'* and his restructuring of the layered hello-world example into one cross-skilled team is the organisational form the expert-generalist argument implies at the individual level. Rohrer also cites Fowler directly — *'Who Needs an Architect'* and *'Is Design Dead'* — for the claim that the architect belongs inside the team as a coach rather than above it as an approver",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-08-19-rohrer-goto-modern-enterprise-architecture-architecting-for-outcomes -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.006757,
+      "fused_score": 0.387,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-08-19-rohrer-goto-modern-enterprise-architecture-architecting-for-outcomes; fused 0.39; about joshi venkatraman fowler expert generalists"
+    },
+    {
+      "slug": "sources/2026-08-14-blomfield-yc-building-structuring-ai-native-company",
+      "path": "wiki/sources/2026-08-14-blomfield-yc-building-structuring-ai-native-company.md",
+      "type": "source",
+      "title": "Building And Structuring An AI Native Company",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-08-19-rohrer-goto-modern-enterprise-architecture-architecting-for-outcomes",
+          "edge_type": "supports",
+          "via": "the same Conway's-law premise driven to opposite conclusions, which is why the pair is worth holding. Rohrer's version is a mutual-constraint feedback loop — Malan's *'if the architecture of the system and the architecture of the organization are at odds, the architecture of the organization will win'* set against Alan Kelly's observation that the software then refuses to let management reorganise, resolved as *'we shape our architecture and then the architecture shapes us'* — so his prescription is to co-design org and system deliberately. Blomfield takes the same starting observation (hierarchy exists to route information) and argues AI dissolves the human side of the loop entirely. Rohrer is the pre-AI baseline: he arrives at small autonomous cross-functional teams owning software that fits in the team's head WITHOUT any AI premise, which means the structural convergence is not evidence for the AI mechanism",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-08-19-rohrer-goto-modern-enterprise-architecture-architecting-for-outcomes -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.006579,
+      "fused_score": 0.377,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-08-19-rohrer-goto-modern-enterprise-architecture-architecting-for-outcomes; fused 0.38; about blomfield yc building structuring ai native company"
+    },
+    {
+      "slug": "sources/2026-05-21-allen-aws-london-exec-forum-agentic-team-structures",
+      "path": "wiki/sources/2026-05-21-allen-aws-london-exec-forum-agentic-team-structures.md",
+      "type": "source",
+      "title": "London Executive Forum 2026 — A leader's guide to advanced team structures in an agentic world",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-08-19-rohrer-goto-modern-enterprise-architecture-architecting-for-outcomes",
+          "edge_type": "supports",
+          "via": "both argue team structure is the primary architectural lever and both reach the small-autonomous-cross-functional-team conclusion, from an agentic-AI vantage (Allen) and a pre-AI enterprise-architecture vantage (Rohrer). Rohrer's Scott Prugh citation supplies the quantified version of the coordination-cost claim Allen argues qualitatively: removing one dependency takes handoffs from four to one, *'so you're four times more efficient… reduces your risk by eight times and reduces your cost by five times'*. His hello-world layered-team worked example — UI team, API team, greeting service team, planet service team, DBA team, plus solution architects to route the idea — is the corpus's most concrete illustration of what coordination cost actually looks like",
+          "hops": 1
+        },
+        {
+          "from_seed": "sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler",
+          "edge_type": "supports",
+          "via": "embedded teams + workflow-level focus; Ask-Assist-Automate maturity ladder complements Allen's USE/COMPOSE/BUILD economic-decision frame",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-08-19-rohrer-goto-modern-enterprise-architecture-architecting-for-outcomes -->supports--> this (1 hop)",
+        "graph: sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": 0.8,
+      "accessed_at": null,
+      "last_confirmed": "2026-07-15",
+      "days_since_access": null,
+      "effective_confidence": 0.8,
+      "rrf_score": 0.006667,
+      "fused_score": 0.374,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-08-19-rohrer-goto-modern-enterprise-architecture-architecting-for-outcomes; fused 0.37; about allen aws london exec forum agentic team structures"
+    },
+    {
+      "slug": "sources/2026-08-24-ft-working-it-are-graduates-prepared-for-the-ai-era",
+      "path": "wiki/sources/2026-08-24-ft-working-it-are-graduates-prepared-for-the-ai-era.md",
+      "type": "source",
+      "title": "Are graduates prepared for the AI era? | FT Working It",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-12-01-wef-future-of-jobs-report-2027",
+          "edge_type": "supports",
+          "via": "the degree losing weight as a signal while AI literacy becomes a hiring expectation. FT: NatCen respondents agreeing that university 'is not worth the amount of time and money' rose from about 18% (2018) to 34% (2025), and the film ends 'a degree, even a prestige degree, is not enough'. FoJ: university degrees as a skills-assessment approach fell from 45% of employers (2023) to 23%, and AI literacy tops the core-skills list (53%)",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-12-01-wef-future-of-jobs-report-2027 <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.006494,
+      "fused_score": 0.372,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "off-facet",
+      "reason": "FT film on graduates and AI in general; news organisation as publisher, not as subject"
+    },
+    {
+      "slug": "sources/2026-03-01-humlum-vestergaard-still-waters-rapid-currents-nber-w33777",
+      "path": "wiki/sources/2026-03-01-humlum-vestergaard-still-waters-rapid-currents-nber-w33777.md",
+      "type": "source",
+      "title": "Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-12-01-wef-future-of-jobs-report-2027",
+          "edge_type": "supports",
+          "via": "small aggregate employment effect of AI so far. Humlum and Vestergaard: no measurable effect on earnings or hours in Danish administrative data. FoJ cites the study alongside the CPS analysis and says its own employer survey points 'in the same direction of small aggregate employment effects' (p. 30). Realised outcomes against expectations",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-12-01-wef-future-of-jobs-report-2027 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.00641,
+      "fused_score": 0.368,
+      "promoted": "gap-expansion",
+      "anchor": "W5",
+      "verdict": "use",
+      "reason_class": null,
+      "reason": "in the ledger only as a graph neighbour of the WEF Future of Jobs page (off-facet seed), first triaged below-threshold; promoted after the Step 5 grep showed it names journalists explicitly. journalists are one of 11 highly exposed occupations; precise null effects on earnings and hours in Danish registers"
+    },
+    {
+      "slug": "sources/2026-03-05-massenkoff-mccrory-anthropic-labor-market-impacts-ai",
+      "path": "wiki/sources/2026-03-05-massenkoff-mccrory-anthropic-labor-market-impacts-ai.md",
+      "type": "source",
+      "title": "Labor market impacts of AI: A new measure and early evidence",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-12-01-wef-future-of-jobs-report-2027",
+          "edge_type": "supports",
+          "via": "small aggregate employment effect of AI so far. Massenkoff and McCrory: no systematic rise in US unemployment in the most AI-exposed occupations since ChatGPT (CPS). FoJ: employer expectations of AI's net job effect close to zero; the report cites the CPS analysis and says its own survey points 'in the same direction' (p. 30). Different measures: realised unemployment against employer expectations to 2032",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-12-01-wef-future-of-jobs-report-2027 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.006329,
+      "fused_score": 0.363,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "redundant",
+      "reason": "aggregate US unemployment by exposure; the occupation-specific null for journalists is carried by W5 and W6"
+    },
+    {
+      "slug": "sources/2026-04-28-ftsg-convergence-outlook-2026",
+      "path": "wiki/sources/2026-04-28-ftsg-convergence-outlook-2026.md",
+      "type": "source",
+      "title": "Convergence Outlook 2026: The new timing of creative destruction",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-12-01-wef-future-of-jobs-report-2027",
+          "edge_type": "supports",
+          "via": "combinations of trends as the unit of analysis: FTSG argues that technology, economics, geopolitics, demographics and climate now interact and should be read as convergences; FoJ groups the same five forces as macrotrend families and measures how employers co-select them (63% name trends from at least three families, 90% from at least two)",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-12-01-wef-future-of-jobs-report-2027 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.00625,
+      "fused_score": 0.358,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-12-01-wef-future-of-jobs-report-2027; fused 0.36; about ftsg convergence outlook 2026"
+    },
+    {
+      "slug": "sources/2026-10-01-yotzov-barrero-bloom-nber-w34836-firm-data-on-ai",
+      "path": "wiki/sources/2026-10-01-yotzov-barrero-bloom-nber-w34836-firm-data-on-ai.md",
+      "type": "source",
+      "title": "Firm Data on AI",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-12-01-wef-future-of-jobs-report-2027",
+          "edge_type": "supports",
+          "via": "small net employment effect of AI with large gross movement underneath. Yotzov et al.: executives in seven countries report about zero employment effect so far and expect -0.4% over three years, with over 40% expecting change either way. FoJ: employers attribute 19M created and 18M displaced jobs to generative and agentic AI by 2032, net +0.4M. The report itself says the pattern 'matches' that firm-level evidence (p. 30)",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-12-01-wef-future-of-jobs-report-2027 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.006098,
+      "fused_score": 0.35,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-12-01-wef-future-of-jobs-report-2027; fused 0.35; about yotzov barrero bloom nber w34836 firm data on ai"
+    },
+    {
+      "slug": "sources/2026-12-09-uwv-impact-van-ai-op-beroepen",
+      "path": "wiki/sources/2026-12-09-uwv-impact-van-ai-op-beroepen.md",
+      "type": "source",
+      "title": "De impact van AI op beroepen: wat we nu weten",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-12-01-wef-future-of-jobs-report-2027",
+          "edge_type": "supports",
+          "via": "which occupations AI is expected to shrink or already shows up in: FoJ employers name customer service workers, accountants and auditors, and graphic designers among the 15 largest-declining roles (global, to 2032), and Dutch employers expect financial analysts to shrink 15%; UWV finds customer-contact staff, financial analysts and creative occupations including graphic designers clearly affected in Dutch WW claims since 2024. They part on data entry and administrative work: FoJ expects steep decline, UWV sees no visible effect",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-12-01-wef-future-of-jobs-report-2027 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.006024,
+      "fused_score": 0.345,
+      "promoted": "gap-expansion",
+      "anchor": "W6",
+      "verdict": "use",
+      "reason_class": null,
+      "reason": "in the ledger only as a graph neighbour of the WEF Future of Jobs page (off-facet seed), first triaged below-threshold; promoted after the Step 5 grep showed it names journalists explicitly. Dutch evidence: journalists listed under 'geen zichtbaar arbeidsmarkteffect', while adjacent creative occupations are clearly affected"
+    },
+    {
+      "slug": "sources/2026-12-09-gimbel-hart-wef-road-to-davos-future-of-jobs-2027",
+      "path": "wiki/sources/2026-12-09-gimbel-hart-wef-road-to-davos-future-of-jobs-2027.md",
+      "type": "source",
+      "title": "Road to Davos: the Future of Jobs 2027",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-12-01-wef-future-of-jobs-report-2027",
+          "edge_type": "depends-on",
+          "via": "same publisher: the WEF's podcast on its own report, with the report's co-author Till Leopold as co-host presenting the findings. A restatement by the author, not independent support",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-12-01-wef-future-of-jobs-report-2027 <--depends-on<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.005952,
+      "fused_score": 0.341,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (depends-on) of off-facet seed sources/2026-12-01-wef-future-of-jobs-report-2027; fused 0.34; about gimbel hart wef road to davos future of jobs 2027"
+    },
+    {
+      "slug": "sources/2026-05-01-lf-state-of-tech-talent-global-2026",
+      "path": "wiki/sources/2026-05-01-lf-state-of-tech-talent-global-2026.md",
+      "type": "source",
+      "title": "2026 State of Tech Talent Report: Not a jobs crisis, but a skills crisis with an upskilling answer",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-12-01-wef-future-of-jobs-report-2027",
+          "edge_type": "supports",
+          "via": "employer surveys on closing AI-era skill gaps: upskilling existing staff preferred over external hiring, and formal credentials losing weight as a hiring signal. LF: 57% upskill vs 49% hire; degrees 'proving insufficient'. FoJ: reskilling and career progression the top talent practices (46-47%), university degrees as a skills-assessment approach down from 45% (2023) to 23%",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-12-01-wef-future-of-jobs-report-2027 -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": 0.75,
+      "accessed_at": null,
+      "last_confirmed": "2026-06-08",
+      "days_since_access": null,
+      "effective_confidence": 0.75,
+      "rrf_score": 0.006173,
+      "fused_score": 0.339,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-12-01-wef-future-of-jobs-report-2027; fused 0.34; about lf state of tech talent global 2026"
+    },
+    {
+      "slug": "sources/2026-12-11-bloomberg-randstad-van-t-noordende-ai-at-scale-2027",
+      "path": "wiki/sources/2026-12-11-bloomberg-randstad-van-t-noordende-ai-at-scale-2027.md",
+      "type": "source",
+      "title": "Companies to Deploy AI at Scale in 2027: Randstad CEO",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-12-01-wef-future-of-jobs-report-2027",
+          "edge_type": "supports",
+          "via": "jobs under AI pressure and the training gap. Van 't Noordende names clerical, call-centre, customer-service, design and marketing jobs as most under pressure; FoJ employers list customer service workers and graphic designers among the largest-declining roles to 2032. Lacqua cites the report's training figure (64 of 100 workers need training by 2032); he calls it low and says '100%' need training 'by tomorrow'",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-12-01-wef-future-of-jobs-report-2027 <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.005882,
+      "fused_score": 0.337,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-12-01-wef-future-of-jobs-report-2027; fused 0.34; about bloomberg randstad van t noordende ai at scale 2027"
+    },
+    {
+      "slug": "entities/Alex-Singla",
+      "path": "wiki/entities/Alex Singla.md",
+      "type": "entity",
+      "title": "Alex Singla",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/McKinsey-&-Company",
+          "edge_type": "part-of",
+          "via": "Senior Partner; co-leader of QuantumBlack",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/McKinsey-&-Company <--part-of<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.75,
+      "accessed_at": "2026-11-07",
+      "last_confirmed": "2026-11-07",
+      "days_since_access": 46,
+      "effective_confidence": 0.661,
+      "rrf_score": 0.005814,
+      "fused_score": 0.307,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "person/organisation card reached via entities/McKinsey-&-Company --part-of-->; no facet is about who"
+    },
+    {
+      "slug": "entities/Brooke-Weddle",
+      "path": "wiki/entities/Brooke Weddle.md",
+      "type": "entity",
+      "title": "Brooke Weddle",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/McKinsey-&-Company",
+          "edge_type": "part-of",
+          "via": "senior partner; co-host of the McKinsey Talks Talent podcast",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/McKinsey-&-Company <--part-of<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.75,
+      "accessed_at": "2026-11-26",
+      "last_confirmed": "2026-11-26",
+      "days_since_access": 27,
+      "effective_confidence": 0.697,
+      "rrf_score": 0.005682,
+      "fused_score": 0.305,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "person/organisation card reached via entities/McKinsey-&-Company --part-of-->; no facet is about who"
+    },
+    {
+      "slug": "entities/Alexander-Sukharevsky",
+      "path": "wiki/entities/Alexander Sukharevsky.md",
+      "type": "entity",
+      "title": "Alexander Sukharevsky",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/McKinsey-&-Company",
+          "edge_type": "part-of",
+          "via": "Senior Partner; co-leader of QuantumBlack",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/McKinsey-&-Company <--part-of<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.75,
+      "accessed_at": "2026-11-07",
+      "last_confirmed": "2026-11-07",
+      "days_since_access": 46,
+      "effective_confidence": 0.661,
+      "rrf_score": 0.005747,
+      "fused_score": 0.303,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "person/organisation card reached via entities/McKinsey-&-Company --part-of-->; no facet is about who"
+    },
+    {
+      "slug": "entities/Bryan-Hancock",
+      "path": "wiki/entities/Bryan Hancock.md",
+      "type": "entity",
+      "title": "Bryan Hancock",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/McKinsey-&-Company",
+          "edge_type": "part-of",
+          "via": "partner; co-host of the McKinsey Talks Talent podcast",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/McKinsey-&-Company <--part-of<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.75,
+      "accessed_at": "2026-11-26",
+      "last_confirmed": "2026-11-26",
+      "days_since_access": 27,
+      "effective_confidence": 0.697,
+      "rrf_score": 0.005618,
+      "fused_score": 0.301,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "person/organisation card reached via entities/McKinsey-&-Company --part-of-->; no facet is about who"
+    },
+    {
+      "slug": "entities/Chase-Covington",
+      "path": "wiki/entities/Chase Covington.md",
+      "type": "entity",
+      "title": "Chase Covington",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/McKinsey-&-Company",
+          "edge_type": "part-of",
+          "via": "partner, New York; transformation and strategy and corporate finance practices",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/McKinsey-&-Company <--part-of<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.75,
+      "accessed_at": "2026-11-16",
+      "last_confirmed": "2026-11-16",
+      "days_since_access": 37,
+      "effective_confidence": 0.678,
+      "rrf_score": 0.005556,
+      "fused_score": 0.295,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "person/organisation card reached via entities/McKinsey-&-Company --part-of-->; no facet is about who"
+    },
+    {
+      "slug": "sources/2026-06-24-mckinsey-ai-supercharging-software-development",
+      "path": "wiki/sources/2026-06-24-mckinsey-ai-supercharging-software-development.md",
+      "type": "source",
+      "title": "AI Is Supercharging Software Development. Humans Determine Its Impact.",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/McKinsey-&-Company",
+          "edge_type": "authored-by",
+          "via": "McKinsey panel (Palaniappan, Harrysson, Linderman) on why AI coding gains fail to convert to org-level value without workflow redesign, obsolete vs. durable SWE skills, and AI-code security risk (24 Jun 2026)",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/McKinsey-&-Company -->authored-by--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.005051,
+      "fused_score": 0.29,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (authored-by) of off-facet seed entities/McKinsey-&-Company; fused 0.29; about mckinsey ai supercharging software development"
+    },
+    {
+      "slug": "sources/2026-07-01-bello-mckinsey-podcast-serial-builder-advantage",
+      "path": "wiki/sources/2026-07-01-bello-mckinsey-podcast-serial-builder-advantage.md",
+      "type": "source",
+      "title": "The Serial Builder Advantage: Why Repeat Innovators Win",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/McKinsey-&-Company",
+          "edge_type": "authored-by",
+          "via": "McKinsey Podcast episode — Jason Bello (Senior Partner) interviewed by Roberta Fusaro on corporate venture building, the serial-builder portfolio advantage, and AI's effect on venture-building economics (1 Jul 2026)",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/McKinsey-&-Company -->authored-by--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.005,
+      "fused_score": 0.287,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (authored-by) of off-facet seed entities/McKinsey-&-Company; fused 0.29; about bello mckinsey podcast serial builder advantage"
+    },
+    {
+      "slug": "entities/Matt-Banholzer",
+      "path": "wiki/entities/Matt Banholzer.md",
+      "type": "entity",
+      "title": "Matt Banholzer",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/McKinsey-&-Company",
+          "edge_type": "part-of",
+          "via": "senior partner, Chicago; global leader of the strategic growth and innovation practice",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/McKinsey-&-Company <--part-of<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.75,
+      "accessed_at": "2026-12-12",
+      "last_confirmed": "2026-12-12",
+      "days_since_access": 11,
+      "effective_confidence": 0.728,
+      "rrf_score": 0.005263,
+      "fused_score": 0.286,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "person/organisation card reached via entities/McKinsey-&-Company --part-of-->; no facet is about who"
+    },
+    {
+      "slug": "sources/2026-07-09-catlin-mckinsey-podcast-real-ai-advantage",
+      "path": "wiki/sources/2026-07-09-catlin-mckinsey-podcast-real-ai-advantage.md",
+      "type": "source",
+      "title": "The real AI advantage",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/McKinsey-&-Company",
+          "edge_type": "authored-by",
+          "via": "McKinsey Podcast episode — Tanguy Catlin (Senior Partner, MGI Director) interviewed by Roberta Fusaro on why AI-driven productivity gets competed away and the real advantage lies in reinvention (9 Jul 2026)",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/McKinsey-&-Company -->authored-by--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.00495,
+      "fused_score": 0.284,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (authored-by) of off-facet seed entities/McKinsey-&-Company; fused 0.28; about catlin mckinsey podcast real ai advantage"
+    },
+    {
+      "slug": "entities/Lareina-Yee",
+      "path": "wiki/entities/Lareina Yee.md",
+      "type": "entity",
+      "title": "Lareina Yee",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/McKinsey-&-Company",
+          "edge_type": "part-of",
+          "via": "senior partner (Bay Area) and director of the McKinsey Global Institute",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/McKinsey-&-Company <--part-of<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.75,
+      "accessed_at": "2026-11-07",
+      "last_confirmed": "2026-11-07",
+      "days_since_access": 46,
+      "effective_confidence": 0.661,
+      "rrf_score": 0.005376,
+      "fused_score": 0.283,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "person/organisation card reached via entities/McKinsey-&-Company --part-of-->; no facet is about who"
+    },
+    {
+      "slug": "entities/Sean-Brown",
+      "path": "wiki/entities/Sean Brown.md",
+      "type": "entity",
+      "title": "Sean Brown",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/McKinsey-&-Company",
+          "edge_type": "employs",
+          "via": "host of Inside the Strategy Room",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/McKinsey-&-Company -->employs--> this (1 hop)"
+      ],
+      "stored_confidence": 0.8,
+      "accessed_at": "2026-12-12",
+      "last_confirmed": "2026-12-12",
+      "days_since_access": 11,
+      "effective_confidence": 0.776,
+      "rrf_score": 0.005102,
+      "fused_score": 0.283,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "person/organisation card reached via entities/McKinsey-&-Company --employs-->; no facet is about who"
+    },
+    {
+      "slug": "entities/Lucia-Rahilly",
+      "path": "wiki/entities/Lucia Rahilly.md",
+      "type": "entity",
+      "title": "Lucia Rahilly",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/McKinsey-&-Company",
+          "edge_type": "part-of",
+          "via": "Named co-host in The McKinsey Podcast's stock sign-off outro",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/McKinsey-&-Company <--part-of<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.7,
+      "accessed_at": "2026-12-04",
+      "last_confirmed": "2026-12-04",
+      "days_since_access": 19,
+      "effective_confidence": 0.664,
+      "rrf_score": 0.005319,
+      "fused_score": 0.281,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "person/organisation card reached via entities/McKinsey-&-Company --part-of-->; no facet is about who"
+    },
+    {
+      "slug": "entities/Rob-Levin",
+      "path": "wiki/entities/Rob Levin.md",
+      "type": "entity",
+      "title": "Rob Levin",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/McKinsey-&-Company",
+          "edge_type": "employs",
+          "via": null,
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/McKinsey-&-Company -->employs--> this (1 hop)"
+      ],
+      "stored_confidence": 0.75,
+      "accessed_at": "2026-12-04",
+      "last_confirmed": "2026-12-04",
+      "days_since_access": 19,
+      "effective_confidence": 0.712,
+      "rrf_score": 0.005208,
+      "fused_score": 0.281,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "person/organisation card reached via entities/McKinsey-&-Company --employs-->; no facet is about who"
+    },
+    {
+      "slug": "sources/2025-11-05-mckinsey-state-of-ai-2025",
+      "path": "wiki/sources/2025-11-05-mckinsey-state-of-ai-2025.md",
+      "type": "source",
+      "title": "The state of AI in 2025: Agents, innovation, and transformation",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/McKinsey-&-Company",
+          "edge_type": "published-by",
+          "via": null,
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/McKinsey-&-Company <--published-by<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004762,
+      "fused_score": 0.273,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (published-by) of off-facet seed entities/McKinsey-&-Company; fused 0.27; about mckinsey state of ai 2025"
+    },
+    {
+      "slug": "sources/2026-07-10-hugging-face-ceo-companies-done-renting-their-ai",
+      "path": "wiki/sources/2026-07-10-hugging-face-ceo-companies-done-renting-their-ai.md",
+      "type": "source",
+      "title": "Hugging Face's CEO on why companies are done renting their AI | Equity Podcast",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-09-30-michael-miller-department-of-war-ai-adoption",
+          "edge_type": "supports",
+          "via": "Both name concentration of AI in one or two companies as the risk and open source as the counterweight. Delangue, CEO of the largest open-model platform, cites an AI company's leverage over the Department of War as an example of that power; in this talk the department's research chief says 'what you never want is one or two companies sort of driving regulation that keeps the small companies out'.",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-09-30-michael-miller-department-of-war-ai-adoption -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004717,
+      "fused_score": 0.27,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-09-30-michael-miller-department-of-war-ai-adoption; fused 0.27; about hugging face ceo companies done renting their ai"
+    },
+    {
+      "slug": "entities/McKinsey-Global-Institute",
+      "path": "wiki/entities/McKinsey Global Institute.md",
+      "type": "entity",
+      "title": "McKinsey Global Institute",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/McKinsey-&-Company",
+          "edge_type": "part-of",
+          "via": "the research arm of McKinsey & Company; editorially independent (no client-commissioned work) but operationally + financially within the McKinsey partnership",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/McKinsey-&-Company <--part-of<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.85,
+      "accessed_at": "2026-11-07",
+      "last_confirmed": "2026-11-07",
+      "days_since_access": 46,
+      "effective_confidence": 0.749,
+      "rrf_score": 0.004902,
+      "fused_score": 0.269,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "person/organisation card reached via entities/McKinsey-&-Company --part-of-->; no facet is about who"
+    },
+    {
+      "slug": "sources/2026-07-29-ng-washington-post-china-open-source-ai-competitiveness",
+      "path": "wiki/sources/2026-07-29-ng-washington-post-china-open-source-ai-competitiveness.md",
+      "type": "source",
+      "title": "China, Open Source & AI Competitiveness I Andrew Ng",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-09-30-michael-miller-department-of-war-ai-adoption",
+          "edge_type": "supports",
+          "via": "Both treat a few leading AI companies shaping the rules as a risk and back open models against it. Ng says lobbying by 'a handful of businesses' against open models has hampered American AI and advises firms not to be 'locked into any one' model provider; in this talk a US official says the White House superintelligence compact should prevent 'regulatory capture by one or two companies' and 'promote open source', and that his department had been 'single-threaded on one AI provider'.",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-09-30-michael-miller-department-of-war-ai-adoption -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004673,
+      "fused_score": 0.268,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "off-facet",
+      "reason": "Washington Post interview on Chinese open-source AI: news organisation as publisher, not as subject"
+    },
+    {
+      "slug": "sources/2026-09-18-reuters-on-assignment-inside-chinas-ai-race",
+      "path": "wiki/sources/2026-09-18-reuters-on-assignment-inside-chinas-ai-race.md",
+      "type": "source",
+      "title": "Inside China's AI race | On Assignment",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-09-30-michael-miller-department-of-war-ai-adoption",
+          "edge_type": "supports",
+          "via": "Both describe the US side of the US-China AI competition as a race for the frontier. Reuters' China correspondents say the US is 'very focused on trying to reach AGI' while Beijing pushes diffusion, and that US safety testing sits inside the labs; in this talk a US official calls it 'the superintelligence race' and describes a White House compact in which leading labs commit to 'auditing and independent evaluations' without 'an overbearing regulatory scheme'.",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-09-30-michael-miller-department-of-war-ai-adoption -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.00463,
+      "fused_score": 0.265,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "off-facet",
+      "reason": "a Reuters report about China's AI race: a news organisation reporting on AI elsewhere, not on its own sector"
+    },
+    {
+      "slug": "sources/2026-09-30-yc-root-access-startup-industrial-base-dc",
+      "path": "wiki/sources/2026-09-30-yc-root-access-startup-industrial-base-dc.md",
+      "type": "source",
+      "title": "The Startup Industrial Base: Building for the Next 250 — Washington, D.C.",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-09-30-michael-miller-department-of-war-ai-adoption",
+          "edge_type": "part-of",
+          "via": "Chapter 0:26:19-0:53:37, the first government fireside of the day: Under Secretary Emil Michael interviewed by Jason Miller, with two audience questions at the end",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-09-30-michael-miller-department-of-war-ai-adoption -->part-of--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004587,
+      "fused_score": 0.263,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (part-of) of off-facet seed sources/2026-09-30-michael-miller-department-of-war-ai-adoption; fused 0.26; about yc root access startup industrial base dc"
+    },
+    {
+      "slug": "entities/Sebastien-Lacroix",
+      "path": "wiki/entities/Sebastien Lacroix.md",
+      "type": "entity",
+      "title": "Sebastien Lacroix",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/McKinsey-&-Company",
+          "edge_type": "part-of",
+          "via": "senior partner, Paris; global co-leader of the strategy and corporate finance practice",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/McKinsey-&-Company <--part-of<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.75,
+      "accessed_at": "2026-12-12",
+      "last_confirmed": "2026-12-12",
+      "days_since_access": 11,
+      "effective_confidence": 0.728,
+      "rrf_score": 0.004808,
+      "fused_score": 0.261,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "person/organisation card reached via entities/McKinsey-&-Company --part-of-->; no facet is about who"
+    },
+    {
+      "slug": "sources/2026-05-02-dutt-chatterji-ai-experimentation-to-transformation",
+      "path": "wiki/sources/2026-05-02-dutt-chatterji-ai-experimentation-to-transformation.md",
+      "type": "source",
+      "title": "How to Move from AI Experimentation to AI Transformation",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler",
+          "edge_type": "supports",
+          "via": "same OpenAI vendor vantage; foundation-and-evals before automation; process redesign over task automation",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004545,
+      "fused_score": 0.261,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler; fused 0.26; about dutt chatterji ai experimentation to transformation"
+    },
+    {
+      "slug": "entities/Michael-Chui",
+      "path": "wiki/entities/Michael Chui.md",
+      "type": "entity",
+      "title": "Michael Chui",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/McKinsey-&-Company",
+          "edge_type": "part-of",
+          "via": "senior fellow, QuantumBlack (Bay Area)",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/McKinsey-&-Company <--part-of<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.75,
+      "accessed_at": "2026-11-07",
+      "last_confirmed": "2026-11-07",
+      "days_since_access": 46,
+      "effective_confidence": 0.661,
+      "rrf_score": 0.004854,
+      "fused_score": 0.256,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "person/organisation card reached via entities/McKinsey-&-Company --part-of-->; no facet is about who"
+    },
+    {
+      "slug": "sources/2026-06-05-nadella-hoffman-possible-ai-future-of-the-firm",
+      "path": "wiki/sources/2026-06-05-nadella-hoffman-possible-ai-future-of-the-firm.md",
+      "type": "source",
+      "title": "Satya Nadella: AI Is the Future of the Firm",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler",
+          "edge_type": "supports",
+          "via": "Both describe the same coding-to-knowledge-work deployment arc and the manageability problem it creates. Beutler (OpenAI): the Ask→Assist→Automate ladder + redesign-work-at-scale. Nadella narrates the IDE→chat→agent-mode→*fire-and-forget* (full-PR) progression and argues *'what is happening in coding will happen even in knowledge work'* — then names the cost: *'I have 100 CLI sessions open… the cognitive load is so high,'* so Microsoft is *'back to an IDE'* — an **agentic development environment** (the new GitHub app as an inbox of agents for *micro-steering of the macro-delegation*). Beutler's deployment-maturity ladder and Nadella's tooling-evolution arc are the same redesign-work-at-scale thesis from vendor-solutions and platform-CEO vantages.",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004464,
+      "fused_score": 0.256,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler; fused 0.26; about nadella hoffman possible ai future of the firm"
+    },
+    {
+      "slug": "sources/2026-06-11-mit-smr-agentic-ai-what-leaders-wish-they-knew-sooner",
+      "path": "wiki/sources/2026-06-11-mit-smr-agentic-ai-what-leaders-wish-they-knew-sooner.md",
+      "type": "source",
+      "title": "Agentic AI: What Leaders Wish They Knew Sooner",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler",
+          "edge_type": "supports",
+          "via": "human oversight at the right places + reimagine workflows for new outcomes (Caldas/Westerman echo Beutler's Ask→Assist→Automate maturity ladder)",
+          "hops": 1
+        },
+        {
+          "from_seed": "sources/2026-05-07-kiron-schrage-compound-benefits",
+          "edge_type": "supports",
+          "via": "Michael Schrage continuity; the expert-as-evaluator / human-judgment-in-the-loop thread",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler <--supports<-- this (1 hop)",
+        "graph: sources/2026-05-07-kiron-schrage-compound-benefits <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004425,
+      "fused_score": 0.254,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler; fused 0.25; about mit smr agentic ai what leaders wish they knew sooner"
+    },
+    {
+      "slug": "sources/2026-05-08-running-an-ai-native-engineering-org",
+      "path": "wiki/sources/2026-05-08-running-an-ai-native-engineering-org.md",
+      "type": "source",
+      "title": "Running an AI-native engineering org",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler",
+          "edge_type": "supports",
+          "via": "both: embed engineering inside the business, business owns outcomes, org design is the binding constraint — Anthropic engineering-internal view vs OpenAI cross-customer deployment view",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler -->supports--> this (1 hop)"
+      ],
+      "stored_confidence": 0.8,
+      "accessed_at": null,
+      "last_confirmed": "2026-05-09",
+      "days_since_access": null,
+      "effective_confidence": 0.8,
+      "rrf_score": 0.004505,
+      "fused_score": 0.253,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler; fused 0.25; about running an ai native engineering org"
+    },
+    {
+      "slug": "entities/Roberta-Fusaro",
+      "path": "wiki/entities/Roberta Fusaro.md",
+      "type": "entity",
+      "title": "Roberta Fusaro",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/McKinsey-&-Company",
+          "edge_type": "employs",
+          "via": null,
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/McKinsey-&-Company -->employs--> this (1 hop)"
+      ],
+      "stored_confidence": 0.8,
+      "accessed_at": "2026-07-09",
+      "last_confirmed": "2026-07-09",
+      "days_since_access": 167,
+      "effective_confidence": 0.506,
+      "rrf_score": 0.005155,
+      "fused_score": 0.252,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "person/organisation card reached via entities/McKinsey-&-Company --employs-->; no facet is about who"
+    },
+    {
+      "slug": "entities/Eric-Lamarre",
+      "path": "wiki/entities/Eric Lamarre.md",
+      "type": "entity",
+      "title": "Eric Lamarre",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/McKinsey-&-Company",
+          "edge_type": "part-of",
+          "via": "Senior Partner; lead author of Rewired",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/McKinsey-&-Company <--part-of<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.7,
+      "accessed_at": "2026-05-03",
+      "last_confirmed": "2026-05-03",
+      "days_since_access": 234,
+      "effective_confidence": 0.369,
+      "rrf_score": 0.005495,
+      "fused_score": 0.251,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "person/organisation card reached via entities/McKinsey-&-Company --part-of-->; no facet is about who"
+    },
+    {
+      "slug": "sources/2026-06-17-ng-langchain-interrupt-future-of-ai-agents",
+      "path": "wiki/sources/2026-06-17-ng-langchain-interrupt-future-of-ai-agents.md",
+      "type": "source",
+      "title": "The Future of AI Agents with Andrew Ng (LangChain Interrupt '26)",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler",
+          "edge_type": "supports",
+          "via": "Both argue AI value comes from *redesigning work at scale*, not deploying tools task-by-task. Ng's small teams of *high-context, empowered generalists given wide guardrails* who cross functional boundaries is a concrete org pattern for Beutler's *architecting AI-native organizations* thesis. Shared cell: redesigning-internal-structures.",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004386,
+      "fused_score": 0.251,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler; fused 0.25; about ng langchain interrupt future of ai agents"
+    },
+    {
+      "slug": "sources/2026-06-17-priest-atlantic-pwc-ai-agents-changing-business",
+      "path": "wiki/sources/2026-06-17-priest-atlantic-pwc-ai-agents-changing-business.md",
+      "type": "source",
+      "title": "How AI Agents Are Changing Business - PwC Chief AI Officer Dan Priest",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler",
+          "edge_type": "supports",
+          "via": "Both sources share the same three W&W cells (balancing-digital-portfolios, redesigning-internal-structures, improving-digital-maturity) — Beutler's talk gives the architecture-level playbook for org redesign at scale; Priest gives PwC's own lived instance (internal GPT built from transformation-practice learnings, task-registration 'operating system' for agents, hourglass restructuring).",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004348,
+      "fused_score": 0.249,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler; fused 0.25; about priest atlantic pwc ai agents changing business"
+    },
+    {
+      "slug": "entities/Kate-Smaje",
+      "path": "wiki/entities/Kate Smaje.md",
+      "type": "entity",
+      "title": "Kate Smaje",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/McKinsey-&-Company",
+          "edge_type": "part-of",
+          "via": "Senior Partner",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/McKinsey-&-Company <--part-of<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.7,
+      "accessed_at": "2026-05-03",
+      "last_confirmed": "2026-05-03",
+      "days_since_access": 234,
+      "effective_confidence": 0.369,
+      "rrf_score": 0.005435,
+      "fused_score": 0.248,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "person/organisation card reached via entities/McKinsey-&-Company --part-of-->; no facet is about who"
+    },
+    {
+      "slug": "sources/2026-06-18-dumra-mit-smr-dbs-everyone-an-innovator",
+      "path": "wiki/sources/2026-06-18-dumra-mit-smr-dbs-everyone-an-innovator.md",
+      "type": "source",
+      "title": "How DBS Bank Makes Everyone an Innovator (Leaders at All Levels, Ep. 9)",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler",
+          "edge_type": "supports",
+          "via": "Both address **redesigning work at scale across the whole organisation** rather than deploying AI tool-by-tool. Beutler's *architecting AI-native organizations* is the design-principles statement; DBS's Managing Through Journeys + innovation pyramid + playbook model is a fully-operationalised lived instance of the same move — reorienting the operating model horizontally around customer outcomes, embedding capability-building (4D framework, agent-building sprints) into the org, and making the redesign a KPI rather than a project. Shared cells: redesigning-internal-structures, improving-digital-maturity, balancing-digital-portfolios, rapid-prototyping, internal-enablers (5).",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.00431,
+      "fused_score": 0.247,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler; fused 0.25; about dumra mit smr dbs everyone an innovator"
+    },
+    {
+      "slug": "sources/2026-07-08-de-smet-mckinsey-three-horizons-of-ai-transformation",
+      "path": "wiki/sources/2026-07-08-de-smet-mckinsey-three-horizons-of-ai-transformation.md",
+      "type": "source",
+      "title": "From adoption to impact: Three horizons of AI transformation",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler",
+          "edge_type": "supports",
+          "via": "Shared topic: redesigning work around AI instead of adding AI to existing workflows.",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004274,
+      "fused_score": 0.245,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler; fused 0.24; about de smet mckinsey three horizons of ai transformation"
+    },
+    {
+      "slug": "sources/2026-11-19-george-hrncirik-ignite-becoming-a-frontier-firm",
+      "path": "wiki/sources/2026-11-19-george-hrncirik-ignite-becoming-a-frontier-firm.md",
+      "type": "source",
+      "title": "Microsoft’s Learnings Becoming a Frontier Firm: Our AI Transformation Playbook | BRK531",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler",
+          "edge_type": "supports",
+          "via": "both concern business leaders owning AI outcomes, with engineering capability placed inside the business function",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.004237,
+      "fused_score": 0.243,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-06-02-architecting-ai-native-organizations-redesign-work-at-scale-joe-beutler; fused 0.24; about george hrncirik ignite becoming a frontier firm"
+    },
+    {
+      "slug": "entities/Jared-Friedman",
+      "path": "wiki/entities/Jared Friedman.md",
+      "type": "entity",
+      "title": "Jared Friedman",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/Y-Combinator",
+          "edge_type": "part-of",
+          "via": "partner; Lightcone host and Startup School interviewer",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/Y-Combinator <--part-of<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.85,
+      "accessed_at": "2026-12-12",
+      "last_confirmed": "2026-12-12",
+      "days_since_access": 11,
+      "effective_confidence": 0.825,
+      "rrf_score": 0.004202,
+      "fused_score": 0.238,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "person/organisation card reached via entities/Y-Combinator --part-of-->; no facet is about who"
+    },
+    {
+      "slug": "entities/Sam-Altman",
+      "path": "wiki/entities/Sam Altman.md",
+      "type": "entity",
+      "title": "Sam Altman",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/Y-Combinator",
+          "edge_type": "part-of",
+          "via": "President 2014–2019 (predecessor to [[Garry Tan]])",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/Y-Combinator <--part-of<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.85,
+      "accessed_at": "2026-12-22",
+      "last_confirmed": "2026-12-22",
+      "days_since_access": 1,
+      "effective_confidence": 0.848,
+      "rrf_score": 0.004098,
+      "fused_score": 0.235,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "person/organisation card reached via entities/Y-Combinator --part-of-->; no facet is about who"
+    },
+    {
+      "slug": "sources/2025-11-18-ransbotham-kiron-mit-smr-bcg-emerging-agentic-enterprise",
+      "path": "wiki/sources/2025-11-18-ransbotham-kiron-mit-smr-bcg-emerging-agentic-enterprise.md",
+      "type": "source",
+      "title": "The Emerging Agentic Enterprise: How Leaders Must Navigate a New Age of AI",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-05-07-kiron-schrage-compound-benefits",
+          "edge_type": "supports",
+          "via": "both describe AI whose value can compound or appreciate with use rather than depreciate like a tool, and both warn that conventional ROI measurement misses it",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-05-07-kiron-schrage-compound-benefits <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.003968,
+      "fused_score": 0.228,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-05-07-kiron-schrage-compound-benefits; fused 0.23; about ransbotham kiron mit smr bcg emerging agentic enterprise"
+    },
+    {
+      "slug": "entities/MIT-Sloan-Management-Review",
+      "path": "wiki/entities/MIT Sloan Management Review.md",
+      "type": "entity",
+      "title": "MIT Sloan Management Review",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-05-07-kiron-schrage-compound-benefits",
+          "edge_type": "published-by",
+          "via": null,
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-05-07-kiron-schrage-compound-benefits <--published-by<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.88,
+      "accessed_at": "2026-11-26",
+      "last_confirmed": "2026-11-26",
+      "days_since_access": 27,
+      "effective_confidence": 0.817,
+      "rrf_score": 0.004,
+      "fused_score": 0.226,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "publisher catalogue card reached via a published-by edge"
+    },
+    {
+      "slug": "sources/2026-08-10-maza-a16z-kavak-rebuilding-a-company-around-ai",
+      "path": "wiki/sources/2026-08-10-maza-a16z-kavak-rebuilding-a-company-around-ai.md",
+      "type": "source",
+      "title": "Kavak's Playbook for Rebuilding a Company Around AI",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-05-07-kiron-schrage-compound-benefits",
+          "edge_type": "supports",
+          "via": "both argue that returns come from redesigning work around the technology rather than layering it onto existing process. Maza states the counterfactual as a historical mechanism — factories that swapped a coal engine for an electric one got roughly 6% while those rebuilt around small dynamos got 3x",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-05-07-kiron-schrage-compound-benefits <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": 0.003906,
+      "fused_score": 0.224,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-05-07-kiron-schrage-compound-benefits; fused 0.22; about maza a16z kavak rebuilding a company around ai"
+    },
+    {
+      "slug": "sources/2026-04-21-forsgren-macvean-build-core-skills-thrive-ai-era-developer",
+      "path": "wiki/sources/2026-04-21-forsgren-macvean-build-core-skills-thrive-ai-era-developer.md",
+      "type": "source",
+      "title": "Build core skills to thrive as an AI-era developer",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-05-07-kiron-schrage-compound-benefits",
+          "edge_type": "supports",
+          "via": "shift-left-on-intent + spec-driven-development + agent-journaling for reflection = engineering-team operationalisation of Kiron-Schrage's *verification → evaluation → learning capture* compounding flywheel; the talk's *'specs combined with the agent rules and skills are the source of truth'* is the SWE-team analogue of Kiron-Schrage's judgment-capture infrastructure",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-05-07-kiron-schrage-compound-benefits <--supports<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.8,
+      "accessed_at": "2026-05-21",
+      "last_confirmed": "2026-05-21",
+      "days_since_access": null,
+      "effective_confidence": 0.8,
+      "rrf_score": 0.003937,
+      "fused_score": 0.221,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "below-threshold",
+      "reason": "graph neighbour (supports) of off-facet seed sources/2026-05-07-kiron-schrage-compound-benefits; fused 0.22; about forsgren macvean build core skills thrive ai era developer"
+    },
+    {
+      "slug": "entities/David-Kiron",
+      "path": "wiki/entities/David Kiron.md",
+      "type": "entity",
+      "title": "David Kiron",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "sources/2026-05-07-kiron-schrage-compound-benefits",
+          "edge_type": "authored-by",
+          "via": null,
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: sources/2026-05-07-kiron-schrage-compound-benefits <--authored-by<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.8,
+      "accessed_at": "2026-11-07",
+      "last_confirmed": "2026-11-07",
+      "days_since_access": 46,
+      "effective_confidence": 0.705,
+      "rrf_score": 0.004032,
+      "fused_score": 0.217,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "person/organisation card reached via sources/2026-05-07-kiron-schrage-compound-benefits --authored-by-->; no facet is about who"
+    },
+    {
+      "slug": "entities/Pete-Koomen",
+      "path": "wiki/entities/Pete Koomen.md",
+      "type": "entity",
+      "title": "Pete Koomen",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/Y-Combinator",
+          "edge_type": "part-of",
+          "via": "General Partner; led the YC-internal AI infrastructure project",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/Y-Combinator <--part-of<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.75,
+      "accessed_at": "2026-10-03",
+      "last_confirmed": "2026-10-03",
+      "days_since_access": 81,
+      "effective_confidence": 0.601,
+      "rrf_score": 0.004132,
+      "fused_score": 0.212,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "person/organisation card reached via entities/Y-Combinator --part-of-->; no facet is about who"
+    },
+    {
+      "slug": "entities/Luther-Lowe",
+      "path": "wiki/entities/Luther Lowe.md",
+      "type": "entity",
+      "title": "Luther Lowe",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/Y-Combinator",
+          "edge_type": "part-of",
+          "via": "head of public policy; MC of YC's defense-tech day in Washington, D.C., 30 September 2026",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/Y-Combinator <--part-of<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.7,
+      "accessed_at": "2026-10-03",
+      "last_confirmed": "2026-10-03",
+      "days_since_access": 81,
+      "effective_confidence": 0.561,
+      "rrf_score": 0.004167,
+      "fused_score": 0.21,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "person/organisation card reached via entities/Y-Combinator --part-of-->; no facet is about who"
+    },
+    {
+      "slug": "entities/Tom-Blomfield",
+      "path": "wiki/entities/Tom Blomfield.md",
+      "type": "entity",
+      "title": "Tom Blomfield",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [
+        {
+          "from_seed": "entities/Y-Combinator",
+          "edge_type": "part-of",
+          "via": "General Partner; speaks at Startup School and on the YC Root Access channel",
+          "hops": 1
+        }
+      ],
+      "retrieval_reasons": [
+        "graph: entities/Y-Combinator <--part-of<-- this (1 hop)"
+      ],
+      "stored_confidence": 0.72,
+      "accessed_at": "2026-08-20",
+      "last_confirmed": "2026-08-20",
+      "days_since_access": 125,
+      "effective_confidence": 0.511,
+      "rrf_score": 0.004065,
+      "fused_score": 0.199,
+      "promoted": null,
+      "anchor": null,
+      "verdict": "ignore",
+      "reason_class": "wrong-granularity",
+      "reason": "person/organisation card reached via entities/Y-Combinator --part-of-->; no facet is about who"
+    },
+    {
+      "slug": "concepts/agentic-web",
+      "path": "wiki/concepts/agentic-web.md",
+      "type": "concept",
+      "title": "agentic-web",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [],
+      "retrieval_reasons": [
+        "gap-expansion: grep of wiki/index.md and wiki/** for journalism/newsroom/publisher terms"
+      ],
+      "stored_confidence": 0.75,
+      "accessed_at": "2026-12-22",
+      "last_confirmed": "2026-12-22",
+      "days_since_access": 1,
+      "effective_confidence": 0.742,
+      "rrf_score": null,
+      "fused_score": null,
+      "verdict": "use",
+      "reason": "synthesis page for the publisher business-model shift: broken referral bargain, Google Zero, licensing market and its limits, evidence-quality debate",
+      "reason_class": null,
+      "promoted": "gap-expansion",
+      "anchor": "W1"
+    },
+    {
+      "slug": "sources/2026-07-01-cloudflare-content-independence-day-one-year-on-agentic-internet",
+      "path": "wiki/sources/2026-07-01-cloudflare-content-independence-day-one-year-on-agentic-internet.md",
+      "type": "source",
+      "title": "2026-07-01-cloudflare-content-independence-day-one-year-on-agentic-internet",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [],
+      "retrieval_reasons": [
+        "gap-expansion: grep of wiki/index.md and wiki/** for journalism/newsroom/publisher terms"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": null,
+      "fused_score": null,
+      "verdict": "use",
+      "reason": "primary network-layer report: news hit first, 52% training crawls, Google's mixed-use crawler, 50+ publisher-AI deals, licensing will not replace lost revenue",
+      "reason_class": null,
+      "promoted": "gap-expansion",
+      "anchor": "W2"
+    },
+    {
+      "slug": "sources/2026-10-25-tremante-cloudflare-connect-open-agentic-internet",
+      "path": "wiki/sources/2026-10-25-tremante-cloudflare-connect-open-agentic-internet.md",
+      "type": "source",
+      "title": "2026-10-25-tremante-cloudflare-connect-open-agentic-internet",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [],
+      "retrieval_reasons": [
+        "gap-expansion: grep of wiki/index.md and wiki/** for journalism/newsroom/publisher terms"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": null,
+      "fused_score": null,
+      "verdict": "use",
+      "reason": "crawl-to-referral ratios, Nieman Lab traffic table for ten tech titles, claim that most large news publishers have deals, payment options for small news players",
+      "reason_class": null,
+      "promoted": "gap-expansion",
+      "anchor": "W3"
+    },
+    {
+      "slug": "sources/2026-10-17-roth-verge-websites-closing-doors-to-ai-agents",
+      "path": "wiki/sources/2026-10-17-roth-verge-websites-closing-doors-to-ai-agents.md",
+      "type": "source",
+      "title": "2026-10-17-roth-verge-websites-closing-doors-to-ai-agents",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [],
+      "retrieval_reasons": [
+        "gap-expansion: grep of wiki/index.md and wiki/** for journalism/newsroom/publisher terms"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": null,
+      "fused_score": null,
+      "verdict": "use",
+      "reason": "the only non-vendor source on the access side, written by a newsroom that also appears in W3's traffic table; licensing applied to agents, Amazon v. Perplexity",
+      "reason_class": null,
+      "promoted": "gap-expansion",
+      "anchor": "W4"
+    },
+    {
+      "slug": "sources/2026-11-10-ai100-ai-goes-mainstream-2026",
+      "path": "wiki/sources/2026-11-10-ai100-ai-goes-mainstream-2026.md",
+      "type": "source",
+      "title": "2026-11-10-ai100-ai-goes-mainstream-2026",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [],
+      "retrieval_reasons": [
+        "gap-expansion: grep of wiki/index.md and wiki/** for journalism/newsroom/publisher terms"
+      ],
+      "stored_confidence": null,
+      "accessed_at": null,
+      "last_confirmed": null,
+      "days_since_access": null,
+      "effective_confidence": null,
+      "rrf_score": null,
+      "fused_score": null,
+      "verdict": "use",
+      "reason": "names journalism among fields AI disrupts; synthetic media ends photos/audio/video as trustworthy evidence; deepfakes +1,600%; training-data and copyright context",
+      "reason_class": null,
+      "promoted": "gap-expansion",
+      "anchor": "W7"
+    },
+    {
+      "slug": "concepts/responsible-ai",
+      "path": "wiki/concepts/responsible-ai.md",
+      "type": "concept",
+      "title": "responsible-ai",
+      "qmd_rank": null,
+      "qmd_score": null,
+      "graph": [],
+      "retrieval_reasons": [
+        "gap-expansion: grep of wiki/index.md and wiki/** for journalism/newsroom/publisher terms"
+      ],
+      "stored_confidence": 0.95,
+      "accessed_at": "2026-12-22",
+      "last_confirmed": "2026-12-22",
+      "days_since_access": 1,
+      "effective_confidence": 0.94,
+      "rrf_score": null,
+      "fused_score": null,
+      "verdict": "use",
+      "reason": "2024 election misinformation (traced by AFP Fact Check), public demand for laws against AI misinformation, data commons being priced",
+      "reason_class": null,
+      "promoted": "gap-expansion",
+      "anchor": "W8"
+    }
+  ],
+  "expansions": [
+    {
+      "trigger_facet": "all four facets: the Dutch retrieval query returned no candidate about news organisations, journalism or publishers",
+      "method": "index.md",
+      "detail": "grep of wiki/index.md, then of wiki/sources, wiki/concepts, wiki/syntheses and wiki/threads, for journalis|newsroom|nieuwsredac|news organi|news industry|newspaper|news publisher|publishers|uitgever; a second pass for misinformation|disinformation|deepfake|nieman|Digital Trends|People Inc|news agent; a third for copyright|v. OpenAI|content farm|AI slop",
+      "added": [
+        "concepts/agentic-web",
+        "sources/2026-07-01-cloudflare-content-independence-day-one-year-on-agentic-internet",
+        "sources/2026-10-25-tremante-cloudflare-connect-open-agentic-internet",
+        "sources/2026-10-17-roth-verge-websites-closing-doors-to-ai-agents",
+        "sources/2026-11-10-ai100-ai-goes-mainstream-2026",
+        "concepts/responsible-ai",
+        "sources/2026-03-01-humlum-vestergaard-still-waters-rapid-currents-nber-w33777",
+        "sources/2026-12-09-uwv-impact-van-ai-op-beroepen"
+      ],
+      "considered_not_promoted": [
+        "concepts/answer-engine-optimization (redundant: the publishers-block / brands-unblock mirror is already stated in W1 §6)",
+        "sources/2026-06-09-cloudflare-investor-day-2026 (redundant: upstream deck of W2; People Inc. deal case already in W1 §3; its media-vertical growth is Cloudflare revenue, not news-organisation data)",
+        "sources/2025-04-28-gillespie-kpmg-trust-attitudes-and-use-of-ai-2025 (redundant: its 87% demand for laws against AI misinformation is quoted in W8)",
+        "sources/2026-04-28-ai-index-report-2025 (redundant: its election-misinformation case studies and C4 data-restriction figures are carried by W8)",
+        "sources/2026-11-19-wooldridge-stanford-hai-ai-goes-mainstream-ai100-seminar (redundant: companion seminar of W7; the talk skips synthetic media and deepfakes)",
+        "concepts/generative-ai (redundant: the sea-of-sameness argument reaches the answer through W1 §5; its Trouw section is a newspaper reporting on the AI economy)",
+        "concepts/ai-employment-effects (off-facet: mentions journalists only as an observer vantage and one unsourced 'next-gen journalist' assertion)",
+        "concepts/durable-skills (off-facet: NYT journalism appears only as an observer vantage on skills)",
+        "sources/2026-04-14-thompson-the-daily-workers-letting-ai-do-their-jobs (off-facet: NYT journalist reporting on software developers, not on newsrooms)",
+        "sources/2026-10-29-waterval-trouw-hoe-ai-alles-in-de-economie-verdringt (off-facet: Dutch newspaper data story on AI and the economy; the paper is publisher, not subject)",
+        "sources/2026-09-18-swisher-lafrance-atlantic-festival-tech-economy-is-ai-reshaping-america (off-facet: a tech journalist's power-and-accountability critique of the AI industry; nothing on news organisations' own position)",
+        "sources/2026-06-25-the-ai-factory-the-rewiring-of-indias-tech-industry (off-facet: FT film on India's IT services; news organisation as publisher, not subject)"
+      ]
+    }
+  ],
+  "answer_map": [
+    {
+      "anchor": "W1",
+      "claim": "Het web ruilde content voor vindbaarheid, vindbaarheid voor bezoekers en bezoekers voor inkomsten; die ruil is gebroken",
+      "pages": [
+        "concepts/agentic-web"
+      ],
+      "span": "## Working definition (item 1)"
+    },
+    {
+      "anchor": "W2",
+      "claim": "Content wordt nog gecrawld maar bezoekers komen niet terug; uitgevers plannen voor Google Zero",
+      "pages": [
+        "sources/2026-07-01-cloudflare-content-independence-day-one-year-on-agentic-internet"
+      ],
+      "span": "## TL;DR; ### Part I — the change"
+    },
+    {
+      "anchor": "W2",
+      "claim": "Nieuws werd als eerste geraakt; retail, software, IT en financiële dienstverlening volgen",
+      "pages": [
+        "sources/2026-07-01-cloudflare-content-independence-day-one-year-on-agentic-internet"
+      ],
+      "span": "### Part I — the change ('It is no longer only media')"
+    },
+    {
+      "anchor": "W1",
+      "claim": "Uitgevers plannen voor 'Google Zero'",
+      "pages": [
+        "concepts/agentic-web"
+      ],
+      "span": "### 1. Discovery has moved from search to answers"
+    },
+    {
+      "anchor": "W3",
+      "claim": "Tremante beheert een lokale nieuwssite en zag menselijk verkeer en advertentie- en abonnementsinkomsten dalen",
+      "pages": [
+        "sources/2026-10-25-tremante-cloudflare-connect-open-agentic-internet"
+      ],
+      "span": "### The premise"
+    },
+    {
+      "anchor": "W3",
+      "claim": "Crawl-to-referral: Perplexity 3.400:1, OpenAI 606,5:1, Anthropic 486,6:1, Google 4,4:1",
+      "pages": [
+        "sources/2026-10-25-tremante-cloudflare-connect-open-agentic-internet"
+      ],
+      "span": "## Visual canon, still 3"
+    },
+    {
+      "anchor": "W3",
+      "claim": "Nieman Lab-tabel: tien techtitels −30% tot −97% (Digital Trends −97%, The Verge −85%, CNET −47%)",
+      "pages": [
+        "sources/2026-10-25-tremante-cloudflare-connect-open-agentic-internet"
+      ],
+      "span": "## Visual canon, still 2"
+    },
+    {
+      "anchor": "W2",
+      "claim": "Google levert ~88% van het verwijsverkeer met één crawler voor zoeken en AI",
+      "pages": [
+        "sources/2026-07-01-cloudflare-content-independence-day-one-year-on-agentic-internet"
+      ],
+      "span": "## TL;DR; ### Part II — the Google convergence problem"
+    },
+    {
+      "anchor": "W2",
+      "claim": "Standaardblokkade sinds juli 2025; schaarste, onderhandelingsmacht, licenties; 50+ deals sinds 2023; collectieve licenties",
+      "pages": [
+        "sources/2026-07-01-cloudflare-content-independence-day-one-year-on-agentic-internet"
+      ],
+      "span": "### Part II — the market"
+    },
+    {
+      "anchor": "W3",
+      "claim": "De meeste grote nieuwsuitgevers hebben volgens Tremante een deal; bewering niet onderbouwd",
+      "pages": [
+        "sources/2026-10-25-tremante-cloudflare-connect-open-agentic-internet"
+      ],
+      "span": "## TL;DR item 3; ## Scope and reliability"
+    },
+    {
+      "anchor": "W3",
+      "claim": "Betalen bij toegang (private beta) en per hergebruik (in ontwikkeling); een kleine nieuwsorganisatie kan toegang weggeven om te groeien",
+      "pages": [
+        "sources/2026-10-25-tremante-cloudflare-connect-open-agentic-internet"
+      ],
+      "span": "### Getting paid; ### From the Q&A"
+    },
+    {
+      "anchor": "W2",
+      "claim": "Licenties 'largely bespoke and unlikely to fully replace lost referral, advertising, and affiliate revenue'; waardering onopgelost",
+      "pages": [
+        "sources/2026-07-01-cloudflare-content-independence-day-one-year-on-agentic-internet"
+      ],
+      "span": "### Part II — the market"
+    },
+    {
+      "anchor": "W1",
+      "claim": "Geen bron zet de licentiemarkt af tegen wat wegvalt",
+      "pages": [
+        "concepts/agentic-web"
+      ],
+      "span": "## Debates and supersession ('Does licensing replace referral revenue?')"
+    },
+    {
+      "anchor": "W1",
+      "claim": "Generieke content verliest verkeerswaarde; alleen onderscheidende content heeft een prijs",
+      "pages": [
+        "concepts/agentic-web"
+      ],
+      "span": "### 5. Adaptation on the publisher's side"
+    },
+    {
+      "anchor": "W2",
+      "claim": "AI-bedrijven licentiëren 'differentiated and premium content'",
+      "pages": [
+        "sources/2026-07-01-cloudflare-content-independence-day-one-year-on-agentic-internet"
+      ],
+      "span": "### Part II — the market"
+    },
+    {
+      "anchor": "W1",
+      "claim": "Uitgevers blokkeren crawlers voor onderhandelingsmacht, merken laten ze toe om geciteerd te worden",
+      "pages": [
+        "concepts/agentic-web"
+      ],
+      "span": "### 6. The brand side (mirror of section 3)"
+    },
+    {
+      "anchor": "W4",
+      "claim": "Sites als Yelp, Amazon en banken weren AI-agenten om licentie- of veiligheidsredenen; Amazon procedeert tegen Perplexity",
+      "pages": [
+        "sources/2026-10-17-roth-verge-websites-closing-doors-to-ai-agents"
+      ],
+      "span": "## TL;DR; ### Who is blocking, and why"
+    },
+    {
+      "anchor": "W1",
+      "claim": "Bijna al het bewijs komt van Cloudflare, dat de producten verkoopt; causaliteit open; The Verge is de eerste onafhankelijke bron en meet geen verkeer; confidence 0,75",
+      "pages": [
+        "concepts/agentic-web"
+      ],
+      "span": "## Debates and supersession (first two bullets); frontmatter"
+    },
+    {
+      "anchor": "W2",
+      "claim": "Cloudflare verkoopt de producten waarvoor het rapport pleit",
+      "pages": [
+        "sources/2026-07-01-cloudflare-content-independence-day-one-year-on-agentic-internet"
+      ],
+      "span": "## Scope and reliability"
+    },
+    {
+      "anchor": "W4",
+      "claim": "The Verge-artikel is een nieuwsbericht zonder meting",
+      "pages": [
+        "sources/2026-10-17-roth-verge-websites-closing-doors-to-ai-agents"
+      ],
+      "span": "## Scope and reliability"
+    },
+    {
+      "anchor": "W5",
+      "claim": "Journalisten zijn een van elf sterk blootgestelde beroepen; precieze nul-effecten op inkomen en uren; effecten >2% uitgesloten",
+      "pages": [
+        "sources/2026-03-01-humlum-vestergaard-still-waters-rapid-currents-nber-w33777"
+      ],
+      "span": "## TL;DR item 1; ## Method and definitions (Occupations)"
+    },
+    {
+      "anchor": "W6",
+      "claim": "UWV: journalisten onder 'geen zichtbaar arbeidsmarkteffect'",
+      "pages": [
+        "sources/2026-12-09-uwv-impact-van-ai-op-beroepen"
+      ],
+      "span": "## Method (Narrowing)"
+    },
+    {
+      "anchor": "W6",
+      "claim": "Auteurs −8%, fotografen −10%, copywriters en ondertitelaars geraakt, WW reclame/marketing meer dan verdubbeld",
+      "pages": [
+        "sources/2026-12-09-uwv-impact-van-ai-op-beroepen"
+      ],
+      "span": "## Findings by occupation group (Creative; Advertising and marketing)"
+    },
+    {
+      "anchor": "W6",
+      "claim": "WW-data tonen geen starters zonder eerste baan; freelancers buiten de WW, daarom werkgelegenheidscijfers voor creatieve beroepen",
+      "pages": [
+        "sources/2026-12-09-uwv-impact-van-ai-op-beroepen"
+      ],
+      "span": "## Method (Data); ## Reception"
+    },
+    {
+      "anchor": "W6",
+      "claim": "Het UWV-rapport gaat over journalisten als beroep, niet over redacties",
+      "pages": [
+        "sources/2026-12-09-uwv-impact-van-ai-op-beroepen"
+      ],
+      "span": "## Method (Narrowing)"
+    },
+    {
+      "anchor": "W7",
+      "claim": "AI100 noemt journalistiek, muziek en retail als sectoren die AI ontwricht, zoals het web; de pagina geeft daar geen onderbouwing bij",
+      "pages": [
+        "sources/2026-11-10-ai100-ai-goes-mainstream-2026"
+      ],
+      "span": "## The twelve key takeaways (KT2)"
+    },
+    {
+      "anchor": "W7",
+      "claim": "Synthetische media maakte een einde aan foto, audio en video als betrouwbaar bewijs",
+      "pages": [
+        "sources/2026-11-10-ai100-ai-goes-mainstream-2026"
+      ],
+      "span": "## The twelve key takeaways (KT8)"
+    },
+    {
+      "anchor": "W7",
+      "claim": "Deepfake-beelden +1.600% (2023–2025); 'slop' woord van het jaar 2025",
+      "pages": [
+        "sources/2026-11-10-ai100-ai-goes-mainstream-2026"
+      ],
+      "span": "**Dangers (SQ10)**; **The public (SQ6)**"
+    },
+    {
+      "anchor": "W8",
+      "claim": "Verkiezingsdesinformatie 2024 in >12 landen op >10 platforms; AFP Fact Check traceerde AI-beelden in Zuid-Afrika; meetbaar effect onduidelijk",
+      "pages": [
+        "concepts/responsible-ai"
+      ],
+      "span": "### RAI dimensions can trade off (2024 election misinformation case studies)"
+    },
+    {
+      "anchor": "W8",
+      "claim": "87% wil wetten tegen AI-gegenereerde desinformatie (enquête in 47 landen)",
+      "pages": [
+        "concepts/responsible-ai"
+      ],
+      "span": "## Public demand for regulation and assurance (added 2026-10-11)"
+    },
+    {
+      "anchor": "W7",
+      "claim": "Fair use gesuggereerd door Amerikaanse rechters (2025); Anthropic-schikking van $1,5 mrd; uitwijken naar gelicentieerde en eigen data",
+      "pages": [
+        "sources/2026-11-10-ai100-ai-goes-mainstream-2026"
+      ],
+      "span": "## The scaling era (The race for data)"
+    },
+    {
+      "anchor": "W8",
+      "claim": "Beperkingen op AI-training op actief onderhouden domeinen 5–7% → 20–33%; delen van de data-commons krijgen een prijs",
+      "pages": [
+        "concepts/responsible-ai"
+      ],
+      "span": "### The data commons is shrinking"
+    },
+    {
+      "anchor": "W1",
+      "claim": "Pew-studie naar doorklikgedrag als ingest-doel dat de confidence kan verhogen",
+      "pages": [
+        "concepts/agentic-web"
+      ],
+      "span": "## Debates and supersession (first bullet)"
+    }
+  ],
+  "answer": "**Kern.** De wiki bevat geen bron die nieuwsorganisaties zelf onderzoekt: geen studie naar AI op de redactie en geen enquête onder uitgevers. Wat de bronnen wel zeggen, valt in drie lijnen. AI ondergraaft het verdienmodel van uitgevers, omdat lezers het antwoord in een chatbot krijgen en niet meer doorklikken. Journalisten horen tot de sterkst blootgestelde beroepen, maar in Deense en Nederlandse arbeidsmarktdata is nog geen effect te zien. En synthetische media tasten een fundament van nieuws aan: beeld en geluid gelden niet meer vanzelf als bewijs.\n\n### 1. Het verdienmodel: het verkeer verdwijnt, licenties vullen het gat maar deels\n\n- Het open web draaide op een ruil: content voor vindbaarheid in zoekmachines, vindbaarheid voor bezoekers, bezoekers voor inkomsten. Die ruil is gebroken. Content wordt nog wel gecrawld en gebruikt, maar de bezoekers komen niet meer in verhouding terug [W1][W2]. Uitgevers plannen voor \"Google Zero\", een web met weinig of geen verwijzingen vanuit zoekmachines [W1][W2]. Bronnen: [[agentic-web|Agentic web]], [[2026-07-01-cloudflare-content-independence-day-one-year-on-agentic-internet|Cloudflare, Content Independence Day (jul 2026)]].\n- Volgens Cloudflare werd nieuws als eerste geraakt; retail, software, IT en financiële dienstverlening laten inmiddels hetzelfde patroon zien [W2].\n- Michael Tremante van Cloudflare beheert zelf de nieuwssite van zijn Italiaanse geboorteplaats en zag daar het menselijke verkeer en de advertentie- en abonnementsinkomsten dalen [W3]. Bron: [[2026-10-25-tremante-cloudflare-connect-open-agentic-internet|Tremante, Cloudflare Connect (okt 2026)]].\n- De verhouding is scheef. Per doorverwezen bezoeker crawlt Perplexity 3.400 keer, OpenAI 606,5 keer en Anthropic 486,6 keer; bij Google is dat 4,4 keer [W3]. Een tabel van Nieman Lab toont tien technologietitels die 30 tot 97 procent van hun piekverkeer kwijt zijn, onder meer Digital Trends (−97%), The Verge (−85%) en CNET (−47%) [W3]. De tabel toont een daling, geen oorzaak.\n- Google is een apart probleem. Het levert ongeveer 88 procent van het verwijsverkeer, maar gebruikt één crawler voor zoeken en AI. Wie in Google vindbaar wil blijven, levert dus ook materiaal aan Google's AI [W2].\n- Uitgevers reageerden met blokkeren. Sinds juli 2025 blokkeert Cloudflare AI-trainingscrawlers standaard op nieuwe domeinen. Volgens het bedrijf leidde dat tot schaarste, schaarste tot onderhandelingsmacht en onderhandelingsmacht tot licenties: sinds 2023 zijn er meer dan 50 overeenkomsten tussen uitgevers en AI-bedrijven gesloten, en collectieve licenties komen op [W2]. Tremante zegt dat de meeste grote nieuwsuitgevers inmiddels een deal hebben met een aanbieder van frontiermodellen, openbaar of niet. Die bewering onderbouwt hij niet [W3].\n- Voor kleinere uitgevers zijn betaalmechanismen in de maak: betalen bij toegang via HTTP 402 (private beta) en betalen per hergebruik (in ontwikkeling). Een kleine nieuwsorganisatie kan er ook voor kiezen toegang weg te geven om te groeien [W3].\n- Licenties vervangen het verloren verkeer niet. Cloudflare noemt de deals \"largely bespoke and unlikely to fully replace lost referral, advertising, and affiliate revenue\", en hoe je content waardeert is nog onopgelost [W2]. Geen bron in de wiki zet de omvang van de licentiemarkt af tegen wat wegvalt [W1].\n- Strategisch betekent dit dat generieke content zijn verkeerswaarde verliest en alleen onderscheidende content nog een prijs heeft [W1]. AI-bedrijven licentiëren vooral \"differentiated and premium content\" [W2]. Uitgevers blokkeren crawlers om te kunnen onderhandelen, merken laten ze juist toe om in AI-antwoorden genoemd te worden. Het verschil zit in de vraag of content het product is of de reclame [W1].\n- Ook buiten de uitgeverij gaan deuren dicht. The Verge, zelf een van de titels in de verkeerstabel, beschrijft hoe Yelp, Amazon en banken AI-agenten weren om licentie- of veiligheidsredenen, en hoe Amazon tegen Perplexity procedeert [W3][W4]. Bron: [[2026-10-17-roth-verge-websites-closing-doors-to-ai-agents|Roth, The Verge (okt 2026)]].\n\n*Kanttekening bij dit deel.* Bijna al het bewijs komt van Cloudflare, dat de blokkeer-, analyse- en betaalproducten verkoopt waarvoor het pleit [W1][W2]. Of het verkeersverlies door AI-antwoorden komt of er alleen mee samenvalt, is een open vraag: de data passen bij vervanging, maar ook bij seizoenseffecten en veranderingen in hoe bots worden ingedeeld [W1]. The Verge is de eerste onafhankelijke bron op dit onderwerp, en die meet geen verkeer [W1][W4]. De wiki houdt de confidence van het concept daarom op 0,75 [W1].\n\n### 2. Journalisten als beroep: sterk blootgesteld, nog geen meetbaar effect\n\n- Humlum en Vestergaard kozen journalisten als een van elf sterk blootgestelde beroepen in Denemarken, juist omdat effecten daar het eerst zichtbaar zouden moeten worden. Over die elf beroepen samen vinden ze in registerdata nul-effecten op inkomen en gewerkte uren; effecten groter dan 2 procent, twee jaar na ChatGPT, sluiten ze uit [W5]. De wikipagina geeft geen apart cijfer voor journalisten. Bron: [[2026-03-01-humlum-vestergaard-still-waters-rapid-currents-nber-w33777|Humlum en Vestergaard (NBER, 2026)]].\n- UWV rekende journalisten tot de beroepen waar een AI-effect aannemelijk leek, maar vond in de cijfers \"geen zichtbaar arbeidsmarkteffect\" [W6]. Verwante creatieve beroepen zijn wel duidelijk geraakt: de werkgelegenheid van auteurs daalde 8 procent en die van fotografen 10 procent, volgens de Auteursbond verliezen copywriters en ondertitelaars werk, en de WW onder reclame- en marketingspecialisten is meer dan verdubbeld [W6]. Bron: [[2026-12-09-uwv-impact-van-ai-op-beroepen|UWV, De impact van AI op beroepen (dec 2026)]].\n- WW-cijfers meten vooral baanverlies. Jongeren die nog geen eerste baan vonden, zie je er niet in, en freelancers vallen buiten de WW; voor creatieve beroepen gebruikte UWV daarom werkgelegenheidscijfers [W6].\n- Het AI100-rapport van Stanford noemt journalistiek, naast muziek en retail, als sector die AI ontwricht zoals het web dat deed; inmiddels voegen creatieve sectoren, wiskunde en softwareontwikkeling zich in dat rijtje. De wikipagina geeft geen onderbouwing specifiek voor journalistiek [W7]. Bron: [[2026-11-10-ai100-ai-goes-mainstream-2026|AI100, AI Goes Mainstream (nov 2026)]].\n\n### 3. Het informatie-ecosysteem: beeld is geen bewijs meer\n\n- Volgens AI100 heeft synthetische media een einde gemaakt aan de aanname dat foto's, audio en video betrouwbaar bewijs zijn [W7]. Niet-consensuele deepfake-beelden namen van 2023 tot 2025 met 1.600 procent toe, en \"slop\" werd het woord van het jaar 2025 van Merriam-Webster [W7].\n- Bij de verkiezingen van 2024 dook AI-desinformatie op in meer dan twaalf landen en op meer dan tien platforms. In Zuid-Afrika traceerde AFP Fact Check, van persbureau Agence France-Presse, AI-beelden die een partij in diskrediet moesten brengen. Het meetbare effect bleef onduidelijk [W8]. In een enquête in 47 landen wil 87 procent van de ondervraagden wetten tegen AI-gegenereerde desinformatie [W8]. Bron: [[responsible-ai|Responsible AI]].\n- Om trainingsdata wordt gestreden. Amerikaanse rechters suggereerden in 2025 dat trainen onder fair use kan vallen, Anthropic schikte een zaak over illegaal verkregen boeken voor 1,5 miljard dollar, en AI-bedrijven wijken uit naar gelicentieerde en eigen data [W7]. Het aandeel actief onderhouden websites dat AI-training beperkt, steeg in een jaar van 5–7 naar 20–33 procent. De gedeelde databron krimpt dus niet alleen; delen ervan krijgen een prijs [W8].\n\n### Wat de wiki niet dekt\n\n- Hoe nieuwsorganisaties AI zelf inzetten, voor productie, verificatie, vertaling of personalisatie, staat nergens in de wiki. De vele bronnen van nieuwsmedia in de wiki (NYT, FT, Bloomberg, BBC, Reuters, Trouw) gaan over AI elders, niet over hun eigen sector (zie §4 van deze trace).\n- Over Nederlandse nieuwsmedia zegt de wiki niets. Het UWV-rapport gaat over journalisten als beroep, niet over redacties [W6].\n- Een onafhankelijke meting van verwijsverkeer, zoals de Pew-studie naar doorklikgedrag die Cloudflare als anker noemt, is het ingest-doel dat het verhaal over het verdienmodel het meest zou versterken [W1].",
+  "generated_at": "2026-12-23T17:07:55Z"
+}
