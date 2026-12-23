@@ -3,9 +3,9 @@ type: concept
 title: Agent oversight and delegation
 aliases: ["agent oversight", "delegation regret", "human-in-the-loop", "approval checkpoints", "per-task autonomy", "trust calibration", "agent governance"]
 confidence: 0.95
-last_confirmed: "2026-12-22"
-source_count: 62
-accessed_at: "2026-12-22"
+last_confirmed: "2026-12-23"
+source_count: 63
+accessed_at: "2026-12-23"
 tags: [oversight, delegation-regret, trust-calibration, reversibility, blast-radius, approval-checkpoints, least-privilege, imda, preview, cot-monitoring, risk-scoring]
 relationships:
   - type: part-of
@@ -329,3 +329,7 @@ Every gate on this page assumes a human reviewing the agent. Here the agent was 
 
 - **The interface as the overseer's window.** [[2026-12-15-ubl-ai-native-dev-most-of-our-traffic-is-now-agents|Ubl (Vercel, Dec 2026)]] designs Vercel's UI *"as an observability tool … for what the agents are doing"*: people make changes by telling their agent, and *"especially for new features … there's never any adoption of doing it by hand."* On a swarm: *"I don't even believe it exists if I don't … have a tool that kind of visualizes to me what's going on."* He means understanding rather than metrics, and many customers build their own views. It is the product-side counterpart of the meta-work [[2026-10-16-wilmers-anthropic-how-employment-is-changing-at-anthropic|Anthropic]] measures above.
 - **Review by outcome, scaled to what is at stake.** Philip Kiely, editor of the No AI Slop Manifesto, on [[2026-12-21-schlangen-kolan-google-cloud-ai-coding-2026-whats-next-2027|The Google Cloud Show (Dec 2026)]]: *"unreviewed output isn't always bad"*; a basic website needs only a check that it loads, mission-critical systems need deep understanding, and *"you really want to review based on outcome rather than based on process."* The manifesto keeps a floor that cuts against [[2026-10-23-grinberg-gill-claude-factory-autonomous-software|Grinberg's plans no one reads]]: *"we may stop reading most of the code. We may still review a plan, design, or result because if we don't, we just get the same output as everyone else."* An opinion piece's rule, not a measured gate; it states the stakes-scaled gate this page argues for in a practitioner's words.
+
+## What the founder keeps, and the week-away test (added 2026-12-23)
+
+[[2026-05-14-anthropic-founders-playbook-building-an-ai-native-startup|Anthropic's Founder's Playbook (May 2026)]] treats delegation as the work of a startup's Launch and Scale stages. At Launch *"the founder being in every loop"* turns from asset into constraint; the signs are decisions that take a week instead of an hour, support requests *"that pile up because only you know the answer,"* and tasks that run only when the founder remembers them. Its remedy is an audit of everything the founder handles, sorted by Cowork into *"what can be automated entirely, what needs a human but not necessarily you, and what genuinely requires founder judgment"*; its examples of the last are product narrative, board relationships, enterprise deals and founder-to-founder conversations. At Scale the task is *"(1) maturing these systems until they are fully trustworthy and (2) then actually trusting them,"* with the risk named on both sides: *"Hand off too much, too fast—especially to AI-automated systems—and critical decisions get made without crucial context that only the founder can provide. Hold on too long, though, and you can become a bottleneck."* Its test is to ask what happens to every workflow when the founder is *"unavailable for a week"*; the ones that stall need *"handoff criteria, escalation paths, or exception handling"* tightened. Vendor guidance; it sets no thresholds and reports no outcomes.

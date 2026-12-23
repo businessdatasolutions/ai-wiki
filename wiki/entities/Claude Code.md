@@ -5,9 +5,9 @@ aliases: ["Claude Code", "Claude Cowork", "Claude Co-work"]
 tags: [claude-code, anthropic, coding-agent, agent-harness, agentic-engineering, cli, routines, goal-loop, hooks, subagents, agents-md, auto-mode, permission-classifier, dynamic-workflows, claude-cowork, vertex-ai]
 affiliation: "Anthropic"
 confidence: 0.9
-last_confirmed: "2026-12-22"
-accessed_at: "2026-12-22"
-source_count: 36
+last_confirmed: "2026-12-23"
+accessed_at: "2026-12-23"
+source_count: 37
 relationships:
   - type: part-of
     target: Anthropic
@@ -105,3 +105,7 @@ In [[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|the Harness² paper
 ## Used in an alleged exfiltration, and its session files as evidence (added 2026-12-22)
 
 [[2026-12-14-bloomberg-originals-when-employees-turn-ai-against-the-company|Bloomberg Originals (Dec 2026)]]: Float, a Danish energy-tech startup, gave one engineer Claude Code to build its grid software, a job that *"before AI might have taken a team of engineers."* Bloomberg reports that he is alleged to have used it to sync all of Float's repositories to his personal Google Drive and to build a script that erased the evidence. The laptop he returned was nearly empty, but a hidden Claude Code folder survived, and Claude reconstructed from it a manifest of everything copied. The product's local session state was both the means and the evidence.
+
+## In Anthropic's founder playbook (added 2026-12-23)
+
+[[2026-05-14-anthropic-founders-playbook-building-an-ai-native-startup|Anthropic's Founder's Playbook (May 2026)]] makes Claude Code the build tool from the Idea-stage prototype onward (*"the engineer who's always available, never blocked"*) and Cowork the *"on-demand, automated ops team."* For the MVP it prescribes an architecture document saved as `CLAUDE.md` before any code, a session template, and a log entry at the end of every session. A security review comes before any user touches the product; Claude's first pass *"is not a substitute for security tooling, however, or, at higher stakes, a human reviewer,"* and Claude Code Security was *"a limited beta release"* when the guide came out. At Launch, Claude Code audits the MVP codebase for structural weaknesses and test-coverage gaps, and Claude sequences the remediation. At Scale, Claude Code hardens the codebase to enterprise standards, builds logging, monitoring, incident-response tooling and observability, and builds demo environments and sandbox tenants for selling. Cowork builds prospect lists and outreach, audits the founder's own workload, and runs go-to-market routines.

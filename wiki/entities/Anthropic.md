@@ -5,9 +5,9 @@ aliases: ["Anthropic", "Anthropic PBC", "Claude"]
 tags: [anthropic, ai-lab, foundation-models, claude, public-benefit-corporation, long-term-benefit-trust]
 since: 2021
 confidence: 0.95
-last_confirmed: "2026-12-22"
-accessed_at: "2026-12-22"
-source_count: 112
+last_confirmed: "2026-12-23"
+accessed_at: "2026-12-23"
+source_count: 114
 ---
 
 # Anthropic
@@ -185,3 +185,8 @@ Claude is one of the three assistants on McKinsey's 2026 banking consumer slide:
 ## Named in an alleged insider theft (added 2026-12-22)
 
 [[2026-12-14-bloomberg-originals-when-employees-turn-ai-against-the-company|Bloomberg Originals (Dec 2026)]] reports that an engineer at the Danish startup Float is alleged to have used [[Claude Code]] to copy the company's intellectual property to his personal Google Drive. The film states that Anthropic, whose servers received every prompt, did not alert Float. A closing card, not read aloud, carries Anthropic's statement: it prohibits using Claude to steal intellectual property, its review found some of the user's requests violated its usage policy, and it has since *"significantly strengthened safeguards."* Re-run on Opus 5.5, the kill-switch request was blocked by those safeguards and routed to a less capable model, which also refused (Anthropic's own test, as reported). The same batch holds [[2026-10-16-wilmers-anthropic-how-employment-is-changing-at-anthropic|Anthropic's report on its own use]], where agent-heavy work comes with monitors and reviews that Float's single engineer lacked.
+
+## A founder's playbook and a capability explainer (added 2026-12-23)
+
+- **[[2026-05-14-anthropic-founders-playbook-building-an-ai-native-startup|The Founder's Playbook: Building an AI-Native Startup]]** (May 2026) is a 36-page ebook with no named author, published on claude.com. It takes a founder through four stages (Idea, MVP, Launch, Scale), and every exercise names a Claude product. Its premise is that AI *"has erased the expectation that each new phase in the startup lifecycle requires a bigger team, a different skill set, and a fresh funding round."* Its warnings run against easy use of the products: build later, distrust supportive research, review AI-written code for security.
+- **[[2026-12-22-gridley-claude-why-is-ai-moving-so-fast|"Why is AI moving so fast?"]]** (Dec 2026) is a four-minute explainer on the Claude channel, presented by Hilary Gridley of Anthropic Education and closing on a Claude Academy card. It explains sudden-seeming progress with per-step reliability on long tasks and a time-horizon chart for Claude that stops at late 2025.

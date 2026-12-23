@@ -10,6 +10,37 @@ Ordering flipped on 2026-05-12 (GH [#3](https://github.com/businessdatasolutions
 
 ---
 
+## [2026-12-23] ingest | Anthropic, "The Founder's Playbook: Building an AI-Native Startup" (May 2026), and the Claude channel's "Why is AI moving so fast?" (Dec 2026) (2 sources, 5 stills hand-picked)
+
+The user asked to ingest a PDF from assets.claude.com, then added the YouTube video mid-turn *"with stills"*. Neither was in the wiki (checked by title and video id).
+
+**Acquire.**
+- *The playbook.* Downloaded from the URL given (476 KB, 36 pages, Adobe InDesign, created 5 May 2026, no author). The claude.com blog post that links this file is dated 14 May 2026, used as the publication date. Complete: the contents page ends at p. 33, and Resources and the back cover follow. The two-column layout defeated pdftotext (default and `-layout` interleave the columns; `-raw` drops the spaces), so the text was taken with PyMuPDF in content-stream order. The one table (p. 11) was rebuilt by hand from the rendered page, and the outbound links were read from the PDF's link annotations. © Anthropic, no licence: the converted text is kept in `raw/reports/` for provenance, as for the Accenture, BCG and WEF reports; the PDF stays local.
+- *The video.* Transcript from the panel: 35 segments, no chapters, human-written captions, identical to the yt-dlp track (655 words each). `extract_stills.py` failed with HTTP 402 (Gemini prepaid credits used up), so the Find step was done by hand: 121 frames every 2 s at 360p on contact sheets, plus ffmpeg scene detection (14 cuts) because the video is edited. Of eight candidates, seven were cut at 1080p by seeking the stream and one was read off the contact sheet; five are published as webp. The on-screen caption names the presenter, Hilary Gridley, *"Education, Anthropic"*.
+
+**Process.**
+- *Source pages.* [[2026-05-14-anthropic-founders-playbook-building-an-ai-native-startup]] and [[2026-12-22-gridley-claude-why-is-ai-moving-so-fast]]. Every quotation was checked against the raw text by script; two were corrected to the exact wording. The video's numbers were checked: 0.95¹⁰⁰ = 0.6%, 0.999¹⁰⁰ = 90.5%, and 2³⁰ − 1 metres ≈ 1.4 Earth–Moon round trips. Its time-horizon figures have no source; the page marks the match to [[METR]]'s 50% horizon as the wiki's inference and notes that the chart stops a year before publication.
+- *Tags.* Playbook: `digital-seizing/rapid-prototyping`, `digital-sensing/digital-scouting`, `digital-transforming/redesigning-internal-structures`, `digital-seizing/balancing-digital-portfolios`. Video: none; it is a capability explainer outside the W&W lens.
+- *Neighbour scan.* For the playbook, Path A gave 125 sources sharing two or more cells, too broad to use, so candidates were filtered by topic. For the video, Path B used the citers of [[ai-benchmarks]] and METR.
+
+| New source | Candidate | Edge | Turns on |
+| --- | --- | --- | --- |
+| Playbook | [[2026-11-22-mansour-lennys-podcast-everyone-becoming-a-builder]] | `supports` 0.6 | building is no longer the constraint, choosing what to build is |
+| Playbook | [[2026-04-24-hu-yc-how-to-build-a-company-with-ai-from-the-ground-up]] | `supports` 0.6 | AI as the company's infrastructure |
+| Playbook | [[2026-06-19-chou-yc-lightcone-40-year-old-solo-founder]] | `supports` 0.6 | one founder covering several skill sets |
+| Playbook | [[2026-08-24-carson-vo-how-i-ai-manage-15-ai-agents-solo-founder]] | `supports` 0.6 | the founder's job becomes directing agents |
+| Playbook | [[2026-12-14-hoffman-a16z-how-ai-will-reach-the-rest-of-the-economy]] | `supports` 0.55 | asking AI to argue against the founder's own idea (added after the rebase, below) |
+| Playbook | [[2026-07-31-collison-yc-startup-school-is-ai-breaking-the-lean-startup-playbook]], [[2026-02-12-gloaguen-evaluating-agents-md-repository-level-context-files]], [[2026-05-08-running-an-ai-native-engineering-org]], [[2026-08-12-tan-a16z-new-rules-for-founders]] | body link only | the lean-startup method; context files measured on single tasks; Anthropic's own practice; founders running on markdown |
+| Video | [[2026-10-24-skidmore-cloudflare-connect-build-not-buy]] | `supports` 0.65 | task length charted over time |
+| Video | [[2026-12-21-mollick-econtalk-bittersweet-lesson-of-ai]] | `supports` 0.6 | the 50% horizon over time; 17 hours by April 2026 (added after the rebase, below) |
+| Video | [[2026-10-27-catlin-durth-hamalainen-montard-mckinsey-ceo-agenda-agentic-age]] | `supports` 0.6 | about five hours in autumn 2025, both unsourced |
+| Video | [[2026-09-17-rashad-pydata-production-ready-agentic-harness]] | `supports` 0.6 | per-step success multiplying over a task |
+| Video | [[2026-11-13-ryan-stanford-cs329z-dspy-vs-langgraph]], [[2026-04-28-anthropic-economic-index-q4-2025]], [[2026-05-08-running-an-ai-native-engineering-org]] | body link only | a later time-horizon figure; Anthropic's own usage data; the same channel |
+
+- *Concepts* (one dated section each, `source_count` recounted, dates bumped, confidence unchanged): [[spec-driven-development]] (11 → 12; architecture and scope documents before an MVP's first code, plus a line in the prototype-versus-document debate; held at 0.75), [[ai-generated-code-quality]] (13 → 14; compounding agentic debt, insecure-by-default code), [[founder-led-sales]] (8 → 9; the ceiling on founder-led growth), [[agent-oversight-and-delegation]] (62 → 63; what the founder keeps, the week-away test), [[ai-benchmarks]] (49 → 50; the time horizon and per-step reliability in the explainer), [[dynamic-capabilities]] (122 → 123; the playbook read cell by cell).
+- *Entities:* [[Anthropic]] (112 → 114), [[Claude Code]] (36 → 37; Cowork is an alias of this entity, so the playbook links it there), [[METR]] (10 → 11). No new entity pages. Dangling: Hilary Gridley, Claude Academy, CB Insights, Sean Ellis.
+- *Rebase.* The first push was rejected: GitHub held the 2026-12-22 batch from another session (Anthropic's employment report, twelve videos and their stills; 175 files), with neither of these sources in it. Rebased onto it. The conflicts were in ten files: frontmatter dates (taken from this batch), sections both batches appended to the same page (both kept, 12-22 first), and the tops of the index and log (this batch above). Every `source_count` was recounted after the merge. The scan was rerun against the thirteen new sources, which added the Hoffman and Mollick edges; Mollick's 17-hour figure was added to the video page, [[ai-benchmarks]] and METR. The other eleven had no defensible edge: Wilmers (employment at Anthropic) measures a firm, not founder practice.
+
 ## [2026-12-22] ingest | Hand-picked stills for the 2026-12-22 batch: 40 published across 8 videos, with corrections from the screen (Stapleton, Liang, Bailey, Hoffman, Google Cloud, BBC, McKinsey FDE, Bloomberg Originals)
 
 **Trigger.** The user asked for the stills that the batch ingest had deferred ("use your own browser to get the stills"). The desktop app's browser pane was not available in this session, and there is no Gemini credential, so the stills were found by hand per CLAUDE.md §Video stills, *Without Gemini*: 360p contact sheets (10 s for slide talks, 2–3 s for edited video, 30 s for talking heads), 1 s probes where timing mattered, and cuts from the ≤1080p stream with ffmpeg. Every published still was checked against its pixels.

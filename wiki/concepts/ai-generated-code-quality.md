@@ -3,9 +3,9 @@ type: concept
 title: AI-generated code quality and security
 aliases: ["AI-generated code quality", "AI code security", "slopsquatting", "package hallucination", "AI technical debt", "AI-introduced defects"]
 confidence: 0.95
-last_confirmed: "2026-12-22"
-source_count: 13
-accessed_at: "2026-12-22"
+last_confirmed: "2026-12-23"
+source_count: 14
+accessed_at: "2026-12-23"
 tags: [code-quality, security, owasp, slopsquatting, package-hallucination, technical-debt, code-smells, supply-chain, static-analysis, flat-scaling]
 relationships:
   - type: part-of
@@ -135,3 +135,7 @@ The [[2026-11-10-ai100-ai-goes-mainstream-2026|AI100 2026 report]] states the co
 The No AI Slop Manifesto, written by speakers at a November 2026 AI engineering conference and discussed by its editor Philip Kiely on [[2026-12-21-schlangen-kolan-google-cloud-ai-coding-2026-whats-next-2027|The Google Cloud Show (Dec 2026)]], gives the corpus a definition: *"Slop is when we put less effort into making something than we ask the reader to spend understanding it. And using AI isn't slop on its own."* It names a cost this page has only implied: low-effort output moves its cost to the reviewer, the problem [[2026-06-08-vincent-coderabbit-fixing-ai-slop-managing-agents-like-mit-interns|Vincent]] answered by rejecting about 94% of incoming pull requests.
 
 Kiely also reports the direction of review reversing. In 2025 people combed model output for subtle bugs; *"now the models are being used to comb through the entire history of human-written software"* for security flaws in operating systems and networking code. It is an anecdote without figures, and it concerns finding flaws, not generating secure code, so it leaves the flat security curve above untouched. It does bear on the human-baseline gap: the code models are now auditing is human-written.
+
+## A vendor's founder guide: debt that compounds, code that works but is not secure (added 2026-12-23)
+
+[[2026-05-14-anthropic-founders-playbook-building-an-ai-native-startup|Anthropic's Founder's Playbook (May 2026)]] names two failure modes of an AI-built MVP and argues both from mechanism, with no figures. **Agentic technical debt:** ordinary MVP debt *"builds gradually and can be cleared over time or in a dedicated sprint. AI technical debt, however, compounds."* Without written specs and architecture, *"each session re-derives foundational decisions from scratch, and those decisions drift,"* leaving *"a codebase that has no coherent mental model behind it, not because any single piece is bad, but because the pieces were never designed to fit together."* Its remedy is the documents on [[spec-driven-development]]; at the Launch stage, when *"that debt starts accruing interest,"* it adds an architectural audit, targeted refactoring and *"a meaningful expansion of test coverage."* §3 above measures how long AI-introduced issues survive; the playbook's claim is about coherence across sessions, which §3 does not measure. **Insecure by inexperience:** *"agentic coding tools generate code that works, not code that is inherently secure,"* and *"Security vulnerabilities are invisible until they're exploited, which means there's no natural feedback loop to alert a first-time founder."* A review *"before any user touches your app or solution is the minimum responsible threshold."* Its brief for that review: authentication and session handling, data exposure in API responses, input validation and injection, and dependencies with known vulnerabilities, *"with human review for anything that touches authentication, secrets, or data handling."* Claude's first pass *"is not a substitute for security tooling, however, or, at higher stakes, a human reviewer."* The vendor of the tool writes both warnings.

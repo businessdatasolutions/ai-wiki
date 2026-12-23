@@ -4,9 +4,9 @@ title: Spec-driven development
 aliases: ["spec-driven development", "Spec-driven development", "specification-driven development", "SDD", "spec-first development", "spec-anchored development", "spec-as-source", "truth-driven development", "agent specs"]
 tags: [spec-driven-development, sdd, specifications, spec-first, spec-anchored, spec-as-source, spec-kit, kiro, openspec, ears, gherkin, rfc-2119, constitution, spec-drift, under-specification, intent, vibe-coding, agentic-engineering, coding-agents, review-shift]
 confidence: 0.75
-last_confirmed: "2026-12-22"
-accessed_at: "2026-12-22"
-source_count: 11
+last_confirmed: "2026-12-23"
+accessed_at: "2026-12-23"
+source_count: 12
 relationships:
   - type: part-of
     target: agentic-engineering
@@ -84,13 +84,17 @@ A slide in [[2026-11-19-george-hrncirik-ignite-becoming-a-frontier-firm|Microsof
 
 In [[2026-12-01-warp-factory-blueprints-software-factories-as-code|Warp's Factory Blueprints video (Dec 2026)]], the spec is a stage in a factory definition rather than a team habit. The triage stage decides whether a spec is needed: one of its outputs is *"spec: whether a spec is needed, and why."* It routes to the spec stage *"when: A spec is needed, or the requester asked for one,"* and otherwise straight to implementation or back to the requester. The spec stage produces *"the draft pull request holding the committed spec"* and *"the choices the requester made, and the assumptions recorded."* It hands on to implementation only *"when: The requester approved the spec."* Until then, the narration says, the agent *"will cycle with you until you reach consensus."* In the taxonomy above, that spec is at least spec-anchored when written, since it is committed in a pull request. Whether it is kept in sync with the code afterwards is not shown. The design makes the spec a decision per task, taken at triage. It also writes §5's upstream review into the workflow as a declared gate.
 
+## Architecture and scope written before the first line of code (added 2026-12-23)
+
+[[2026-05-14-anthropic-founders-playbook-building-an-ai-native-startup|Anthropic's Founder's Playbook (May 2026)]] gives a solo founder's version, written by the vendor of Claude Code. Before opening Claude Code, the founder works out with Claude *"the architectural principles that should govern your MVP build, the dependencies to avoid given your constraints, and the tradeoffs you're consciously accepting at this stage,"* and saves the result as `CLAUDE.md`: *"the first artifact of your build, and the one every subsequent session depends on."* A second document fixes the scope: what the MVP does, *"what it deliberately does not do,"* and *"feature amendment criteria: what specific evidence from real users would justify adding something new at this point."* Each session starts from both documents and ends with *"a brief log entry to the context document that details what was built, what decisions were made, and what assumptions the session introduced."* The stated reason is drift: without written specs and architecture, *"each session re-derives foundational decisions from scratch, and those decisions drift."* In the taxonomy above this is spec-anchored, for the product as a whole rather than per feature, since the document is updated every session. A session is to be *"an execution of product decisions you have already made, not as an opportunity to throw in some new ones."* The guide measures no outcome.
+
 ## When it is and is not the right tool
 
 Kmiecik's boundary matches the one [[vibe-coding]] already draws. Vibe coding is *"a great tool for quick prototypes, some scripts and fast PoCs"* and *"breaks down at scale."* SDD is for work that will be maintained, and is wasted on trivial tasks. His learning sequence is also a useful rule: write a few specs by hand in a formal style (EARS, Gherkin, RFC 2119) to learn to judge them, then stop editing by hand and refine them in conversation with the assistant, *"because it can find some more ambiguities than you will find."*
 
 ## Debates and supersession
 
-- **Does the written artefact survive?** [[2026-05-08-running-an-ai-native-engineering-org|Anthropic's Claude Code team]] replaced design documents with prototypes. Notion and Kmiecik make the document the reviewed input. The two positions may fit different work — a prototype answers "is this the right thing?", a spec answers "is this built as intended?" — but no source argues that. Recorded as `contradicts`.
+- **Does the written artefact survive?** [[2026-05-08-running-an-ai-native-engineering-org|Anthropic's Claude Code team]] replaced design documents with prototypes. Notion and Kmiecik make the document the reviewed input. The two positions may fit different work — a prototype answers "is this the right thing?", a spec answers "is this built as intended?" — but no source argues that. Recorded as `contradicts`. [[2026-05-14-anthropic-founders-playbook-building-an-ai-native-startup|Anthropic's Founder's Playbook]] uses both in sequence and does not discuss the choice: a prototype of *"the single core interaction,"* shown to five people at the Idea stage, then architecture and scope documents before the MVP build.
 - **Spec-as-source: here, or not yet?** Wu presents it as where the field is going; Kmiecik says it does not work yet and places the tools at spec-anchored. Nobody in the corpus reports running spec-as-source in production.
 - **Spec drift is conceded, not solved.** If models often ignore the spec, spec-anchored decays toward spec-first as code and document diverge. No source measures drift rates or offers a mechanism beyond review.
 - **Does SDD reduce review, or move it?** The case rests on spec review being cheaper than code review. Kmiecik also reports that the reviewable markdown grows fast. No source measures total review time with and without SDD.
@@ -114,5 +118,6 @@ Kmiecik's boundary matches the one [[vibe-coding]] already draws. Vibe coding is
 - [[2026-07-06-google-cloud-agent-factory-intent-driven-development]] — intent-driven development and a design wireframe used as spec, prompt and acceptance test.
 - [[2026-11-19-george-hrncirik-ignite-becoming-a-frontier-firm]] — spec, evals and context as the stack of a nine-person product team with agents (one slide, not discussed).
 - [[2026-09-16-microsoft-becoming-a-frontier-firm-second-edition]] — the same team, described as spec-driven, and the spec as one of the reusable patterns an AI-first squad publishes.
+- [[2026-05-14-anthropic-founders-playbook-building-an-ai-native-startup]] — an architecture document saved as `CLAUDE.md` and a scope document with amendment criteria, written before an MVP's first code; a log entry per session.
 
 Mentioned without substance, not counted: [[2026-01-09-baron-signals-for-2026|Baron / O'Reilly]] lists *eval- and spec-driven development* in its 2026 vocabulary, and [[2025-12-02-allen-brozovich-davis-aws-reinvent-advanced-team-structures|AWS re:Invent]] names Kiro alongside it.

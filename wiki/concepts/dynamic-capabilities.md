@@ -3,9 +3,9 @@ type: concept
 aliases: ["dynamic capabilities", "dynamic-capabilities", "Teece dynamic capabilities", "sense seize transform"]
 tags: [dynamic-capabilities, teece, strategic-renewal, digital-transformation, microfoundations]
 confidence: 0.95
-last_confirmed: "2026-12-22"
-accessed_at: "2026-12-22"
-source_count: 122
+last_confirmed: "2026-12-23"
+accessed_at: "2026-12-23"
+source_count: 123
 relationships:
   - type: supports
     target: enterprise-ai-adoption
@@ -409,3 +409,6 @@ The interview touches four more cells. **Portfolio balance**: the "3+3+3" strate
 
 [[2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-strategy|Inside the Strategy Room on always-on strategy (Dec 2026)]] describes a process that joins sensing to seizing directly. `digital-sensing/digital-scouting` becomes a standing intelligence layer: internal and external data wired to AI, plus *"the context of how you create value."* `digital-sensing/digital-scenario-planning` becomes triggers agreed in advance. `digital-seizing/strategic-agility` is capital allocation *"on a more continuous basis."* Banholzer's envelopes of spend, released on proof points and rebalanced at a quarterly or semi-annual step back, set the pace for `digital-seizing/balancing-digital-portfolios`. The barrier named is `contextual/internal-barriers`: planning by the calendar, and budgets that move *"three, 5% max"* a year. Lacroix locates the limit in the organisation, not the data: *"you go as fast as your organization can digest."* With [[2026-11-27-mckinsey-strategy-room-ai-value-gap|the AI value gap episode]] and [[2026-12-03-mckinsey-global-banking-annual-review-ai-disruption-dividend|McKinsey Live on banking]], this is the third McKinsey source in two weeks on moving capital between AI-era priorities. All three describe McKinsey's own methods.
 
+## A startup playbook read as microfoundations (added 2026-12-23)
+
+[[2026-05-14-anthropic-founders-playbook-building-an-ai-native-startup|Anthropic's Founder's Playbook (May 2026)]] is a vendor guide for a firm that does not exist yet, and it covers several cells at once. Its spine is `digital-seizing/rapid-prototyping`: a lean-startup sequence in which building is now cheap enough to outrun validation, so the guide's rule is *"the discipline of not building until the evidence justifies it"* and a prototype of only *"the single core interaction,"* shown to five people. `digital-sensing/digital-scouting` is done with Claude: competitor maps by tier, synthesis of competitors' customer reviews, and regulatory and technology trends, with a warning that *"Confirmation bias now comes with a research engine."* `digital-transforming/redesigning-internal-structures` is the company designed with agents in roles that were once hires, and the founder's own work audited into what to automate, what to delegate to a person and what *"genuinely requires founder judgment."* `digital-seizing/balancing-digital-portfolios`, in the sense of the speed of execution, is its list of failure modes in which execution runs ahead of evidence: premature scaling, scope creep and *"expansion before you're ready."* No outcomes are measured; every exercise routes to a Claude product.

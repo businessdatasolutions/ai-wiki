@@ -4,9 +4,9 @@ kind: organization
 aliases: ["METR", "Model Evaluation and Threat Research"]
 tags: [metr, ai-evaluation, ai-benchmarks, ai-safety, reward-hacking, rct, developer-productivity, task-horizons, re-bench, hcast]
 confidence: 0.8
-last_confirmed: "2026-12-22"
-accessed_at: "2026-12-22"
-source_count: 10
+last_confirmed: "2026-12-23"
+accessed_at: "2026-12-23"
+source_count: 11
 relationships:
   - type: employs
     target: Elizabeth-Barnes
@@ -77,3 +77,7 @@ A Stanford lecture ([[2026-11-13-ryan-stanford-cs329z-dspy-vs-langgraph|CS329Z, 
 ## A yardstick that ran out (added 2026-12-22)
 
 [[2026-12-21-mollick-econtalk-bittersweet-lesson-of-ai|Mollick on EconTalk (Dec 2026)]] uses METR's measure as his yardstick: GPT-4 could do about four minutes of complex human work at 50% success when his previous book came out, and 17 hours when he handed in his new draft in April 2026, *"and then we lost track like the benchmark no longer works."* This matches the unmeasured later models on [[2026-10-24-skidmore-cloudflare-connect-build-not-buy|Skidmore's slide]].
+
+## The time horizon in an Anthropic explainer (added 2026-12-23)
+
+[[2026-12-22-gridley-claude-why-is-ai-moving-so-fast|The Claude channel's "Why is AI moving so fast?" (Dec 2026)]] describes the 50% time horizon for a general audience, credited only to *"outside researchers"*: *"the longest tasks the AI gets right about as often as it gets wrong."* Its chart for Claude reads about 4 minutes in early 2024, about an hour a year later and nearly 5 hours by late 2025, with no source line. That the figures are METR's is the wiki's inference. The chart stops a year before the video's publication; the conference slide, the lecture and Mollick above give later figures of 12, nearly 16 and 17 hours.

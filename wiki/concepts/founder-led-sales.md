@@ -3,9 +3,9 @@ type: concept
 aliases: ["founder-led sales", "founder sales", "founder-led-sales", "founder selling"]
 tags: [founder-led-sales, go-to-market, sprint-framework, first-10-customers, buyer-uncertainty, attention-vs-traction, founder-credibility, do-things-that-dont-scale, b2b-saas, sales-methodology]
 confidence: 0.85
-last_confirmed: "2026-09-28"
-accessed_at: "2026-11-04"
-source_count: 8
+last_confirmed: "2026-12-23"
+accessed_at: "2026-12-23"
+source_count: 9
 relationships:
   - type: supports
     target: enterprise-ai-adoption
@@ -92,3 +92,7 @@ The episode also gives the page a plain definition of good selling: *"good sales
 ## A 2019 baseline: the first users come from people you know (added 2026-09-28)
 
 [[2019-08-16-seibel-yc-biggest-mistakes-first-time-founders-make|Michael Seibel's "Biggest Mistakes First-Time Founders Make" (YC, 2019)]] is the oldest source on this page and predates generative AI. Among his eight mistakes is *"having no idea where your first users will come from"*: the first one to five users *"should come from people you know or you already have identified through some other way,"* and a founder who knows no one with the problem, *"including yourself"*, picked the wrong problem. [[2026-06-22-yc-kolysh-how-to-get-your-first-10-customers|Kolysh]] gives the same warm-network advice for customers 1–3 seven years later. The talk sets it next to two neighbouring mistakes: launching late, and putting press, hiring and investors ahead of *"getting product out there and talking to users."* One partner's office-hours pattern, no data.
+
+## The ceiling on founder-led growth, in a vendor's playbook (added 2026-12-23)
+
+[[2026-05-14-anthropic-founders-playbook-building-an-ai-native-startup|Anthropic's Founder's Playbook (May 2026)]] places the end of founder-led selling at the Scale stage. Growth up to then *"often originates from founder-led selling, from a well-timed Product Hunt post to personal relationships with early customers,"* and it stops at a ceiling. The signs it gives: *"flattening user curves, rising customer acquisition costs, and a pipeline that only moves when the founder is personally involved."* Where the sources above discuss the first sales hire, the playbook starts from the view that the old model *"assumed you needed to hire engineers to build, salespeople to sell, and ops people to run the business,"* and proposes a go-to-market function built and run with Claude products: Claude for segmentation, messaging, analyst-relations strategy and sales playbooks; Cowork for *"outbound sequences,"* *"CRM hygiene"* and pipeline reporting; Claude Code for demo environments, sandbox tenants and API references, so that *"a well-built demo environment closes deals while you're in board meetings."* At the Idea stage it uses Cowork to build prospect lists and send personalised outreach for customer-discovery interviews. Vendor guidance with no outcomes reported; it does not discuss whether a buyer's trust in the founder transfers to these systems.

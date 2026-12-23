@@ -3,9 +3,9 @@ type: concept
 aliases: ["AI benchmark", "AI benchmarks", "AI evaluation", "AI evals"]
 tags: [ai-benchmarks, ai-evaluation, foundation-models, capability-reliability-gap, scar-fragmentation]
 confidence: 0.95
-last_confirmed: "2026-12-22"
-accessed_at: "2026-12-22"
-source_count: 49
+last_confirmed: "2026-12-23"
+accessed_at: "2026-12-23"
+source_count: 50
 relationships:
   - type: depends-on
     target: reward-hacking
@@ -313,3 +313,6 @@ Harvey's Legal Agent Benchmark (LAB), on this page since the Harness² paper, ap
 
 [[2026-12-10-neubig-cmu-11-768-agents-for-coding|Neubig's CMU lecture on coding agents (Dec 2026)]] describes how SWE-bench is graded. The issue is the task, the repository before the fixing PR is the start state, and the PR's own tests check the patch. A full suite on a repository like Django can take five to ten minutes per example, so grading runs only **fail-to-pass** tests (they test the fix) and **pass-to-pass** tests (they catch regressions). He names test quality as the field's weak point: *"for every famous benchmark that you will find, there is a paper complaining about how bad the unit tests are"*. Loose tests pass wrong code, tasks leave out checks the tests make, and scores fall when dependency versions move. He also describes the benchmark format becoming a training resource. SWE-Gym, SWE-rebench (new PRs from December 2024 to June 2026) and SWE-smith (bugs injected into working code) build SWE-bench-style environments for reinforcement learning: *"if you can generate lots of evaluations, you can actually perform reinforcement learning."* The tests that score a model now also train it.
 
+## The time horizon explained in four minutes, and why reliability per step matters (added 2026-12-23)
+
+[[2026-12-22-gridley-claude-why-is-ai-moving-so-fast|The Claude channel's explainer "Why is AI moving so fast?" (Dec 2026)]] puts two measurement ideas in front of a general audience. **The time horizon:** *"outside researchers"* give AI systems software tasks of different lengths and find *"the longest tasks the AI gets right about as often as it gets wrong."* For Claude that edge was about 4 minutes in early 2024, about an hour a year later and nearly 5 hours by late 2025. The video names no researchers and its chart has no source line; the measure it describes is the 50% horizon [[METR]] publishes. The chart stops at late 2025, while the Skidmore and McKinsey entries above, the [[2026-11-13-ryan-stanford-cs329z-dspy-vs-langgraph|CS329Z lecture]] and [[2026-12-21-mollick-econtalk-bittersweet-lesson-of-ai|Mollick on EconTalk]] (17 hours by April 2026) cite later figures. **Reliability per step:** a task is a chain that succeeds only if every link holds, so a 100-step task at 95% per step finishes 0.6% of the time and at 99.9% per step 90.5% of the time (the wiki's arithmetic; the video says *"almost never"* and *"nine times out of 10"*). Small gains per step can make a task that never finished work. The capability-reliability section above is about consistency across runs of a task; the video's arithmetic is about the steps within one run. The video's advice to viewers: *"If AI couldn't do something the last time you tried, don't assume it still can't."*
