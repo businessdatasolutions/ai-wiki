@@ -1,7 +1,5 @@
 import type { ContentDetails } from "../../plugins/emitters/contentIndex"
 import {
-  SimulationNodeDatum,
-  SimulationLinkDatum,
   Simulation,
   forceSimulation,
   forceManyBody,
@@ -14,43 +12,26 @@ import {
   drag,
   zoom,
 } from "d3"
-import { Text, Graphics, Application, Container, Circle } from "pixi.js"
+import { Text, TextStyle, Graphics, Application, Container, Circle } from "pixi.js"
 import { Group as TweenGroup, Tween as Tweened } from "@tweenjs/tween.js"
 import { registerEscapeHandler, removeAllChildren } from "./util"
 import { FullSlug, SimpleSlug, getFullSlug, resolveRelative, simplifySlug } from "../../util/path"
 import { D3Config } from "../Graph"
+import { LinkData, NodeData, buildGraphData } from "./graph.data"
 
-type GraphicsInfo = {
-  color: string
-  gfx: Graphics
-  alpha: number
-  active: boolean
-}
+// Differs from upstream Quartz: draws only when something changed, batches the links,
+// creates labels on demand, and can lay out the graph before showing it (animate: false).
 
-type NodeData = {
-  id: SimpleSlug
-  text: string
-  tags: string[]
-} & SimulationNodeDatum
-
-type SimpleLinkData = {
-  source: SimpleSlug
-  target: SimpleSlug
-}
-
-type LinkData = {
-  source: NodeData
-  target: NodeData
-} & SimulationLinkDatum<NodeData>
-
-type LinkRenderData = GraphicsInfo & {
-  simulationData: LinkData
-}
-
-type NodeRenderData = GraphicsInfo & {
+type NodeRenderData = {
   simulationData: NodeData
-  label: Text
+  gfx: Graphics
+  label?: Text
 }
+
+const LINKS_PER_BATCH = 2000
+const MAX_LABELS = 60
+const LAYOUT_MS_PER_FRAME = 12
+const CLICK_TOLERANCE_PX = 5
 
 const localStorageKey = "graph-visited"
 function getVisited(): Set<SimpleSlug> {
@@ -63,31 +44,47 @@ function addToVisited(slug: SimpleSlug) {
   localStorage.setItem(localStorageKey, JSON.stringify([...visited]))
 }
 
-type TweenNode = {
-  update: (time: number) => void
-  stop: () => void
+const nextFrame = () => new Promise<number>((resolve) => requestAnimationFrame(resolve))
+
+// Runs the simulation to rest in small portions, so the page stays responsive.
+async function settle(simulation: Simulation<NodeData, LinkData>, signal: AbortSignal) {
+  simulation.stop()
+  while (simulation.alpha() >= simulation.alphaMin()) {
+    await nextFrame()
+    if (signal.aborted) return
+    const deadline = performance.now() + LAYOUT_MS_PER_FRAME
+    do {
+      simulation.tick()
+    } while (simulation.alpha() >= simulation.alphaMin() && performance.now() < deadline)
+  }
 }
 
-async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
+async function renderGraph(graph: HTMLElement, fullSlug: FullSlug, signal: AbortSignal) {
   const slug = simplifySlug(fullSlug)
   const visited = getVisited()
   removeAllChildren(graph)
 
-  let {
+  const config = JSON.parse(graph.dataset["cfg"]!) as D3Config
+  const {
     drag: enableDrag,
     zoom: enableZoom,
-    depth,
     scale,
     repelForce,
     centerForce,
     linkDistance,
     fontSize,
     opacityScale,
-    removeTags,
-    showTags,
     focusOnHover,
     enableRadial,
-  } = JSON.parse(graph.dataset["cfg"]!) as D3Config
+    animate = true,
+  } = config
+
+  if (!animate) {
+    const loading = document.createElement("p")
+    loading.className = "graph-loading"
+    loading.textContent = "Laying out graph…"
+    graph.appendChild(loading)
+  }
 
   const data: Map<SimpleSlug, ContentDetails> = new Map(
     Object.entries<ContentDetails>(await fetchData).map(([k, v]) => [
@@ -95,71 +92,10 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
       v,
     ]),
   )
-  const links: SimpleLinkData[] = []
-  const tags: SimpleSlug[] = []
-  const validLinks = new Set(data.keys())
+  if (signal.aborted) return
 
-  const tweens = new Map<string, TweenNode>()
-  for (const [source, details] of data.entries()) {
-    const outgoing = details.links ?? []
-
-    for (const dest of outgoing) {
-      if (validLinks.has(dest)) {
-        links.push({ source: source, target: dest })
-      }
-    }
-
-    if (showTags) {
-      const localTags = details.tags
-        .filter((tag) => !removeTags.includes(tag))
-        .map((tag) => simplifySlug(("tags/" + tag) as FullSlug))
-
-      tags.push(...localTags.filter((tag) => !tags.includes(tag)))
-
-      for (const tag of localTags) {
-        links.push({ source: source, target: tag })
-      }
-    }
-  }
-
-  const neighbourhood = new Set<SimpleSlug>()
-  const wl: (SimpleSlug | "__SENTINEL")[] = [slug, "__SENTINEL"]
-  if (depth >= 0) {
-    while (depth >= 0 && wl.length > 0) {
-      // compute neighbours
-      const cur = wl.shift()!
-      if (cur === "__SENTINEL") {
-        depth--
-        wl.push("__SENTINEL")
-      } else {
-        neighbourhood.add(cur)
-        const outgoing = links.filter((l) => l.source === cur)
-        const incoming = links.filter((l) => l.target === cur)
-        wl.push(...outgoing.map((l) => l.target), ...incoming.map((l) => l.source))
-      }
-    }
-  } else {
-    validLinks.forEach((id) => neighbourhood.add(id))
-    if (showTags) tags.forEach((tag) => neighbourhood.add(tag))
-  }
-
-  const nodes = [...neighbourhood].map((url) => {
-    const text = url.startsWith("tags/") ? "#" + url.substring(5) : (data.get(url)?.title ?? url)
-    return {
-      id: url,
-      text,
-      tags: data.get(url)?.tags ?? [],
-    }
-  })
-  const graphData: { nodes: NodeData[]; links: LinkData[] } = {
-    nodes,
-    links: links
-      .filter((l) => neighbourhood.has(l.source) && neighbourhood.has(l.target))
-      .map((l) => ({
-        source: nodes.find((n) => n.id === l.source)!,
-        target: nodes.find((n) => n.id === l.target)!,
-      })),
-  }
+  const graphData = buildGraphData(data, slug, config)
+  const nodeRadius = (d: NodeData) => 2 + Math.sqrt(d.degree)
 
   const width = graph.offsetWidth
   const height = Math.max(graph.offsetHeight, 250)
@@ -169,10 +105,16 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     .force("charge", forceManyBody().strength(-100 * repelForce))
     .force("center", forceCenter().strength(centerForce))
     .force("link", forceLink(graphData.links).distance(linkDistance))
-    .force("collide", forceCollide<NodeData>((n) => nodeRadius(n)).iterations(3))
+    .force("collide", forceCollide<NodeData>(nodeRadius).iterations(3))
+  signal.addEventListener("abort", () => simulation.stop())
 
   const radius = (Math.min(width, height) / 2) * 0.8
   if (enableRadial) simulation.force("radial", forceRadial(radius).strength(0.2))
+
+  if (!animate) {
+    await settle(simulation, signal)
+    if (signal.aborted) return
+  }
 
   // precompute style prop strings as pixi doesn't support css variables
   const cssVars = [
@@ -205,150 +147,6 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     }
   }
 
-  function nodeRadius(d: NodeData) {
-    const numLinks = graphData.links.filter(
-      (l) => l.source.id === d.id || l.target.id === d.id,
-    ).length
-    return 2 + Math.sqrt(numLinks)
-  }
-
-  let hoveredNodeId: string | null = null
-  let hoveredNeighbours: Set<string> = new Set()
-  const linkRenderData: LinkRenderData[] = []
-  const nodeRenderData: NodeRenderData[] = []
-  function updateHoverInfo(newHoveredId: string | null) {
-    hoveredNodeId = newHoveredId
-
-    if (newHoveredId === null) {
-      hoveredNeighbours = new Set()
-      for (const n of nodeRenderData) {
-        n.active = false
-      }
-
-      for (const l of linkRenderData) {
-        l.active = false
-      }
-    } else {
-      hoveredNeighbours = new Set()
-      for (const l of linkRenderData) {
-        const linkData = l.simulationData
-        if (linkData.source.id === newHoveredId || linkData.target.id === newHoveredId) {
-          hoveredNeighbours.add(linkData.source.id)
-          hoveredNeighbours.add(linkData.target.id)
-        }
-
-        l.active = linkData.source.id === newHoveredId || linkData.target.id === newHoveredId
-      }
-
-      for (const n of nodeRenderData) {
-        n.active = hoveredNeighbours.has(n.simulationData.id)
-      }
-    }
-  }
-
-  let dragStartTime = 0
-  let dragging = false
-
-  function renderLinks() {
-    tweens.get("link")?.stop()
-    const tweenGroup = new TweenGroup()
-
-    for (const l of linkRenderData) {
-      let alpha = 1
-
-      // if we are hovering over a node, we want to highlight the immediate neighbours
-      // with full alpha and the rest with default alpha
-      if (hoveredNodeId) {
-        alpha = l.active ? 1 : 0.2
-      }
-
-      l.color = l.active ? computedStyleMap["--gray"] : computedStyleMap["--lightgray"]
-      tweenGroup.add(new Tweened<LinkRenderData>(l).to({ alpha }, 200))
-    }
-
-    tweenGroup.getAll().forEach((tw) => tw.start())
-    tweens.set("link", {
-      update: tweenGroup.update.bind(tweenGroup),
-      stop() {
-        tweenGroup.getAll().forEach((tw) => tw.stop())
-      },
-    })
-  }
-
-  function renderLabels() {
-    tweens.get("label")?.stop()
-    const tweenGroup = new TweenGroup()
-
-    const defaultScale = 1 / scale
-    const activeScale = defaultScale * 1.1
-    for (const n of nodeRenderData) {
-      const nodeId = n.simulationData.id
-
-      if (hoveredNodeId === nodeId) {
-        tweenGroup.add(
-          new Tweened<Text>(n.label).to(
-            {
-              alpha: 1,
-              scale: { x: activeScale, y: activeScale },
-            },
-            100,
-          ),
-        )
-      } else {
-        tweenGroup.add(
-          new Tweened<Text>(n.label).to(
-            {
-              alpha: n.label.alpha,
-              scale: { x: defaultScale, y: defaultScale },
-            },
-            100,
-          ),
-        )
-      }
-    }
-
-    tweenGroup.getAll().forEach((tw) => tw.start())
-    tweens.set("label", {
-      update: tweenGroup.update.bind(tweenGroup),
-      stop() {
-        tweenGroup.getAll().forEach((tw) => tw.stop())
-      },
-    })
-  }
-
-  function renderNodes() {
-    tweens.get("hover")?.stop()
-
-    const tweenGroup = new TweenGroup()
-    for (const n of nodeRenderData) {
-      let alpha = 1
-
-      // if we are hovering over a node, we want to highlight the immediate neighbours
-      if (hoveredNodeId !== null && focusOnHover) {
-        alpha = n.active ? 1 : 0.2
-      }
-
-      tweenGroup.add(new Tweened<Graphics>(n.gfx, tweenGroup).to({ alpha }, 200))
-    }
-
-    tweenGroup.getAll().forEach((tw) => tw.start())
-    tweens.set("hover", {
-      update: tweenGroup.update.bind(tweenGroup),
-      stop() {
-        tweenGroup.getAll().forEach((tw) => tw.stop())
-      },
-    })
-  }
-
-  function renderPixiFromD3() {
-    renderNodes()
-    renderLinks()
-    renderLabels()
-  }
-
-  tweens.forEach((tween) => tween.stop())
-  tweens.clear()
-
   const app = new Application()
   await app.init({
     width,
@@ -361,95 +159,233 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     resolution: window.devicePixelRatio,
     eventMode: "static",
   })
+  const destroyApp = () => app.destroy({ removeView: true }, { children: true, context: true })
+  if (signal.aborted) {
+    destroyApp()
+    return
+  }
+  removeAllChildren(graph)
   graph.appendChild(app.canvas)
 
   const stage = app.stage
   stage.interactive = false
 
-  const labelsContainer = new Container<Text>({ zIndex: 3, isRenderGroup: true })
-  const nodesContainer = new Container<Graphics>({ zIndex: 2, isRenderGroup: true })
-  const linkContainer = new Container<Graphics>({ zIndex: 1, isRenderGroup: true })
-  stage.addChild(nodesContainer, labelsContainer, linkContainer)
+  const labelsContainer = new Container<Text>({
+    zIndex: 3,
+    isRenderGroup: true,
+  })
+  const nodesContainer = new Container<Graphics>({
+    zIndex: 2,
+    isRenderGroup: true,
+  })
+  const linkContainer = new Container<Graphics>({
+    zIndex: 1,
+    isRenderGroup: true,
+  })
+  const activeLinkGfx = new Graphics({ eventMode: "none" })
+  const activeLinkContainer = new Container<Graphics>({
+    zIndex: 1,
+    isRenderGroup: true,
+  })
+  activeLinkContainer.addChild(activeLinkGfx)
+  stage.addChild(linkContainer, activeLinkContainer, nodesContainer, labelsContainer)
 
-  for (const n of graphData.nodes) {
-    const nodeId = n.id
+  const screenX = (n: NodeData) => n.x! + width / 2
+  const screenY = (n: NodeData) => n.y! + height / 2
 
-    const label = new Text({
-      interactive: false,
-      eventMode: "none",
-      text: n.text,
-      alpha: 0,
-      anchor: { x: 0.5, y: 1.2 },
-      style: {
-        fontSize: fontSize * 15,
-        fill: computedStyleMap["--dark"],
-        fontFamily: computedStyleMap["--bodyFont"],
-      },
-      resolution: window.devicePixelRatio * 4,
+  const tweens = new TweenGroup()
+  let currentTransform = zoomIdentity
+  let hoveredNodeId: SimpleSlug | null = null
+  let dragStartTime = 0
+  let dragging = false
+
+  // --- drawing on demand ---
+  let frame = 0
+  let positionsChanged = true
+  function requestRender() {
+    if (frame === 0 && !signal.aborted) frame = requestAnimationFrame(draw)
+  }
+
+  function draw(time: number) {
+    frame = 0
+    if (positionsChanged) {
+      positionsChanged = false
+      placeNodes()
+      drawLinks()
+      drawActiveLinks()
+    }
+    updateLabels()
+    // false: drop finished tweens, so that drawing stops when all fades are done
+    tweens.update(time, false)
+    app.renderer.render(stage)
+    if (tweens.getAll().length > 0) requestRender()
+  }
+
+  signal.addEventListener("abort", () => {
+    cancelAnimationFrame(frame)
+    tweens.removeAll()
+    destroyApp()
+  })
+
+  // --- links: a few large shapes instead of one object per link ---
+  const linkBatches: { gfx: Graphics; links: LinkData[] }[] = []
+  for (let i = 0; i < graphData.links.length; i += LINKS_PER_BATCH) {
+    const gfx = new Graphics({ eventMode: "none" })
+    linkContainer.addChild(gfx)
+    linkBatches.push({
+      gfx,
+      links: graphData.links.slice(i, i + LINKS_PER_BATCH),
     })
-    label.scale.set(1 / scale)
+  }
 
-    let oldLabelOpacity = 0
-    const isTagNode = nodeId.startsWith("tags/")
+  function strokeLinks(gfx: Graphics, links: LinkData[], strokeColor: string) {
+    gfx.clear()
+    if (links.length === 0) return
+    for (const { source, target } of links) {
+      gfx.moveTo(screenX(source), screenY(source)).lineTo(screenX(target), screenY(target))
+    }
+    gfx.stroke({ width: 1, color: strokeColor })
+  }
+
+  function drawLinks() {
+    for (const { gfx, links } of linkBatches) {
+      strokeLinks(gfx, links, computedStyleMap["--lightgray"])
+    }
+  }
+
+  const linksOfNode = new Map<SimpleSlug, LinkData[]>(graphData.nodes.map((n) => [n.id, []]))
+  for (const l of graphData.links) {
+    linksOfNode.get(l.source.id)!.push(l)
+    linksOfNode.get(l.target.id)!.push(l)
+  }
+
+  function drawActiveLinks() {
+    const active = hoveredNodeId === null ? [] : linksOfNode.get(hoveredNodeId)!
+    strokeLinks(activeLinkGfx, active, computedStyleMap["--gray"])
+  }
+
+  // --- nodes ---
+  const nodeRenderData: NodeRenderData[] = []
+
+  function placeNodes() {
+    for (const { simulationData: n, gfx, label } of nodeRenderData) {
+      gfx.position.set(screenX(n), screenY(n))
+      label?.position.set(screenX(n), screenY(n))
+    }
+  }
+
+  function setHovered(id: SimpleSlug | null) {
+    hoveredNodeId = id
+    if (dragging) return
+
+    const highlighted = new Set<SimpleSlug>()
+    if (id !== null) {
+      highlighted.add(id)
+      for (const l of linksOfNode.get(id)!) highlighted.add(l.source.id).add(l.target.id)
+    }
+
+    // while hovering, everything but the immediate neighbours fades
+    tweens.removeAll()
+    const fade = (target: Container, alpha: number) => {
+      if (target.alpha !== alpha) tweens.add(new Tweened(target).to({ alpha }, 200).start())
+    }
+    fade(linkContainer, id === null ? 1 : 0.2)
+    for (const n of nodeRenderData) {
+      const dimmed = id !== null && focusOnHover && !highlighted.has(n.simulationData.id)
+      fade(n.gfx, dimmed ? 0.2 : 1)
+    }
+
+    drawActiveLinks()
+    requestRender()
+  }
+
+  function openNode(id: SimpleSlug) {
+    const targ = resolveRelative(fullSlug, id)
+    window.spaNavigate(new URL(targ, window.location.toString()))
+  }
+
+  // best connected first, so that these get their label first
+  for (const n of [...graphData.nodes].sort((a, b) => b.degree - a.degree)) {
+    const isTagNode = n.id.startsWith("tags/")
     const gfx = new Graphics({
       interactive: true,
-      label: nodeId,
+      label: n.id,
       eventMode: "static",
       hitArea: new Circle(0, 0, nodeRadius(n)),
       cursor: "pointer",
     })
       .circle(0, 0, nodeRadius(n))
       .fill({ color: isTagNode ? computedStyleMap["--light"] : color(n) })
-      .on("pointerover", (e) => {
-        updateHoverInfo(e.target.label)
-        oldLabelOpacity = label.alpha
-        if (!dragging) {
-          renderPixiFromD3()
-        }
-      })
-      .on("pointerleave", () => {
-        updateHoverInfo(null)
-        label.alpha = oldLabelOpacity
-        if (!dragging) {
-          renderPixiFromD3()
-        }
-      })
+      .on("pointerover", () => setHovered(n.id))
+      .on("pointerleave", () => setHovered(null))
 
     if (isTagNode) {
       gfx.stroke({ width: 2, color: computedStyleMap["--tertiary"] })
     }
 
+    if (!enableDrag) {
+      // the node moves along when panning, so a pan that starts on a node is not a click
+      let pressedAt = { x: 0, y: 0 }
+      gfx.on("pointerdown", (e) => {
+        pressedAt = { x: e.global.x, y: e.global.y }
+      })
+      gfx.on("pointertap", (e) => {
+        const moved = Math.hypot(e.global.x - pressedAt.x, e.global.y - pressedAt.y)
+        if (moved <= CLICK_TOLERANCE_PX) openNode(n.id)
+      })
+    }
+
     nodesContainer.addChild(gfx)
-    labelsContainer.addChild(label)
-
-    const nodeRenderDatum: NodeRenderData = {
-      simulationData: n,
-      gfx,
-      label,
-      color: color(n),
-      alpha: 1,
-      active: false,
-    }
-
-    nodeRenderData.push(nodeRenderDatum)
+    nodeRenderData.push({ simulationData: n, gfx })
   }
 
-  for (const l of graphData.links) {
-    const gfx = new Graphics({ interactive: false, eventMode: "none" })
-    linkContainer.addChild(gfx)
+  // --- labels: created when first needed, only inside the view ---
+  const labelStyle = new TextStyle({
+    fontSize: fontSize * 15,
+    fill: computedStyleMap["--dark"],
+    fontFamily: computedStyleMap["--bodyFont"],
+  })
 
-    const linkRenderDatum: LinkRenderData = {
-      simulationData: l,
-      gfx,
-      color: computedStyleMap["--lightgray"],
-      alpha: 1,
-      active: false,
+  function labelOf(n: NodeRenderData): Text {
+    if (!n.label) {
+      n.label = new Text({
+        eventMode: "none",
+        text: n.simulationData.text,
+        anchor: { x: 0.5, y: 1.2 },
+        style: labelStyle,
+        resolution: window.devicePixelRatio * 2,
+      })
+      n.label.position.set(screenX(n.simulationData), screenY(n.simulationData))
+      labelsContainer.addChild(n.label)
     }
-
-    linkRenderData.push(linkRenderDatum)
+    return n.label
   }
 
-  let currentTransform = zoomIdentity
+  function updateLabels() {
+    // labels fade in when zooming in
+    const zoomOpacity = Math.max((currentTransform.k * opacityScale - 1) / 3.75, 0)
+    let shown = 0
+    for (const n of nodeRenderData) {
+      const hovered = n.simulationData.id === hoveredNodeId
+      let visible = hovered
+      if (!visible && zoomOpacity > 0 && shown < MAX_LABELS) {
+        const x = currentTransform.applyX(screenX(n.simulationData))
+        const y = currentTransform.applyY(screenY(n.simulationData))
+        visible = x >= 0 && x <= width && y >= 0 && y <= height
+        if (visible) shown++
+      }
+
+      if (visible) {
+        const label = labelOf(n)
+        label.visible = true
+        label.alpha = hovered ? 1 : zoomOpacity
+        label.scale.set((hovered ? 1.1 : 1) / scale)
+      } else if (n.label) {
+        n.label.visible = false
+      }
+    }
+  }
+
   if (enableDrag) {
     select<HTMLCanvasElement, NodeData | undefined>(app.canvas).call(
       drag<HTMLCanvasElement, NodeData | undefined>()
@@ -478,82 +414,62 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
           event.subject.fx = null
           event.subject.fy = null
           dragging = false
+          setHovered(hoveredNodeId)
 
           // if the time between mousedown and mouseup is short, we consider it a click
-          if (Date.now() - dragStartTime < 500) {
-            const node = graphData.nodes.find((n) => n.id === event.subject.id) as NodeData
-            const targ = resolveRelative(fullSlug, node.id)
-            window.spaNavigate(new URL(targ, window.location.toString()))
-          }
+          if (Date.now() - dragStartTime < 500) openNode(event.subject.id)
         }),
     )
-  } else {
-    for (const node of nodeRenderData) {
-      node.gfx.on("click", () => {
-        const targ = resolveRelative(fullSlug, node.simulationData.id)
-        window.spaNavigate(new URL(targ, window.location.toString()))
-      })
-    }
   }
 
   if (enableZoom) {
-    select<HTMLCanvasElement, NodeData>(app.canvas).call(
-      zoom<HTMLCanvasElement, NodeData>()
-        .extent([
-          [0, 0],
-          [width, height],
-        ])
-        .scaleExtent([0.25, 4])
-        .on("zoom", ({ transform }) => {
-          currentTransform = transform
-          stage.scale.set(transform.k, transform.k)
-          stage.position.set(transform.x, transform.y)
-
-          // zoom adjusts opacity of labels too
-          const scale = transform.k * opacityScale
-          let scaleOpacity = Math.max((scale - 1) / 3.75, 0)
-          const activeNodes = nodeRenderData.filter((n) => n.active).flatMap((n) => n.label)
-
-          for (const label of labelsContainer.children) {
-            if (!activeNodes.includes(label)) {
-              label.alpha = scaleOpacity
-            }
-          }
-        }),
-    )
+    const zoomBehavior = zoom<HTMLCanvasElement, NodeData>()
+      .extent([
+        [0, 0],
+        [width, height],
+      ])
+      .scaleExtent([0.25, 4])
+      .on("zoom", ({ transform }) => {
+        if (signal.aborted) return
+        currentTransform = transform
+        stage.scale.set(transform.k, transform.k)
+        stage.position.set(transform.x, transform.y)
+        requestRender()
+      })
+    const canvas = select<HTMLCanvasElement, NodeData>(app.canvas).call(zoomBehavior)
+    if (!animate) canvas.call(zoomBehavior.transform, fitToView())
   }
 
-  let stopAnimation = false
-  function animate(time: number) {
-    if (stopAnimation) return
-    for (const n of nodeRenderData) {
-      const { x, y } = n.simulationData
-      if (!x || !y) continue
-      n.gfx.position.set(x + width / 2, y + height / 2)
-      if (n.label) {
-        n.label.position.set(x + width / 2, y + height / 2)
-      }
-    }
-
-    for (const l of linkRenderData) {
-      const linkData = l.simulationData
-      l.gfx.clear()
-      l.gfx.moveTo(linkData.source.x! + width / 2, linkData.source.y! + height / 2)
-      l.gfx
-        .lineTo(linkData.target.x! + width / 2, linkData.target.y! + height / 2)
-        .stroke({ alpha: l.alpha, width: 1, color: l.color })
-    }
-
-    tweens.forEach((t) => t.update(time))
-    app.renderer.render(stage)
-    requestAnimationFrame(animate)
+  // the finished layout can be larger than the canvas: zoom out until every node is in view
+  function fitToView() {
+    const margin = 20
+    const xs = graphData.nodes.map(screenX)
+    const ys = graphData.nodes.map(screenY)
+    const [left, right] = [Math.min(...xs) - margin, Math.max(...xs) + margin]
+    const [top, bottom] = [Math.min(...ys) - margin, Math.max(...ys) + margin]
+    const k = Math.min(1, width / (right - left), height / (bottom - top))
+    return zoomIdentity
+      .translate(width / 2, height / 2)
+      .scale(k)
+      .translate(-(left + right) / 2, -(top + bottom) / 2)
   }
 
-  requestAnimationFrame(animate)
-  return () => {
-    stopAnimation = true
-    app.destroy()
-  }
+  // d3 stops ticking by itself once the layout has settled
+  simulation.on("tick", () => {
+    positionsChanged = true
+    requestRender()
+  })
+  requestRender()
+}
+
+function startGraph(container: HTMLElement, slug: FullSlug): () => void {
+  const controller = new AbortController()
+  renderGraph(container, slug, controller.signal).catch((err) => {
+    controller.abort()
+    removeAllChildren(container)
+    console.error("Could not render graph", err)
+  })
+  return () => controller.abort()
 }
 
 let localGraphCleanups: (() => void)[] = []
@@ -573,21 +489,21 @@ function cleanupGlobalGraphs() {
   globalGraphCleanups = []
 }
 
-document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
+document.addEventListener("nav", (e: CustomEventMap["nav"]) => {
   const slug = e.detail.url
   addToVisited(simplifySlug(slug))
 
-  async function renderLocalGraph() {
+  function renderLocalGraph() {
     cleanupLocalGraphs()
     const localGraphContainers = document.getElementsByClassName("graph-container")
     for (const container of localGraphContainers) {
-      localGraphCleanups.push(await renderGraph(container as HTMLElement, slug))
+      localGraphCleanups.push(startGraph(container as HTMLElement, slug))
     }
   }
 
-  await renderLocalGraph()
+  renderLocalGraph()
   const handleThemeChange = () => {
-    void renderLocalGraph()
+    renderLocalGraph()
   }
 
   document.addEventListener("themechange", handleThemeChange)
@@ -596,7 +512,9 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
   })
 
   const containers = [...document.getElementsByClassName("global-graph-outer")] as HTMLElement[]
-  async function renderGlobalGraph() {
+  let escapeRegistered = false
+  function renderGlobalGraph() {
+    cleanupGlobalGraphs()
     const slug = getFullSlug(window)
     for (const container of containers) {
       container.classList.add("active")
@@ -606,11 +524,12 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
       }
 
       const graphContainer = container.querySelector(".global-graph-container") as HTMLElement
-      registerEscapeHandler(container, hideGlobalGraph)
+      if (!escapeRegistered) registerEscapeHandler(container, hideGlobalGraph)
       if (graphContainer) {
-        globalGraphCleanups.push(await renderGraph(graphContainer, slug))
+        globalGraphCleanups.push(startGraph(graphContainer, slug))
       }
     }
+    escapeRegistered = true
   }
 
   function hideGlobalGraph() {
@@ -624,7 +543,7 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     }
   }
 
-  async function shortcutHandler(e: HTMLElementEventMap["keydown"]) {
+  function shortcutHandler(e: HTMLElementEventMap["keydown"]) {
     if (e.key === "g" && (e.ctrlKey || e.metaKey) && !e.shiftKey) {
       e.preventDefault()
       const anyGlobalGraphOpen = containers.some((container) =>

@@ -39,8 +39,17 @@ export const defaultContentPageLayout: PageLayout = {
   ],
   right: [
     Component.Graph({
-      localGraph: { showTags: true, removeTags: [] },
-      globalGraph: { showTags: true, removeTags: [] },
+      localGraph: { showTags: true, removeTags: [], maxNodes: 150 },
+      // Pages only, standing still. With tags this is ~7,800 nodes, 90% of them tags,
+      // which freezes the browser. index and log link to nearly every page.
+      globalGraph: {
+        showTags: false,
+        removeTags: [],
+        removeSlugs: ["index", "log"],
+        maxNodes: 1200,
+        animate: false,
+        drag: false,
+      },
     }),
     Component.DesktopOnly(Component.TableOfContents()),
     BacklinksWithAliases(),

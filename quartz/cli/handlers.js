@@ -475,6 +475,8 @@ export async function handleBuild(argv) {
       "**/*.tsx",
       "**/*.scss",
       "package.json",
+      // watching every dependency exhausts the open-file limit (EMFILE)
+      "!**/node_modules/**",
     ])
     chokidar
       .watch(paths, { ignoreInitial: true })

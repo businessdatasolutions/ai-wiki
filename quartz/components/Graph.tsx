@@ -19,6 +19,12 @@ export interface D3Config {
   showTags: boolean
   focusOnHover?: boolean
   enableRadial?: boolean
+  /** false: compute the layout first, then draw it standing still */
+  animate?: boolean
+  /** pages left out of the graph, except from their own local graph */
+  removeSlugs?: string[]
+  /** keep only the best connected nodes above this number */
+  maxNodes?: number
 }
 
 interface GraphOptions {
