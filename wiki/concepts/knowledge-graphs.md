@@ -3,9 +3,9 @@ type: concept
 aliases: ["knowledge graph", "KG", "knowledge graphs", "knowledge-graph", "kg"]
 tags: [knowledge-graphs, kg, graph-rag, ai-grounding, ontology, relational-data, agent-harness, agentic-memory, etl, entity-extraction, relationship-extraction]
 confidence: 0.95
-last_confirmed: "2026-12-12"
-accessed_at: "2026-12-12"
-source_count: 24
+last_confirmed: "2026-12-24"
+accessed_at: "2026-12-24"
+source_count: 25
 relationships:
   - type: part-of
     target: agent-harness
@@ -253,3 +253,6 @@ The skill files exist because *"you don't want your connector to have to relearn
 
 In Turnbaugh's terms (§Semantic layer versus context layer), the skill files do part of the semantic layer's job, saying what data is where, informally and in prose. The episode says nothing about definitions of business terms. [[2026-05-27-koomen-yc-lightcone-inside-yc-ai-playbook|Koomen's account of YC]] describes the same arrangement: read-only SQL on one database plus *"a little bit of additional information about how the schema is laid out."*
 
+## A context graph built in-house (added 2026-12-24)
+
+[[2026-12-18-naga-cherny-claude-running-agents-across-uber|Uber's CTO on the Claude channel (Dec 2026)]] says agents first had to *"go figure out where the data is"*; with a *"contextual graph"* they are *"able to do it really fast with less tokens,"* and the graph is *"becoming our core entity."* It also feeds Uber's internal AI assistant. The example is GPS location, Uber's highest-volume data, traced into routing, pricing and matching. The interview does not say how the graph is built or typed, and gives no measurement. [[2026-10-28-hack-klein-browserbase-navigators-clickup-why-agents-keep-failing|Hack (ClickUp)]], above, makes the same kind of claim for a graph that is sold as a product.

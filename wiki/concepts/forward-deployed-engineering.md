@@ -4,9 +4,9 @@ title: Forward-deployed engineering
 aliases: ["forward-deployed engineering", "forward-deployed engineer", "forward-deployed engineers", "forward deployed engineer", "forward deployed engineers", "FDE", "FDEs"]
 tags: [forward-deployed-engineer, fde, embedded-engineering, implementation, consulting, systems-integration, change-management, workflow-redesign, enterprise-ai-adoption, palantir, quantumblack, generalist-skills, ai-labs, services]
 confidence: 0.8
-last_confirmed: "2026-12-22"
-accessed_at: "2026-12-22"
-source_count: 9
+last_confirmed: "2026-12-24"
+accessed_at: "2026-12-24"
+source_count: 10
 relationships:
   - type: part-of
     target: enterprise-ai-adoption
@@ -35,6 +35,10 @@ A **forward-deployed engineer (FDE)** is an engineer who works inside a client's
 - **The work starts beside the people doing the task.** McKinsey's FDEs first sit with, for example, a supply-chain planning team to learn *"who makes what decisions,"* because much of it is undocumented. [[2026-05-20-tan-hu-stanford-cs153-ai-native-company-1000x-engineer|Diana Hu]] gives founders the same advice: *"go inside deep into the customers, and you basically become the forward-deploy engineer,"* shadowing or taking a job in the industry.
 - **Build in days, iterate with the user.** [[2026-05-05-nishar-nohria-end-of-one-size-fits-all|Nishar & Nohria]] make provider FDEs one of four ways to source enterprise software (*Collaborate*): bespoke systems in weeks rather than an ERP's months or years. McKinsey reports a supply-chain tool working after *"a day and a half."*
 - **The skill mix.** Technical enough to build, plus business understanding, customer-facing skill and change management ([[2026-06-17-ng-langchain-interrupt-future-of-ai-agents|Ng]]: *"deep technical judgment"*); *"a multisport athlete"* whose most important trait is *"the ability to learn really quickly"* (McKinsey). This is the [[expert-generalist]] profile as a job. [[2026-07-08-foxwell-ai-native-devcon-reinvention-of-the-dev-team|Foxwell]] separates it from sales engineering: an empowered engineer embedded with users who can fix the product directly.
+
+## The same pairing inside one company (added 2026-12-24)
+
+[[2026-12-18-naga-cherny-claude-running-agents-across-uber|Uber's CTO on the Claude channel (Dec 2026)]] describes *"AI-first engineers"* paired with a functional expert in finance and other non-engineering teams, to study a workflow and automate it together. One weekly task went from about 15 hours to about 30 minutes; scaling the experiment is the next step. Naga does not use the term *forward-deployed engineer*, and the engineers work for the same company as the experts, not for a supplier.
 
 ## Debates and supersession
 

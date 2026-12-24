@@ -3,9 +3,9 @@ type: concept
 aliases: ["open source AI", "open-source AI", "open-weight models", "open weights", "open models", "own vs rent AI"]
 tags: [open-source-ai, open-weight-models, own-vs-rent, ai-sovereignty, concentration-of-power, china-open-models, safety-through-transparency, hugging-face]
 confidence: 0.95
-last_confirmed: "2026-12-22"
-accessed_at: "2026-12-22"
-source_count: 40
+last_confirmed: "2026-12-24"
+accessed_at: "2026-12-24"
+source_count: 41
 relationships:
   - type: supports
     target: ai-sovereignty
@@ -272,7 +272,7 @@ These two sources do not change the page's confidence (0.90). The usage figure i
 
 [[2026-10-05-chase-langchain-interrupt-nyc-opening-keynote|Chase at Interrupt NYC (LangChain, 24 Sep 2026)]] gives three reasons *own your intelligence* has become current. Two belong to this page:
 
-1. **Token costs.** *"People are spending more and more on AI, and so as they do so, they want to make sure that they're getting the proper ROI."* His slide attaches a Fortune headline, *"Uber burned through its entire 2026 AI budget in four months"* (26 May 2026). It is shown, not discussed, and not checked here.
+1. **Token costs.** *"People are spending more and more on AI, and so as they do so, they want to make sure that they're getting the proper ROI."* His slide attaches a Fortune headline, *"Uber burned through its entire 2026 AI budget in four months"* (26 May 2026). It is shown, not discussed, and not checked here. [[2026-12-18-naga-cherny-claude-running-agents-across-uber|Uber's CTO (Dec 2026)]] later gave a narrower account: the budget that ran out by April had been set for non-agentic, IDE-based AI.
 2. **Open models.** These are *"a really cheap alternative"* and customisable: *"as these base open-weight models get better and better, you can start to post-train them."* The slide's examples are NVIDIA, Kimi and DeepSeek. The keynote also launches a route from an agent's own traces to a post-trained model: the smithtune CLI, with training on Fireworks AI or Baseten.
 3. **Data over models.** Models are *"becoming somewhat commoditized"*. The differentiator is *"all of this stuff around the model, in particular the data"*, which the slide backs with a Larry Ellison quote on privately owned data.
 

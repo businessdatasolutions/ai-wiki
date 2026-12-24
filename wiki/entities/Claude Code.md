@@ -7,7 +7,7 @@ affiliation: "Anthropic"
 confidence: 0.9
 last_confirmed: "2026-12-24"
 accessed_at: "2026-12-24"
-source_count: 38
+source_count: 39
 relationships:
   - type: part-of
     target: Anthropic
@@ -113,3 +113,7 @@ In [[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|the Harness² paper
 ## Skills first, then Cowork (added 2026-12-24)
 
 Dianne Penn (Anthropic), whose team builds new products with Anthropic Labs, on [[2026-12-22-kaplan-penn-claude-building-for-the-next-model|the Claude channel's founder panel (recorded Oct 2026)]]: the team set out to make Claude Code *"more generally usable for non-coders"*, *"what eventually became Cowork almost nine months later."* The first prototype lacked *"things like skills that help bridge some of the inputs to what was needed to create really good outcomes,"* *"so we actually built skills first and then came back to Cowork."* [[2026-07-06-google-cloud-agent-factory-intent-driven-development|Hallie's account]] (above) dates the observation to December 2025 and says Cowork *"came out in a week"*.
+
+## Its head interviews a customer (added 2026-12-24)
+
+[[Boris Cherny]], captioned *Head of Claude Code*, interviews Uber's CTO in [[2026-12-18-naga-cherny-claude-running-agents-across-uber|Running agents across Uber]] (Claude channel, Dec 2026). Claude Code is not named in the conversation. Uber's own coding agent is called *Minion*, and model routing is discussed in terms of Claude models.

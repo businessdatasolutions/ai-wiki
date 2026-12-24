@@ -3,9 +3,9 @@ type: concept
 title: Agentic pull requests
 aliases: ["agentic pull requests", "agentic PRs", "agent-authored PRs", "Agentic-PR", "auto-merge", "AI code review"]
 confidence: 0.95
-last_confirmed: "2026-12-22"
-source_count: 24
-accessed_at: "2026-12-22"
+last_confirmed: "2026-12-24"
+source_count: 25
+accessed_at: "2026-12-24"
 tags: [agentic-pr, aidev, auto-merge, code-review, rejection-rate, risk-scoring, msr-2026, merge-queue, review-bottleneck, technical-debt]
 relationships:
   - type: part-of
@@ -158,3 +158,7 @@ The example on screen is his own merged PR, 24 files and 11,150 lines. Upstream,
 ## A forecast: most routine changes arrive as finished pull requests (added 2026-12-22)
 
 [[2026-12-21-schlangen-kolan-google-cloud-ai-coding-2026-whats-next-2027|The Google Cloud Show (Dec 2026)]] predicts that in 2027 *"more than half of routine work like upgrades, security patches, and migrations will show up as finished PRs just waiting for review,"* with the tests already run and the results attached. The same episode sets the review rule it expects: match review effort to what is at stake and judge by outcome (*"review based on outcome rather than based on process"*, Philip Kiely). A forecast from a vendor, to be checked against the measured rejection rates above; the hosts say they will grade themselves in December 2027.
+
+## The queue for landing changes as the bottleneck (added 2026-12-24)
+
+[[2026-12-18-naga-cherny-claude-running-agents-across-uber|Uber's CTO on the Claude channel (Dec 2026)]] places the constraint after review. CI and deployment were built over ten years for a human volume of diffs and will *"not … scale for the volume of agentic"* ones; people resolving CI conflicts and errors by hand is *"just not going to be scalable."* The queue for landing changes and getting them *"safely to production"* is *"the biggest bottleneck."* The interviewer, [[Boris Cherny]], cites 65,000 diffs a week, 90% of them seen by an AI reviewer. Asked about guardrails, Naga names Uber's strict deployment process and nothing specific to agents. A second agent flow starts from bug reports: one agent reproduces the bug from logs, and *Minion*, Uber's coding agent, sends an engineer the fix. No merge, rejection or defect rates are given.

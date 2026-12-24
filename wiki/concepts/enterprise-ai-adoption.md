@@ -3,9 +3,9 @@ type: concept
 aliases: ["AI adoption", "enterprise AI use", "business AI adoption", "organizational AI adoption", "AI maturity"]
 tags: [ai-adoption, enterprise-ai, ai-strategy, ai-maturity, ai-foundation, omniscalers, future-arenas]
 confidence: 0.95
-last_confirmed: "2026-12-22"
-accessed_at: "2026-12-22"
-source_count: 230
+last_confirmed: "2026-12-24"
+accessed_at: "2026-12-24"
+source_count: 231
 relationships:
   - type: uses
     target: automation-vs-augmentation
@@ -1208,3 +1208,12 @@ On [[2026-12-10-banholzer-lacroix-stumpner-mckinsey-strategy-room-always-on-stra
 
 - [[2026-10-24-mckinsey-what-is-a-forward-deployed-engineer|McKinsey's Explainer on forward-deployed engineers (Oct 2026)]]: three years ago clients installed an enterprise-wide AI platform and found they *"weren't getting value out of it"* and that *"people weren't using it."* Without tailoring a model to the problem, *"you will see token spend going up, but you won't see any bottom line impact."* What drives adoption, by the speakers' account, is to *"rewire a full domain end to end"* with engineers embedded beside the people who do the work. McKinsey sells this service, and there are no outcome figures. See [[forward-deployed-engineering]].
 - [[2026-12-14-hoffman-a16z-how-ai-will-reach-the-rest-of-the-economy|Hoffman on the a16z Show (Dec 2026)]]: agent workflows outside tech companies are *"really small and fragmented and … more individual than team."* Erik Torenberg puts the average company at about 0.1% token spend and Stripe at about 1%, against frontier labs where token spend exceeds labour spend (his recollection; the denominator is not stated). Hoffman expects token spend to grow in every industry, *"differentially."* His example is a plumbing business that quotes in an hour instead of four or five days and may charge 10% more for the certainty. Where incumbents are handed a tool, *"I ignore your tool and then nothing happens,"* so he builds AI-native companies instead.
+
+## Spend tiers instead of caps, coaching instead of a mandate (added 2026-12-24)
+
+[[2026-12-18-naga-cherny-claude-running-agents-across-uber|Uber's CTO, Praveen Neppalli Naga, on the Claude channel (Dec 2026)]] describes adoption at one large company, in an interview by the vendor.
+
+- **Mandate.** *"You guys need to adopt AI"* did not work, *"because people are confused."* Uber put its best engineers on coaching and ran hackathons; one of them, in India, produced what is now the company's biggest internal AI assistant. [[2026-09-30-lenk-karunakaran-stanford-hai-industry-conversation-instacart|Lenk's pioneer study]] measures peer spread at another company.
+- **Budget.** By April 2026 Uber had overrun a budget set for non-agentic, IDE-based AI, which *"did not include this new way of working."* It introduced spend **tiers** to see who spends what (*"There's no cap"*), plus model routing, caching and context-window settings. Usage still rises while spend has *"kind of"* stabilised; no amounts are given. [[2026-10-20-hamalainen-lala-takkar-mckinsey-economics-of-enterprise-ai|McKinsey's Explainer]] covers the same topic from the client side.
+- **Outside engineering.** AI-first engineers sit with a functional expert and start from the workflow. Weekly capital allocation across cities went from about 15 hours to about 30 minutes, in an experiment not yet scaled.
+- **Decisions.** A tiger team across four organisations had two days per open decision before it went to the CTO, and finished its product in a month.

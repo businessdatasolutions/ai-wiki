@@ -10,6 +10,18 @@ Ordering flipped on 2026-05-12 (GH [#3](https://github.com/businessdatasolutions
 
 ---
 
+## [2026-12-24] ingest | "Running agents across Uber": Boris Cherny interviews Uber's CTO, Praveen Neppalli Naga (Claude channel, Dec 2026)
+
+Run through `/ingest` (the same link was given twice; one source). Acquired with the transcript skill (transcript panel, human-curated English track, complete) to `raw/videos/running-agents-across-uber.md`, text unchanged, caption slips listed in `notes:`. A frame every 2 seconds showed no slides, so no stills were run; the name captions supplied both titles.
+
+New source page [[2026-12-18-naga-cherny-claude-running-agents-across-uber]]. W&W tags: `redesigning-internal-structures`, `improving-digital-maturity`, `balancing-digital-portfolios`, `organizational-culture`. Six `supports` edges: Hämäläinen et al. (McKinsey), Lloyd (Warp), Skidmore (Cloudflare), Lesse (Anthropic), Lenk & Karunakaran (Instacart), Hack & Klein (ClickUp).
+
+**Updated:** [[enterprise-ai-adoption]], [[agentic-pull-requests]], [[knowledge-graphs]], [[ai-benchmarks]], [[forward-deployed-engineering]], [[open-source-ai]]; [[Boris Cherny]] (title question answered), [[Claude Code]], [[Anthropic]].
+
+**Uber's AI budget.** Press headlines shown on the Chase and Lloyd pages (four months) and Everitt's remark (three months) now carry a note with Naga's narrower account: the overrun budget covered non-agentic, IDE-based AI. Nothing superseded; the articles are still unread.
+
+**Not promoted:** Praveen Neppalli Naga, Uber, Minion.
+
 ## [2026-12-24] ingest | Jared Kaplan and Dianne Penn, "Building for the next model" (Claude channel, Claude Founder House panel, recorded Oct 2026, published Dec 2026)
 
 Acquired with the transcript skill (transcript panel, ASR track, complete to 23:54 of 24:02) to `raw/videos/jared-kaplan-and-dianne-penn-building-for-the-next-model.md`. Proper nouns and product names were cleaned at acquire and listed in the raw file's `notes:` (ICONIQ, Dianne, Claude, Opus 5.5 / Haiku 5.5, Claude Tag, Cowork, Anthropic Labs, AGI-pilled). Six frames seeked from the stream showed a title card, the panel and an end card. With no slides, no stills scan was run; the title card supplied the three roles. (The `yt-dlp` pyenv shim was broken; `python3 -m yt_dlp` worked.)

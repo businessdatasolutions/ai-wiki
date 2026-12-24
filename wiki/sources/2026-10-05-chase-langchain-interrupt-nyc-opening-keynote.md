@@ -352,7 +352,7 @@ A loop inside a **Govern** ring: **Build** — *code changes* → **Test** — *
 - **Slide and speech disagree twice.** Ring 3 is *subject matter experts* in speech and *non-technical builders* on the slide (still 3). The Engine confirms an issue on a *preview branch* in speech and in the *production deployment* on the slide (still 13). The source does not say which is meant.
 - **When Jev launched.** Chase, speaking on 24 September, says Jev *"launched over the weekend"*, i.e. 19–20 September. The Trends chart on his slide peaks on 20 September. The wiki's earliest Jev source, [[2026-09-17-runkle-lovell-langchain-building-a-harness-with-jev|Runkle & Lovell]], is dated 17 September. The wiki holds no TypeSafe primary source that would settle the launch date.
 - **"A massive explosion" of open decision models** is asserted with one example (SemIf). Not substantiated here.
-- **Unverified slide citations.** The Fortune headline on Uber's AI budget and the Larry Ellison quote (still 2) are shown, not discussed, and not checked.
+- **Unverified slide citations.** The Fortune headline on Uber's AI budget and the Larry Ellison quote (still 2) are shown, not discussed, and not checked. (Added 2026-12-24: [[2026-12-18-naga-cherny-claude-running-agents-across-uber|Uber's CTO on the Claude channel]] says the budget that ran out by April had been set for non-agentic, IDE-based AI and did not include agentic coding.)
 - No supersession. The keynote extends the [[2026-05-21-chase-langchain-interrupt-26-future-of-ai-agents|May keynote's]] product line rather than retiring any claim in it.
 
 ## What was actually ingested

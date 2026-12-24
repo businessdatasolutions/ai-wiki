@@ -5,7 +5,7 @@ tags: [ai-benchmarks, ai-evaluation, foundation-models, capability-reliability-g
 confidence: 0.95
 last_confirmed: "2026-12-24"
 accessed_at: "2026-12-24"
-source_count: 51
+source_count: 52
 relationships:
   - type: depends-on
     target: reward-hacking
@@ -320,3 +320,7 @@ Harvey's Legal Agent Benchmark (LAB), on this page since the Harness² paper, ap
 ## One recurring task asked of every model, and evals at Anthropic Labs (added 2026-12-24)
 
 On [[2026-12-22-kaplan-penn-claude-building-for-the-next-model|the Claude channel's founder panel (recorded Oct 2026)]], [[Jared Kaplan]] describes a private test he asks of *"every model"*: *"can you pull together everything on Slack and all of our Google Docs and like write a strategy for what we should do."* Until recently the answer was *"kind of abysmal"*: *"it doesn't really figure out what it needs to know and it says things that are too generic."* Like the daily-driver test above, it is one person's task, repeated across releases, with no score. Asked how a startup can tell its product is improving, Dianne Penn says *"evals are really like a lot of how our product teams … work,"* and spends the rest of her answer on prototyping: a two-hour time box, a few users to validate, and a decision every two weeks in Anthropic Labs on which prototypes to keep.
+
+## A code-review benchmark that decides routing (added 2026-12-24)
+
+[[2026-12-18-naga-cherny-claude-running-agents-across-uber|Uber's CTO on the Claude channel (Dec 2026)]] says Uber keeps *"the right benchmarks of code review, so any new model comes in, we are able to test it, and that's where you can do the right model routing."* This is the topic of *Your own tasks as the benchmark* above, where [[2026-10-19-lloyd-warp-what-it-takes-to-build-a-software-factory|Lloyd (Warp)]] shows such a benchmark with scores and costs. Uber's is named only.

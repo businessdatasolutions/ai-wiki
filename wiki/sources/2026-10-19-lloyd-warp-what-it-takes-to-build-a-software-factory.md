@@ -77,7 +77,7 @@ Recorded tasks can be added to a benchmark suite and replayed against different 
 
 Press clippings beside the list: *Forbes*, "Is The Cult Of 'Tokenmaxxing' Just Another Fad Or The New Normal?" (13 April 2026); *VentureBeat*, "The AI governance mirage: Why 72% of enterprises don't have the control and security they think they do"; *Forbes*, "Uber Burns Its 2026 AI Budget In Four Months On Claude Code."
 
-*Still vs. transcript:* the narration names the three problems; the slide adds the press evidence Lloyd uses to motivate them, including the Uber budget headline.
+*Still vs. transcript:* the narration names the three problems; the slide adds the press evidence Lloyd uses to motivate them, including the Uber budget headline. (Added 2026-12-24: [[2026-12-18-naga-cherny-claude-running-agents-across-uber|Uber's CTO on the Claude channel]] says the budget that ran out by April had been set for non-agentic, IDE-based AI and did not include agentic coding.)
 
 ### 2 · The cloud software factory loop
 

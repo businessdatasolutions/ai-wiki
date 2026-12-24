@@ -7,7 +7,7 @@ since: 2021
 confidence: 0.95
 last_confirmed: "2026-12-24"
 accessed_at: "2026-12-24"
-source_count: 115
+source_count: 116
 ---
 
 # Anthropic
@@ -194,3 +194,7 @@ Claude is one of the three assistants on McKinsey's 2026 banking consumer slide:
 ## Its research and Labs leads on stage (added 2026-12-24)
 
 [[2026-12-22-kaplan-penn-claude-building-for-the-next-model|Building for the next model]] (Claude channel, Dec 2026) is a founder panel recorded at **Claude Founder House** in San Francisco in October 2026, with co-founder [[Jared Kaplan]] and Dianne Penn, a member of technical staff whose team works with the research org on new Claude models and with **Anthropic Labs** on new products. They describe Anthropic's own working practice: *"a tremendous number of tokens"*, complex multi-agent harnesses, Claude with safe access to *"everything that we do"*, multiplayer Claude threads in Claude Tag, a *"work in public culture"*, and in Labs two-hour prototype time boxes with a keep-or-drop decision every two weeks. Model references as of the recording: Opus 5.5 shipped, Haiku 5.5 *"yesterday"*. Computer use, by Penn's account, was tried on Claude 3, began working on *"3.6, or 3.5 New"*, and shipped on the API in autumn 2024.
+
+## A customer interview series (added 2026-12-24)
+
+[[2026-12-18-naga-cherny-claude-running-agents-across-uber|Running agents across Uber]] (Claude channel, 18 Dec 2026) is an episode of *Office Hours w/ Boris Cherny*: Uber's CTO, Praveen Neppalli Naga, on spend tiers, model routing, CI as the bottleneck and adoption without a mandate. It is Anthropic interviewing its own customer.
