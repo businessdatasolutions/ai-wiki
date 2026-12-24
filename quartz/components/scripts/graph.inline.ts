@@ -18,6 +18,7 @@ import { registerEscapeHandler, removeAllChildren } from "./util"
 import { FullSlug, SimpleSlug, getFullSlug, resolveRelative, simplifySlug } from "../../util/path"
 import { D3Config } from "../Graph"
 import { LinkData, NodeData, buildGraphData } from "./graph.data"
+import { LABEL_ANCHOR, labelBox, pickLabels, shortenTitle } from "./graph.labels"
 
 // Differs from upstream Quartz: draws only when something changed, batches the links,
 // creates labels on demand, and can lay out the graph before showing it (animate: false).
@@ -25,11 +26,15 @@ import { LinkData, NodeData, buildGraphData } from "./graph.data"
 type NodeRenderData = {
   simulationData: NodeData
   gfx: Graphics
+  shortTitle: string
   label?: Text
 }
 
 const LINKS_PER_BATCH = 2000
 const MAX_LABELS = 60
+const MAX_LABEL_CHARS = 32
+// creating a label is slow (~2 ms), so new ones are spread over several frames
+const NEW_LABELS_PER_FRAME = 4
 const LAYOUT_MS_PER_FRAME = 12
 const CLICK_TOLERANCE_PX = 5
 
@@ -214,11 +219,11 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug, signal: Abort
       drawLinks()
       drawActiveLinks()
     }
-    updateLabels()
+    const labelsPending = updateLabels()
     // false: drop finished tweens, so that drawing stops when all fades are done
     tweens.update(time, false)
     app.renderer.render(stage)
-    if (tweens.getAll().length > 0) requestRender()
+    if (labelsPending || tweens.getAll().length > 0) requestRender()
   }
 
   signal.addEventListener("abort", () => {
@@ -268,9 +273,8 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug, signal: Abort
   const nodeRenderData: NodeRenderData[] = []
 
   function placeNodes() {
-    for (const { simulationData: n, gfx, label } of nodeRenderData) {
+    for (const { simulationData: n, gfx } of nodeRenderData) {
       gfx.position.set(screenX(n), screenY(n))
-      label?.position.set(screenX(n), screenY(n))
     }
   }
 
@@ -336,7 +340,11 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug, signal: Abort
     }
 
     nodesContainer.addChild(gfx)
-    nodeRenderData.push({ simulationData: n, gfx })
+    nodeRenderData.push({
+      simulationData: n,
+      gfx,
+      shortTitle: shortenTitle(n.text, MAX_LABEL_CHARS),
+    })
   }
 
   // --- labels: created when first needed, only inside the view ---
@@ -346,44 +354,68 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug, signal: Abort
     fontFamily: computedStyleMap["--bodyFont"],
   })
 
-  function labelOf(n: NodeRenderData): Text {
-    if (!n.label) {
-      n.label = new Text({
-        eventMode: "none",
-        text: n.simulationData.text,
-        anchor: { x: 0.5, y: 1.2 },
-        style: labelStyle,
-        resolution: window.devicePixelRatio * 2,
-      })
-      n.label.position.set(screenX(n.simulationData), screenY(n.simulationData))
-      labelsContainer.addChild(n.label)
-    }
-    return n.label
+  function createLabel(text: string): Text {
+    const label = new Text({
+      eventMode: "none",
+      text,
+      anchor: LABEL_ANCHOR,
+      style: labelStyle,
+      resolution: window.devicePixelRatio * 2,
+    })
+    labelsContainer.addChild(label)
+    return label
   }
 
-  function updateLabels() {
-    // labels fade in when zooming in
-    const zoomOpacity = Math.max((currentTransform.k * opacityScale - 1) / 3.75, 0)
-    let shown = 0
-    for (const n of nodeRenderData) {
-      const hovered = n.simulationData.id === hoveredNodeId
-      let visible = hovered
-      if (!visible && zoomOpacity > 0 && shown < MAX_LABELS) {
-        const x = currentTransform.applyX(screenX(n.simulationData))
-        const y = currentTransform.applyY(screenY(n.simulationData))
-        visible = x >= 0 && x <= width && y >= 0 && y <= height
-        if (visible) shown++
-      }
+  // the hovered node shows its full title, in front of the others
+  const hoverLabel = createLabel("")
+  hoverLabel.zIndex = 1
+  labelsContainer.sortableChildren = true
 
-      if (visible) {
-        const label = labelOf(n)
-        label.visible = true
-        label.alpha = hovered ? 1 : zoomOpacity
-        label.scale.set((hovered ? 1.1 : 1) / scale)
-      } else if (n.label) {
-        n.label.visible = false
-      }
+  // Returns true while there are labels left to create in a next frame.
+  function updateLabels(): boolean {
+    const { k } = currentTransform
+    const labelSize = (labelStyle.fontSize * k) / scale
+    const place = (label: Text, n: NodeData) => label.position.set(screenX(n), screenY(n))
+    const boxOf = (n: NodeData, text: string, size: number) => {
+      const x = currentTransform.applyX(screenX(n))
+      const y = currentTransform.applyY(screenY(n))
+      return { x, y, box: labelBox(text, x, y, size) }
     }
+
+    const hovered = nodeRenderData.find((n) => n.simulationData.id === hoveredNodeId)
+    hoverLabel.visible = hovered !== undefined
+    if (hovered) {
+      hoverLabel.text = hovered.simulationData.text
+      hoverLabel.scale.set(1.1 / scale)
+      place(hoverLabel, hovered.simulationData)
+    }
+
+    for (const { label } of nodeRenderData) if (label) label.visible = false
+
+    // labels fade in when zooming in
+    const zoomOpacity = Math.max((k * opacityScale - 1) / 3.75, 0)
+    if (zoomOpacity === 0) return false
+
+    const candidates = nodeRenderData
+      .filter((n) => n !== hovered)
+      .map((n) => ({ n, ...boxOf(n.simulationData, n.shortTitle, labelSize) }))
+    const reserved = hovered
+      ? [boxOf(hovered.simulationData, hovered.simulationData.text, labelSize * 1.1).box]
+      : []
+
+    let created = 0
+    for (const { n } of pickLabels(candidates, { width, height }, MAX_LABELS, reserved)) {
+      if (!n.label) {
+        if (created === NEW_LABELS_PER_FRAME) return true
+        n.label = createLabel(n.shortTitle)
+        n.label.scale.set(1 / scale)
+        created++
+      }
+      n.label.visible = true
+      n.label.alpha = zoomOpacity
+      place(n.label, n.simulationData)
+    }
+    return false
   }
 
   if (enableDrag) {
