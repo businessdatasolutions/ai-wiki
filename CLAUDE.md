@@ -35,6 +35,8 @@ These replace "build / lint / test" for this repo. Apply them whenever the user 
 
 A new source enters the wiki in two phases. **Acquire** lands a raw file (fetch / convert / place into a typed `raw/` subfolder) and stops. **Process** reads `raw/` and writes `wiki/`. They fail differently and run on different cadences — often in the same session, but skipping either is common (e.g. landing several PDFs today, processing over the week). See §Acquire and §Process below.
 
+**`/ingest <source> [<source> ...]`** ([`.claude/commands/ingest.md`](.claude/commands/ingest.md)) runs both phases for a batch, then lints, commits and pushes to `main`. It pauses once, before anything is written to `wiki/`, to show the takeaways and planned page changes. It is a command and not a hook because hooks may not edit content pages (see [§Hooks](#hooks)). The ingest rules live here; the command only refers to them.
+
 ### Acquire
 
 A new raw file lands in `raw/`. Acquire **only touches `raw/`** — the wiki source page is not written until §Process runs.
