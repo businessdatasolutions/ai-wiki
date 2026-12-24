@@ -338,7 +338,7 @@ At 57:45 a box covers the slide: *"The world is heading to a future where fronti
 
 ## Linked entities and concepts
 
-- **Entities:** [[Stanford HAI]] (channel and host), [[AI100]], [[Michael Wooldridge]] (speaker), [[NVIDIA]] (the opening story; market value), [[Anthropic]] (the $1.5 billion settlement), [[OpenAI]] (ChatGPT; scaling the transformer).
+- **Entities:** [[Stanford HAI]] (channel and host), [[AI100]], [[Michael Wooldridge]] (speaker), [[NVIDIA]] (the opening story; market value), [[Anthropic]] (the $1.5 billion settlement), [[OpenAI]] (ChatGPT; scaling the transformer), [[Jared Kaplan]] (the scaling-laws paper cited on the slide).
 - **Concepts:** [[generative-ai]], [[foundation-models]], [[ai-sovereignty]], [[open-source-ai]], [[small-language-models]], [[attack-surface-management]], [[ai-employment-effects]], [[strategic-foresight]].
 - **Dangling** (single-source mention, deferred): Russ Altman (moderator; also an author of the AI Index 2026, so a second mention but not as author here), Sheila McIlraith, Christine Raval, Eric and Mary Horvitz, Rich Sutton, Geoff Hinton, The Verge.
 

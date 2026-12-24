@@ -5,9 +5,9 @@ aliases: ["Anthropic", "Anthropic PBC", "Claude"]
 tags: [anthropic, ai-lab, foundation-models, claude, public-benefit-corporation, long-term-benefit-trust]
 since: 2021
 confidence: 0.95
-last_confirmed: "2026-12-23"
-accessed_at: "2026-12-23"
-source_count: 114
+last_confirmed: "2026-12-24"
+accessed_at: "2026-12-24"
+source_count: 115
 ---
 
 # Anthropic
@@ -190,3 +190,7 @@ Claude is one of the three assistants on McKinsey's 2026 banking consumer slide:
 
 - **[[2026-05-14-anthropic-founders-playbook-building-an-ai-native-startup|The Founder's Playbook: Building an AI-Native Startup]]** (May 2026) is a 36-page ebook with no named author, published on claude.com. It takes a founder through four stages (Idea, MVP, Launch, Scale), and every exercise names a Claude product. Its premise is that AI *"has erased the expectation that each new phase in the startup lifecycle requires a bigger team, a different skill set, and a fresh funding round."* Its warnings run against easy use of the products: build later, distrust supportive research, review AI-written code for security.
 - **[[2026-12-22-gridley-claude-why-is-ai-moving-so-fast|"Why is AI moving so fast?"]]** (Dec 2026) is a four-minute explainer on the Claude channel, presented by Hilary Gridley of Anthropic Education and closing on a Claude Academy card. It explains sudden-seeming progress with per-step reliability on long tasks and a time-horizon chart for Claude that stops at late 2025.
+
+## Its research and Labs leads on stage (added 2026-12-24)
+
+[[2026-12-22-kaplan-penn-claude-building-for-the-next-model|Building for the next model]] (Claude channel, Dec 2026) is a founder panel recorded at **Claude Founder House** in San Francisco in October 2026, with co-founder [[Jared Kaplan]] and Dianne Penn, a member of technical staff whose team works with the research org on new Claude models and with **Anthropic Labs** on new products. They describe Anthropic's own working practice: *"a tremendous number of tokens"*, complex multi-agent harnesses, Claude with safe access to *"everything that we do"*, multiplayer Claude threads in Claude Tag, a *"work in public culture"*, and in Labs two-hour prototype time boxes with a keep-or-drop decision every two weeks. Model references as of the recording: Opus 5.5 shipped, Haiku 5.5 *"yesterday"*. Computer use, by Penn's account, was tried on Claude 3, began working on *"3.6, or 3.5 New"*, and shipped on the API in autumn 2024.

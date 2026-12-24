@@ -105,7 +105,7 @@ What the report adds to the wiki:
 
 ## The scaling era (Introduction, SQ2, Deep Dive Two)
 
-- **Scaling laws** (Kaplan 2020, refined by Hoffmann 2022) are *"experimentally observed patterns"* like Moore's Law, but faster: capabilities have doubled every three to six months, not every two years (p. 106). Rich Sutton's "bitter lesson" is the field's own summary: *"general methods that leverage computation are ultimately the most effective"* (p. 30).
+- **Scaling laws** ([[Jared Kaplan|Kaplan]] 2020, refined by Hoffmann 2022) are *"experimentally observed patterns"* like Moore's Law, but faster: capabilities have doubled every three to six months, not every two years (p. 106). Rich Sutton's "bitter lesson" is the field's own summary: *"general methods that leverage computation are ultimately the most effective"* (p. 30).
 - **What a frontier model costs:** tens of trillions of tokens and more than 100,000 high-end GPUs for months (p. 18). A training run cost about $5 million in 2021 and close to $500 million in 2026 (p. 84). Training compute has grown about fivefold a year since 2020 (Epoch AI, p. 108). Output tokens are sold at up to $75 per million, which leaves *"a slim margin for profit"* (p. 19).
 - **ChatGPT was a surprise to its makers.** It was released as a *"research preview"*. *"None of us were that enamored by it,"* says Greg Brockman. It reached 100 million users in two months, and Google declared a "code red" in December 2022 (p. 18).
 - **Reasoning models** reverse the old rule that training is costly and inference cheap. OpenAI reported 13% on the AIME qualifier for GPT-4o against 83% for o1-preview (p. 32). By 2026 frontier models score almost perfectly on such benchmarks.

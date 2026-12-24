@@ -5,9 +5,9 @@ aliases: ["Claude Code", "Claude Cowork", "Claude Co-work"]
 tags: [claude-code, anthropic, coding-agent, agent-harness, agentic-engineering, cli, routines, goal-loop, hooks, subagents, agents-md, auto-mode, permission-classifier, dynamic-workflows, claude-cowork, vertex-ai]
 affiliation: "Anthropic"
 confidence: 0.9
-last_confirmed: "2026-12-23"
-accessed_at: "2026-12-23"
-source_count: 37
+last_confirmed: "2026-12-24"
+accessed_at: "2026-12-24"
+source_count: 38
 relationships:
   - type: part-of
     target: Anthropic
@@ -109,3 +109,7 @@ In [[2026-10-09-xu-harness2-recursive-agent-harnessing-paper|the Harness² paper
 ## In Anthropic's founder playbook (added 2026-12-23)
 
 [[2026-05-14-anthropic-founders-playbook-building-an-ai-native-startup|Anthropic's Founder's Playbook (May 2026)]] makes Claude Code the build tool from the Idea-stage prototype onward (*"the engineer who's always available, never blocked"*) and Cowork the *"on-demand, automated ops team."* For the MVP it prescribes an architecture document saved as `CLAUDE.md` before any code, a session template, and a log entry at the end of every session. A security review comes before any user touches the product; Claude's first pass *"is not a substitute for security tooling, however, or, at higher stakes, a human reviewer,"* and Claude Code Security was *"a limited beta release"* when the guide came out. At Launch, Claude Code audits the MVP codebase for structural weaknesses and test-coverage gaps, and Claude sequences the remediation. At Scale, Claude Code hardens the codebase to enterprise standards, builds logging, monitoring, incident-response tooling and observability, and builds demo environments and sandbox tenants for selling. Cowork builds prospect lists and outreach, audits the founder's own workload, and runs go-to-market routines.
+
+## Skills first, then Cowork (added 2026-12-24)
+
+Dianne Penn (Anthropic), whose team builds new products with Anthropic Labs, on [[2026-12-22-kaplan-penn-claude-building-for-the-next-model|the Claude channel's founder panel (recorded Oct 2026)]]: the team set out to make Claude Code *"more generally usable for non-coders"*, *"what eventually became Cowork almost nine months later."* The first prototype lacked *"things like skills that help bridge some of the inputs to what was needed to create really good outcomes,"* *"so we actually built skills first and then came back to Cowork."* [[2026-07-06-google-cloud-agent-factory-intent-driven-development|Hallie's account]] (above) dates the observation to December 2025 and says Cowork *"came out in a week"*.

@@ -430,7 +430,7 @@ Slide 29, **With a public benefit corporation twist**:
 
 ## Linked entities and concepts
 
-- **Entities:** [[Aswath Damodaran]] (channel and speaker), [[Anthropic]] (subject), [[OpenAI]] (competitor; net-revenue reporting), [[Google]] (dual-class precedent; Alphabet holds Class N shares), [[Amazon]] (holds Class N shares), [[Microsoft]] (66-page prospectus), [[NVIDIA]] (named in the conspiracy theories he rejects).
+- **Entities:** [[Aswath Damodaran]] (channel and speaker), [[Anthropic]] (subject), [[OpenAI]] (competitor; net-revenue reporting), [[Google]] (dual-class precedent; Alphabet holds Class N shares), [[Amazon]] (holds Class N shares), [[Microsoft]] (66-page prospectus), [[NVIDIA]] (named in the conspiracy theories he rejects), [[Jared Kaplan]] (named among the co-founders on the share-class slide).
 - **Concepts:** [[foundation-models]], [[generative-ai]], [[automation-vs-augmentation]], [[responsible-ai]], [[warner-wager-process-model]].
 - **Dangling** (single-source mention, deferred): Broadcom, Dario Amodei, Facebook, Tesla, Apple.
 

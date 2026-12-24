@@ -3,9 +3,9 @@ type: concept
 aliases: ["AI in research", "AI for science", "AI in science", "AI and scientific research", "AI research tools"]
 tags: [ai-in-research, ai-for-science, research-frontier, idea-correlation, novelty, citation-checking, literature-review, fact-checking, verification, research-productivity, breakthrough-innovation]
 confidence: 0.75
-last_confirmed: "2026-12-22"
-accessed_at: "2026-12-22"
-source_count: 7
+last_confirmed: "2026-12-24"
+accessed_at: "2026-12-24"
+source_count: 8
 relationships:
   - type: supports
     target: micro-productivity-trap
@@ -46,6 +46,7 @@ The tool sources end on checking. Google's own caveat for Citation Checker is th
 - **Does AI correlate ideas or diversify them?** Liang assumes correlation and says it is not yet measured. Boussioux measures lower novelty in one setup and shows a prompt that largely avoids it. In the Liang Q&A, AlphaFold and AI-enabled newcomers ("lost Einsteins") are offered as cases where AI could widen the search. **Open**; the sign of Liang's result depends on it.
 - **Individual measures against field measures.** The corpus holds many individual productivity claims and no field-level measure of AI-assisted research, such as the similarity of papers over time. Every claim that AI accelerates science is, so far, a claim about individuals.
 - **Most tool evidence is vendor or creator testimony.** The Citation Checker figure is a testimonial without an error rate; the hallucination figures come from an unnamed report and are unclear in the audio.
+- **A model lab's forecast (added 2026-12-24).** [[Jared Kaplan]], Anthropic's chief science officer, closes [[2026-12-22-kaplan-penn-claude-building-for-the-next-model|a founder panel on the Claude channel]] with *"the engine of … progress of the last few hundred years is science,"* advising founders to *"build for scientists"* *"because models are going to be able to move science a lot faster."* He also expects formal verification of code, *"in the next year or two,"* because the models *"are extremely good at math and at coding."* Both are forecasts by the maker of the models, given without evidence, and both are about speed; neither addresses the field-level question this page raises.
 - **Confidence held at 0.75.** The page's central tension rests on one theory paper and one field study; the tool side rests on testimony.
 - No supersession events.
 

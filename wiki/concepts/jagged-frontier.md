@@ -3,9 +3,9 @@ type: concept
 aliases: ["jagged frontier", "jagged-frontier", "jagged technological frontier", "AI capability frontier", "jagged intelligence", "jagged skills", "jagged-intelligence", "animals vs ghosts", "ghosts not animals"]
 tags: [jagged-frontier, jagged-intelligence, AI-capabilities, knowledge-work, productivity, automation, augmentation, verifiability, animals-vs-ghosts]
 confidence: 0.95
-last_confirmed: "2026-12-22"
-accessed_at: "2026-12-22"
-source_count: 33
+last_confirmed: "2026-12-24"
+accessed_at: "2026-12-24"
+source_count: 34
 relationships:
   - type: supports
     target: automation-vs-augmentation
@@ -247,3 +247,7 @@ A hiring manager quoted in [[2026-10-16-wilmers-anthropic-how-employment-is-chan
 [[2026-12-21-mollick-econtalk-bittersweet-lesson-of-ai|Mollick on EconTalk (Dec 2026)]], one of the term's authors, separates two claims: *"there's a difference between won't be jagged anymore and the jaggedness won't matter to you."* He expects AI to stay jagged. But if a model is superhuman on both sides of a jag, *"who cares that it's a worse writer when it's still better than any human writer?"* He says mathematics improved because of *"very particular decisions that the AI companies made"*, which fits the labs-care account above.
 
 He adds two points. **Undiscovered jaggedness**: weaknesses such as research taste are hard to name because *"we have language for human descriptions of these things"*, not for a model's. **Humans are jagged too**: in his first consultant study AI *"was often used to fill in the blanks where people were worse."* Both are his statements; the first is not measured anywhere in the corpus.
+
+## Finding the edges together, and misjudging the pace (added 2026-12-24)
+
+On [[2026-12-22-kaplan-penn-claude-building-for-the-next-model|the Claude channel's founder panel (recorded Oct 2026)]], Dianne Penn describes how Anthropic maps a new model's frontier: as *"communal discovery"* in public channels, *"because it's not easy for one person to come up with all the fabulous ideas"* about what a new version can do, *"so we're all kind of figuring out the jagged edges … together."* She also names a timing error: *"we tend to overestimate capability jumps on like a weekly or one month basis and then we really underestimate capability jumps over a year."* Jared Kaplan gives one edge he tests on every model: a strategy written from everything on Slack and in Google Docs, at which models have been *"kind of abysmal"*, too generic and *"not really incisive or surprising"*, and where he now sees *"some of that judgment, some of that strategy."* Both are Anthropic staff describing their own models; neither gives a measurement.

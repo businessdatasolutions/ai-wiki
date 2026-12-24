@@ -3,9 +3,9 @@ type: concept
 aliases: ["AI benchmark", "AI benchmarks", "AI evaluation", "AI evals"]
 tags: [ai-benchmarks, ai-evaluation, foundation-models, capability-reliability-gap, scar-fragmentation]
 confidence: 0.95
-last_confirmed: "2026-12-23"
-accessed_at: "2026-12-23"
-source_count: 50
+last_confirmed: "2026-12-24"
+accessed_at: "2026-12-24"
+source_count: 51
 relationships:
   - type: depends-on
     target: reward-hacking
@@ -316,3 +316,7 @@ Harvey's Legal Agent Benchmark (LAB), on this page since the Harness² paper, ap
 ## The time horizon explained in four minutes, and why reliability per step matters (added 2026-12-23)
 
 [[2026-12-22-gridley-claude-why-is-ai-moving-so-fast|The Claude channel's explainer "Why is AI moving so fast?" (Dec 2026)]] puts two measurement ideas in front of a general audience. **The time horizon:** *"outside researchers"* give AI systems software tasks of different lengths and find *"the longest tasks the AI gets right about as often as it gets wrong."* For Claude that edge was about 4 minutes in early 2024, about an hour a year later and nearly 5 hours by late 2025. The video names no researchers and its chart has no source line; the measure it describes is the 50% horizon [[METR]] publishes. The chart stops at late 2025, while the Skidmore and McKinsey entries above, the [[2026-11-13-ryan-stanford-cs329z-dspy-vs-langgraph|CS329Z lecture]] and [[2026-12-21-mollick-econtalk-bittersweet-lesson-of-ai|Mollick on EconTalk]] (17 hours by April 2026) cite later figures. **Reliability per step:** a task is a chain that succeeds only if every link holds, so a 100-step task at 95% per step finishes 0.6% of the time and at 99.9% per step 90.5% of the time (the wiki's arithmetic; the video says *"almost never"* and *"nine times out of 10"*). Small gains per step can make a task that never finished work. The capability-reliability section above is about consistency across runs of a task; the video's arithmetic is about the steps within one run. The video's advice to viewers: *"If AI couldn't do something the last time you tried, don't assume it still can't."*
+
+## One recurring task asked of every model, and evals at Anthropic Labs (added 2026-12-24)
+
+On [[2026-12-22-kaplan-penn-claude-building-for-the-next-model|the Claude channel's founder panel (recorded Oct 2026)]], [[Jared Kaplan]] describes a private test he asks of *"every model"*: *"can you pull together everything on Slack and all of our Google Docs and like write a strategy for what we should do."* Until recently the answer was *"kind of abysmal"*: *"it doesn't really figure out what it needs to know and it says things that are too generic."* Like the daily-driver test above, it is one person's task, repeated across releases, with no score. Asked how a startup can tell its product is improving, Dianne Penn says *"evals are really like a lot of how our product teams … work,"* and spends the rest of her answer on prototyping: a two-hour time box, a few users to validate, and a decision every two weeks in Anthropic Labs on which prototypes to keep.
